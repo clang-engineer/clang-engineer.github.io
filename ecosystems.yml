@@ -70,20 +70,15 @@ ecosystems:
   - id: shell-prompts
     name: Shell Prompts
     source: github
-    discovery: curated
-    repositories:
-      - starship/starship
-      - JanDeDobbeleer/oh-my-posh
-      - romkatv/powerlevel10k
-      - spaceship-prompt/spaceship-prompt
-      - sindresorhus/pure
-      - b-ryan/powerline-shell
-      - liquidprompt/liquidprompt
-      - justjanne/powerline-go
-      - pure-fish/pure
-      - IlanCosman/tide
-      - jorgebucaran/hydro
-      - woefe/git-prompt.zsh
+    discovery: topic
+    topic: shell-prompt
+    searches:
+      - "topic:zsh-prompt"
+      - "topic:fish-prompt"
+      - '"prompt for your shell" in:description'
+      - '"zsh theme" in:name,description'
+    limit: 100
+    min_stars: 100
   - id: terminal-effects
     discovery: topic
     # Terminal output effects and screensavers, not browser terminal animations.
