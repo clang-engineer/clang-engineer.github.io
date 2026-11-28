@@ -550,7 +550,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19989
+      "stars": 19985
     },
     "chalk": {
       "repositories": [
@@ -602,14 +602,14 @@
         "kepano/flexoki-neovim"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3873
+      "stars": 3872
     },
     "github": {
       "repositories": [
         "projekt0n/github-nvim-theme"
       ],
       "representative": "projekt0n/github-nvim-theme",
-      "stars": 2479
+      "stars": 2476
     },
     "gruvbox": {
       "repositories": [
@@ -646,7 +646,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6462
+      "stars": 6461
     },
     "material": {
       "repositories": [
@@ -698,7 +698,7 @@
         "joshdick/onedark.vim"
       ],
       "representative": "joshdick/onedark.vim",
-      "stars": 4006
+      "stars": 4005
     },
     "onehalf": {
       "repositories": [
@@ -756,7 +756,7 @@
         "shaunsingh/solarized.nvim"
       ],
       "representative": "altercation/solarized",
-      "stars": 16020
+      "stars": 16019
     },
     "spaceduck": {
       "repositories": [
@@ -791,7 +791,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8308
+      "stars": 8307
     },
     "tomorrow": {
       "repositories": [
