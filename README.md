@@ -35,6 +35,7 @@ reference-explorer             rankings.json / history.json
 
 - **Devkit**: 도구 분류와 관계, 치트시트 원본은 devkit 저장소에서 관리하고 reference-explorer가 렌더링합니다.
 - **Rankings**: 이 블로그의 수집 설정과 GitHub Actions가 데이터를 갱신하며, Viewer는 생성된 JSON을 읽습니다.
+- **Tinty 패밀리**: [수집 워크플로](.github/workflows/ecosystem-rankings.yml)가 `rankings.json`과 Tinted Scheme으로 `data/theme-families.json`을 생성합니다. `schemes`는 Stars 매칭에 성공한 ID만, `groups`는 모든 Base16/Base24 ID를 포함하며 `labels`는 탐색용 이름입니다. `coverage.matched`는 Stars 매칭률로, 미매칭 그룹에는 임의의 Stars를 부여하지 않습니다.
 - **Roadmap / Articles**: 개념의 전체 구조부터 상세 기술 글까지 연결합니다.
 - **Resources**: 테마 팔레트와 폰트 견본을 비교하고 공식 자료로 이동할 수 있습니다.
 
