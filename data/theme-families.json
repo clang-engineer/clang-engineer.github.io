@@ -550,7 +550,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19985
+      "stars": 19986
     },
     "chalk": {
       "repositories": [
@@ -594,7 +594,7 @@
         "neanias/everforest-nvim"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4289
+      "stars": 4288
     },
     "flexoki": {
       "repositories": [
@@ -602,14 +602,14 @@
         "kepano/flexoki-neovim"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3872
+      "stars": 3875
     },
     "github": {
       "repositories": [
         "projekt0n/github-nvim-theme"
       ],
       "representative": "projekt0n/github-nvim-theme",
-      "stars": 2476
+      "stars": 2477
     },
     "gruvbox": {
       "repositories": [
@@ -646,7 +646,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6461
+      "stars": 6463
     },
     "material": {
       "repositories": [
@@ -661,7 +661,7 @@
         "tomasr/molokai"
       ],
       "representative": "tomasr/molokai",
-      "stars": 3619
+      "stars": 3618
     },
     "monokai": {
       "repositories": [
@@ -675,7 +675,7 @@
         "EdenEast/nightfox.nvim"
       ],
       "representative": "EdenEast/nightfox.nvim",
-      "stars": 4105
+      "stars": 4104
     },
     "nord": {
       "repositories": [
@@ -684,7 +684,7 @@
         "gbprod/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6926
+      "stars": 6925
     },
     "oceanicmaterial": {
       "repositories": [
@@ -698,7 +698,7 @@
         "joshdick/onedark.vim"
       ],
       "representative": "joshdick/onedark.vim",
-      "stars": 4005
+      "stars": 4006
     },
     "onehalf": {
       "repositories": [
@@ -740,7 +740,7 @@
         "rose-pine/rose-pine-theme"
       ],
       "representative": "rose-pine/rose-pine-theme",
-      "stars": 1638
+      "stars": 1639
     },
     "shadesofpurple": {
       "repositories": [
@@ -791,7 +791,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8307
+      "stars": 8309
     },
     "tomorrow": {
       "repositories": [
