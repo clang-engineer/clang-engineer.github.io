@@ -404,6 +404,18 @@ ecosystems:
     topic: database-client
     limit: 100
     min_stars: 1000
+  - id: cli-http-api-clients
+    name: CLI HTTP & API Clients
+    source: github
+    discovery: topic
+    searches:
+      - '"http client" terminal in:description archived:false'
+      - '"http client" cli in:description archived:false'
+      - '"api client" tui in:description archived:false'
+      - '"api client" terminal in:description archived:false'
+      - '"http requests" command-line in:description archived:false'
+    limit: 100
+    min_stars: 100
   - id: container-tui
     discovery: topic
     searches:
@@ -441,3 +453,63 @@ ecosystems:
     topic: ai-agents
     limit: 100
     min_stars: 1000
+  - id: package-managers
+    name: Package Managers
+    source: github
+    discovery: topic
+    topic: package-manager
+    searches:
+      - '"system package manager" in:name,description archived:false'
+      - '"cross-platform package manager" in:name,description archived:false'
+    repositories:
+      - Homebrew/brew
+      - NixOS/nix
+      - ScoopInstaller/Scoop
+      - microsoft/winget-cli
+    limit: 100
+    min_stars: 100
+  - id: development-environment-managers
+    name: Development Environment Managers
+    source: github
+    discovery: topic
+    topic: development-environment
+    searches:
+      - '"development environment manager" in:name,description archived:false'
+      - '"runtime version manager" in:name,description archived:false'
+    repositories:
+      - jdx/mise
+      - asdf-vm/asdf
+      - cachix/devenv
+      - jetify-com/devbox
+      - prefix-dev/pixi
+      - direnv/direnv
+    limit: 100
+    min_stars: 100
+  - id: dotfiles-managers
+    name: Dotfiles Managers
+    source: github
+    discovery: topic
+    topic: dotfiles-manager
+    searches:
+      - '"dotfiles manager" in:name,description archived:false'
+      - '"dotfile manager" in:name,description archived:false'
+    repositories:
+      - twpayne/chezmoi
+      - nix-community/home-manager
+      - TheLocehiliosan/yadm
+      - aspiers/stow
+    limit: 100
+    min_stars: 100
+  - id: declarative-system-managers
+    name: Declarative System Managers
+    source: github
+    discovery: topic
+    topic: declarative-configuration
+    searches:
+      - '"declarative system configuration" in:name,description archived:false'
+      - '"declarative operating system" in:name,description archived:false'
+    repositories:
+      - NixOS/nixpkgs
+      - nix-darwin/nix-darwin
+    limit: 100
+    min_stars: 100
