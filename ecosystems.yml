@@ -414,14 +414,6 @@ ecosystems:
       - '"api client" tui in:description archived:false'
       - '"api client" terminal in:description archived:false'
       - '"http requests" command-line in:description archived:false'
-    # Known terminal clients supplement discovery; exclude GUI-only clients and libraries.
-    repositories:
-      - darrenburns/posting
-      - httpie/cli
-      - ducaale/xh
-      - curl/curl
-      - Orange-OpenSource/hurl
-      - julien-cpsn/ATAC
     limit: 100
     min_stars: 100
   - id: container-tui
