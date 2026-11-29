@@ -575,7 +575,7 @@
         "Mofiqul/dracula.nvim"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23621
+      "stars": 23623
     },
     "edge": {
       "repositories": [
@@ -597,7 +597,7 @@
         "neanias/everforest-nvim"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4288
+      "stars": 4290
     },
     "flexoki": {
       "repositories": [
@@ -687,7 +687,7 @@
         "gbprod/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6925
+      "stars": 6926
     },
     "oceanicmaterial": {
       "repositories": [
@@ -794,7 +794,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8309
+      "stars": 8310
     },
     "tomorrow": {
       "repositories": [
