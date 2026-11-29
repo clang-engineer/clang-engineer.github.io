@@ -531,7 +531,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19986
+      "stars": 19988
     },
     "cobalt2": {
       "repositories": [
@@ -546,7 +546,7 @@
         "Mofiqul/dracula.nvim"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23623
+      "stars": 23624
     },
     "edge": {
       "repositories": [
@@ -561,7 +561,7 @@
         "neanias/everforest-nvim"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4290
+      "stars": 4291
     },
     "flexoki": {
       "repositories": [
@@ -593,7 +593,7 @@
         "Briles/gruvbox"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15850
+      "stars": 15849
     },
     "horizon": {
       "repositories": [
@@ -704,7 +704,7 @@
         "rose-pine/rose-pine-theme"
       ],
       "representative": "rose-pine/rose-pine-theme",
-      "stars": 1639
+      "stars": 1638
     },
     "shadesofpurple": {
       "repositories": [
@@ -766,7 +766,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8310
+      "stars": 8313
     },
     "tomorrow": {
       "repositories": [
@@ -794,7 +794,7 @@
         "zenbones-theme/zenbones.nvim"
       ],
       "representative": "zenbones-theme/zenbones.nvim",
-      "stars": 1165
+      "stars": 1167
     },
     "zenburn": {
       "repositories": [
