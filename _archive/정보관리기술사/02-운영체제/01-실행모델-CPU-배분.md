@@ -1,152 +1,300 @@
 # 실행 모델과 CPU 배분 개념지도
 
-이 문서는 [운영체제 전체 개념지도](00-전체.md)의 하위 지도다. **프로그램이 실행 주체가 된 뒤, 실행 상태에 따라 CPU를 기다리고 배정받고 반납하는 과정**을 연결한다. 개별 알고리즘의 계산법보다 각 개념이 필요한 이유와 관계를 이해하는 것이 목적이다.
+[운영체제 전체 개념지도](00-전체.md)에서 실행 주체의 구성과 상태, CPU 배분 및 실행 전환의 관계를 이해한다.
 
-## 전체 흐름: 실행 주체에서 CPU 배분까지
+## 0. 전체 구조
 
-~~~text
-Program
-   ↓ 실행
-Process ── 자원·주소 공간의 경계
-   └─ Thread(s) ── 실행 흐름
-          ↓
-     실행 상태 변화
-     ├─ Ready   ── CPU를 기다림
-     ├─ Running ── CPU에서 실행
-     └─ Waiting ── I/O·이벤트를 기다림
-          ↓
-  Ready / Runnable 작업들의 CPU 경쟁
-          ↓
-  Scheduler ── 정책에 따라 다음 작업 선택
-          ↓
-  Dispatcher ── CPU 제어권 전달
-          ↓
-  실행 / 필요 시 Context Switch
-~~~
+```text
+실행 모델과 CPU 배분
+├─ ① 실행 단위 — 무엇이 실행되는가?
+│  ├─ Process → 주소 공간 / 자원 / PCB
+│  ├─ Thread → 실행 흐름 / TCB / Stack / 실행 문맥
+│  └─ 다중 실행 → Multiprogramming / Multitasking / Multiprocessing / Multithreading
+├─ ② 상태 전이 — 실행 상태는 어떻게 바뀌는가?
+│  └─ New / Ready / Running / Waiting / Terminated
+├─ ③ CPU 배분 — 누구에게 CPU를 배정하는가?
+│  ├─ 관리 범위 → 장기 / 중기 / 단기 스케줄러
+│  ├─ 선점 여부 → 선점 / 비선점
+│  ├─ 평가 기준 → 처리량 / 응답시간 / 공정성
+│  └─ 알고리즘 → 기본 스케줄링 / 다중 큐 / 실시간
+└─ ④ 실행 전환 — 실행 주체와 권한은 어떻게 바뀌는가?
+   ├─ 실행 주체 전환 → Dispatch / Context Switch
+   └─ 실행 권한 전환 → Mode Switch
+```
 
-핵심 질문은 네 가지다. **무엇이 실행되는가 → 언제 실행 가능한가 → 누구에게 CPU를 줄 것인가 → 어떻게 실행 주체를 바꿀 것인가.**
+프로그램이 실행 주체가 되면 상태에 따라 CPU를 기다리거나 실행한다. 단기 스케줄러가 다음 작업을 선택하고 Dispatcher가 실행 제어권을 넘긴다.
 
-## 1. 무엇이 실행되는가? — Process와 Thread
+## 1. 실행 단위
 
-Program은 저장된 코드이며, 실행되면 Process가 된다. Process는 주소 공간과 자원 관리의 경계이고, Thread는 그 안에서 명령어를 수행하는 실행 흐름이다. 한 Process의 Thread들은 주소 공간과 여러 자원을 공유한다.
+```text
+실행 단위
+├─ Process — 실행에 필요한 자원은 무엇인가?
+│  ├─ PCB → 관리 정보
+│  └─ 독립 가상주소 공간 / 파일 접근 정보 등
+├─ Thread — 무엇을 공유하고 독립적으로 유지하는가?
+│  ├─ 공유 → Text / Data / Heap 등
+│  └─ 독립 → TCB / 실행 문맥 / Stack
+└─ 다중 실행 — 여러 작업을 어떻게 처리하는가?
+   ├─ CPU 활용 → Multiprogramming / Multitasking
+   ├─ 실행 단위 → Multi Process / Multithreading
+   ├─ 하드웨어 자원 → Multiprocessing
+   └─ 실행 특성 → Concurrency / Parallelism
+```
 
-~~~text
-Process — 주소 공간·자원 관리 경계
-├─ PCB — PID·상태·메모리·자원 관리 정보
-├─ 공유 주소 공간 — Text / Data / Heap
-├─ Thread A — TCB·Stack·PC·Register 실행 상태
-└─ Thread B — TCB·Stack·PC·Register 실행 상태
-~~~
+### Process
 
-**PCB는 프로세스 관리 정보, TCB는 스레드별 실행 문맥**을 나타내는 개념적 구분이다. PCB/TCB의 실제 구성과 저장 위치는 OS 구현마다 다르다. PC는 CPU의 Program Counter이며, 스레드마다 독립적인 *PC 값*을 보존한다. TLB는 TCB와 달리 CPU의 주소 변환 캐시로서 스레드별 소유 자원이 아니다.
+**Program:** 저장된 코드와 실행에 필요한 정적 정보.
 
-따라서 **Process ↔ Thread**는 단순한 크기 비교가 아니라 자원 소유·격리·공유·생성 및 전환 비용의 비교다. 실제 CPU 스케줄링 단위는 OS와 Thread 구현에 따라 달라질 수 있다.
+**Process:** 실행을 위해 주소 공간과 자원을 할당받은 프로그램의 인스턴스. 현재 CPU에서 실행 중이지 않아도 프로세스다.
 
-Application은 보호된 자원에 접근할 때 System Call 등으로 Kernel의 서비스를 이용한다. 이 경계는 실행 권한의 문제이며, Kernel 진입 자체가 반드시 다른 Thread로의 전환을 뜻하지는 않는다.
+**PCB(Process Control Block):** PID, 상태, 메모리·자원 등 프로세스 관리 정보를 보관하는 자료구조.
 
-더 깊이 볼 때:
-- [Thread 실행 모델 · User / Kernel Mapping](스레드-실행모델-User-Kernel-Mapping.md) — User Thread와 Kernel Thread의 대응, 병렬성과 스케줄링 경계
-- [Kernel 구조: Monolithic / Microkernel / Hybrid](커널-구조-모놀리틱-마이크로-하이브리드.md) — Kernel 내부에 서비스를 배치하는 방식의 Trade-off
+**자원 격리:** 프로세스는 자원 관리와 보호의 경계이며, 기본적으로 독립적인 가상주소 공간을 가진다.
 
-## 2. 언제 실행 가능한가? — 상태 전이와 Ready Queue
+**자원 공유:** 자원을 독점하는 것은 아니다. 운영체제를 통해 같은 물리 메모리(Shared Memory)나 파일을 공유할 수 있다.
 
-생성된 Process가 계속 CPU를 사용하는 것은 아니다. 실행할 준비가 되었는지, 다른 사건을 기다리는지에 따라 상태가 달라진다.
+**IPC(Inter-Process Communication):** 독립된 프로세스 간 데이터 교환과 협업을 위한 통신 방식이다.
 
-~~~text
-New ──Admit──→ Ready ──Dispatch──→ Running ──Exit──→ Terminated
-                  ↑                  │
-                  ├──── Preempt ─────┤
-                  │                  │ I/O·Event 대기
-                  └── Waiting ←──────┘
-                     │
-                     └─ I/O·Event 완료 → Ready
-~~~
+### Thread
 
-- **Ready**: CPU만 배정되면 실행할 수 있다.
-- **Running**: CPU에서 실행 중이다.
-- **Waiting(Blocked)**: I/O 또는 이벤트가 완료되어야 실행 가능해진다.
+**Thread:** 프로세스 내부의 실행 흐름이다. 같은 프로세스의 스레드는 주소 공간과 여러 자원을 공유하지만 각자의 Stack과 실행 문맥을 유지한다.
 
-중요한 구분은 **Ready는 CPU를 기다리고, Waiting은 실행 가능 조건을 기다린다**는 것이다. Waiting에서 조건이 충족되면 보통 Ready로 돌아온다. 이 5상태 모델은 개념 모델이며 실제 OS의 상태 분류와는 다를 수 있다.
+```text
+Process
+├─ PCB
+├─ 가상주소 공간 → Text(Code) / Data / Heap / 스레드별 Stack
+├─ Thread A
+│  ├─ TCB → 관리 정보·실행 문맥 관리
+│  └─ Stack → 함수 호출 정보 (주소 공간 내)
+└─ Thread B
+   ├─ TCB → 관리 정보·실행 문맥 관리
+   └─ Stack → 함수 호출 정보 (주소 공간 내)
+```
 
-Ready 상태의 실행 주체가 여럿이면, 한정된 CPU를 누구에게 먼저 배분할지 결정해야 한다. 여기서 Scheduling이 등장한다.
+**TCB(Thread Control Block):** 스레드 ID, 상태, 실행 문맥 등을 관리하는 자료구조.
 
-## 3. 누구에게 CPU를 줄 것인가? — Scheduling
+**실행 문맥(Context):** 중단된 실행을 재개하기 위한 PC·Register 등의 상태 정보다. PC는 명령어 실행 위치, SP(Stack Pointer)는 Stack의 현재 위치를 가리킨다. TCB 등을 통해 관리하며 실제 저장 위치는 OS 구현마다 다르다.
 
-**Scheduler**는 실행 대상을 고르고, **Scheduling Policy**는 무엇을 우선할지 정한다. 정책의 출발점은 알고리즘 이름이 아니라 서비스 목표다.
+**Stack:** 함수 호출 시 지역 변수·반환 주소 등을 저장하는 메모리 영역이다.
 
-| 판단 기준 | 핵심 질문 |
+- 위치: 같은 프로세스의 가상주소 공간 내에 스레드별로 할당된다. 별도 보호 영역이라는 뜻은 아니다.
+- TCB와 관계: Stack은 TCB와 별도 영역이며, SP는 Stack의 위치를 가리키는 값이다.
+- 문맥 교환: 실행 문맥을 저장·복원하며 Stack 전체를 복사하지 않는다.
+
+스레드마다 PC·Register의 값은 독립적으로 보존되지만 CPU의 물리 레지스터나 TLB를 각각 소유한다는 뜻은 아니다.
+
+| 구분 | Multi Process | Multi Thread |
+|---|---|---|
+| 자원 | 독립 주소 공간, 필요시 메모리·파일 공유 | 주소 공간·자원 공유 |
+| 생성·전환 | 상대적으로 비용이 큼 | 일반적으로 비용이 작음 |
+| 격리 | 유리 | 공유 상태 충돌·장애 영향에 주의 |
+
+멀티스레드는 자원 공유로 비용을 줄이며 동시 실행 흐름을 확보한다. 실제 병렬 실행 여부는 CPU 자원과 스레드 구현에 따라 달라진다.
+
+**데이터 교환:** 같은 프로세스의 스레드는 별도의 IPC 없이 공유 주소 공간을 통해 데이터를 교환한다.
+
+**동기화:** 프로세스 간 공유 메모리와 스레드 간 공유 데이터 모두 동시 수정 시 충돌할 수 있다. IPC와 동기화의 상세 원리는 동시성과 자원 공유 영역에서 다룬다.
+
+→ [Thread 실행 모델 · User / Kernel Mapping](스레드-실행모델-User-Kernel-Mapping.md): 실제 스케줄링 단위와 User/Kernel Thread의 대응.
+
+### 다중 실행
+
+다중 실행 관련 용어는 CPU 활용 목적, 실행 단위, 하드웨어 자원이라는 서로 다른 관점에서 구분한다.
+
+| 개념 | 핵심 원리 | 목적·특성 |
+|---|---|---|
+| Multiprogramming (다중 프로그래밍) | 여러 프로그램을 메모리에 두고 I/O 대기 시 다른 작업 실행 | CPU 이용률 향상 |
+| Multitasking (멀티태스킹) | 여러 작업의 실행을 전환하며 진행 | 동시 실행·응답성 (대표적으로 시분할) |
+| Multi Process (다중 프로세스) | 독립된 여러 프로세스를 실행 | 자원 격리 |
+| Multithreading (멀티스레딩) | 한 프로세스에서 여러 스레드를 실행 | 자원 공유·실행 비용 절감 |
+| Multiprocessing (다중 처리) | 여러 CPU·코어를 활용 | 실제 병렬 실행 가능 |
+
+다중 프로세스(Multi Process)와 다중 처리(Multiprocessing)는 구분한다. 여러 프로세스나 스레드는 하나의 CPU 실행 자원에서도 번갈아 실행할 수 있다.
+
+```text
+동시성 (Concurrency)
+Core 1 : [A][B][A][B] → 시간
+
+병렬성 (Parallelism)
+Core 1 : [A][A][A][A] → 시간
+Core 2 : [B][B][B][B] → 시간
+```
+
+**동시성:** 여러 작업의 진행 구간이 겹치는 특성. 하나의 실행 자원에서도 스케줄링으로 구현할 수 있다.
+
+**병렬성:** 여러 작업이 실제 같은 시점에 수행되는 특성. 복수의 실행 자원이 필요하다.
+
+위 그림은 스레드 수준의 단순화된 예다. SMT 등으로 한 코어에서도 여러 스레드의 병렬 실행이 가능하다. 다중 실행에서 발생하는 공유 충돌과 자원 대기 문제는 동시성과 자원 공유 영역에서 다룬다.
+
+## 2. 상태 전이
+
+```text
+New ── 수용 ──→ Ready ── Dispatch ──→ Running ── 종료 ──→ Terminated
+                 ↑                     │
+                 ├──── 선점 ───────────┤
+                 │                     ↓ I/O·이벤트 대기
+                 └──── I/O 완료 ─── Waiting
+```
+
+| 상태 | 의미 |
 |---|---|
-| Throughput | 일정 시간에 얼마나 많은 일을 처리하는가? |
-| Waiting / Turnaround Time | 얼마나 기다리고, 완료까지 얼마나 걸리는가? |
-| Response Time | 얼마나 빨리 반응하는가? |
-| Fairness | 실행 기회가 공정한가? |
-| Deadline / Predictability | 정해진 시간 요구를 만족하는가? |
+| New | 생성 중 |
+| Ready | CPU 배정을 기다림 |
+| Running | CPU에서 실행 중 |
+| Waiting (Blocked) | I/O·이벤트 완료를 기다림 |
+| Terminated | 실행 종료 |
 
-대표적인 정책을 목적과 방식으로 묶으면 다음과 같다.
+**Ready와 Waiting의 차이:** Ready는 CPU를 기다리고, Waiting은 I/O·이벤트 완료를 기다린다.
 
-| 분류 | 대표 방식 | 기억할 특성 |
-|---|---|---|
-| 순서·작업 길이 | FCFS, SJF, SRTF | 도착 순서 또는 짧은 작업 우선 |
-| 시간·우선순위 | RR, Priority | Time Quantum 또는 우선순위 |
-| 다중 큐 | MLQ, MLFQ | 큐 분리 또는 피드백에 따른 이동 |
-| 실시간 | RM, EDF | 고정 우선순위 또는 마감시간 기준 |
+I/O 요청으로 실행을 계속할 수 없으면 Waiting으로 이동한다. I/O가 완료되면 일반적으로 Ready로 복귀하여 CPU 배정을 기다린다.
 
-이 정책들은 발전 순서가 아니라 서로 다른 요구에 대한 선택지다. **Preemptive ↔ Non-preemptive**는 실행 중 CPU를 회수할 수 있는지를 나타내는 별도 분류축이다.
+이 5상태 모델은 개념적 모델이며 실제 OS의 상태 분류는 다를 수 있다. Ready 작업이 여럿이면 다음 실행 대상을 결정하는 Scheduling이 필요하다.
 
-정책에는 Trade-off가 따른다. FCFS의 Convoy Effect, SJF·Priority의 Starvation, 짧은 RR Time Quantum의 전환 비용 증가가 대표적이다. 공유 자원과 우선순위가 만날 때 발생하는 Priority Inversion은 동시성·자원 공유 영역과 연결된다.
+## 3. CPU 배분
 
-### 스케줄러의 개입 범위 — 장기·중기·단기
+```text
+CPU 배분
+├─ 관리 범위 — 스케줄러는 어떤 역할을 담당하는가?
+│  ├─ 장기 → 작업 수용
+│  ├─ 중기 → Suspend / Resume
+│  └─ 단기 → 다음 CPU 실행 대상 선택
+├─ 선점 여부 — 실행 중 CPU를 회수할 수 있는가?
+│  └─ 선점 / 비선점
+├─ 평가 기준 — 무엇을 우선하는가?
+│  └─ 처리량 / 대기·반환·응답시간 / 공정성 / 마감시간
+└─ 알고리즘 — 어떻게 CPU를 배분하는가?
+   ├─ 기본 스케줄링 → FCFS / SJF / SRTF / RR / Priority
+   ├─ 다중 큐 스케줄링 → MLQ / MLFQ
+   └─ 실시간 스케줄링 → RM / EDF
+```
 
-스케줄러는 **어느 작업 집합을, 어느 시점에 조절하는가**에 따라 구분한다. 이 분류는 CPU 배분 알고리즘(FCFS·RR 등)과 다른 축이다.
+### 관리 범위
 
-~~~text
-Job Pool
-   │ 장기 스케줄러: 시스템 수용(Admission)
-   ▼
-Ready Queue ── 단기 스케줄러: 다음 실행 대상 선택 ──→ Running
-   ▲                                                  │
-   ├────────────────── 선점 ──────────────────────────┤
-   └──── I/O 완료 ─── Waiting ◀──── I/O·Event 대기 ───┘
+| 스케줄러 | 역할 |
+|---|---|
+| 장기(Long-term) | 작업 수용 및 시스템 내 작업 수 조절 |
+| 중기(Medium-term) | 작업 일시 중단·재개, 필요시 Swapping |
+| 단기(Short-term) | Ready 작업 중 다음 CPU 실행 대상 선택 |
 
-중기 스케줄러: 일부 작업의 Suspend / Resume를 통해
-             메모리·실행 가능 작업 집합을 조절
-~~~
+```text
+New / Job Pool
+     ↓ 장기 스케줄러 (수용)
+Ready Queue ←── 중기(중단·재개) ──→ Ready Suspended
+     ↓ 단기 스케줄러 (정책에 따른 선택)
+Dispatcher (제어권 전달, 필요시 Context Switch)
+     ↓
+Running
+```
 
-| 구분 | 개입 범위 | 핵심 질문 |
-|---|---|---|
-| 장기(Long-term) | Job 수용, 다중 프로그래밍 정도 조절 | 어떤 작업을 시스템에 받아들일까? |
-| 중기(Medium-term) | Suspend / Resume, 필요 시 Swapping | 어떤 작업을 일시 중단·재개할까? |
-| 단기(Short-term) | Ready 작업 중 CPU 실행 대상 선택 | 지금 누구에게 CPU를 줄까? |
+**중기 스케줄러:** 자원 관리를 위해 Ready 또는 Waiting 작업을 중단(Suspend)하거나 재개(Resume)한다. 필요하면 Swapping으로 메모리 부담을 줄인다.
 
-세 스케줄러는 **순차 실행되는 3단계가 아니라 서로 다른 범위의 결정**이다. 전통적인 운영체제의 개념 분류이며, 현대 OS에 세 구성요소가 항상 독립적으로 구현되는 것은 아니다.
+Waiting → Ready는 I/O·이벤트 완료에 따른 상태 전이이며, 중기 스케줄러의 역할과 구별한다.
 
-### 스케줄링 정책의 목표와 알고리즘
+세 스케줄러는 관리 범위의 구분이며 현대 OS에 항상 독립적인 구성요소로 구현되는 것은 아니다.
 
+### 선점 여부
 
-## 4. 어떻게 실행 주체를 바꾸는가? — Dispatch와 Context Switch
+**선점형(Preemptive):** 실행 중인 작업의 CPU 제어권을 회수할 수 있다.
 
-Scheduler가 대상을 결정하면 Dispatcher가 실행 제어권을 넘긴다. 다른 실행 주체로 바뀌는 경우에는 기존 실행 문맥을 저장하고 새 문맥을 복원하는 **Context Switch**가 필요할 수 있다.
+**비선점형(Non-preemptive):** 작업이 종료하거나 대기 등으로 CPU를 반납할 때까지 실행한다.
 
-~~~text
+### 평가 기준
+
+- **처리량:** 단위 시간당 완료 작업 수.
+- **대기시간:** Ready Queue에서 기다린 시간.
+- **반환시간:** 작업 도착부터 완료까지의 시간.
+- **응답시간:** 최초 응답까지의 시간.
+
+공정성과 실시간 마감시간 준수도 중요한 목표이며, 목표에 따라 적합한 알고리즘이 달라진다.
+
+### 알고리즘
+
+| 분류 | 알고리즘 | 선택 기준 | 선점 여부 |
+|---|---|---|---|
+| 기본 스케줄링 | FCFS (First Come First Served) | 도착 순서 | 비선점형 |
+| | SJF (Shortest Job First) | 실행 시간이 짧은 작업 | 비선점형 |
+| | SRTF (Shortest Remaining Time First) | 남은 시간이 짧은 작업 | 선점형 |
+| | RR (Round Robin) | Time Quantum에 따른 순환 | 선점형 |
+| | Priority | 우선순위 | 둘 다 가능 |
+| 다중 큐 스케줄링 | MLQ (Multi-Level Queue) | 작업별 고정 큐 | 큐 내부·큐 간 정책에 따라 다름 |
+| | MLFQ (Multi-Level Feedback Queue) | 실행 특성에 따른 큐 이동 | 일반적으로 선점형 |
+| 실시간 스케줄링 | RM (Rate Monotonic) | 반복 주기가 짧은 작업 우선 | 표준 모델은 선점형 |
+| | EDF (Earliest Deadline First) | 마감시간이 가까운 작업 우선 | 둘 다 가능 (대표 모델은 선점형) |
+
+기본 스케줄링·다중 큐·실시간은 학습을 위한 묶음이며 상호 배타적인 분류는 아니다. 다중 큐 내부에서 FCFS나 RR을 사용할 수 있고, 실시간 스케줄링에도 우선순위 기반 정책이 적용될 수 있다.
+
+SRTF는 SJF의 선점형 방식이다. 다중 큐는 큐 관리 구조, 실시간 스케줄링은 시간 제약을 충족하기 위한 정책이므로 선점 여부와 별개의 분류축이다. 표의 선점 여부는 대표적인 개념 모델을 기준으로 하며, 실제 정책과 구현에 따라 달라질 수 있다.
+
+**FCFS:** 긴 작업 뒤에 짧은 작업이 기다리는 Convoy Effect가 발생할 수 있다.
+
+**SJF·Priority:** 특정 작업이 장기간 실행 기회를 얻지 못하는 Starvation(기아 현상)이 발생할 수 있다. 우선순위 정책에서는 대기 시간이 길어질수록 우선순위를 높이는 Aging으로 완화할 수 있다.
+
+**RR:** Time Quantum(한 번에 배정하는 CPU 시간)이 너무 짧으면 문맥 교환 비용이 증가하고, 너무 길면 FCFS에 가까워진다.
+
+**MLQ·MLFQ:** MLQ는 소속 큐가 고정되고 MLFQ는 실행 특성을 반영해 큐 간 이동이 가능하다.
+
+**RM·EDF:** 마감시간 준수가 중요한 실시간 시스템의 정책이다. RM은 반복 주기 기반 고정 우선순위, EDF는 마감시간 기반 동적 우선순위를 사용한다. 계산법은 이 지도에서 다루지 않는다.
+
+공유 자원과 우선순위가 만나 발생하는 Priority Inversion은 동시성·자원 공유 영역에서 다룬다.
+
+## 4. 실행 전환
+
+```text
+실행 전환
+├─ 실행 주체 전환 — 선택된 작업을 어떻게 실행시키는가?
+│  └─ Dispatch → CPU 제어권 전달
+│     └─ Context Switch (필요시) → 기존 문맥 저장 / 새 문맥 복원
+└─ 실행 권한 전환 — CPU의 권한 모드는 어떻게 바뀌는가?
+   └─ Mode Switch → User Mode / Kernel Mode
+```
+
+### 실행 주체 전환
+
+#### Dispatch
+
+**단기 Scheduler**는 Ready 작업 중 다음 실행 대상을 선택하고, **Dispatcher**는 그 결정에 따라 CPU 제어권을 전달한다. 두 기능이 반드시 독립 프로세스로 존재하는 것은 아니다.
+
+#### Context Switch
+
+다른 실행 주체로 전환할 때 기존 문맥을 저장하고 새 문맥을 복원한다.
+
+```text
 Task A 실행
-   ↓ 스케줄링 결정
-A의 실행 문맥 저장
-   ↓
-B의 실행 문맥 복원
+   ↓ 단기 스케줄러: B 선택
+Dispatcher
+   ├─ A 문맥 저장
+   ├─ B 문맥 복원
+   └─ 제어권 전달
    ↓
 Task B 실행
-~~~
+```
 
-**Scheduling은 선택, Dispatch는 제어권 전달, Context Switch는 실행 문맥 교체**다. 또한 User ↔ Kernel **Mode Switch**는 권한 모드 전환이므로 Context Switch와 구별해야 한다.
+잦은 선점은 반응성과 공정성에 유리할 수 있지만 문맥 교환 비용을 늘린다.
 
-잦은 선점은 반응성과 공정성을 개선할 수 있지만 전환 오버헤드도 늘린다. 따라서 CPU 배분 정책은 전환 비용과 함께 평가해야 한다.
+### 실행 권한 전환
 
-## 다른 지도와의 경계
+**Mode Switch:** CPU의 권한 모드를 전환하는 동작이다.
 
-이 문서는 실행 단위·상태·CPU 배분·전환을 하나의 흐름으로 연결하는 **영역별 개념지도**다. 세부 스케줄링 계산, RM·EDF 스케줄 가능성 판정, Thread 매핑 구현은 여기서 전개하지 않는다.
+User Mode와 Kernel Mode는 CPU가 실행하는 코드의 권한 수준이다. Application은 보호된 자원에 접근할 때 System Call로 Kernel의 서비스를 요청한다.
 
-- **동시성과 자원 공유 개념지도**: Thread 간 공유, Race Condition, Synchronization, Deadlock, Priority Inversion의 발생 구조와 완화
-- **Thread 실행 모델 문서**: User / Kernel Thread 매핑과 실제 스케줄링 단위
-- **Kernel 구조 문서**: Kernel 내부 서비스 배치와 성능·격리 Trade-off
+```text
+Thread A의 사용자 코드 (User Mode)
+          ↓ System Call
+Thread A의 요청을 처리하는 커널 코드 (Kernel Mode)
+          ↓ 처리 결과 반환
+Thread A의 사용자 코드 (User Mode)
+```
 
-전체 운영체제의 다른 관리 영역과의 관계는 [운영체제 전체 개념지도](00-전체.md)에서 다시 확인한다.
+**권한 전환:** 사용자 프로그램에 커널 권한을 부여하는 것이 아니라 CPU가 권한 모드를 바꾸어 커널 코드를 실행한다.
+
+**실행 주체:** 같은 스레드의 요청을 처리할 수 있다. I/O 완료를 기다려야 한다면 다른 실행 주체로 Context Switch할 수도 있다.
+
+**Dispatch와의 관계:** Mode Switch는 Dispatcher 없이도 발생한다. Dispatcher가 사용자 작업에 제어권을 넘기는 과정에서 권한 모드 전환이 발생할 수도 있지만, Mode Switch 자체가 Dispatcher의 전용 기능은 아니다.
+
+| 구분 | Context Switch | Mode Switch |
+|---|---|---|
+| 변경 대상 | 실행 주체의 문맥 | CPU 권한 모드 |
+| 대표 예 | Thread A → B | User → Kernel |
+| 실행 주체 | 다른 Process / Thread로 변경 | 같은 Thread 유지 가능 |
+
+→ [Kernel 구조: Monolithic / Microkernel / Hybrid](커널-구조-모놀리틱-마이크로-하이브리드.md): 커널 서비스 배치와 성능·격리의 관계.
