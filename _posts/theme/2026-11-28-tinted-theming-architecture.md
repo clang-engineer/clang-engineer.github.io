@@ -205,7 +205,8 @@ Tinted Theming은 단일 프로그램이 아니라 [GitHub 조직과 오픈소�
 | Specification / Style | 공통 색상 규격과 역할 정의 | [home](https://github.com/tinted-theming/home), [base24](https://github.com/tinted-theming/base24) |
 | Builder | 팔레트와 템플릿으로 파일 생성 | [tinted-builder-rust](https://github.com/tinted-theming/tinted-builder-rust) |
 | Template | 공통 색상값을 도구별 설정 문법에 매핑 | [tinted-terminal](https://github.com/tinted-theming/tinted-terminal), [tinted-tmux](https://github.com/tinted-theming/tinted-tmux), [tinted-vim](https://github.com/tinted-theming/tinted-vim), [tinted-fzf](https://github.com/tinted-theming/tinted-fzf) |
-| Integration | 설정 공급, 활성화 및 갱신 | Tinty Item의 Hook, [tinted-nvim](https://github.com/tinted-theming/tinted-nvim)의 앱 내부 연동 |
+| Integration | 설정 공급, 활성화 및 갱신 | Tinty Item의 Hook, 앱 내부 연동 |
+| Runtime Theme Engine | 앱 내부에서 팔레트를 해석하고 색상 및 Highlight 구성 | [tinted-nvim](https://github.com/tinted-theming/tinted-nvim) |
 | Manager | 선택, 동기화, 적용 | [tinty](https://github.com/tinted-theming/tinty) |
 
 Template과 Integration은 저장소를 상호 배타적으로 분류하는 유형이 아니라 책임을 구분하는 개념이다. 하나의 프로젝트가 Template, 생성 파일, 적용 방법을 함께 제공할 수 있다. 예를 들어 tinted-fzf는 생성된 Shell 색상 설정을 제공하며, 이를 실제 fzf 옵션으로 공급하는 작업은 별도의 적용 연동이다.
@@ -293,9 +294,9 @@ Tinty → 현재 Scheme 이름 기록
 |---|---|---|
 | tinted-vim | Vimscript colorscheme 생성 파일 | 파일 배치 후 Vim 또는 Neovim에서 로딩 |
 | tinted-fzf | Shell 형식의 색상 옵션 생성 파일 | 환경변수 또는 옵션 파일로 공급 |
-| tinted-nvim | Neovim 플러그인, 내장 팔레트 및 Highlight 구성 | 앱 내부에서 Scheme 선택 및 적용; 선택적으로 Tinty 상태 감시 |
+| tinted-nvim | Neovim 전용 런타임 테마 엔진 플러그인, 내장 팔레트 및 Highlight 구성 | 앱 내부에서 Scheme 선택 및 적용; 선택적으로 Tinty 상태 감시 |
 
-tinted-vim의 생성 파일을 이용하는 데 별도의 테마 플러그인 설치가 필수인 것은 아니다. 예를 들어 Tinty Hook으로 고정 이름의 colorscheme 파일을 복사하고 Neovim의 기본 기능으로 읽을 수 있다. 반면 tinted-nvim은 Neovim 내부에서 팔레트와 Highlight를 구성하며, 외부 선택기는 Scheme 이름을 읽는다. 이 방식도 내장 또는 사용자 정의 팔레트의 지원 범위에 의존한다. 자세한 기능은 [tinted-nvim 공식 문서](https://github.com/tinted-theming/tinted-nvim)를 참조한다.
+tinted-vim의 생성 파일을 이용하는 데 별도의 테마 플러그인 설치가 필수인 것은 아니다. 예를 들어 Tinty Hook으로 고정 이름의 colorscheme 파일을 복사하고 Neovim의 기본 기능으로 읽을 수 있다. 반면 tinted-nvim의 주된 성격은 Template 공급자가 아니라 런타임 테마 엔진 플러그인이다. 도구별 색상 매핑 로직을 앱 내부에 두고 Neovim에서 팔레트와 Highlight를 구성하며, 외부 선택기는 Scheme 이름을 읽는다. 이 방식도 내장 또는 사용자 정의 팔레트의 지원 범위에 의존한다. 자세한 기능은 [tinted-nvim 공식 문서](https://github.com/tinted-theming/tinted-nvim)를 참조한다.
 
 관리 정책은 중앙화할 수 있어도 적용 방식까지 동일할 필요는 없다. 도구의 공식 설정 메커니즘을 활용하고 기본 설정과 생성 파일의 소유권을 분리하는 것이 핵심이다.
 
