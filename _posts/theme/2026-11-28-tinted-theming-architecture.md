@@ -1,9 +1,9 @@
 ---
 title       : "Base16에서 Tinty까지 — 개발 환경 테마 관리의 역사와 아키텍처"
-description : "Base16과 Base24의 색상 명세, Tinted Theming의 계승 과정, 빌더와 테마 관리자의 책임을 살펴보고 CLI 테마 관리 방식을 비교한다."
+description : "Base16·Base24·Tinted8의 색상 명세, Tinted Theming의 계승 과정, 빌더와 테마 관리자의 책임을 살펴보고 CLI 테마 관리 방식을 비교한다."
 date        : 2026-11-28 00:00:00 +0900
 categories  : [theme, "테마 관리"]
-tags        : [base16, base24, tinted-theming, tinty, comparison]
+tags        : [base16, base24, tinted8, tinted-theming, tinty, comparison]
 pin         : false
 hidden      : false
 permalink   : /posts/tinted-theming-ecosystem/
@@ -109,7 +109,7 @@ Tinty는 Flavours의 코드 포크라고 단정할 수 없다. 개발자는 Flav
 
 공통 명세를 중심으로 독립 저장소의 유지보수자를 두는 방식은 기술적 확장성과 조직적 지속 가능성을 함께 고려한 설계다. 다만 여러 핵심 프로젝트를 동일한 개발자가 담당하면 유지보수 집중 위험이 남을 수 있다. 분산된 저장소 구조만으로 Bus Factor 문제가 자동으로 해결되는 것은 아니다.
 
-## 3. Base16과 Base24
+## 3. 색상 모델 — Base16 · Base24 · Tinted8
 
 Base16은 16가지 색상에 공통 역할을 부여하는 스타일 체계다. 단순히 터미널이 표현할 수 있는 색상 수를 의미하는 것이 아니다.
 
@@ -124,7 +124,50 @@ Base16은 16가지 색상에 공통 역할을 부여하는 스타일 체계다. 
 
 Base24는 8개 슬롯을 추가한다. 그중 6개는 밝은 ANSI 색상에, 나머지 2개는 더 어두운 배경에 대응한다. 따라서 Base16의 의미 있는 색상 배치를 유지하면서 터미널 표현을 확장할 수 있다. 자세한 매핑은 [Base24 스타일 명세](https://github.com/tinted-theming/base24/blob/main/styling.md)를 참조한다.
 
-Tinted8처럼 팔레트 이외에 UI와 구문 역할을 더 명시적으로 기술하는 체계도 등장했다. 이들은 Tinty의 버전 번호가 아니라 서로 다른 스타일 체계다.
+### Tinted8 — 기준색과 파생색
+
+Tinted8은 필수 팔레트 입력을 black, red, green, yellow, blue, magenta, cyan, white의 8개 기준색으로 줄인다. 이들은 ANSI 0~7에 대응한다. 8은 최종 색상 수가 아니라 제작자가 반드시 정의해야 하는 팔레트 색상 수다.
+
+```text
+기준 8색 (normal)
+    ├─ gray   ← black + white의 HSL 중간값
+    ├─ orange ← yellow의 색조 이동
+    └─ brown  ← yellow의 색조·채도·명도 조정
+           │
+           ▼
+11개 색상 × normal / bright / dim = 33개 팔레트 값
+           │
+           ├─ Syntax: 문자열·주석·함수 등
+           └─ UI: 배경·전경 등
+           ▼
+호환 Template → 도구별 설정 파일
+```
+
+Builder는 누락된 bright/dim을 HSL 명도와 채도 조정으로 계산한다. Scheme에서 직접 지정한 값은 우선한다. 예를 들어 다음은 팔레트 일부만 보여 주는 예시다.
+
+```yaml
+palette:
+  red: "#e06c75"
+  red-bright: "#eb9fa4" # 직접 지정
+  # red-dim은 Builder가 계산
+```
+
+| 비교 | Base16 | Base24 | Tinted8 |
+|---|---|---|---|
+| 필수 팔레트 색상 | 16 | 24 | 8 |
+| 색상 참조 | 번호 슬롯 | 번호 슬롯 | 이름과 변형 |
+| 추가 색상 | 명세의 고정 슬롯 | 확장 슬롯 | 자동 파생 또는 직접 지정 |
+| 의미 매핑 | 슬롯 역할 규약 | 슬롯 역할 규약 | syntax/ui 토큰과 기본 매핑 |
+
+Tinted8은 자동 파생에만 의존하면 독립적으로 설계한 팔레트보다 색조 다양성이 제한될 수 있다. 반대로 직접 재정의하면 원본 디자인을 보존할 여지가 커진다. 33개는 팔레트 값의 개수이며, 서로 다른 RGB 값이 반드시 33개라는 뜻도, 전체 UI 색상 수의 상한이라는 뜻도 아니다.
+
+### Template 호환성과 의미 기반 매핑
+
+Base16의 `base08-hex`와 Tinted8의 `palette.red.normal.hex`는 서로 다른 Template 변수다. Tinted8은 `syntax.string.default.hex`처럼 역할을 직접 참조할 수도 있다. Syntax는 명시값 → 상위 역할의 명시값 → Builder 기본값 순서로 결정하며 UI는 상위 역할을 상속하지 않는다.
+
+따라서 기존 Base16 Template을 그대로 사용할 수 있다고 가정하면 안 된다. Builder와 Template이 해당 규격을 지원해야 하며, Tinty Item에도 지원 체계와 생성 결과물이 준비되어야 한다. 최종 Ghostty 설정 문법은 동일할 수 있으므로 Ghostty 자체가 Tinted8을 이해할 필요는 없다.
+
+공식 [Styling 명세](https://github.com/tinted-theming/home/blob/main/specs/tinted8/styling.md)와 [Builder 명세](https://github.com/tinted-theming/home/blob/main/specs/tinted8/builder.md) 기준(0.2.0-beta11). 베타 명세이므로 세부 규칙은 변경될 수 있다.
 
 ### ANSI 팔레트와 Base16의 관계
 
