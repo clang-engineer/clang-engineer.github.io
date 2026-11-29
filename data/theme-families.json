@@ -1,7 +1,7 @@
 {
   "coverage": {
-    "matched": 119,
-    "total": 627,
+    "matched": 127,
+    "total": 638,
     "unmatched": [
       "base16-0x96f",
       "base16-3024",
@@ -510,7 +510,10 @@
       "base24-wild-cherry",
       "base24-wombat",
       "base24-wryan",
-      "base24-x"
+      "base24-x",
+      "tinted8-github-dark-colorblind",
+      "tinted8-github-dark-dimmed",
+      "tinted8-github-light-colorblind"
     ]
   },
   "families": {
@@ -949,7 +952,15 @@
     "base24-tokyo-night-moon": "tokyonight",
     "base24-tokyo-night-storm": "tokyonight",
     "base24-tomorrow-night": "tomorrow",
-    "base24-zenburn": "zenburn"
+    "base24-zenburn": "zenburn",
+    "tinted8-catppuccin-latte": "catppuccin",
+    "tinted8-catppuccin-mocha": "catppuccin",
+    "tinted8-github": "github",
+    "tinted8-github-dark": "github",
+    "tinted8-github-dark-high-contrast": "github",
+    "tinted8-github-light-high-contrast": "github",
+    "tinted8-gruvbox-dark": "gruvbox",
+    "tinted8-nord": "nord"
   },
   "version": 1
 }
