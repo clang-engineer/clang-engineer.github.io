@@ -107,6 +107,11 @@ def build(items, schemes):
             "coverage": {"total": len(scheme_ids), "matched": len(matches),
                          "unmatched": sorted(set(scheme_ids) - matches.keys())}}
 
+def discover_schemes(root):
+    return sorted(f"{directory.name}-{p.stem}"
+                  for directory in root.iterdir() if directory.is_dir() and not directory.name.startswith(".")
+                  for p in directory.glob("*.yaml"))
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("rankings", type=Path)
@@ -115,8 +120,7 @@ def main():
     args = parser.parse_args()
     data = json.loads(args.rankings.read_text())
     items = next(c["items"] for c in data["categories"] if c["id"] == "developer-color-themes")
-    schemes = [f"{system}-{p.stem}" for system in ("base16", "base24")
-               for p in (args.schemes / system).glob("*.yaml")]
+    schemes = discover_schemes(args.schemes)
     if not schemes:
         raise SystemExit("No scheme files found")
     result = build(items, schemes)

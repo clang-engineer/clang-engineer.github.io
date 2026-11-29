@@ -1,9 +1,9 @@
 ---
 title       : "Base16에서 Tinty까지 — 개발 환경 테마 관리의 역사와 아키텍처"
-description : "Base16과 Base24의 색상 명세, Tinted Theming의 계승 과정, 빌더와 테마 관리자의 책임을 살펴보고 CLI 테마 관리 방식을 비교한다."
+description : "Base16·Base24·Tinted8의 색상 명세, Tinted Theming의 계승 과정, 빌더와 테마 관리자의 책임을 살펴보고 CLI 테마 관리 방식을 비교한다."
 date        : 2026-11-28 00:00:00 +0900
 categories  : [theme, "테마 관리"]
-tags        : [base16, base24, tinted-theming, tinty, comparison]
+tags        : [base16, base24, tinted8, tinted-theming, tinty, comparison]
 pin         : false
 hidden      : false
 permalink   : /posts/tinted-theming-ecosystem/
@@ -109,7 +109,7 @@ Tinty는 Flavours의 코드 포크라고 단정할 수 없다. 개발자는 Flav
 
 공통 명세를 중심으로 독립 저장소의 유지보수자를 두는 방식은 기술적 확장성과 조직적 지속 가능성을 함께 고려한 설계다. 다만 여러 핵심 프로젝트를 동일한 개발자가 담당하면 유지보수 집중 위험이 남을 수 있다. 분산된 저장소 구조만으로 Bus Factor 문제가 자동으로 해결되는 것은 아니다.
 
-## 3. Base16과 Base24
+## 3. 색상 모델 — Base16 · Base24 · Tinted8
 
 Base16은 16가지 색상에 공통 역할을 부여하는 스타일 체계다. 단순히 터미널이 표현할 수 있는 색상 수를 의미하는 것이 아니다.
 
@@ -124,7 +124,50 @@ Base16은 16가지 색상에 공통 역할을 부여하는 스타일 체계다. 
 
 Base24는 8개 슬롯을 추가한다. 그중 6개는 밝은 ANSI 색상에, 나머지 2개는 더 어두운 배경에 대응한다. 따라서 Base16의 의미 있는 색상 배치를 유지하면서 터미널 표현을 확장할 수 있다. 자세한 매핑은 [Base24 스타일 명세](https://github.com/tinted-theming/base24/blob/main/styling.md)를 참조한다.
 
-Tinted8처럼 팔레트 이외에 UI와 구문 역할을 더 명시적으로 기술하는 체계도 등장했다. 이들은 Tinty의 버전 번호가 아니라 서로 다른 스타일 체계다.
+### Tinted8 — 기준색과 파생색
+
+Tinted8은 필수 팔레트 입력을 black, red, green, yellow, blue, magenta, cyan, white의 8개 기준색으로 줄인다. 이들은 ANSI 0~7에 대응한다. 8은 최종 색상 수가 아니라 제작자가 반드시 정의해야 하는 팔레트 색상 수다.
+
+```text
+기준 8색 (normal)
+    ├─ gray   ← black + white의 HSL 중간값
+    ├─ orange ← yellow의 색조 이동
+    └─ brown  ← yellow의 색조·채도·명도 조정
+           │
+           ▼
+11개 색상 × normal / bright / dim = 33개 팔레트 값
+           │
+           ├─ Syntax: 문자열·주석·함수 등
+           └─ UI: 배경·전경 등
+           ▼
+호환 Template → 도구별 설정 파일
+```
+
+Builder는 누락된 bright/dim을 HSL 명도와 채도 조정으로 계산한다. Scheme에서 직접 지정한 값은 우선한다. 예를 들어 다음은 팔레트 일부만 보여 주는 예시다.
+
+```yaml
+palette:
+  red: "#e06c75"
+  red-bright: "#eb9fa4" # 직접 지정
+  # red-dim은 Builder가 계산
+```
+
+| 비교 | Base16 | Base24 | Tinted8 |
+|---|---|---|---|
+| 필수 팔레트 색상 | 16 | 24 | 8 |
+| 색상 참조 | 번호 슬롯 | 번호 슬롯 | 이름과 변형 |
+| 추가 색상 | 명세의 고정 슬롯 | 확장 슬롯 | 자동 파생 또는 직접 지정 |
+| 의미 매핑 | 슬롯 역할 규약 | 슬롯 역할 규약 | syntax/ui 토큰과 기본 매핑 |
+
+Tinted8은 자동 파생에만 의존하면 독립적으로 설계한 팔레트보다 색조 다양성이 제한될 수 있다. 반대로 직접 재정의하면 원본 디자인을 보존할 여지가 커진다. 33개는 팔레트 값의 개수이며, 서로 다른 RGB 값이 반드시 33개라는 뜻도, 전체 UI 색상 수의 상한이라는 뜻도 아니다.
+
+### Template 호환성과 의미 기반 매핑
+
+Base16의 `base08-hex`와 Tinted8의 `palette.red.normal.hex`는 서로 다른 Template 변수다. Tinted8은 `syntax.string.default.hex`처럼 역할을 직접 참조할 수도 있다. Syntax는 명시값 → 상위 역할의 명시값 → Builder 기본값 순서로 결정하며 UI는 상위 역할을 상속하지 않는다.
+
+따라서 기존 Base16 Template을 그대로 사용할 수 있다고 가정하면 안 된다. Builder와 Template이 해당 규격을 지원해야 하며, Tinty Item에도 지원 체계와 생성 결과물이 준비되어야 한다. 최종 Ghostty 설정 문법은 동일할 수 있으므로 Ghostty 자체가 Tinted8을 이해할 필요는 없다.
+
+공식 [Styling 명세](https://github.com/tinted-theming/home/blob/main/specs/tinted8/styling.md)와 [Builder 명세](https://github.com/tinted-theming/home/blob/main/specs/tinted8/builder.md) 기준(0.2.0-beta11). 베타 명세이므로 세부 규칙은 변경될 수 있다.
 
 ### ANSI 팔레트와 Base16의 관계
 
@@ -159,11 +202,14 @@ Tinted Theming은 단일 프로그램이 아니라 [GitHub 조직과 오픈소�
 | 구성 요소 | 책임 | 대표 저장소 |
 |---|---|---|
 | Scheme | 색상과 메타데이터 | [schemes](https://github.com/tinted-theming/schemes) |
-| Style | 색상 역할 정의 | [home](https://github.com/tinted-theming/home), [base24](https://github.com/tinted-theming/base24) |
+| Specification / Style | 공통 색상 규격과 역할 정의 | [home](https://github.com/tinted-theming/home), [base24](https://github.com/tinted-theming/base24) |
 | Builder | 팔레트와 템플릿으로 파일 생성 | [tinted-builder-rust](https://github.com/tinted-theming/tinted-builder-rust) |
-| Template | 도구별 설정 문법으로 변환 | [tinted-terminal](https://github.com/tinted-theming/tinted-terminal), [tinted-tmux](https://github.com/tinted-theming/tinted-tmux) |
-| Integration | 앱에서 색상 적용 및 연동 | [tinted-nvim](https://github.com/tinted-theming/tinted-nvim), [tinted-fzf](https://github.com/tinted-theming/tinted-fzf) |
+| Template | 공통 색상값을 도구별 설정 문법에 매핑 | [tinted-terminal](https://github.com/tinted-theming/tinted-terminal), [tinted-tmux](https://github.com/tinted-theming/tinted-tmux), [tinted-vim](https://github.com/tinted-theming/tinted-vim), [tinted-fzf](https://github.com/tinted-theming/tinted-fzf) |
+| Integration | 설정 공급, 활성화 및 갱신 | Tinty Item의 Hook, 앱 내부 연동 |
+| Runtime Theme Engine | 앱 내부에서 팔레트를 해석하고 색상 및 Highlight 구성 | [tinted-nvim](https://github.com/tinted-theming/tinted-nvim) |
 | Manager | 선택, 동기화, 적용 | [tinty](https://github.com/tinted-theming/tinty) |
+
+Template과 Integration은 저장소를 상호 배타적으로 분류하는 유형이 아니라 책임을 구분하는 개념이다. 하나의 프로젝트가 Template, 생성 파일, 적용 방법을 함께 제공할 수 있다. 예를 들어 tinted-fzf는 생성된 Shell 색상 설정을 제공하며, 이를 실제 fzf 옵션으로 공급하는 작업은 별도의 적용 연동이다.
 
 Chris Kempson은 원 Base16의 창시자이며 Jamy Golden은 Tinty 및 관련 빌더 개발을 담당해 왔다. 전체 생태계는 여러 저장소의 기여자와 메인테이너가 분담하는 구조다. 개별 담당자는 조직의 공식 저장소에서 확인하는 편이 정확하다.
 
@@ -222,6 +268,35 @@ tinty apply  → 선택한 scheme의 테마 파일 확보
 예를 들어 Neovim은 `colors/`에 테마 파일을 설치하고 `colorscheme`으로 선택한다. 고정 이름의 테마를 사용하면 전환할 때 파일 내용만 교체할 수 있다. lazygit은 `LG_CONFIG_FILE`에 기본 설정과 색상 설정을 함께 지정하여 기존 기능 설정을 보존할 수 있다. fzf의 Shell 형식 테마는 옵션 문자열을 추출해 옵션 파일로 공급하는 방식도 가능하다.
 
 공식 플러그인이 관리자의 선택 상태를 감시하는 Pull/Watch 방식도 가능하다. 이 경우 테마 선택은 중앙화되지만 연동 설정은 애플리케이션에 분산된다. Hook 중심의 Push 방식은 관리 대상을 한곳에서 파악하기 쉽지만 파일 배치와 갱신 로직을 관리해야 한다.
+
+### 사전 생성 파일과 앱 내부 연동의 차이
+
+```text
+[Push: 사전 생성 파일 기반]
+Scheme + Template → Builder → 도구별 생성 파일
+                                  │
+                            Tinty + Hook
+                                  │
+                      파일 배치 / 옵션 변환
+                                  │
+                              Application
+
+[Pull / Watch: 앱 내부 연동]
+Tinty → 현재 Scheme 이름 기록
+                 ↑ 감시
+            tinted-nvim
+                 │ 내장 팔레트 + Highlight 구성
+                 ▼
+              Neovim
+```
+
+| 프로젝트 | 제공하는 것 | 적용 방식 |
+|---|---|---|
+| tinted-vim | Vimscript colorscheme 생성 파일 | 파일 배치 후 Vim 또는 Neovim에서 로딩 |
+| tinted-fzf | Shell 형식의 색상 옵션 생성 파일 | 환경변수 또는 옵션 파일로 공급 |
+| tinted-nvim | Neovim 전용 런타임 테마 엔진 플러그인, 내장 팔레트 및 Highlight 구성 | 앱 내부에서 Scheme 선택 및 적용; 선택적으로 Tinty 상태 감시 |
+
+tinted-vim의 생성 파일을 이용하는 데 별도의 테마 플러그인 설치가 필수인 것은 아니다. 예를 들어 Tinty Hook으로 고정 이름의 colorscheme 파일을 복사하고 Neovim의 기본 기능으로 읽을 수 있다. 반면 tinted-nvim의 주된 성격은 Template 공급자가 아니라 런타임 테마 엔진 플러그인이다. 도구별 색상 매핑 로직을 앱 내부에 두고 Neovim에서 팔레트와 Highlight를 구성하며, 외부 선택기는 Scheme 이름을 읽는다. 이 방식도 내장 또는 사용자 정의 팔레트의 지원 범위에 의존한다. 자세한 기능은 [tinted-nvim 공식 문서](https://github.com/tinted-theming/tinted-nvim)를 참조한다.
 
 관리 정책은 중앙화할 수 있어도 적용 방식까지 동일할 필요는 없다. 도구의 공식 설정 메커니즘을 활용하고 기본 설정과 생성 파일의 소유권을 분리하는 것이 핵심이다.
 
