@@ -106,5 +106,17 @@ class FamilyTests(unittest.TestCase):
             self.assertEqual(result["coverage"]["matched"], 2)
 
 
+    def test_discover_systems(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            for system in ("base16", "base24", "tinted8", "future"):
+                directory = root / system
+                directory.mkdir()
+                (directory / "rose-pine.yaml").touch()
+            schemes = module.discover_schemes(root)
+            self.assertEqual(len(schemes), 4)
+            result = module.build([{"id": "rose-pine/rose-pine", "stars": 100}], schemes)
+            self.assertEqual(result["coverage"]["matched"], 4)
+
 if __name__ == "__main__":
     unittest.main()

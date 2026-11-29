@@ -1,7 +1,7 @@
 {
   "coverage": {
-    "matched": 139,
-    "total": 627,
+    "matched": 150,
+    "total": 638,
     "unmatched": [
       "base16-0x96f",
       "base16-3024",
@@ -531,7 +531,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19989
+      "stars": 19986
     },
     "cobalt2": {
       "repositories": [
@@ -546,7 +546,7 @@
         "Mofiqul/dracula.nvim"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23621
+      "stars": 23623
     },
     "edge": {
       "repositories": [
@@ -561,7 +561,7 @@
         "neanias/everforest-nvim"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4289
+      "stars": 4290
     },
     "flexoki": {
       "repositories": [
@@ -569,14 +569,14 @@
         "kepano/flexoki-neovim"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3873
+      "stars": 3875
     },
     "github": {
       "repositories": [
         "projekt0n/github-nvim-theme"
       ],
       "representative": "projekt0n/github-nvim-theme",
-      "stars": 2479
+      "stars": 2477
     },
     "gotham": {
       "repositories": [
@@ -621,7 +621,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6462
+      "stars": 6463
     },
     "material": {
       "repositories": [
@@ -636,7 +636,7 @@
         "tomasr/molokai"
       ],
       "representative": "tomasr/molokai",
-      "stars": 3619
+      "stars": 3618
     },
     "monokai": {
       "repositories": [
@@ -650,7 +650,7 @@
         "EdenEast/nightfox.nvim"
       ],
       "representative": "EdenEast/nightfox.nvim",
-      "stars": 4105
+      "stars": 4104
     },
     "nord": {
       "repositories": [
@@ -704,7 +704,7 @@
         "rose-pine/rose-pine-theme"
       ],
       "representative": "rose-pine/rose-pine-theme",
-      "stars": 1638
+      "stars": 1639
     },
     "shadesofpurple": {
       "repositories": [
@@ -731,7 +731,7 @@
         "shaunsingh/solarized.nvim"
       ],
       "representative": "altercation/solarized",
-      "stars": 16020
+      "stars": 16019
     },
     "spaceduck": {
       "repositories": [
@@ -766,7 +766,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8308
+      "stars": 8310
     },
     "tomorrow": {
       "repositories": [
@@ -1432,7 +1432,18 @@
     "base24-wombat": "wombat",
     "base24-wryan": "wryan",
     "base24-x": "x",
-    "base24-zenburn": "zenburn"
+    "base24-zenburn": "zenburn",
+    "tinted8-catppuccin-latte": "catppuccin",
+    "tinted8-catppuccin-mocha": "catppuccin",
+    "tinted8-github": "github",
+    "tinted8-github-dark": "github",
+    "tinted8-github-dark-colorblind": "github",
+    "tinted8-github-dark-dimmed": "github",
+    "tinted8-github-dark-high-contrast": "github",
+    "tinted8-github-light-colorblind": "github",
+    "tinted8-github-light-high-contrast": "github",
+    "tinted8-gruvbox-dark": "gruvbox",
+    "tinted8-nord": "nord"
   },
   "labels": {
     "0x96f": "0X96F",
@@ -1968,7 +1979,18 @@
     "base24-tokyo-night-moon": "tokyonight",
     "base24-tokyo-night-storm": "tokyonight",
     "base24-tomorrow-night": "tomorrow",
-    "base24-zenburn": "zenburn"
+    "base24-zenburn": "zenburn",
+    "tinted8-catppuccin-latte": "catppuccin",
+    "tinted8-catppuccin-mocha": "catppuccin",
+    "tinted8-github": "github",
+    "tinted8-github-dark": "github",
+    "tinted8-github-dark-colorblind": "github",
+    "tinted8-github-dark-dimmed": "github",
+    "tinted8-github-dark-high-contrast": "github",
+    "tinted8-github-light-colorblind": "github",
+    "tinted8-github-light-high-contrast": "github",
+    "tinted8-gruvbox-dark": "gruvbox",
+    "tinted8-nord": "nord"
   },
   "version": 1
 }
