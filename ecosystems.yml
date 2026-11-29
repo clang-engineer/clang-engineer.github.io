@@ -404,6 +404,26 @@ ecosystems:
     topic: database-client
     limit: 100
     min_stars: 1000
+  - id: cli-http-api-clients
+    name: CLI HTTP & API Clients
+    source: github
+    discovery: topic
+    searches:
+      - '"http client" terminal in:description archived:false'
+      - '"http client" cli in:description archived:false'
+      - '"api client" tui in:description archived:false'
+      - '"api client" terminal in:description archived:false'
+      - '"http requests" command-line in:description archived:false'
+    # Known terminal clients supplement discovery; exclude GUI-only clients and libraries.
+    repositories:
+      - darrenburns/posting
+      - httpie/cli
+      - ducaale/xh
+      - curl/curl
+      - Orange-OpenSource/hurl
+      - julien-cpsn/ATAC
+    limit: 100
+    min_stars: 100
   - id: container-tui
     discovery: topic
     searches:
