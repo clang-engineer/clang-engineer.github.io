@@ -531,7 +531,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19988
+      "stars": 19990
     },
     "cobalt2": {
       "repositories": [
@@ -546,7 +546,7 @@
         "Mofiqul/dracula.nvim"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23624
+      "stars": 23625
     },
     "edge": {
       "repositories": [
@@ -561,7 +561,7 @@
         "neanias/everforest-nvim"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4291
+      "stars": 4293
     },
     "flexoki": {
       "repositories": [
@@ -569,7 +569,7 @@
         "kepano/flexoki-neovim"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3875
+      "stars": 3877
     },
     "github": {
       "repositories": [
@@ -593,7 +593,7 @@
         "Briles/gruvbox"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15849
+      "stars": 15850
     },
     "horizon": {
       "repositories": [
@@ -621,7 +621,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6463
+      "stars": 6464
     },
     "material": {
       "repositories": [
@@ -704,7 +704,7 @@
         "rose-pine/rose-pine-theme"
       ],
       "representative": "rose-pine/rose-pine-theme",
-      "stars": 1638
+      "stars": 1639
     },
     "shadesofpurple": {
       "repositories": [
@@ -766,7 +766,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8313
+      "stars": 8318
     },
     "tomorrow": {
       "repositories": [
@@ -780,7 +780,7 @@
         "datsfilipe/vesper.nvim"
       ],
       "representative": "datsfilipe/vesper.nvim",
-      "stars": 259
+      "stars": 260
     },
     "windowsnt": {
       "repositories": [
