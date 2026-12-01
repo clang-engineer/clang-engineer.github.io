@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@c0a45d7cb147cd531aea7da1e4933418c27c81ab/src/styles/explorer.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@0b72426d37d5a6f24ee6dcba396f5d1ef95a20e0/src/styles/explorer.css">
 <style>
   #devkit-root {
     --re-font: inherit;
@@ -21,8 +21,10 @@
 </style>
 <reference-explorer id="devkit-root" default-view="{{ include.view | default: 'map' }}"
   src="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"
+  rankings-src="{{ '/data/rankings.json' | relative_url }}"
+  popularity-policy='{"defaultMinStars":1000,"categories":{"remote-shell-environments":0},"keep":["ghostty","tmux","sesh","fish","zsh","bash","powershell","starship","neovim","vim","lazyvim","yazi","fzf","fd","ripgrep","zoxide","atuin","lazygit","delta","gh","harlequin","lazydocker","tinty","chezmoi","homebrew","scoop","mise","uv","aerospace","hammerspoon","prek","hyperfine","age","sops","xxh","tpm","tmux-resurrect","tmux-continuum","extrakto","tmux-fingers","tmux-sessionx","tmux-open","tmux-vim-copy","vim-tmux-navigator","zsh-autosuggestions","zsh-syntax-highlighting","snacks.nvim","trouble.nvim","nvim-dap","nvim-jdtls","conform.nvim","blink.cmp","claude-code","opencode","codex","copilotchat.nvim","jq","bat","eza","tree","wget","psql"]}'
   aria-label="Devkit 도구 탐색">
   <p>Devkit 데이터를 불러오는 중...</p>
 </reference-explorer>
 <noscript><p>도구 지도에는 JavaScript가 필요합니다. <a href="https://github.com/clang-engineer/devkit/tree/main/reference/cheatsheets">치트시트 원본 목록</a>에서 문서를 확인할 수 있습니다.</p></noscript>
-<script defer type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@a712899c9a417e827b23bdaf726e748a0fa167ec/src/element.js"></script>
+<script defer type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@0b72426d37d5a6f24ee6dcba396f5d1ef95a20e0/src/element.js"></script>
