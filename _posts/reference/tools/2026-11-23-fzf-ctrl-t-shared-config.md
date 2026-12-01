@@ -2,7 +2,7 @@
 title       : "fzf Ctrl-T 설정을 세 셸에서 한곳으로 모으기 — chezmoi 데이터와 초기화의 경계"
 description : "Bash·Zsh·Fish에 복사하던 fzf Ctrl-T 옵션을 chezmoi 데이터로 모으고, 셸별 초기화와 macOS 클립보드 바인딩은 분리한 이유를 정리한다."
 date        : 2026-11-23 00:00:00 +0900
-updated     : 2026-11-23 00:00:00 +0900
+updated     : 2026-12-01 00:00:00 +0900
 categories  : [reference, "도구 평가"]
 tags        : [fzf, chezmoi, shell, dotfiles, guide]
 pin         : false
@@ -83,6 +83,8 @@ set -gx FZF_CTRL_T_OPTS '{{ $options | replace "\\" "\\\\" | replace "'" "\\'" }
 이 코드는 rc에 직접 붙여 넣는 셸 코드가 아니라 **chezmoi 템플릿의 일부**다. 생성된 파일에는 템플릿 표현식 대신 실제 옵션 문자열이 들어간다.
 
 변수를 설정한 다음의 `fzf --bash`, `fzf --zsh`, `fzf --fish` 초기화는 각 셸에 그대로 남겼다. Atuin은 fzf 다음에 초기화하여 Ctrl-R을 맡긴다. [Ctrl-R만 Atuin으로 바꾼 이유](2026-11-23-atuin-vs-fzf-shell-history.md)와 이번 변경은 별개다. 이번에 통일한 것은 Ctrl-T의 파일 선택 옵션이다.
+
+Bash의 기본 설정은 이후 [Oh My Bash로 옮겼지만](2026-12-01-bash-oh-my-bash-migration.md), fzf·Atuin의 초기화 순서와 이 공통 옵션 원본은 유지했다. 프레임워크에 맡기는 설정과 기존 도구의 연결은 구분한다.
 
 ## 공통화하지 않은 경계
 
