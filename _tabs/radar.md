@@ -128,4 +128,19 @@ page_class: radar-page
   </a>
 </div>
 
+## Discovery Sources
+
+개발 도구와 오픈소스 프로젝트를 찾아볼 수 있는 외부 자료다. 아래 목록은 참고용이며, 별도로 표시한 후보도 아직 자동 수집에 연결하지 않았다. 실제 랭킹은 [Rankings]({{ '/rankings/' | relative_url }})에서 확인한다.
+
+{% for group in site.data.radar_discovery %}
+<h3>{{ group.name | escape }}</h3>
+<div class="tech-radar-grid">
+  {% for source in group.items %}
+  <a class="tech-radar-card" href="{{ source.url | escape }}" target="_blank" rel="noopener noreferrer">
+    <div><strong>{{ source.name | escape }}</strong><span>{{ source.description | escape }}</span></div>
+  </a>
+  {% endfor %}
+</div>
+{% endfor %}
+
 > **사용 원칙:** 여기서 발견한 기술을 바로 공부 목록에 넣지 않는다. 여러 경로에서 반복해서 보이거나 현재 문제와 연결될 때만 다음 탐색 대상으로 올린다.
