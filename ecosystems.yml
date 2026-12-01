@@ -278,6 +278,18 @@ ecosystems:
       - nvim-telescope/telescope-fzf-native.nvim
     limit: 100
     min_stars: 0
+  - id: xxh-ecosystem
+    name: xxh Ecosystem
+    source: github
+    discovery: topic
+    topic: xxh
+    searches:
+      - "org:xxh fork:false"
+      - "xxh-shell in:name fork:false"
+      - "xxh-plugin in:name fork:false"
+      - "cookiecutter-xxh in:name fork:false"
+    limit: 100
+    min_stars: 0
   - id: shell-environments
     name: Shells
     source: github
