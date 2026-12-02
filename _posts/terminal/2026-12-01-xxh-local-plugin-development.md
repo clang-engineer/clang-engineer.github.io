@@ -70,6 +70,8 @@ Prerun은 공통 환경을 구성하기 좋은 확장 지점이다. 다만 셸 �
 
 ## 4. chezmoi를 사용하는 경우
 
+> 아래는 초기 Fish 중심 배포 구조의 기록이다. 현재 dotfiles는 [공통 Prerun과 셸별 사용자 설정의 책임 분리](2026-12-02-xxh-shell-independent-plugin-architecture.md)를 적용했다. 다운로드는 여전히 chezmoi가 담당한다.
+
 현재 [dotfiles](https://github.com/clang-engineer/dotfiles)는 별도 다운로드 스크립트나 자체 Prerun 패키지 대신 chezmoi의 공식 externals 기능과 기존 Fish userconfig를 조합한다.
 
 ```text

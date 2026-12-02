@@ -79,7 +79,7 @@ Shell plugin은 특정 셸의 초기화와 확장을 담당한다. Prerun plugin
 
 `+I`는 개별 바이너리나 설정 파일이 아니라 **xxh 패키지 이름**을 지정하는 옵션이다. 매번 명령행에 입력하는 대신 `~/.config/xxh/config.xxhc`에 선언할 수 있다.
 
-실제 [dotfiles의 config.xxhc 템플릿](https://github.com/clang-engineer/dotfiles/blob/main/chezmoi/dot_config/xxh/config.xxhc.tmpl)은 다음 두 패키지만 지정한다.
+실제 [dotfiles의 config.xxhc 템플릿](https://github.com/clang-engineer/dotfiles/blob/main/chezmoi/dot_config/xxh/config.xxhc.tmpl)은 두 upstream 패키지와 하나의 로컬 Prerun 패키지를 지정한다. 아래는 분리 전의 두 upstream 패키지 예시이며, 현재 구성은 후속 글을 참고한다.
 
 ```yaml
 hosts:
@@ -116,6 +116,8 @@ hosts:
 xxh의 패키지 작업 공간은 패키지 설치 과정에서 생성되지만, 개인 설정 staging은 별도로 준비해야 한다. 이 구성에서는 chezmoi가 해당 staging 경로도 직접 관리한다. 따라서 `~/.xxh/` 전체를 Git으로 관리하거나, 반대로 전체를 단순 캐시로 취급하면 안 된다.
 
 ### 외부 CLI 도구는 반드시 Prerun plugin으로 배포해야 하는가
+
+> 이 절과 앞의 디렉터리 구조는 초기 Fish 중심 배포의 설계 기록이다. 현재는 [공통 Prerun과 셸별 사용자 설정의 책임 분리](2026-12-02-xxh-shell-independent-plugin-architecture.md)로 전환했다. 아래 갱신 예시도 초기 구조 기준이다.
 
 아니다. Prerun plugin은 셸 시작 전 공통 환경을 준비하는 자연스러운 확장 지점이지만, Shell plugin도 바이너리와 설정을 함께 동봉할 수 있다.
 
