@@ -44,7 +44,8 @@ xxh myhost +s fish +if
 원본을 변경한 뒤에는 로컬 재설치와 원격 재배포를 구분한다.
 
 ```sh
-xxh myhost +s fish +RI "xxh-plugin-prerun-mytools+path+$HOME/mytools" +if
+xxh +RI "xxh-plugin-prerun-mytools+path+$HOME/mytools"
+xxh myhost +s fish +if
 ```
 
 `+I`는 없는 패키지를 설치하고, `+RI`는 재설치하며, `+if`는 원격 환경을 다시 설치하도록 요청한다. 매 접속마다 다운로드 스크립트가 새로 실행되는 것은 아니다.
@@ -70,27 +71,43 @@ Prerun은 공통 환경을 구성하기 좋은 확장 지점이다. 다만 셸 �
 
 ## 4. chezmoi를 사용하는 경우
 
-> 아래는 초기 Fish 중심 배포 구조의 기록이다. 현재 dotfiles는 [공통 Prerun과 셸별 사용자 설정의 책임 분리](2026-12-02-xxh-shell-independent-plugin-architecture.md)를 적용했다. 다운로드는 여전히 chezmoi가 담당한다.
-
-현재 [dotfiles](https://github.com/clang-engineer/dotfiles)는 별도 다운로드 스크립트나 자체 Prerun 패키지 대신 chezmoi의 공식 externals 기능과 기존 Fish userconfig를 조합한다.
+현재 [dotfiles](https://github.com/clang-engineer/dotfiles)는 다운로드를 chezmoi externals에 맡기고, 로컬 Prerun 플러그인은 패키징과 환경변수 설정에 집중한다.
 
 ```text
-직접 만든 Prerun 방식
-  build.sh → xxh 패키지 → 원격 prerun → 셸
-
-현재 chezmoi 방식
-  xxh.yaml → chezmoi externals → Fish userconfig staging
-           → xxh 패키지 → 원격 Fish 설정 → PATH
+chezmoi apply → bin/ 및 autoload/plug.vim 준비
+      │
+      ▼
+xxh +I 또는 +RI → 로컬 패키지 소스 복사
+      │
+      └── build.sh → build/bin, build/vim, build/prerun.sh
+                          │
+                          ▼
+                    xxh 원격 전송
+                          │
+                          ▼
+                    prerun.sh → PATH, EDITOR, VIMINIT
 ```
 
 | 파일 | 역할 |
 | --- | --- |
-| .chezmoidata/xxh.yaml | 다운로드 URL, 아카이브 내부 경로, SHA256 |
-| .chezmoiexternal.toml.tmpl | chezmoi의 다운로드 명세 |
-| config.xxhc.tmpl | xxh 패키지 설치 명세 |
+| Prerun의 .chezmoiexternal.toml | Linux용 바이너리 URL·버전·SHA256 |
+| autoload/.chezmoiexternal.toml.tmpl | 공통 vim-plug 명세 재사용 |
+| executable_build.sh.tmpl | chezmoi가 실행 가능한 build.sh로 렌더링 |
+| prerun.sh | 원격 셸 실행 전 환경변수 설정 |
+| config.xxhc | xxh 패키지 등록 (정적 YAML) |
 
-chezmoi는 다운로드, 체크섬 검증, 압축 해제 및 실행 권한 설정을 담당한다. xxh는 준비된 바이너리와 설정을 패키징하고 전송한다. 현재 Fish 설정이 동봉된 bin 경로를 PATH에 추가한다.
+현재 build.sh의 두 경로는 서로 다르다. `root`는 실행 중인 build.sh의 부모 디렉터리로, xxh가 설치한 로컬 패키지 경로다. `source_dir`는 chezmoi가 `.chezmoi.sourceDir | dir`로 렌더링한 dotfiles 저장소 루트다. Vim 설정이 chezmoi 디렉터리 바깥의 `vim/`에 있으므로 이 경로를 참조한다.
 
-따라서 Fish 환경만 사용하고 현재 구성으로 충분하다면 새 Prerun 패키지를 만들 필요는 없다. 여러 셸에서 공통 환경을 재사용하거나 xxh 자체의 빌드 생명주기에 다운로드 작업을 통합하려는 경우에 로컬 Prerun 패키지를 고려한다.
+핵심 복사 명령은 다음과 같다.
 
-이 글의 명령은 공식 로컬 소스 등록 문법을 기반으로 한 예시이며, 실제 사용자 정의 플러그인의 원격 실행 검증은 별도로 필요하다.
+```bash
+cp -R -- "$root/bin" "$source_dir/vim" "$root/build/"
+```
+
+이어 vim-plug, 원격 대시보드 아트, 존재하는 경우 로컬 Tinty 테마를 build/vim에 포함한다. 원본 vim 디렉터리를 그대로 복사하므로 생성된 플러그인·undo·임시 파일을 원본에 두지 않는다.
+
+원격에서는 Prerun이 배포된 bin을 PATH에 등록하고, 기본 격리 HOME에서 VIMINIT으로 build/vim/vimrc를 직접 읽도록 설정한다. 매 접속 시 Vim 설정을 다시 복사하거나 삭제하지 않는다. 설치한 플러그인과 undo는 ~/.vim 아래에 보존한다.
+
+Fish 설정은 공식 fish-userconfig가 독립적으로 패키징하고 배치한다. 자세한 책임 분리와 셸별 초기화 순서는 [공통 Prerun과 셸별 사용자 설정의 책임 분리](2026-12-02-xxh-shell-independent-plugin-architecture.md)를 참고한다.
+
+이 글의 명령은 패키지 규약과 실제 저장소 구현을 기준으로 설명한다. 실제 대상 서버에서의 동작 검증은 별도로 필요하다.

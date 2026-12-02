@@ -34,48 +34,110 @@ fish-userconfig                prerun-tools
 | Prerun plugin | 셸 시작 전 공통 환경 | 자체 prerun-tools |
 | Shell plugin | 해당 셸의 초기화 | fish-userconfig, Oh My Bash, Oh My Zsh |
 
+### 로컬 준비 및 빌드
+
 ```text
-chezmoi externals (로컬 다운로드, 체크섬)
-     ↓
-build.sh (로컬 패키징)
-     ↓
-xxh (SSH 전송)
-     ↓
-entrypoint.sh (원격 HOME/XDG 설정)
-     ↓
-prerun.sh (source, PATH/VIMINIT 등)
-     ↓
-선택한 셸 → 셸별 플러그인과 초기화
+chezmoi apply
+  ├── 공통 Prerun 소스 준비 (bin, vim-plug, 훅)
+  └── Fish 사용자 설정 준비 (config.fish, functions, greeting)
+
+xxh myhost → config.xxhc → +I 패키지 설치 (누락 시)
+  ├── shell-fish       build.sh → Fish Portable
+  ├── prerun-tools     build.sh → build/bin, build/vim, prerun.sh
+  └── fish-userconfig  build.sh → build/fish, pluginrc.fish
+                             │
+                             ▼
+                      각 패키지를 원격 전송
 ```
+
+### 원격 실행 순서
+
+```text
+entrypoint.sh (HOME/XDG, 실행 환경)
+    ↓
+prerun.sh (source: PATH, EDITOR, VISUAL, VIMINIT)
+    ↓
+Fish 실행 → 이미 배치된 config.fish 등 시작 설정 로딩
+    ↓
+xxh-config.fish → pluginrc.fish (공식 userconfig)
+    ↓
+build/fish/ → $XDG_CONFIG_HOME/fish/ 복사
+    ↓
+대화형 Fish 세션
+```
+
+Fish userconfig는 시작 설정 로딩 이후에 복사하므로 최초 설치 또는 설정 갱신 후에는 재접속해야 한다. Prerun의 공통 도구는 셸 시작 전에 PATH에 연결된다. 두 플러그인은 서로의 build 디렉터리에 파일을 넘기지 않는다.
+
+| 실행 시점 | 로컬 build.sh | 원격 전송 | 원격 prerun/pluginrc |
+| --- | --- | --- | --- |
+| chezmoi apply | — | — | — |
+| 최초 설치·접속 | 누락 패키지 빌드 | O | O |
+| 일반 재접속 (이미 배포된 환경) | — | — | O |
+| xxh +RI PACKAGE | O | — | — |
+| xxh myhost +if | 기존 빌드 사용 (누락 시 설치) | O | O |
 
 Fish·Zsh는 패키지에 실행 파일을 포함하지만 Bash는 서버에 설치된 Bash를 사용한다. 실제 실행 방법은 각 shell package의 entrypoint가 결정한다.
 
 ## 2. 실제 dotfiles의 공통 Prerun
 
-```text
-~/.xxh/.xxh/config/
-├── xxh-plugin-prerun-tools/
-│   ├── build.sh
-│   ├── prerun.sh
-│   ├── bin/
-│   └── vim/
-└── xxh-plugin-fish-userconfig/
-    └── fish/
-        ├── config.fish
-        ├── functions/
-        └── greeting/
+실제 패키지 등록은 다음과 같다.
+
+```yaml
+hosts:
+  ".*":
+    +s: fish
+    +I:
+      - xxh-shell-fish
+      - xxh-plugin-fish-userconfig
+      - "xxh-plugin-prerun-tools+path+~/.xxh/.xxh/config/xxh-plugin-prerun-tools"
 ```
 
-chezmoi가 Linux x86_64 바이너리와 설정을 준비한다. build.sh는 준비된 파일을 build 디렉터리로 복사하고, prerun.sh는 원격 패키지의 bin을 PATH에 등록한다. Vim 실행 파일은 원격 설치본을 사용한다. Vim 설정은 패키지 재배포와 분리된 `$XXH_HOME/.local/share/xxh-tools/vim/`에 복사하여 플러그인 설치 데이터가 유지되게 한다. 예전 Fish 프로파일의 데이터는 자동 이관하지 않는다.
+```text
+dotfiles/
+├── vim/                             설정 원본
+├── assets/dashboard/remote/         원격 Vim 아트
+└── chezmoi/
+    └── dot_xxh/dot_xxh/config/
+        ├── xxh-plugin-prerun-tools/
+        │   ├── .chezmoiexternal.toml
+        │   ├── exact_bin/
+        │   ├── autoload/
+        │   ├── executable_build.sh.tmpl
+        │   └── prerun.sh
+        └── xxh-plugin-fish-userconfig/fish/
+            ├── config.fish.tmpl
+            ├── functions/
+            └── greeting/
+```
+
+chezmoi는 Linux x86_64 바이너리와 vim-plug를 준비한다. 로컬 build.sh는 bin과 저장소 루트의 vim/을 직접 복사한 뒤 vim-plug, 원격 대시보드 아트 및 현재 Tinty 테마(있는 경우)를 포함한다. 별도의 Vim staging 트리는 없다.
+
+### 설정과 영속 데이터의 분리
+
+```text
+원격 xxh HOME (~/.xxh)
+├── .xxh/plugins/xxh-plugin-prerun-tools/build/
+│   ├── bin/          실행 파일
+│   ├── vim/          배포된 설정 (vimrc, config, autoload, dashboard)
+│   └── prerun.sh
+├── .vim/
+│   ├── plugged/      설치된 플러그인
+│   └── undo/         영속 undo 데이터
+└── .config/fish/     공식 userconfig가 배치한 Fish 설정
+```
+
+Prerun은 환경변수만 설정한다. 기본 격리 HOME에서는 `XXH_VIMRC`와 `VIMINIT`으로 배포된 vimrc를 직접 참조한다. HOME 재정의나 ~/.vim 심볼릭 링크가 있는 경우 Vim 설정을 강제하지 않는다.
+
+Vim은 플러그인을 ~/.vim/plugged에 설치하고 이전 배포의 ~/.vim 및 ~/.vim/after를 runtimepath에서 제외한다. 이는 이전 설정·대시보드·테마가 혼합되지 않도록 하기 위한 것으로 기존 파일을 삭제하지 않는다. Vim 실행 파일은 서버 설치본을 사용한다.
 
 ```sh
 chezmoi apply --exclude=scripts ~/.config/xxh ~/.xxh
 xxh +RI "xxh-plugin-prerun-tools+path+$HOME/.xxh/.xxh/config/xxh-plugin-prerun-tools"
 xxh +RI xxh-plugin-fish-userconfig
-xxh myhost +s fish +if
+xxh myhost +if
 ```
 
-갱신 후 Fish 설정 로딩을 위해 종료하고 다시 접속한다. 새 Vim 프로파일에서 필요하면 `:PlugInstall`을 실행한다. +iff로 HOME을 삭제하지 않는다. 현재 코드의 실제 원격 통합 검증은 별도로 필요하다.
+위는 두 플러그인을 모두 갱신하는 예시다. 최초 설치 또는 Fish 설정 갱신 후 종료하고 다시 접속한다. 새 영속 플러그인 경로가 비어 있으면 Vim에서 `:PlugInstall`을 실행한다. 기존 원격 데이터는 자동 이관하지 않는다. 이전 Fish 전용 bin 경로가 universal fish_user_paths에 남은 서버는 [설치 문서](https://github.com/clang-engineer/dotfiles/blob/main/docs/setup.md#vim-in-xxh)의 일회성 정리 방법을 참고한다. 실제 원격 통합 검증은 별도로 필요하다.
 
 ## 3. 왜 Fish에만 userconfig가 있는가
 
