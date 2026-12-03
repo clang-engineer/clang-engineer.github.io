@@ -7,6 +7,8 @@ categories  : [developer-tools, "관계도"]
 tags        : [window-manager, tiling, i3, sway, aerospace, yabai, macos, linux, map]
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/developer-tools/2026-10-05-window-management-map/
 ---
 
 > **도구 목록·치트시트는 [Devkit 도구 지도]({{ '/devkit/' | relative_url }})에서 탐색한다.** 이 글은 특정 제품의 사용법보다 타일링 창 관리의 개념과 플랫폼별 구현 차이를 설명한다.

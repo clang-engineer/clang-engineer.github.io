@@ -7,6 +7,8 @@ categories  : [git, "커밋·히스토리"]
 tags        : [git, reflog, recovery, how-to]
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/git/2025-10-03-restore/
 ---
 
 `git reset`, `rebase`, 브랜치 삭제 뒤 원하는 commit이 일반 `git log`에서 보이지 않아도 바로 사라진 것은 아닐 수 있다. Git은 로컬 reference와 `HEAD`가 이동한 기록을 **reflog**에 남기므로, 아직 정리되지 않은 commit을 찾아 다시 reference를 붙일 수 있다.

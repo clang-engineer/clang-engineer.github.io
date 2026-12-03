@@ -6,6 +6,8 @@ categories  : [github, actions]
 tags        : [github-actions, web-component, jekyll, json, yaml, architecture]
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/github/2026-11-21-github-actions-static-ecosystem-rankings/
 ---
 
 분야별 오픈소스 프로젝트 랭킹을 블로그에 표시하려면 외부 API에서 데이터를 수집하고, 기간별 변화량을 계산하고, 브라우저에서 보여줘야 한다. 이를 위해 별도 서버나 데이터베이스를 운영할 필요가 있을까?
@@ -138,4 +140,4 @@ jobs:
 
 공통 코드는 [ecosystem-rankings](https://github.com/clang-engineer/ecosystem-rankings)에 두고, 각 사이트는 설정과 수집 결과를 소유한다. 설치 안내와 최신 옵션은 프로젝트 README를 기준으로 관리한다.
 
-검색 결과의 정확도 문제는 별도 글인 [GitHub 검색으로 오픈소스 생태계를 탐색할 때 생기는 문제]({{ '/posts/github/2026-11-21-github-open-source-ecosystem-search/' | relative_url }})에서 다룬다.
+검색 결과의 정확도 문제는 별도 글인 [GitHub 검색으로 오픈소스 생태계를 탐색할 때 생기는 문제](./2026-11-21-github-open-source-ecosystem-search.md)에서 다룬다.

@@ -88,7 +88,7 @@ Local Branch / Remote Tracking Branch
 
 | 글 | 핵심 |
 |---|---|
-| [git reflog로 사라진 커밋·브랜치 복구하기](./2025-10-03-restore.md) | branch pointer 이동 기록을 이용해 사라진 commit 복구 |
+| [git reflog로 사라진 커밋·브랜치 복구하기](./2025-10-03-git-reflog-restore.md) | branch pointer 이동 기록을 이용해 사라진 commit 복구 |
 | [Git Shallow Clone — 전체 History 없이 필요한 깊이만 가져오기](./2026-02-26-git-shallow-clone.md) | clone 시 가져오는 history 범위 제한, LFS·history rewrite·gitignore와의 차이 |
 | [Git 병합 전략 — Fast-forward·3-way·Squash·Rebase](./2026-11-22-git-merge-strategies.md) | 병합 메커니즘과 이력 구성 전략을 Commit Graph로 비교 |
 | [Git Branch 통합에서 non-fast-forward가 날 때](./2026-07-08-git-branch-consolidation-orphan.md) | local과 origin의 history 관계를 먼저 비교 |
@@ -143,7 +143,8 @@ Repository 관계
 |---|---|
 | [GitHub Fork vs Use this template](./2026-06-08-github-fork-vs-use-template.md) | fork network 관계를 유지할지, 출발점만 복사할지 |
 | [GitHub Star vs Watch](./2026-07-12-github-watch-vs-star-notifications.md) | 북마크와 알림 구독의 차이 |
-| [GitHub에서 내가 관여한 Issue·PR 찾기](./2026-07-12-github-my-activity-watch-vs-star.md) | `involves`, `commenter`, `reviewed-by` 같은 검색 축 |
+| [GitHub에서 내가 관여한 Issue·PR 찾기](./2026-07-12-github-involved-issues-pr-search.md) | `involves`, `commenter`, `reviewed-by` 같은 검색 축 |
+| [GitHub 검색으로 오픈소스 생태계를 탐색할 때 생기는 문제](./2026-11-21-github-open-source-ecosystem-search.md) | Topic과 Keyword 검색의 누락·혼입 경계 |
 | [GitHub 저장소 정리와 Contribution 보존](./2026-06-08-github-repo-cleanup-preserve-contributions.md) | GitHub contribution graph는 commit 존재만으로 결정되지 않음 |
 
 GitHub 기능은 Git 명령어로만 설명되지 않는다.
@@ -174,6 +175,7 @@ Contribution
 | [Git과 GitHub가 알아보는 특별한 파일들](./2026-10-01-git-github-special-files.md) | `.git/hooks`, `.gitignore`, `.gitattributes`, `.github/*`, 도구 설정 파일의 실행 주체 구분 |
 | [Git 커밋 훅은 어디에 쓰는가](../reference/tools/2026-10-01-git-commit-hooks.md) | `pre-commit` hook, Husky, pre-commit, prek의 역할 |
 | [GitHub Actions Secrets vs Variables](./2025-10-22-github-secrets-and-variables.md) | 민감도와 적용 범위로 Actions 설정값 분리 |
+| [GitHub Actions와 Web Component로 서버 없는 랭킹 시스템 만들기](./2026-11-21-github-actions-static-ecosystem-rankings.md) | Actions·Collector·JSON·Viewer의 실행 책임 분리 |
 | [Conventional Commits — 공식 규격과 팀 스타일 규칙을 분리해서 보기](./2026-09-01-conventional-commits-guide.md) | commit message 규격과 팀 규칙의 경계 |
 
 자동화 설정은 먼저 실행 주체를 봐야 한다.

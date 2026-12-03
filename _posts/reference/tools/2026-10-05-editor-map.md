@@ -7,6 +7,8 @@ categories  : [developer-tools, "관계도"]
 tags        : [editor, vim, neovim, emacs, helix, zed, kakoune, map]
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/developer-tools/2026-10-05-editor-map/
 ---
 
 > **최신 도구 목록·대안·보완 관계·치트시트는 [Devkit 도구 지도]({{ '/devkit/' | relative_url }})에서 탐색한다.** 이 글은 비교의 맥락과 기존 링크를 보존하는 심화 참고 문서다. 새로운 도구 목록은 여기와 중복 관리하지 않는다.
@@ -80,7 +82,7 @@ Emacs의 핵심은 modal editing이 아니다. **Elisp로 실행 중인 에디�
 
 Vim 사용자가 Emacs를 볼 때는 아래 글이 연결된다.
 
-- [LazyVim 사용자가 본 Emacs — 에디터가 아니라 Elisp 런타임]({% post_url developer-tools/2026-07-03-neovim-user-view-of-emacs %})
+- [LazyVim 사용자가 본 Emacs — 에디터가 아니라 Elisp 런타임](./2026-07-03-neovim-user-view-of-emacs.md)
 
 ## Zed는 어디에 놓이는가
 

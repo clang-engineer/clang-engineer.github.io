@@ -27,7 +27,7 @@ Git은 파일의 버전을 저장하는 도구만은 아니다. **Working Tree, 
 - **lazygit**은 Git을 조작하는 TUI이고 **jjui**는 Jujutsu를 조작하는 TUI다.
 - Jujutsu는 Git 저장소 형식을 백엔드로 활용할 수 있다. 그렇다고 단순히 Git 위에 화면만 바꿔 얹은 TUI는 아니다.
 
-전체 위치는 [VCS Map]({% post_url developer-tools/2026-10-05-vcs-map %})에서 비교한다.
+전체 위치는 [VCS Map](../reference/tools/2026-10-05-vcs-map.md)에서 비교한다.
 
 ## Git의 index와 jj의 working-copy commit
 
@@ -153,6 +153,6 @@ TUI              jjui (선택)
 ## 이어 읽기
 
 - [Git 로드맵]({% post_url git/2026-10-01-git-roadmap %}) — Git의 기본 상태·이력 모델
-- [VCS Map]({% post_url developer-tools/2026-10-05-vcs-map %}) — SVN, Git, Jujutsu 및 TUI의 레이어
+- [VCS Map](../reference/tools/2026-10-05-vcs-map.md) — SVN, Git, Jujutsu 및 TUI의 레이어
 - [Devkit jj 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/jj.md) — 기본 명령과 실험 루틴
 - [Jujutsu 공식 문서](https://docs.jj-vcs.dev/latest/) · [jjui](https://github.com/idursun/jjui)
