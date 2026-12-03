@@ -1,16 +1,77 @@
 ---
-title       : "xxh — 공통 Prerun과 셸별 사용자 설정의 책임 분리"
-description : "Fish 중심 원격 환경에서 공통 CLI 도구와 Vim을 분리하고, Bash·Zsh에서도 재사용할 수 있는 xxh 플러그인 구조를 설계한다."
+title       : "xxh — 로컬 Prerun 개발과 셸별 설정 책임 분리"
+description : "로컬 Prerun 패키지의 등록·갱신 방법부터 공통 CLI·Vim과 Fish·Bash·Zsh 사용자 설정의 책임을 나누는 구조까지 하나의 구현 흐름으로 정리한다."
 date        : 2026-12-02 19:40:00 +0900
+updated     : 2026-12-04 08:30:00 +0900
 categories  : [terminal, ssh]
 tags        : [xxh, ssh, shell, fish, zsh, bash, fzf, chezmoi]
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/terminal/2026-12-01-xxh-local-plugin-development/
+  - /posts/terminal/2026-12-02-xxh-shell-independent-plugin-architecture/
 ---
 
-[xxh의 기본 구조](2026-12-01-xxh-portable-remote-shell.md)와 [로컬 Prerun 플러그인 개발](2026-12-01-xxh-local-plugin-development.md)에 이어, 실제 dotfiles에서 공통 도구의 배포 책임을 셸별 설정으로부터 분리한다.
+[xxh의 기본 구조](2026-12-01-xxh-portable-remote-shell.md)를 이해했다면 다음 단계는 직접 만든 도구 묶음을 로컬 Prerun 패키지로 등록하고, 공통 도구의 배포 책임을 셸별 설정으로부터 분리하는 것이다.
 
-## 왜 분리하는가
+```text
+로컬 패키지 개발
+→ +I / +RI로 xxh에 등록
+→ build.sh가 배포 산출물 구성
+→ 원격 prerun.sh가 공통 환경 준비
+→ Fish·Bash·Zsh가 각자의 설정 로드
+```
+
+## 1. 로컬 패키지는 디렉터리 규약으로 등록한다
+
+다운로드 스크립트 하나를 직접 등록하는 것이 아니라 xxh 패키지 규약을 갖춘 디렉터리를 패키지 소스로 등록한다.
+
+```text
+사용자 관리 영역
+~/mytools/
+├── build.sh
+└── prerun.sh
+       │
+       │ +I 이름+path+절대경로
+       ▼
+xxh 로컬 패키지 영역
+~/.xxh/
+       │ build.sh 실행 및 산출물 전송
+       ▼
+원격 xxh 환경
+       └── prerun.sh → 선택한 Shell
+```
+
+원본은 dotfiles 저장소나 별도 프로젝트 디렉터리에 둘 수 있다. xxh 내부 관리 경로에 직접 파일을 넣거나 공개 Git 저장소를 만들 필요는 없다.
+
+```sh
+xxh +I "xxh-plugin-prerun-mytools+path+$HOME/mytools"
+xxh +L
+xxh myhost +s fish +if
+```
+
+| 구성 | 의미 |
+| --- | --- |
+| `xxh-plugin-prerun-mytools` | 패키지 이름 |
+| `+path+` | Git 원격 대신 로컬 디렉터리를 소스로 사용 |
+| `$HOME/mytools` | 셸이 확장할 원본 절대 경로 |
+
+원본을 바꾼 뒤에는 로컬 패키지 재설치와 원격 환경 재배포를 구분한다.
+
+```sh
+xxh +RI "xxh-plugin-prerun-mytools+path+$HOME/mytools"
+xxh myhost +s fish +if
+```
+
+```text
++I   로컬에 없는 패키지 설치
++RI  로컬 패키지 다시 설치하고 build.sh 재실행
++if  원격 xxh 환경 다시 설치·전송
+```
+
+매 접속마다 build.sh나 다운로드가 다시 실행되는 것은 아니다. 로컬 경로 설치는 개발과 검증에 유용하고, 배포가 안정되면 같은 규약의 Git 저장소를 소스로 사용할 수 있다.
+
+## 2. 왜 공통 Prerun과 셸 설정을 분리하는가
 
 기존 Fish userconfig는 Fish 설정뿐 아니라 fzf, rg, fd, bat, jq, Lazygit, zoxide, Starship 및 Vim 설정까지 함께 전송했다. 작동하는 구성이지만 공통 도구의 배포와 PATH 등록이 Fish에 의존한다.
 
@@ -26,7 +87,7 @@ fish-userconfig                prerun-tools
 
 이것은 공식 규약이 강제하는 구조가 아니라 여러 셸을 조합할 때 적합한 책임 분리다.
 
-## 1. 패키지의 역할과 실행 순서
+## 3. 패키지의 역할과 실행 순서
 
 | 종류 | 역할 | 예 |
 | --- | --- | --- |
@@ -78,7 +139,7 @@ Fish userconfig는 시작 설정 로딩 이후에 복사하므로 최초 설치 
 
 Fish·Zsh는 패키지에 실행 파일을 포함하지만 Bash는 서버에 설치된 Bash를 사용한다. 실제 실행 방법은 각 shell package의 entrypoint가 결정한다.
 
-## 2. 실제 dotfiles의 공통 Prerun
+## 4. 실제 dotfiles의 공통 Prerun
 
 실제 패키지 등록은 다음과 같다.
 
@@ -112,6 +173,36 @@ dotfiles/
 
 chezmoi는 Linux x86_64 바이너리와 vim-plug를 준비한다. 로컬 build.sh는 bin과 저장소 루트의 vim/을 직접 복사한 뒤 vim-plug, 원격 대시보드 아트 및 현재 Tinty 테마(있는 경우)를 포함한다. 별도의 Vim staging 트리는 없다.
 
+### chezmoi와 build.sh의 경계
+
+chezmoi externals는 다운로드할 파일의 URL·버전·SHA256을 선언하고, xxh의 build.sh는 준비된 원본을 실제 배포 구조로 조립한다.
+
+| 파일 | 역할 |
+| --- | --- |
+| Prerun의 `.chezmoiexternal.toml` | Linux용 바이너리 URL·버전·SHA256 |
+| `autoload/.chezmoiexternal.toml.tmpl` | 공통 vim-plug 명세 재사용 |
+| `executable_build.sh.tmpl` | chezmoi가 실행 가능한 build.sh로 렌더링 |
+| `prerun.sh` | 원격 셸 실행 전 PATH·EDITOR·VIMINIT 설정 |
+| `config.xxhc` | 사용할 xxh 패키지 선언 |
+
+build.sh 안의 두 기준 경로도 구분한다.
+
+```text
+root
+→ 현재 실행 중인 build.sh의 부모
+→ xxh가 설치한 로컬 패키지 경로
+
+source_dir
+→ chezmoi의 .chezmoi.sourceDir에서 계산
+→ vim/ 같은 저장소 원본을 읽는 경로
+```
+
+```bash
+cp -R -- "$root/bin" "$source_dir/vim" "$root/build/"
+```
+
+Prerun은 `build/` 아래에 완성된 산출물만 전송한다. 원본 Vim 디렉터리에는 생성된 플러그인·undo·임시 파일을 두지 않는다.
+
 ### 설정과 영속 데이터의 분리
 
 ```text
@@ -139,7 +230,7 @@ xxh myhost +if
 
 위는 두 플러그인을 모두 갱신하는 예시다. 최초 설치 또는 Fish 설정 갱신 후 종료하고 다시 접속한다. 새 영속 플러그인 경로가 비어 있으면 Vim에서 `:PlugInstall`을 실행한다. 기존 원격 데이터는 자동 이관하지 않는다. 이전 Fish 전용 bin 경로가 universal fish_user_paths에 남은 서버는 [설치 문서](https://github.com/clang-engineer/dotfiles/blob/main/docs/setup.md#vim-in-xxh)의 일회성 정리 방법을 참고한다. 실제 원격 통합 검증은 별도로 필요하다.
 
-## 3. 왜 Fish에만 userconfig가 있는가
+## 5. 왜 Fish에만 userconfig가 있는가
 
 공식 fish-userconfig는 사용자가 선별한 Fish 파일을 XDG_CONFIG_HOME/fish에 복사하는 편의 플러그인이다. Bash·Zsh에도 동일한 기능을 구현할 수 있지만 공식 생태계에 같은 이름의 범용 플러그인이 제공된다고 가정하지 않는다.
 
@@ -151,7 +242,7 @@ xxh myhost +if
 
 Bash는 --rcfile을 사용하고 Zsh는 ZDOTDIR을 패키지 경로로 지정한다. 따라서 일반 HOME에 .bashrc나 .zshrc를 복사하는 것만으로 자동 로딩된다고 가정하면 안 된다. Seamless Mode는 지원 플러그인의 세션 설정을 전달하는 별도 기능이지 설정 파일 전체 복제 기능은 아니다. Fish에만 userconfig가 만들어진 구체적인 역사적 이유는 확인하지 못했다.
 
-## 4. 향후 Bash·Zsh 확장 — 설계 예시
+## 6. 향후 Bash·Zsh 확장 — 설계 예시
 
 ```text
 xxh-plugin-prerun-tools     공통 (이미 분리)
@@ -166,7 +257,7 @@ xxh-plugin-zsh-userconfig   필요 시 직접 구현
 
 Bash·Zsh용 개인 플러그인은 현재 구현 범위에 포함하지 않는다. Oh My Bash / Oh My Zsh만 실험할 때는 개인 userconfig가 필요하지 않을 수도 있다. 공식 프레임워크 플러그인과 개인 설정을 조합할 때는 초기화 순서 및 fzf·프롬프트 중복을 확인한다.
 
-## 5. fzf — 공통 구현과 셸 어댑터
+## 7. fzf — 공통 구현과 셸 어댑터
 
 | 구성 | 책임 |
 | --- | --- |

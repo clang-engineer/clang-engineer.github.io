@@ -113,7 +113,7 @@ hosts:
 └── .vim/                          플러그인·undo 등 영속 데이터
 ```
 
-공통 Prerun과 Fish userconfig는 독립적으로 빌드·전송된다. 한 플러그인의 빌드 결과를 다른 플러그인에 복사하지 않는다. Vim 실행 파일은 서버 설치본을 사용한다. 자세한 훅 실행 순서와 분리 이유는 [공통 Prerun과 셸별 사용자 설정의 책임 분리](2026-12-02-xxh-shell-independent-plugin-architecture.md)에서 설명한다.
+공통 Prerun과 Fish userconfig는 독립적으로 빌드·전송된다. 한 플러그인의 빌드 결과를 다른 플러그인에 복사하지 않는다. Vim 실행 파일은 서버 설치본을 사용한다. 자세한 훅 실행 순서와 분리 이유는 [로컬 Prerun 개발과 셸별 설정 책임 분리](2026-12-02-xxh-prerun-shell-plugin-architecture.md)에서 설명한다.
 
 ### 외부 CLI 도구는 반드시 Prerun plugin으로 배포해야 하는가
 
@@ -196,7 +196,7 @@ xxh myhost +s fish
 
 설치·패키지 관리·설정 파일·원격 재배포 옵션은 [Devkit의 xxh 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/xxh.md)에 정리했다. 플러그인 탐색은 [Devkit 자료 카탈로그](https://github.com/clang-engineer/devkit/blob/main/reference/catalog.json)와 [Radar](https://clang-engineer.github.io/radar/)에서 이어갈 수 있다.
 
-직접 작성한 다운로드 스크립트를 xxh에 연결하는 방법은 [로컬 Prerun 플러그인 개발과 등록](2026-12-01-xxh-local-plugin-development.md)에서 별도로 설명한다.
+직접 작성한 다운로드 스크립트를 xxh 패키지로 등록하고 갱신하는 방법은 [로컬 Prerun 개발과 셸별 설정 책임 분리](2026-12-02-xxh-prerun-shell-plugin-architecture.md)에서 이어서 설명한다.
 
 ## 참고 자료
 
