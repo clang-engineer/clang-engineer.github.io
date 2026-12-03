@@ -4,6 +4,8 @@ title: "hyperfine — 반복 벤치마크의 설계와 해석"
 date: 2026-10-31
 categories: [reference]
 tags: [cli, benchmark, performance, hyperfine]
+redirect_from:
+  - /posts/reference/2026-10-31-hyperfine-benchmark-methodology/
 ---
 
 `time`은 한 번의 실행 시간을 측정하지만 `hyperfine`은 여러 번 실행해 **실행 시간의 분포와 명령 간 비교**를 보여준다. 명령 옵션보다 중요한 것은 비교 조건의 동등성이다.

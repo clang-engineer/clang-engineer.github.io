@@ -4,6 +4,8 @@ title: "Hammerspoon — 이벤트 기반 macOS 자동화 구조"
 date: 2026-10-31
 categories: [reference]
 tags: [macos, hammerspoon, lua, automation]
+redirect_from:
+  - /posts/reference/2026-10-31-hammerspoon-event-automation/
 ---
 
 Hammerspoon은 단축키 모음이 아니라 **이벤트를 감지해 Lua Callback으로 macOS API를 호출하는 런타임**이다. 창 배치 관리자 AeroSpace와 달리 자동화 트리거·스크립트 실행 자체가 중심이다.
