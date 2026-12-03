@@ -6,6 +6,8 @@ categories  : [developer-tools, "설정·커스터마이징"]
 tags        : [lazyvim, tmux, configuration, override, dotfiles, guide]
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/developer-tools/2026-11-16-framework-overrides-not-copies/
 ---
 
 프레임워크가 잘 동작하는 기본 설정을 이미 제공하는데도, 내 설정을 바꾸려면 먼저 그 기본 설정 전체를 복사해야 할 것처럼 느껴질 때가 있다. 그 순간에는 정확히 같은 결과가 나와 안심하기 쉽다. 하지만 복사본은 **업스트림이 바뀐 뒤에도 그대로 남는 별도의 설정 소유자**가 된다.
