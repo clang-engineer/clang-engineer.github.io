@@ -6,6 +6,8 @@ categories  : [developer-tools, "언어 선택"]
 tags        : [rust, go, cpp, language-choice, systems]
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/developer-tools/2026-11-16-rust-go-cpp-language-choice/
 ---
 
 C++를 쓰던 개발자가 새 터미널 도구를 만들면 “성능은 Rust냐 C++냐”부터 묻기 쉽다. 하지만 대부분의 선택은 벤치마크 숫자보다 **이미 가진 코드·팀의 학습 비용·배포 대상·메모리 안전 요구**가 먼저 결정한다. Go와 Rust 모두 강력한 CLI·TUI 선택지이고, C++도 특정 자산이 있다면 여전히 가장 작은 변경일 수 있다.

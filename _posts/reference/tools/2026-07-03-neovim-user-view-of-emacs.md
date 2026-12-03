@@ -9,6 +9,8 @@ redirect_from:
   - /posts/neovim/2026-07-03-neovim-user-view-of-emacs/
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/developer-tools/2026-07-03-neovim-user-view-of-emacs/
 ---
 
 Vim과 Emacs의 차이는 단축키가 아니라 "에디터를 무엇으로 보느냐"에서 갈린다. Vim은 텍스트를 정밀하게 다루는 날카로운 도구고, Emacs는 Elisp 위에 에디터가 얹힌 확장 가능한 런타임이다. 엔진·배포판·플러그인 매니저라는 멘탈 모델은 [Neovim 시작점 비교]({% post_url neovim/2026-06-16-neovim-starting-point-comparison %})에서 먼저 잡고 오면 이 글이 더 잘 읽힌다.

@@ -6,6 +6,8 @@ categories  : [github, search]
 tags        : [github, github-api, search, precision, recall, open-source]
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/github/2026-11-21-github-open-source-ecosystem-search/
 ---
 
 오픈소스 도구를 분야별로 탐색하는 [Ecosystem](/ecosystem/) 페이지를 만들면서 예상하지 못한 문제가 생겼다. `tmux-plugin` Topic으로 저장소를 검색했는데 널리 알려진 tmux 플러그인이 여러 개 빠졌다. 검색 범위를 넓히자 이번에는 플러그인이 아닌 주변 도구까지 섞였다.

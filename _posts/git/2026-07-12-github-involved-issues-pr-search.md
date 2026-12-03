@@ -7,6 +7,8 @@ categories  : [git, "GitHub·플랫폼"]
 tags        : [github, search, issue, pull-request, review, how-to]
 pin         : false
 hidden      : false
+redirect_from:
+  - /posts/git/2026-07-12-github-my-activity-watch-vs-star/
 ---
 
 GitHub에서 "내가 관여했던 Issue나 PR을 다시 찾고 싶다"는 목적과 "Repository 알림을 줄이고 싶다"는 목적은 서로 다른 문제다.
