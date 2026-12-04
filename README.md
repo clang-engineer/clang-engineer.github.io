@@ -12,7 +12,7 @@
 |---|---|
 | [Roadmap](https://clang-engineer.github.io/roadmap/) | 기술별 학습 경로와 개념 구조 |
 | [Devkit](https://clang-engineer.github.io/devkit/) | 도구 관계 지도와 치트시트 |
-| [Radar](https://clang-engineer.github.io/radar/) | 개발 뉴스와 커뮤니티 |
+| [Radar](https://clang-engineer.github.io/radar/) | 개발 뉴스·커뮤니티와 도구·프로젝트 탐색 자료, 출처별 공개 지표 |
 | [Rankings](https://clang-engineer.github.io/rankings/) | 오픈소스 생태계 랭킹 |
 | [Articles](https://clang-engineer.github.io/articles/) | 기술 글 탐색 |
 | [Themes](https://clang-engineer.github.io/resources/) · [Fonts](https://clang-engineer.github.io/fonts/) | 개발 환경 리소스 견본 |
