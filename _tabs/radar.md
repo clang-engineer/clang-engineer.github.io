@@ -134,14 +134,10 @@ page_class: radar-page
   font-size: .95rem !important;
   font-weight: 650;
 }
-.radar-source-group h3 i {
-  width: 1.5rem;
-  color: var(--link-color);
-  font-size: .85rem;
-}
 .radar-source-entry { border-top: 1px solid var(--main-border-color); }
 .radar-source {
-  display: block;
+  display: flex;
+  gap: .7rem;
   position: relative;
   padding: .75rem 1.25rem .15rem 0;
   border: 0 !important;
@@ -168,7 +164,20 @@ page_class: radar-page
   font-size: .8rem;
   line-height: 1.5;
 }
-.radar-source-entry .radar-facts { padding: .25rem 0 .65rem; }
+.radar-source .radar-source-logo {
+  display: block;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  border: 1px solid var(--main-border-color);
+  border-radius: .4rem;
+  background-color: #fff;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 23px 23px;
+}
+.radar-source .radar-source-copy { min-width: 0; }
+.radar-source-entry .radar-facts { padding: .25rem 0 .65rem 2.7rem; }
 .radar-discovery .radar-method {
   margin: 1rem 0 0;
   font-size: .78rem;
@@ -274,11 +283,12 @@ page_class: radar-page
   <div class="radar-discovery-grid">
     {% for group in site.data.radar_discovery %}
     <section class="radar-source-group" aria-labelledby="radar-group-{{ forloop.index }}">
-      <h3 id="radar-group-{{ forloop.index }}"><i class="{{ group.icon | escape }}" aria-hidden="true"></i>{{ group.name | escape }}</h3>
+      <h3 id="radar-group-{{ forloop.index }}">{{ group.name | escape }}</h3>
       {% for source in group.items %}
       <div class="radar-source-entry">
         <a class="radar-source" href="{{ source.url | escape }}" target="_blank" rel="noopener noreferrer">
-          <strong>{{ source.name | escape }}</strong><span>{{ source.description | escape }}</span>
+          <span class="radar-source-logo" style="background-image: url('{{ source.icon_url | relative_url | escape }}');" aria-hidden="true"></span>
+          <span class="radar-source-copy"><strong>{{ source.name | escape }}</strong><span>{{ source.description | escape }}</span></span>
         </a>
         {% if source.facts %}
         <div class="radar-facts">
