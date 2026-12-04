@@ -2,7 +2,7 @@
 title       : "Git 내부 모델 — Object·Index·Ref와 History Rewrite"
 description : "blob·tree·commit·tag와 HEAD·index의 책임을 구분하고, merge·rebase·reset·restore가 각각 무엇을 바꾸는지 commit graph로 이해한다."
 date        : 2026-10-10 12:30:00 +0900
-updated     : 2026-10-10 12:30:00 +0900
+updated     : 2026-12-04 12:30:00 +0900
 categories  : [git, "개념·비교"]
 tags        : [git, object, commit, tree, index, rebase, merge, reset, restore]
 pin         : false
@@ -80,7 +80,7 @@ Merge는 두 이력의 변경을 통합하고, Rebase는 커밋을 다른 기준
 
 여기서 `reset`의 ref 이동 설명은 일반적인 브랜치 상태 기준이다. 경로를 지정한 `git reset <path>`는 브랜치를 이동하지 않고 Index의 경로를 갱신한다. `restore`도 `--source` 등 옵션에 따라 기준점이 달라진다.
 
-부분 선택은 [hunk와 interactive staging]({% post_url git/2026-07-12-git-hunk-and-interactive-staging %})에서, 사라진 commit 복구는 [reflog]({% post_url git/2025-10-03-restore %})에서 상세히 다룬다.
+부분 선택은 [hunk와 interactive staging]({% post_url git/2026-07-12-git-hunk-and-interactive-staging %})에서, 사라진 commit 복구는 [reflog](2025-10-03-git-reflog-restore.md)에서 상세히 다룬다.
 
 ## 왜 Jujutsu와 비교할 가치가 있는가
 
