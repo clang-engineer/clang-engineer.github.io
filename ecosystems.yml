@@ -616,32 +616,6 @@ ecosystems:
     limit: 100
     min_stars: 1000
 
-  - id: cli-file-utilities
-    name: CLI File Utilities
-    source: github
-    discovery: topic
-    searches:
-      - 'topic:file-utilities archived:false'
-      - '"file viewer" cli in:description archived:false'
-      - '"ls replacement" in:description archived:false'
-      - '"disk usage" terminal in:description archived:false'
-      - '"file compression" cli in:description archived:false'
-    limit: 100
-    min_stars: 1000
-
-  - id: cli-data-processing
-    name: CLI Text & Data Processing
-    source: github
-    discovery: topic
-    searches:
-      - 'topic:json-cli archived:false'
-      - '"json processor" in:description archived:false'
-      - '"yaml processor" in:description archived:false'
-      - '"csv" "command line" in:description archived:false'
-      - '"text processing" cli in:description archived:false'
-    limit: 100
-    min_stars: 1000
-
   - id: theme-management
     name: Theme Management
     source: github
