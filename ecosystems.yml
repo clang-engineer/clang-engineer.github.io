@@ -521,19 +521,6 @@ ecosystems:
       - ducaale/xh
     limit: 100
     min_stars: 1000
-  - id: container-tui
-    discovery: topic
-    searches:
-      - '"docker tui" in:name,description'
-      - '"terminal docker manager" in:description'
-      - '"container management tui" in:description'
-      - '"kubernetes" "terminal UI" in:description'
-      - '"docker" "image layers" in:description'
-    name: Container TUI
-    source: github
-    topic: docker-tui
-    limit: 100
-    min_stars: 1000
   - id: ai-coding-agents
     discovery: topic
     searches:
