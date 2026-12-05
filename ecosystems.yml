@@ -469,6 +469,11 @@ ecosystems:
   - id: terminal-system-monitors
     discovery: topic
     searches:
+      - 'topic:system-monitoring topic:tui archived:false'
+      - 'topic:process topic:terminal topic:viewer archived:false'
+      - '"interactive process viewer" in:description archived:false'
+      - '"system monitoring dashboard for terminal" in:description archived:false'
+      - '"monitor of resources" in:description archived:false'
       - '"terminal system monitor" in:description'
       - '"terminal process monitor" in:description'
       - '"tui system monitor" in:description'
@@ -478,6 +483,8 @@ ecosystems:
     source: github
     limit: 100
     min_stars: 1000
+    exclude_patterns:
+      - '\b(?:desktop widget|menu bar|menubar|system tray|taskbar|phone simulator|smart screen)\b'
   - id: terminal-editors
     discovery: topic
     searches:
