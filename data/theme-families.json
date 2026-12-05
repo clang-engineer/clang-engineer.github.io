@@ -541,7 +541,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19992
+      "stars": 19993
     },
     "dracula": {
       "repositories": [
@@ -626,7 +626,7 @@
         "EdenEast/nightfox.nvim"
       ],
       "representative": "EdenEast/nightfox.nvim",
-      "stars": 4108
+      "stars": 4109
     },
     "nord": {
       "repositories": [
@@ -673,7 +673,7 @@
         "rose-pine/rose-pine-theme"
       ],
       "representative": "rose-pine/rose-pine-theme",
-      "stars": 1639
+      "stars": 1640
     },
     "snazzy": {
       "repositories": [
@@ -709,7 +709,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8365
+      "stars": 8367
     },
     "tomorrow": {
       "repositories": [
