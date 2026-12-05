@@ -11,6 +11,10 @@ ecosystems:
     name: Terminal File Managers
     source: github
     topic: terminal-file-manager
+    exclude:
+      - cirosantilli/china-dictatorship
+      - gege-circle/.github
+      - cirosantilli/china-dictatroship-7
     limit: 100
     min_stars: 1000
   - id: terminal-emulators
@@ -38,6 +42,10 @@ ecosystems:
     name: Terminal Multiplexers
     source: github
     topic: terminal-multiplexer
+    exclude:
+      - cirosantilli/china-dictatorship
+      - gege-circle/.github
+      - cirosantilli/china-dictatroship-7
     limit: 100
     min_stars: 1000
   - id: developer-color-themes
@@ -117,6 +125,12 @@ ecosystems:
       - '"directory navigation" in:description'
     name: CLI Search & Navigation
     source: github
+    repositories:
+      - BurntSushi/ripgrep
+      - sharkdp/fd
+    exclude:
+      - LibreChat-AI/LibreChat
+      - career-ops-hq/career-ops
     limit: 100
     min_stars: 1000
     exclude_patterns:
@@ -385,6 +399,10 @@ ecosystems:
     name: Git Tools
     source: github
     topic: git-tools
+    exclude:
+      - cirosantilli/china-dictatorship
+      - gege-circle/.github
+      - cirosantilli/china-dictatroship-7
     limit: 100
     min_stars: 1000
     exclude_patterns:
@@ -424,6 +442,10 @@ ecosystems:
       - 'topic:database-cli'
     name: CLI Database Clients
     source: github
+    exclude:
+      - cirosantilli/china-dictatorship
+      - gege-circle/.github
+      - cirosantilli/china-dictatroship-7
     limit: 100
     min_stars: 1000
     exclude_patterns:
@@ -442,6 +464,12 @@ ecosystems:
       - curl/curl
       - httpie/cli
       - ducaale/xh
+    exclude:
+      - cirosantilli/china-dictatorship
+      - gege-circle/.github
+      - cirosantilli/china-dictatroship-7
+    repositories:
+      - ducaale/xh
     limit: 100
     min_stars: 1000
   - id: container-tui
@@ -455,6 +483,10 @@ ecosystems:
     name: Container TUI
     source: github
     topic: docker-tui
+    exclude:
+      - cirosantilli/china-dictatorship
+      - gege-circle/.github
+      - cirosantilli/china-dictatroship-7
     limit: 100
     min_stars: 1000
   - id: ai-coding-agents
@@ -468,6 +500,10 @@ ecosystems:
     name: AI Coding Agents
     source: github
     topic: coding-agent
+    exclude:
+      - cirosantilli/china-dictatorship
+      - gege-circle/.github
+      - cirosantilli/china-dictatroship-7
     limit: 100
     min_stars: 1000
   - id: ai-agent-ecosystem
@@ -481,6 +517,10 @@ ecosystems:
     name: AI Agent Ecosystem
     source: github
     topic: ai-agents
+    exclude:
+      - cirosantilli/china-dictatorship
+      - gege-circle/.github
+      - cirosantilli/china-dictatroship-7
     limit: 100
     min_stars: 1000
   - id: package-managers
