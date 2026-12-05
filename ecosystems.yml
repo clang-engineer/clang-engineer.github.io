@@ -24,6 +24,8 @@ ecosystems:
     topic: terminal-emulator
     limit: 100
     min_stars: 1000
+    exclude_patterns:
+      - '\b(?:TUI|terminal user interface) (?:framework|library)\b'
   - id: terminal-multiplexers
     discovery: topic
     readme_searches:
@@ -55,9 +57,10 @@ ecosystems:
       - '"all platforms" theme in:description archived:false'
       - '"color palette" theme in:description archived:false'
     limit: 300
-    min_stars: 100
+    min_stars: 1000
     # Stars belong to repositories. Independently maintained ports can rank separately.
     exclude_patterns:
+      - '\b(?:console emulator|terminal emulator)\b'
       - '^awesome-|\bdotfiles?\b|\bpersonal (?:configurations?|configs?|setups?)\b'
       - '\b(?:collection|megapack|curated list|repository) of (?:(?:awesome|Vim|Neovim|terminal) )?(?:themes|color\s*schemes)\b'
       - '\b(?:color\s*schemes|themes) for (?:the )?(?:kitty terminal emulator|default macOS Terminal)\b'
@@ -78,7 +81,7 @@ ecosystems:
       - '"prompt for your shell" in:description'
       - '"zsh theme" in:name,description'
     limit: 100
-    min_stars: 100
+    min_stars: 1000
   - id: terminal-effects
     discovery: topic
     # Terminal output effects and screensavers, not browser terminal animations.
@@ -92,8 +95,7 @@ ecosystems:
     name: Terminal Effects & Screensavers
     source: github
     limit: 100
-    # Keep smaller, focused tools discoverable alongside established projects.
-    min_stars: 100
+    min_stars: 1000
   - id: window-managers
     discovery: topic
     searches:
@@ -108,14 +110,17 @@ ecosystems:
   - id: cli-search-tools
     discovery: topic
     searches:
-      - "fuzzy finder in:name,description"
-      - "interactive grep in:name,description"
-      - "command line fuzzy finder in:description"
-      - "source code search in:description"
+      - 'topic:fuzzy-finder'
+      - 'topic:code-search'
+      - '"file search" cli in:description'
+      - '"recursive search" in:description'
+      - '"directory navigation" in:description'
     name: CLI Search & Navigation
     source: github
     limit: 100
     min_stars: 1000
+    exclude_patterns:
+      - '\b(?:job search|career management|AI chat|chatbot|Vim plugin)\b'
   - id: neovim-plugins
     discovery: topic
     searches:
@@ -243,7 +248,7 @@ ecosystems:
       - yazi-rs/flavors
       - catppuccin/yazi
     limit: 100
-    min_stars: 0
+    min_stars: 100
   - id: fzf-ecosystem
     name: fzf Ecosystem
     source: github
@@ -277,7 +282,7 @@ ecosystems:
       - dmtrKovalenko/fff
       - nvim-telescope/telescope-fzf-native.nvim
     limit: 100
-    min_stars: 0
+    min_stars: 100
   - id: xxh-ecosystem
     name: xxh Ecosystem
     source: github
@@ -289,7 +294,7 @@ ecosystems:
       - "xxh-plugin in:name fork:false"
       - "cookiecutter-xxh in:name fork:false"
     limit: 100
-    min_stars: 0
+    min_stars: 100
   - id: shell-environments
     name: Shells
     source: github
@@ -369,11 +374,11 @@ ecosystems:
   - id: git-tui
     discovery: topic
     searches:
-      - "git tui in:name,description"
-      - "git client in:name,description"
-      - "git diff in:name,description"
-      - "git diff pager in:description"
-      - "terminal UI in:description git"
+      - '"git tui" in:name,description'
+      - '"git terminal" in:description'
+      - '"git diff pager" in:description'
+      - 'topic:git-cli'
+      - 'topic:git-tui'
     repositories:
       - cli/cli
       - dandavison/delta
@@ -382,15 +387,18 @@ ecosystems:
     topic: git-tools
     limit: 100
     min_stars: 1000
+    exclude_patterns:
+      - '\b(?:REST API client|API client|HTTP client)\b'
   - id: terminal-system-monitors
     discovery: topic
     searches:
-      - "terminal system monitor in:name,description"
-      - "terminal process monitor in:description"
-      - "tui system monitor in:name,description"
+      - '"terminal system monitor" in:description'
+      - '"terminal process monitor" in:description'
+      - '"tui system monitor" in:description'
+      - '"resource monitor" terminal in:description'
+      - '"process viewer" terminal in:description'
     name: Terminal System Monitors
     source: github
-    topic: system-monitor
     limit: 100
     min_stars: 1000
   - id: terminal-editors
@@ -409,16 +417,17 @@ ecosystems:
   - id: cli-database-clients
     discovery: topic
     searches:
-      - "terminal database client in:name,description"
-      - "sql cli client in:name,description"
-      - "terminal SQL client in:description"
-      - "database tui in:name,description"
-      - "database terminal in:description"
+      - '"terminal database client" in:description'
+      - '"sql cli" in:description'
+      - '"terminal SQL client" in:description'
+      - '"database tui" in:description'
+      - 'topic:database-cli'
     name: CLI Database Clients
     source: github
-    topic: database-client
     limit: 100
     min_stars: 1000
+    exclude_patterns:
+      - '\b(?:GUI|desktop|web-based) (?:SQL|database) (?:client|manager|tool)\b'
   - id: cli-http-api-clients
     name: CLI HTTP & API Clients
     source: github
@@ -438,9 +447,11 @@ ecosystems:
   - id: container-tui
     discovery: topic
     searches:
-      - "docker tui in:name,description"
-      - "terminal docker manager in:name,description"
-      - "container management tui in:description"
+      - '"docker tui" in:name,description'
+      - '"terminal docker manager" in:description'
+      - '"container management tui" in:description'
+      - '"kubernetes" "terminal UI" in:description'
+      - '"docker" "image layers" in:description'
     name: Container TUI
     source: github
     topic: docker-tui
@@ -486,7 +497,7 @@ ecosystems:
       - ScoopInstaller/Scoop
       - microsoft/winget-cli
     limit: 100
-    min_stars: 100
+    min_stars: 1000
   - id: development-environment-managers
     name: Development Environment Managers
     source: github
@@ -503,7 +514,7 @@ ecosystems:
       - prefix-dev/pixi
       - direnv/direnv
     limit: 100
-    min_stars: 100
+    min_stars: 1000
   - id: dotfiles-managers
     name: Dotfiles Managers
     source: github
@@ -518,7 +529,7 @@ ecosystems:
       - TheLocehiliosan/yadm
       - aspiers/stow
     limit: 100
-    min_stars: 100
+    min_stars: 1000
   - id: declarative-system-managers
     name: Declarative System Managers
     source: github
@@ -531,7 +542,7 @@ ecosystems:
       - NixOS/nixpkgs
       - nix-darwin/nix-darwin
     limit: 100
-    min_stars: 100
+    min_stars: 1000
 
   - id: cli-data-processing
     name: CLI Data Processing
@@ -602,5 +613,88 @@ ecosystems:
       - microsoft/playwright
       - puppeteer/puppeteer
       - vercel-labs/agent-browser
+    limit: 100
+    min_stars: 1000
+
+  - id: cli-file-utilities
+    name: CLI File Utilities
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:file-utilities archived:false'
+      - '"file viewer" cli in:description archived:false'
+      - '"ls replacement" in:description archived:false'
+      - '"disk usage" terminal in:description archived:false'
+      - '"file compression" cli in:description archived:false'
+    limit: 100
+    min_stars: 1000
+
+  - id: cli-data-processing
+    name: CLI Text & Data Processing
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:json-cli archived:false'
+      - '"json processor" in:description archived:false'
+      - '"yaml processor" in:description archived:false'
+      - '"csv" "command line" in:description archived:false'
+      - '"text processing" cli in:description archived:false'
+    limit: 100
+    min_stars: 1000
+
+  - id: theme-management
+    name: Theme Management
+    source: github
+    discovery: topic
+    searches:
+      - '"theme manager" terminal in:description archived:false'
+      - '"color scheme" generator terminal in:description archived:false'
+      - '"color scheme" manager in:description archived:false'
+      - 'topic:base16 archived:false'
+      - '"terminal colors" generator in:description archived:false'
+    limit: 100
+    min_stars: 1000
+
+  - id: cli-benchmarking
+    name: CLI Benchmarking
+    source: github
+    discovery: topic
+    searches:
+      - '"command-line benchmarking" in:description archived:false'
+      - '"http benchmarking" in:description archived:false'
+      - '"benchmarking tool" cli in:description archived:false'
+    limit: 100
+    min_stars: 1000
+
+  - id: secret-management
+    name: Secret Management
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:secrets-management archived:false'
+      - '"file encryption" cli in:description archived:false'
+      - '"secrets manager" in:description archived:false'
+    limit: 100
+    min_stars: 1000
+
+  - id: task-runners
+    name: Task Runners
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:task-runner archived:false'
+      - '"command runner" in:description archived:false'
+      - '"task runner" command-line in:description archived:false'
+    limit: 100
+    min_stars: 1000
+
+  - id: cli-help
+    name: CLI Help & Documentation
+    source: github
+    discovery: topic
+    searches:
+      - '"command line" "cheatsheet" in:description archived:false'
+      - '"command line" "help pages" in:description archived:false'
+      - 'topic:tldr archived:false'
     limit: 100
     min_stars: 1000
