@@ -250,10 +250,81 @@ redirect_from:
     outline: 2px solid var(--link-color, #448aff);
     outline-offset: 2px;
   }
-  ecosystem-rankings label[hidden] { display: none; }
   @media (max-width: 640px) {
     .ranking-picker-groups { grid-template-columns: 1fr; padding: .75rem; }
     .ranking-picker-header { padding: .6rem .85rem; }
+  }
+
+  /* Match both filters inside the viewer, including after it renders again. */
+  .rankings-page ecosystem-rankings .er-toolbar {
+    padding: .85rem 1rem;
+    gap: .75rem 1rem;
+    background: var(--card-bg, var(--main-bg, Canvas));
+  }
+  .rankings-page ecosystem-rankings .er-eyebrow { display: none; }
+  .rankings-page ecosystem-rankings .er-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: .5rem;
+    width: min(100%, 26rem);
+  }
+  .rankings-page ecosystem-rankings .er-controls .ranking-picker-trigger,
+  .rankings-page ecosystem-rankings .er-controls label:has(select[data-period]) {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 2.75rem;
+    padding: .35rem .65rem;
+    border: 1px solid var(--er-border, var(--main-border-color, #888));
+    border-radius: .6rem;
+    background: var(--main-bg, Canvas);
+    font-size: .84rem;
+  }
+  .rankings-page ecosystem-rankings .er-controls label:has(select[data-period]) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: .4rem;
+    margin: 0;
+    color: var(--text-muted-color, GrayText);
+  }
+  .rankings-page ecosystem-rankings .er-controls select[data-period] {
+    width: 100%;
+    min-width: 0;
+    padding: .25rem 0;
+    border: 0;
+    background: transparent;
+    color: var(--text-color, CanvasText);
+    font-size: inherit;
+    font-weight: 650;
+    text-overflow: ellipsis;
+    cursor: pointer;
+  }
+  .rankings-page ecosystem-rankings .er-controls .ranking-picker-trigger:hover,
+  .rankings-page ecosystem-rankings .er-controls label:has(select[data-period]):hover {
+    border-color: var(--link-color, #448aff);
+  }
+  .rankings-page ecosystem-rankings .er-controls label:has(select[data-period]:focus-visible) {
+    outline: 2px solid var(--link-color, #448aff);
+    outline-offset: 2px;
+  }
+  .rankings-page ecosystem-rankings .er-controls select[data-period]:focus-visible { outline: none; }
+  .rankings-page ecosystem-rankings .er-meta {
+    padding: .6rem 1rem;
+    background: color-mix(in srgb, var(--text-color, CanvasText) 3%, var(--main-bg, Canvas));
+  }
+  .rankings-page ecosystem-rankings .er-item { padding-inline: 1rem; }
+  .rankings-page ecosystem-rankings .er-item:focus-within {
+    background: color-mix(in srgb, var(--link-color, #448aff) 5%, var(--main-bg, Canvas));
+  }
+  @media (hover: hover) {
+    .rankings-page ecosystem-rankings .er-item:hover {
+      background: color-mix(in srgb, var(--link-color, #448aff) 5%, var(--main-bg, Canvas));
+    }
+  }
+  @media (max-width: 640px) {
+    .rankings-page ecosystem-rankings .er-controls { width: 100%; }
+    .rankings-page ecosystem-rankings .er-toolbar { gap: .6rem; }
   }
 </style>
 
