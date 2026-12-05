@@ -39,7 +39,7 @@ redirect_from:
       ['환경·설정', ['package-managers', 'development-environment-managers', 'dotfiles-managers', 'secret-management', 'task-runners', 'cli-benchmarking']],
       ['셸 플러그인', ['fish-plugins', 'zsh-plugins', 'shell-plugins']],
       ['도구 확장', ['neovim-plugins', 'tmux-plugins', 'yazi-plugins', 'fzf-ecosystem', 'xxh-ecosystem']],
-      ['화면·테마', ['developer-color-themes', 'theme-management', 'terminal-effects', 'window-managers']],
+      ['화면·테마', ['developer-color-themes', 'terminal-effects', 'window-managers']],
       ['AI', ['ai-coding-agents', 'ai-agent-ecosystem']]
     ];
     const shellLabels = new Map([['shell-plugins', '그 외 셸'], ['fish-plugins', 'Fish'], ['zsh-plugins', 'Zsh']]);
@@ -70,6 +70,7 @@ redirect_from:
       groups.replaceChildren();
       const remaining = new Map(Array.from(select.options, option => [option.value, option]));
       remaining.delete('declarative-system-managers');
+      remaining.delete('theme-management');
       for (const [title, ids] of layout) {
         const options = [];
         for (const id of ids) {
