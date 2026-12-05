@@ -20,7 +20,7 @@ redirect_from:
 <dialog id="ranking-category-dialog" aria-labelledby="ranking-category-heading">
   <form method="dialog" class="ranking-picker-header">
     <h2 id="ranking-category-heading">랭킹 분야</h2>
-    <button type="submit" autofocus>닫기</button>
+    <button type="submit" aria-label="닫기" autofocus>×</button>
   </form>
   <div class="ranking-picker-groups"></div>
 </dialog>
@@ -89,7 +89,12 @@ redirect_from:
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'ranking-picker-trigger';
-      button.textContent = select.selectedOptions[0]?.textContent ?? '분야 선택';
+      const current = document.createElement('span');
+      current.textContent = select.selectedOptions[0]?.textContent ?? '분야 선택';
+      const caption = document.createElement('span');
+      caption.className = 'ranking-picker-caption';
+      caption.textContent = '분야';
+      button.append(caption, current);
       button.setAttribute('aria-haspopup', 'dialog');
       button.setAttribute('aria-controls', dialog.id);
       button.addEventListener('click', () => openPicker(select));
@@ -121,26 +126,55 @@ redirect_from:
 </script>
 
 <style>
+  ecosystem-rankings label[hidden] { display: none; }
   .ranking-picker-trigger,
   #ranking-category-dialog button {
-    padding: .45rem .65rem;
     border: 1px solid var(--main-border-color, #888);
-    border-radius: .45rem;
+    border-radius: .6rem;
     background: var(--main-bg, Canvas);
     color: var(--text-color, CanvasText);
+    cursor: pointer;
+  }
+  .ranking-picker-trigger {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .55rem;
+    min-width: 0;
+    min-height: 2.5rem;
+    padding: .35rem .7rem;
+    font-size: .84rem;
     text-align: start;
   }
-  ecosystem-rankings label[hidden] { display: none; }
+  .ranking-picker-trigger span:last-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 650;
+  }
+  .ranking-picker-caption { color: var(--text-muted-color, GrayText); }
+  .ranking-picker-trigger::after {
+    content: '';
+    width: .45rem;
+    height: .45rem;
+    margin-block-start: -.2rem;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: rotate(45deg);
+  }
   #ranking-category-dialog {
-    width: min(45rem, calc(100% - 2rem));
+    width: min(46rem, calc(100% - 2rem));
+    max-height: 85vh;
     max-height: 85dvh;
     padding: 0;
     border: 1px solid var(--main-border-color, #888);
-    border-radius: .75rem;
+    border-radius: 1rem;
     background: var(--main-bg, Canvas);
     color: var(--text-color, CanvasText);
+    box-shadow: 0 1.5rem 5rem rgb(0 0 0 / 28%);
+    overscroll-behavior: contain;
   }
-  #ranking-category-dialog::backdrop { background: rgb(0 0 0 / 55%); }
+  #ranking-category-dialog::backdrop { background: rgb(12 18 30 / 58%); }
   .ranking-picker-header {
     position: sticky;
     top: 0;
@@ -149,22 +183,67 @@ redirect_from:
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    padding: .8rem 1rem;
+    padding: .85rem 1.2rem;
     background: var(--main-bg, Canvas);
     border-bottom: 1px solid var(--main-border-color, #888);
   }
-  .ranking-picker-header h2,
-  .ranking-picker-groups h3 { margin: 0; font-size: 1rem; }
+  .ranking-picker-header h2 { margin: 0; font-size: 1.2rem; font-weight: 700; }
+  #ranking-category-dialog .ranking-picker-header button {
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    font-size: 1.5rem;
+    line-height: 1;
+  }
   .ranking-picker-groups {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1rem;
-    padding: 1rem;
+    gap: .75rem;
+    padding: 1rem 1.2rem 1.2rem;
   }
-  .ranking-picker-items { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .45rem; }
-  #ranking-category-dialog button[aria-current="true"] {
-    border-color: var(--link-color, #448aff);
+  .ranking-picker-groups section {
+    padding: .75rem;
+    border: 1px solid var(--main-border-color, #888);
+    border-radius: .75rem;
+    background: var(--card-bg, var(--main-bg, Canvas));
+  }
+  .ranking-picker-groups h3 {
+    margin: 0 0 .4rem;
+    padding-inline-start: .45rem;
+    color: var(--text-muted-color, GrayText);
+    font-size: .85rem;
     font-weight: 700;
+  }
+  .ranking-picker-items { display: grid; gap: .15rem; }
+  #ranking-category-dialog .ranking-picker-items button {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .5rem;
+    min-height: 2.75rem;
+    padding: .4rem .5rem;
+    border-color: transparent;
+    background: transparent;
+    font-size: .92rem;
+    text-align: start;
+    overflow-wrap: anywhere;
+  }
+  .ranking-picker-trigger:hover,
+  #ranking-category-dialog button:hover { border-color: var(--link-color, #448aff); }
+  #ranking-category-dialog .ranking-picker-items button:hover,
+  #ranking-category-dialog .ranking-picker-items button[aria-current="true"] {
+    border-color: var(--link-color, #448aff);
+    background: color-mix(in srgb, var(--link-color, #448aff) 9%, transparent);
+  }
+  #ranking-category-dialog button[aria-current="true"] { font-weight: 700; }
+  #ranking-category-dialog button[aria-current="true"]::after {
+    content: '';
+    width: .48rem;
+    height: .8rem;
+    margin-inline-end: .17rem;
+    border: solid var(--link-color, #448aff);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
   }
   .ranking-picker-trigger:focus-visible,
   #ranking-category-dialog button:focus-visible {
@@ -172,7 +251,80 @@ redirect_from:
     outline-offset: 2px;
   }
   @media (max-width: 640px) {
-    .ranking-picker-groups { grid-template-columns: 1fr; }
+    .ranking-picker-groups { grid-template-columns: 1fr; padding: .75rem; }
+    .ranking-picker-header { padding: .6rem .85rem; }
+  }
+
+  /* Match both filters inside the viewer, including after it renders again. */
+  .rankings-page ecosystem-rankings .er-toolbar {
+    padding: .85rem 1rem;
+    gap: .75rem 1rem;
+    background: var(--card-bg, var(--main-bg, Canvas));
+  }
+  .rankings-page ecosystem-rankings .er-eyebrow { display: none; }
+  .rankings-page ecosystem-rankings .er-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: .5rem;
+    width: min(100%, 26rem);
+  }
+  .rankings-page ecosystem-rankings .er-controls .ranking-picker-trigger,
+  .rankings-page ecosystem-rankings .er-controls label:has(select[data-period]) {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 2.75rem;
+    padding: .35rem .65rem;
+    border: 1px solid var(--er-border, var(--main-border-color, #888));
+    border-radius: .6rem;
+    background: var(--main-bg, Canvas);
+    font-size: .84rem;
+  }
+  .rankings-page ecosystem-rankings .er-controls label:has(select[data-period]) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: .4rem;
+    margin: 0;
+    color: var(--text-muted-color, GrayText);
+  }
+  .rankings-page ecosystem-rankings .er-controls select[data-period] {
+    width: 100%;
+    min-width: 0;
+    padding: .25rem 0;
+    border: 0;
+    background: transparent;
+    color: var(--text-color, CanvasText);
+    font-size: inherit;
+    font-weight: 650;
+    text-overflow: ellipsis;
+    cursor: pointer;
+  }
+  .rankings-page ecosystem-rankings .er-controls .ranking-picker-trigger:hover,
+  .rankings-page ecosystem-rankings .er-controls label:has(select[data-period]):hover {
+    border-color: var(--link-color, #448aff);
+  }
+  .rankings-page ecosystem-rankings .er-controls label:has(select[data-period]:focus-visible) {
+    outline: 2px solid var(--link-color, #448aff);
+    outline-offset: 2px;
+  }
+  .rankings-page ecosystem-rankings .er-controls select[data-period]:focus-visible { outline: none; }
+  .rankings-page ecosystem-rankings .er-meta {
+    padding: .6rem 1rem;
+    background: color-mix(in srgb, var(--text-color, CanvasText) 3%, var(--main-bg, Canvas));
+  }
+  .rankings-page ecosystem-rankings .er-item { padding-inline: 1rem; }
+  .rankings-page ecosystem-rankings .er-item:focus-within {
+    background: color-mix(in srgb, var(--link-color, #448aff) 5%, var(--main-bg, Canvas));
+  }
+  @media (hover: hover) {
+    .rankings-page ecosystem-rankings .er-item:hover {
+      background: color-mix(in srgb, var(--link-color, #448aff) 5%, var(--main-bg, Canvas));
+    }
+  }
+  @media (max-width: 640px) {
+    .rankings-page ecosystem-rankings .er-controls { width: 100%; }
+    .rankings-page ecosystem-rankings .er-toolbar { gap: .6rem; }
   }
 </style>
 
