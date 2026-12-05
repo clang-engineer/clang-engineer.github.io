@@ -1,18 +1,9 @@
 - name: "CLI & Terminal"
   items:
-    - name: "X-CMD"
-      url: "https://www.x-cmd.com/ko/"
-      icon_url: "https://www.x-cmd.com/favicon.ico"
-      description: "CLI 도구 소개·설치법·패키지 데이터. 구조화된 설치 레시피는 수집원 후보."
-      facts:
-        - label: "저장소 2022"
-          url: "https://github.com/x-cmd/x-cmd"
-        - label: "GitHub 별 4,776 · 2026.12"
-          url: "https://github.com/x-cmd/x-cmd"
     - name: "Terminal Trove"
       url: "https://terminaltrove.com/"
       icon_url: "https://terminaltrove.com/favicon.ico"
-      description: "CLI·TUI·터미널 도구 전문 큐레이션."
+      description: "CLI·TUI·터미널 도구를 분야별로 찾는 전문 디렉터리."
       facts:
         - label: "첫 소개 2023"
           url: "https://terminaltrove.com/blog/welcome-to-terminal-trove/"
@@ -23,7 +14,7 @@
     - name: "LibHunt"
       url: "https://www.libhunt.com/"
       icon_url: "/assets/img/radar/libhunt.png"
-      description: "오픈소스 라이브러리·프로젝트 비교와 트렌드."
+      description: "오픈소스 라이브러리·프로젝트를 비교하고 대안을 탐색."
       facts:
         - label: "월 개발자 36만 · 자체 발표"
           url: "https://www.libhunt.com/advertise"
@@ -39,38 +30,7 @@
     - name: "GitHub Topics"
       url: "https://github.com/topics"
       icon_url: "https://github.com/favicon.ico"
-      description: "주제별 공개 저장소 탐색. Radar의 기존 GitHub 검색과 연관된 탐색 경로."
+      description: "주제별 공개 저장소를 찾아보는 GitHub의 공식 탐색 경로."
       facts:
         - label: "2017 개설"
           url: "https://github.blog/news-insights/product-news/introducing-topics/"
-- name: "Alternatives"
-  items:
-    - name: "AlternativeTo"
-      url: "https://alternativeto.net/"
-      icon_url: "https://alternativeto.net/favicon.ico"
-      description: "사용 목적이 비슷한 소프트웨어와 대안 탐색."
-      facts:
-        - label: "2009 개설"
-          url: "https://web.archive.org/web/20210123022457/https://blog.alternativeto.net/posts/happy-10th-anniversary-alternativeto/"
-        - label: "좋아요 3,376 · 2026.12"
-          url: "https://alternativeto.net/software/alternativeto/about/"
-- name: "Ecosystem Data"
-  items:
-    - name: "ecosyste.ms"
-      url: "https://ecosyste.ms/"
-      icon_url: "https://ecosyste.ms/favicon.ico"
-      description: "오픈소스 패키지·저장소 관련 데이터와 API. 추가 수집원 후보."
-      facts:
-        - label: "2022 개설"
-          url: "https://blog.ecosyste.ms/2025/08/15/building-on-ecosystems.html"
-        - label: "2025 월 고유 이용자 1,200만 · 자체 발표"
-          url: "https://blog.ecosyste.ms/2025/08/15/building-on-ecosystems.html"
-    - name: "Repology"
-      url: "https://repology.org/"
-      icon_url: "https://repology.org/favicon.ico"
-      description: "배포판·패키지 저장소별 버전과 패키징 현황. 추가 수집원 후보."
-      facts:
-        - label: "2016 공개"
-          url: "https://groups.google.com/g/linux.debian.devel/c/1ui_kQ-Mo30"
-        - label: "GitHub 별 589 · 2026.12 (백엔드)"
-          url: "https://github.com/repology/repology-updater"
