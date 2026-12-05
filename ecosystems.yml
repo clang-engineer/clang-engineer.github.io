@@ -374,6 +374,9 @@ ecosystems:
       - "git diff in:name,description"
       - "git diff pager in:description"
       - "terminal UI in:description git"
+    repositories:
+      - cli/cli
+      - dandavison/delta
     name: Git Tools
     source: github
     topic: git-tools
@@ -426,8 +429,12 @@ ecosystems:
       - '"api client" tui in:description archived:false'
       - '"api client" terminal in:description archived:false'
       - '"http requests" command-line in:description archived:false'
+    repositories:
+      - curl/curl
+      - httpie/cli
+      - ducaale/xh
     limit: 100
-    min_stars: 100
+    min_stars: 1000
   - id: container-tui
     discovery: topic
     searches:
@@ -525,3 +532,75 @@ ecosystems:
       - nix-darwin/nix-darwin
     limit: 100
     min_stars: 100
+
+  - id: cli-data-processing
+    name: CLI Data Processing
+    source: github
+    discovery: topic
+    topic: json-processing
+    searches:
+      - 'topic:csv cli archived:false'
+      - 'topic:yaml cli archived:false'
+      - '"JSON processor" in:description archived:false'
+      - '"CSV" "command-line" in:description archived:false'
+      - '"data processing" cli in:description archived:false'
+    repositories:
+      - jqlang/jq
+      - mikefarah/yq
+      - tomnomnom/gron
+      - dathere/qsv
+      - johnkerl/miller
+    limit: 100
+    min_stars: 1000
+
+  - id: cli-file-text-utilities
+    name: CLI File & Text Utilities
+    source: github
+    discovery: topic
+    searches:
+      - '"file listing" cli in:description archived:false'
+      - '"cat clone" in:description archived:false'
+      - '"disk usage" terminal in:description archived:false'
+      - '"find and replace" cli in:description archived:false'
+      - '"file utilities" cli in:description archived:false'
+    repositories:
+      - sharkdp/bat
+      - eza-community/eza
+      - bootandy/dust
+      - chmln/sd
+    limit: 100
+    min_stars: 1000
+
+  - id: document-diagram-tools
+    name: Document & Diagram Tools
+    source: github
+    discovery: topic
+    topic: diagram-generator
+    searches:
+      - '"document converter" in:description archived:false'
+      - '"markdown" "terminal" in:description archived:false'
+      - '"diagram" "command line" in:description archived:false'
+      - 'topic:diagram-as-code archived:false'
+    repositories:
+      - jgm/pandoc
+      - charmbracelet/glow
+      - mermaid-js/mermaid-cli
+      - terrastruct/d2
+    limit: 100
+    min_stars: 1000
+
+  - id: browser-automation
+    name: Browser Automation
+    source: github
+    discovery: topic
+    topic: browser-automation
+    searches:
+      - '"browser automation" in:name,description archived:false'
+      - '"browser automation" agent in:description archived:false'
+      - 'topic:headless-browser archived:false'
+    repositories:
+      - microsoft/playwright
+      - puppeteer/puppeteer
+      - vercel-labs/agent-browser
+    limit: 100
+    min_stars: 1000
