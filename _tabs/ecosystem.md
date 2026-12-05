@@ -41,7 +41,7 @@ redirect_from:
       ['화면·테마', ['developer-color-themes', 'terminal-effects', 'window-managers']],
       ['AI', ['ai-coding-agents', 'ai-agent-ecosystem']]
     ];
-    const shellLabels = new Map([['shell-plugins', '통합 순위'], ['fish-plugins', 'Fish'], ['zsh-plugins', 'Zsh']]);
+    const shellLabels = new Map([['shell-plugins', '여러 셸 비교'], ['fish-plugins', 'Fish'], ['zsh-plugins', 'Zsh']]);
 
     function addGroup(title, options, selected) {
       if (!options.length) return;
