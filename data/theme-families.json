@@ -1,11 +1,12 @@
 {
   "coverage": {
-    "matched": 150,
+    "matched": 111,
     "total": 638,
     "unmatched": [
       "base16-0x96f",
       "base16-3024",
       "base16-apathy",
+      "base16-apprentice",
       "base16-arroz-con-dulce",
       "base16-arroz-con-dulce-dark",
       "base16-ascendancy",
@@ -32,9 +33,23 @@
       "base16-atelier-sulphurpool",
       "base16-atelier-sulphurpool-light",
       "base16-atlas",
+      "base16-ayu-dark",
+      "base16-ayu-light",
+      "base16-ayu-mirage",
       "base16-aztec",
       "base16-berlin",
       "base16-bespin",
+      "base16-black-metal",
+      "base16-black-metal-bathory",
+      "base16-black-metal-burzum",
+      "base16-black-metal-dark-funeral",
+      "base16-black-metal-gorgoroth",
+      "base16-black-metal-immortal",
+      "base16-black-metal-khold",
+      "base16-black-metal-marduk",
+      "base16-black-metal-mayhem",
+      "base16-black-metal-nile",
+      "base16-black-metal-venom",
       "base16-blueforest",
       "base16-blueish",
       "base16-bogota",
@@ -130,6 +145,10 @@
       "base16-helios",
       "base16-helsinki",
       "base16-hopscotch",
+      "base16-horizon-dark",
+      "base16-horizon-light",
+      "base16-horizon-terminal-dark",
+      "base16-horizon-terminal-light",
       "base16-humanoid-dark",
       "base16-humanoid-light",
       "base16-ia-dark",
@@ -162,6 +181,7 @@
       "base16-mezcal",
       "base16-miami",
       "base16-mocha",
+      "base16-monokai",
       "base16-moonlight",
       "base16-mountain",
       "base16-nebula",
@@ -222,6 +242,7 @@
       "base16-serendipity-morning",
       "base16-serendipity-sunset",
       "base16-seti",
+      "base16-shades-of-purple",
       "base16-shadesmear-dark",
       "base16-shadesmear-light",
       "base16-shapeshifter",
@@ -230,6 +251,7 @@
       "base16-soft-server",
       "base16-solarflare",
       "base16-solarflare-light",
+      "base16-spaceduck",
       "base16-spacemacs",
       "base16-sparky",
       "base16-standardized-dark",
@@ -260,6 +282,8 @@
       "base16-tokyo-city-light",
       "base16-tokyo-city-terminal-dark",
       "base16-tokyo-city-terminal-light",
+      "base16-tokyodark",
+      "base16-tokyodark-terminal",
       "base16-tube",
       "base16-twilight",
       "base16-unikitty-dark",
@@ -267,6 +291,7 @@
       "base16-unikitty-reversible",
       "base16-uwunicorn",
       "base16-valua",
+      "base16-vesper",
       "base16-vice",
       "base16-vulcan",
       "base16-windows-10",
@@ -275,12 +300,15 @@
       "base16-windows-95-light",
       "base16-windows-highcontrast",
       "base16-windows-highcontrast-light",
+      "base16-windows-nt",
+      "base16-windows-nt-light",
       "base16-woodland",
       "base16-x",
       "base16-xcode-dusk",
       "base16-yesterday",
       "base16-yesterday-bright",
       "base16-yesterday-night",
+      "base16-zenburn",
       "base24-0x96f",
       "base24-3024-day",
       "base24-3024-night",
@@ -288,10 +316,14 @@
       "base24-adventure-time",
       "base24-alien-blood",
       "base24-alucard",
+      "base24-apprentice",
       "base24-argonaut",
       "base24-arthur",
       "base24-ataerm",
       "base24-atelier-sulphurpool",
+      "base24-ayu-dark",
+      "base24-ayu-light",
+      "base24-ayu-mirage",
       "base24-banana-blueberry",
       "base24-batman",
       "base24-berlin",
@@ -299,6 +331,8 @@
       "base24-blazer",
       "base24-blue-berry-pie",
       "base24-blue-matrix",
+      "base24-bluloco-dark",
+      "base24-bluloco-light",
       "base24-bogota",
       "base24-borland",
       "base24-breeze",
@@ -319,6 +353,7 @@
       "base24-ciapre",
       "base24-clrs",
       "base24-cobalt-neon",
+      "base24-cobalt2",
       "base24-crayon-pony-fish",
       "base24-cyberdyne",
       "base24-dark-plus",
@@ -355,6 +390,7 @@
       "base24-homebrew",
       "base24-hopscotch",
       "base24-hurtado",
+      "base24-hybrid",
       "base24-ic-green-ppl",
       "base24-ic-orange-ppl",
       "base24-idea",
@@ -421,6 +457,7 @@
       "base24-nocturnal-winter",
       "base24-obsidian",
       "base24-ocean",
+      "base24-oceanic-material",
       "base24-ollie",
       "base24-one-black",
       "base24-one-light",
@@ -453,6 +490,7 @@
       "base24-scarlet-protocol",
       "base24-sea-shells",
       "base24-seafoam-pastel",
+      "base24-shades-of-purple",
       "base24-shaman",
       "base24-slate",
       "base24-sleepy-hollow",
@@ -490,39 +528,11 @@
       "base24-wild-cherry",
       "base24-wombat",
       "base24-wryan",
-      "base24-x"
+      "base24-x",
+      "base24-zenburn"
     ]
   },
   "families": {
-    "apprentice": {
-      "repositories": [
-        "romainl/Apprentice"
-      ],
-      "representative": "romainl/Apprentice",
-      "stars": 938
-    },
-    "ayu": {
-      "repositories": [
-        "ayu-theme/ayu-colors",
-        "Shatur/neovim-ayu"
-      ],
-      "representative": "ayu-theme/ayu-colors",
-      "stars": 863
-    },
-    "blackmetal": {
-      "repositories": [
-        "metalelf0/black-metal-theme-neovim"
-      ],
-      "representative": "metalelf0/black-metal-theme-neovim",
-      "stars": 395
-    },
-    "bluloco": {
-      "repositories": [
-        "uloco/bluloco.nvim"
-      ],
-      "representative": "uloco/bluloco.nvim",
-      "stars": 465
-    },
     "catppuccin": {
       "repositories": [
         "catppuccin/catppuccin",
@@ -531,19 +541,11 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19995
-    },
-    "cobalt2": {
-      "repositories": [
-        "lalitmee/cobalt2.nvim"
-      ],
-      "representative": "lalitmee/cobalt2.nvim",
-      "stars": 114
+      "stars": 19992
     },
     "dracula": {
       "repositories": [
-        "dracula/dracula-theme",
-        "Mofiqul/dracula.nvim"
+        "dracula/dracula-theme"
       ],
       "representative": "dracula/dracula-theme",
       "stars": 23628
@@ -557,31 +559,28 @@
     },
     "everforest": {
       "repositories": [
-        "sainnhe/everforest",
-        "neanias/everforest-nvim"
+        "sainnhe/everforest"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4296
+      "stars": 4298
     },
     "flexoki": {
       "repositories": [
-        "kepano/flexoki",
-        "kepano/flexoki-neovim"
+        "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3890
+      "stars": 3892
     },
     "github": {
       "repositories": [
         "projekt0n/github-nvim-theme"
       ],
       "representative": "projekt0n/github-nvim-theme",
-      "stars": 2477
+      "stars": 2476
     },
     "gotham": {
       "repositories": [
-        "whatyouhide/vim-gotham",
-        "whatyouhide/gotham-contrib"
+        "whatyouhide/vim-gotham"
       ],
       "representative": "whatyouhide/vim-gotham",
       "stars": 1323
@@ -589,32 +588,17 @@
     "gruvbox": {
       "repositories": [
         "morhetz/gruvbox",
-        "ellisonleao/gruvbox.nvim",
-        "Briles/gruvbox"
+        "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
       "stars": 15851
-    },
-    "horizon": {
-      "repositories": [
-        "LunarVim/horizon.nvim"
-      ],
-      "representative": "LunarVim/horizon.nvim",
-      "stars": 120
-    },
-    "hybrid": {
-      "repositories": [
-        "HoNamDuong/hybrid.nvim"
-      ],
-      "representative": "HoNamDuong/hybrid.nvim",
-      "stars": 165
     },
     "jellybeans": {
       "repositories": [
         "nanotech/jellybeans.vim"
       ],
       "representative": "nanotech/jellybeans.vim",
-      "stars": 1873
+      "stars": 1870
     },
     "kanagawa": {
       "repositories": [
@@ -625,8 +609,7 @@
     },
     "material": {
       "repositories": [
-        "marko-cerovac/material.nvim",
-        "kaicataldo/material.vim"
+        "marko-cerovac/material.nvim"
       ],
       "representative": "marko-cerovac/material.nvim",
       "stars": 1095
@@ -638,19 +621,12 @@
       "representative": "tomasr/molokai",
       "stars": 3618
     },
-    "monokai": {
-      "repositories": [
-        "tanvirtin/monokai.nvim"
-      ],
-      "representative": "tanvirtin/monokai.nvim",
-      "stars": 388
-    },
     "nightfox": {
       "repositories": [
         "EdenEast/nightfox.nvim"
       ],
       "representative": "EdenEast/nightfox.nvim",
-      "stars": 4109
+      "stars": 4108
     },
     "nord": {
       "repositories": [
@@ -658,18 +634,10 @@
         "nordtheme/vim",
         "nordtheme/tmux",
         "nordtheme/visual-studio-code",
-        "shaunsingh/nord.nvim",
-        "gbprod/nord.nvim"
+        "shaunsingh/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6928
-    },
-    "oceanicmaterial": {
-      "repositories": [
-        "nvimdev/oceanic-material"
-      ],
-      "representative": "nvimdev/oceanic-material",
-      "stars": 236
+      "stars": 6926
     },
     "onedark": {
       "repositories": [
@@ -707,46 +675,27 @@
       "representative": "rose-pine/rose-pine-theme",
       "stars": 1639
     },
-    "shadesofpurple": {
-      "repositories": [
-        "ahmadawais/shades-of-purple-vscode"
-      ],
-      "representative": "ahmadawais/shades-of-purple-vscode",
-      "stars": 793
-    },
     "snazzy": {
       "repositories": [
         "sindresorhus/iterm2-snazzy",
-        "sindresorhus/hyper-snazzy",
-        "sindresorhus/terminal-snazzy",
-        "connorholyday/vim-snazzy",
-        "connorholyday/kitty-snazzy"
+        "sindresorhus/hyper-snazzy"
       ],
       "representative": "sindresorhus/iterm2-snazzy",
       "stars": 1572
     },
     "solarized": {
       "repositories": [
-        "altercation/solarized",
-        "braver/Solarized",
-        "shaunsingh/solarized.nvim"
+        "altercation/solarized"
       ],
       "representative": "altercation/solarized",
-      "stars": 16019
-    },
-    "spaceduck": {
-      "repositories": [
-        "pineapplegiant/spaceduck"
-      ],
-      "representative": "pineapplegiant/spaceduck",
-      "stars": 869
+      "stars": 16022
     },
     "spacegray": {
       "repositories": [
         "SublimeText/Spacegray"
       ],
       "representative": "SublimeText/Spacegray",
-      "stars": 7209
+      "stars": 7211
     },
     "tender": {
       "repositories": [
@@ -755,55 +704,26 @@
       "representative": "jacoborus/tender.vim",
       "stars": 1277
     },
-    "tokyodark": {
-      "repositories": [
-        "tiagovla/tokyodark.nvim"
-      ],
-      "representative": "tiagovla/tokyodark.nvim",
-      "stars": 622
-    },
     "tokyonight": {
       "repositories": [
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8351
+      "stars": 8365
     },
     "tomorrow": {
       "repositories": [
         "chriskempson/tomorrow-theme"
       ],
       "representative": "chriskempson/tomorrow-theme",
-      "stars": 13975
-    },
-    "vesper": {
-      "repositories": [
-        "datsfilipe/vesper.nvim"
-      ],
-      "representative": "datsfilipe/vesper.nvim",
-      "stars": 260
-    },
-    "windowsnt": {
-      "repositories": [
-        "manekinekko/windows-nt-vscode-theme"
-      ],
-      "representative": "manekinekko/windows-nt-vscode-theme",
-      "stars": 111
+      "stars": 13976
     },
     "zenbones": {
       "repositories": [
         "zenbones-theme/zenbones.nvim"
       ],
       "representative": "zenbones-theme/zenbones.nvim",
-      "stars": 1169
-    },
-    "zenburn": {
-      "repositories": [
-        "jnurmine/Zenburn",
-        "phha/zenburn.nvim"
-      ],
-      "representative": "jnurmine/Zenburn",
-      "stars": 928
+      "stars": 1168
     }
   },
   "groups": {
@@ -1842,21 +1762,6 @@
     "zenburn": "Zenburn"
   },
   "schemes": {
-    "base16-apprentice": "apprentice",
-    "base16-ayu-dark": "ayu",
-    "base16-ayu-light": "ayu",
-    "base16-ayu-mirage": "ayu",
-    "base16-black-metal": "blackmetal",
-    "base16-black-metal-bathory": "blackmetal",
-    "base16-black-metal-burzum": "blackmetal",
-    "base16-black-metal-dark-funeral": "blackmetal",
-    "base16-black-metal-gorgoroth": "blackmetal",
-    "base16-black-metal-immortal": "blackmetal",
-    "base16-black-metal-khold": "blackmetal",
-    "base16-black-metal-marduk": "blackmetal",
-    "base16-black-metal-mayhem": "blackmetal",
-    "base16-black-metal-nile": "blackmetal",
-    "base16-black-metal-venom": "blackmetal",
     "base16-catppuccin-frappe": "catppuccin",
     "base16-catppuccin-latte": "catppuccin",
     "base16-catppuccin-macchiato": "catppuccin",
@@ -1891,17 +1796,12 @@
     "base16-gruvbox-light-hard": "gruvbox",
     "base16-gruvbox-light-medium": "gruvbox",
     "base16-gruvbox-light-soft": "gruvbox",
-    "base16-horizon-dark": "horizon",
-    "base16-horizon-light": "horizon",
-    "base16-horizon-terminal-dark": "horizon",
-    "base16-horizon-terminal-light": "horizon",
     "base16-jellybeans": "jellybeans",
     "base16-kanagawa": "kanagawa",
     "base16-kanagawa-dragon": "kanagawa",
     "base16-material": "material",
     "base16-material-darker": "material",
     "base16-material-lighter": "material",
-    "base16-monokai": "monokai",
     "base16-nightfox": "nightfox",
     "base16-nord": "nord",
     "base16-nord-light": "nord",
@@ -1914,11 +1814,9 @@
     "base16-rose-pine": "rosepine",
     "base16-rose-pine-dawn": "rosepine",
     "base16-rose-pine-moon": "rosepine",
-    "base16-shades-of-purple": "shadesofpurple",
     "base16-snazzy": "snazzy",
     "base16-solarized-dark": "solarized",
     "base16-solarized-light": "solarized",
-    "base16-spaceduck": "spaceduck",
     "base16-tender": "tender",
     "base16-tokyo-night-dark": "tokyonight",
     "base16-tokyo-night-light": "tokyonight",
@@ -1927,27 +1825,14 @@
     "base16-tokyo-night-terminal-dark": "tokyonight",
     "base16-tokyo-night-terminal-light": "tokyonight",
     "base16-tokyo-night-terminal-storm": "tokyonight",
-    "base16-tokyodark": "tokyodark",
-    "base16-tokyodark-terminal": "tokyodark",
     "base16-tomorrow": "tomorrow",
     "base16-tomorrow-night": "tomorrow",
     "base16-tomorrow-night-eighties": "tomorrow",
-    "base16-vesper": "vesper",
-    "base16-windows-nt": "windowsnt",
-    "base16-windows-nt-light": "windowsnt",
     "base16-zenbones": "zenbones",
-    "base16-zenburn": "zenburn",
-    "base24-apprentice": "apprentice",
-    "base24-ayu-dark": "ayu",
-    "base24-ayu-light": "ayu",
-    "base24-ayu-mirage": "ayu",
-    "base24-bluloco-dark": "bluloco",
-    "base24-bluloco-light": "bluloco",
     "base24-catppuccin-frappe": "catppuccin",
     "base24-catppuccin-latte": "catppuccin",
     "base24-catppuccin-macchiato": "catppuccin",
     "base24-catppuccin-mocha": "catppuccin",
-    "base24-cobalt2": "cobalt2",
     "base24-dracula": "dracula",
     "base24-flexoki-dark": "flexoki",
     "base24-flexoki-light": "flexoki",
@@ -1960,18 +1845,15 @@
     "base24-github-light-high-contrast": "github",
     "base24-gruvbox-dark": "gruvbox",
     "base24-gruvbox-light": "gruvbox",
-    "base24-hybrid": "hybrid",
     "base24-jellybeans": "jellybeans",
     "base24-kanagawa-dragon": "kanagawa",
     "base24-material": "material",
     "base24-material-dark": "material",
     "base24-molokai": "molokai",
-    "base24-oceanic-material": "oceanicmaterial",
     "base24-one-dark": "onedark",
     "base24-one-half-light": "onehalf",
     "base24-papercolor-dark": "papercolor",
     "base24-papercolor-light": "papercolor",
-    "base24-shades-of-purple": "shadesofpurple",
     "base24-solarized-dark-higher-contrast": "solarized",
     "base24-solarized-dark-patched": "solarized",
     "base24-space-gray-eighties": "spacegray",
@@ -1980,7 +1862,6 @@
     "base24-tokyo-night-moon": "tokyonight",
     "base24-tokyo-night-storm": "tokyonight",
     "base24-tomorrow-night": "tomorrow",
-    "base24-zenburn": "zenburn",
     "tinted8-catppuccin-latte": "catppuccin",
     "tinted8-catppuccin-mocha": "catppuccin",
     "tinted8-github": "github",
