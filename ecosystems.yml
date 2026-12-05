@@ -238,6 +238,70 @@ ecosystems:
       - michaelmacinnis/oh
       - tcsh-org/tcsh
       - ibara/oksh
+  - id: zsh-plugins
+    name: Zsh Plugins
+    source: github
+    discovery: topic
+    topic: zsh-plugin
+    searches:
+      - '"zsh plugin" in:description'
+      - '"zsh completion" in:description'
+    # Reviewed plugins, frameworks and managers from https://github.com/unixorn/awesome-zsh-plugins
+    # Rank bundled frameworks once per repository, not once per included plugin.
+    repositories:
+      - ohmyzsh/ohmyzsh
+      - sorin-ionescu/prezto
+      - zsh-users/antigen
+      - zplug/zplug
+      - zimfw/zimfw
+      - zdharma-continuum/zinit
+      - mattmc3/antidote
+      - marlonrichert/zsh-snap
+      - rossmacarthur/sheldon
+      - zsh-users/zsh-autosuggestions
+      - zsh-users/zsh-syntax-highlighting
+      - zsh-users/zsh-completions
+      - zsh-users/zsh-history-substring-search
+      - Aloxaf/fzf-tab
+      - wfxr/forgit
+    exclude:
+      - unixorn/awesome-zsh-plugins
+      - skwp/dotfiles
+      - ryanb/dotfiles
+    limit: 100
+    min_stars: 100
+  - id: fish-plugins
+    name: Fish Plugins
+    source: github
+    discovery: topic
+    topic: fish-plugin
+    searches:
+      - '"fish plugin" in:description'
+      - '"plugin for fish" in:description'
+    # Reviewed plugins and managers from https://github.com/jorgebucaran/awsm.fish
+    # OMF calls itself a framework; topic/description plugin searches miss it.
+    repositories:
+      - oh-my-fish/oh-my-fish
+      - jorgebucaran/fisher
+      - danhper/fundle
+      - justinmayer/virtualfish
+      - joseluisq/gitnow
+      - PatrickF1/fzf.fish
+      - jethrokuan/z
+      - jorgebucaran/nvm.fish
+      - franciscolourenco/done
+      - jorgebucaran/replay.fish
+      - edc/bass
+      - meaningful-ooo/sponge
+      - jorgebucaran/autopair.fish
+      - nickeb96/puffer-fish
+      - wfxr/forgit
+    exclude:
+      - jorgebucaran/awsm.fish
+      - fish-shell/fish-shell
+      - UE4-OceanProject/OceanProject
+    limit: 100
+    min_stars: 100
   - id: shell-plugins
     name: Other Shell Plugins
     source: github
