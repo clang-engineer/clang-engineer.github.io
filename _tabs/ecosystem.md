@@ -36,7 +36,7 @@ redirect_from:
       ['파일·코드 작업', ['cli-search-tools', 'terminal-file-managers', 'terminal-editors', 'git-tui', 'cli-file-text-utilities', 'cli-help']],
       ['데이터·문서', ['cli-data-processing', 'cli-database-clients', 'document-diagram-tools']],
       ['개발·운영', ['cli-http-api-clients', 'browser-automation', 'terminal-system-monitors', 'container-tui']],
-      ['환경·설정', ['package-managers', 'development-environment-managers', 'dotfiles-managers', 'declarative-system-managers', 'secret-management', 'task-runners', 'cli-benchmarking']],
+      ['환경·설정', ['package-managers', 'development-environment-managers', 'dotfiles-managers', 'secret-management', 'task-runners', 'cli-benchmarking']],
       ['셸 플러그인', ['fish-plugins', 'zsh-plugins', 'shell-plugins']],
       ['도구 확장', ['neovim-plugins', 'tmux-plugins', 'yazi-plugins', 'fzf-ecosystem', 'xxh-ecosystem']],
       ['화면·테마', ['developer-color-themes', 'theme-management', 'terminal-effects', 'window-managers']],
@@ -69,6 +69,7 @@ redirect_from:
     function openPicker(select) {
       groups.replaceChildren();
       const remaining = new Map(Array.from(select.options, option => [option.value, option]));
+      remaining.delete('declarative-system-managers');
       for (const [title, ids] of layout) {
         const options = [];
         for (const id of ids) {
