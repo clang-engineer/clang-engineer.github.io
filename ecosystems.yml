@@ -548,17 +548,23 @@ ecosystems:
   - id: ai-coding-agents
     discovery: topic
     searches:
-      - "coding agent in:name,description"
+      - '"coding agent" in:name,description archived:false'
       - "ai coding assistant in:name,description"
-      - "agentic coding in:name,description"
+      - '"agentic coding tool" in:description archived:false'
       - "terminal ai agent in:name,description"
-      - "autonomous coding in:name,description"
+      - '"autonomous coding agent" in:description archived:false'
     name: AI Coding Agents
     source: github
     topic: coding-agent
     exclude:
       - cirosantilli/china-dictatorship
       - gege-circle/.github
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+      - '^(?:a )?(?:curated )?(?:collection|list) of (?:MCP servers|system prompts|AI coding tools)\b'
+      - '\b(?:job search agent|job finder|agent-managed museum exhibit)\b'
+      - '\b(?:a collection of DESIGN\.md files|production-grade engineering skills for AI coding agents|an agent skill for Claude Code|a coding-agent skill|agent skills that give coding agents)\b'
     limit: 100
     min_stars: 1000
   - id: ai-agent-ecosystem
@@ -575,6 +581,10 @@ ecosystems:
     exclude:
       - cirosantilli/china-dictatorship
       - gege-circle/.github
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+      - '^(?:a )?(?:curated )?(?:collection|list) of (?:MCP servers|system prompts|AI coding tools)\b'
     limit: 100
     min_stars: 1000
   - id: package-managers
