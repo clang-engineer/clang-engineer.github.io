@@ -675,19 +675,6 @@ ecosystems:
     limit: 100
     min_stars: 1000
 
-  - id: theme-management
-    name: Theme Management
-    source: github
-    discovery: topic
-    searches:
-      - '"theme manager" terminal in:description archived:false'
-      - '"color scheme" generator terminal in:description archived:false'
-      - '"color scheme" manager in:description archived:false'
-      - 'topic:base16 archived:false'
-      - '"terminal colors" generator in:description archived:false'
-    limit: 100
-    min_stars: 1000
-
   - id: cli-benchmarking
     name: CLI Benchmarking
     source: github
