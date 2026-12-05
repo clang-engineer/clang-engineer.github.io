@@ -9,6 +9,11 @@ on:
       - README.md
       - LICENSE
 
+  workflow_run:
+    workflows: ["Update Ecosystem Rankings"]
+    types: [completed]
+    branches: [main]
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -24,6 +29,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     outputs:
       page_artifact_name: ${{ steps.page_artifact.outputs.name }}
