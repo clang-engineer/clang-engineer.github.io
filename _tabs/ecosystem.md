@@ -262,7 +262,7 @@ redirect_from:
     gap: .75rem 1rem;
     background: var(--card-bg, var(--main-bg, Canvas));
   }
-  .rankings-page ecosystem-rankings .er-eyebrow { display: none; }
+  .rankings-page ecosystem-rankings .er-toolbar > div:first-child:has(.er-heading) { display: none; }
   .rankings-page ecosystem-rankings .er-controls {
     display: grid;
     grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
