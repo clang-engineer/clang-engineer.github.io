@@ -26,11 +26,11 @@ LazyVim은 `lazy.nvim` plugin spec을 층별로 모아 기본 테마 등 필요�
 내 사본은 이전 경로를 유지 → 새 기본값을 덮고 오류 발생
 ```
 
-해결은 더 많은 줄을 복사하는 것이 아니었다. **내가 원본과 다르게 쓰려는 항목이 없다면 그 spec 자체를 없애고 업스트림 기본값을 받는다.** 다른 옵션이 필요한 경우에만 좁은 plugin spec을 둔다. 이때 `opts`와 `config` 등의 병합·교체 규칙은 같지 않으므로 기계적으로 모든 필드를 재귀 병합한다고 가정하면 안 된다. 이 구조는 [LazyVim spec 병합과 의존성 계층](../neovim/2026-06-07-lazyvim-spec-merge-and-dependency-layers.md)과 [LazyVim 공식 plugin 설정](https://lazyvim.github.io/configuration/plugins)에서 자세히 다룬다.
+해결은 더 많은 줄을 복사하는 것이 아니었다. **내가 원본과 다르게 쓰려는 항목이 없다면 그 spec 자체를 없애고 업스트림 기본값을 받는다.** 다른 옵션이 필요한 경우에만 좁은 plugin spec을 둔다. 이때 `opts`와 `config` 등의 병합·교체 규칙은 같지 않으므로 기계적으로 모든 필드를 재귀 병합한다고 가정하면 안 된다. 이 구조는 [LazyVim spec 병합과 의존성 계층]({% link _posts/neovim/2026-06-07-lazyvim-spec-merge-and-dependency-layers.md %})과 [LazyVim 공식 plugin 설정](https://lazyvim.github.io/configuration/plugins)에서 자세히 다룬다.
 
 ## Oh My Tmux!: 색만 바꾸려다 상태줄 전체를 중복 소유하기
 
-[Oh My Tmux!](../tmux/2026-07-12-oh-my-tmux.md)(OMT)는 `.tmux.conf`를 기본 엔진으로 두고 `.tmux.conf.local`의 변수로 동작과 테마를 조정한다. 에디터에서 쓰던 테마를 tmux에도 맞추고 싶어 독립 tmux 테마 파일을 그대로 얹으면, 그 테마와 OMT가 **둘 다 상태줄 옵션을 설정하는 주체**가 된다. 무엇이 마지막에 적용되는지에 따라 색뿐 아니라 레이아웃·포맷도 달라질 수 있다.
+[Oh My Tmux!]({% link _posts/tmux/2026-07-12-oh-my-tmux.md %})(OMT)는 `.tmux.conf`를 기본 엔진으로 두고 `.tmux.conf.local`의 변수로 동작과 테마를 조정한다. 에디터에서 쓰던 테마를 tmux에도 맞추고 싶어 독립 tmux 테마 파일을 그대로 얹으면, 그 테마와 OMT가 **둘 다 상태줄 옵션을 설정하는 주체**가 된다. 무엇이 마지막에 적용되는지에 따라 색뿐 아니라 레이아웃·포맷도 달라질 수 있다.
 
 처음에는 OMT의 `tmux_conf_theme_colour_*` 변수에 원하는 hex 색만 채우는 방법을 고려했다. 이것은 독립 테마를 덮는 것보다는 낫지만, 테마가 바뀔 때마다 tmux 팔레트도 다시 손으로 옮겨야 한다. 결국 위화감의 근원은 tmux가 아니라 **터미널과 에디터의 색 소유권이 달랐던 것**임을 알았다.
 
