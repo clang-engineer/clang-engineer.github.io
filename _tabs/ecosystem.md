@@ -36,12 +36,12 @@ redirect_from:
       ['파일·코드 작업', ['cli-search-tools', 'terminal-file-managers', 'terminal-editors', 'git-tui']],
       ['개발·운영', ['cli-http-api-clients', 'cli-database-clients', 'terminal-system-monitors', 'container-tui']],
       ['환경·설정', ['package-managers', 'development-environment-managers', 'dotfiles-managers', 'declarative-system-managers']],
-      ['셸 플러그인', ['shell-plugins', 'fish-plugins', 'zsh-plugins']],
+      ['셸 플러그인', ['fish-plugins', 'zsh-plugins', 'shell-plugins']],
       ['도구 확장', ['neovim-plugins', 'tmux-plugins', 'yazi-plugins', 'fzf-ecosystem', 'xxh-ecosystem']],
       ['화면·테마', ['developer-color-themes', 'terminal-effects', 'window-managers']],
       ['AI', ['ai-coding-agents', 'ai-agent-ecosystem']]
     ];
-    const shellLabels = new Map([['shell-plugins', '통합 순위'], ['fish-plugins', 'Fish'], ['zsh-plugins', 'Zsh']]);
+    const shellLabels = new Map([['shell-plugins', '그 외 셸'], ['fish-plugins', 'Fish'], ['zsh-plugins', 'Zsh']]);
 
     function addGroup(title, options, selected) {
       if (!options.length) return;
@@ -331,7 +331,7 @@ redirect_from:
 <details class="ecosystem-about">
   <summary>랭킹 안내</summary>
   <p>GitHub Topic과 저장소 이름·설명 검색으로 프로젝트를 자동 발견하고, 공식·커뮤니티 목록에서 확인한 주요 저장소를 명시적 포함 목록으로 보완합니다. 목록 자체를 자동 동기화하는 방식은 아닙니다.</p>
-  <p>플러그인 분야에는 해당 도구의 플러그인 매니저·설정 프레임워크도 포함합니다. 예를 들어 Oh My Fish와 Fisher는 Fish Plugins에, Oh My Zsh와 Prezto는 Zsh Plugins에 함께 표시합니다. Topic이나 설명에 “plugin”이 없어 검색에서 빠지는 주요 저장소는 포함 목록으로 보강하며, Shell Plugins와도 중복 노출될 수 있습니다. 순위에 포함된다는 것이 현재 유지보수나 설치를 권장한다는 뜻은 아닙니다.</p>
+  <p>플러그인 분야에는 해당 도구의 플러그인 매니저·설정 프레임워크도 포함합니다. 예를 들어 Oh My Fish와 Fisher는 Fish Plugins에, Oh My Zsh와 Prezto는 Zsh Plugins에 함께 표시합니다. Topic이나 설명에 “plugin”이 없어 검색에서 빠지는 주요 저장소는 포함 목록으로 보강합니다. 그 외 셸에서는 Bash와 Nushell 확장을 비교합니다. 순위에 포함된다는 것이 현재 유지보수나 설치를 권장한다는 뜻은 아닙니다.</p>
   <p>기존 분야와 Zsh Plugins, Fish Plugins, Yazi Plugins, fzf Ecosystem을 하나의 분야 선택 목록에서 탐색합니다. 같은 저장소는 관련 분야에 중복 노출될 수 있으며, 모음 저장소 안의 개별 플러그인에는 별도의 Stars를 부여하지 않습니다.</p>
   <p>Developer Color Themes는 여러 개발 도구에서 쓰이는 컬러 테마 프로젝트를 선별해 비교합니다. Stars는 저장소 전체의 수치이며, Catppuccin Latte 같은 개별 색상 변형의 인기도를 뜻하지 않습니다.</p>
   <p>주간·월간 순위는 수집된 과거 Stars와 비교하며, 기록이 부족하면 전체 누적 순위를 임시로 보여줍니다. 수집 범위와 최소 Stars 기준은 분야별로 다릅니다.</p>
