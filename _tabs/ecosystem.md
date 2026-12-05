@@ -35,7 +35,7 @@ redirect_from:
       ['터미널·셸', ['terminal-emulators', 'shell-environments', 'shell-prompts', 'terminal-multiplexers']],
       ['파일·코드 작업', ['cli-search-tools', 'terminal-file-managers', 'terminal-editors', 'git-tui', 'cli-file-text-utilities', 'cli-help']],
       ['데이터·문서', ['cli-data-processing', 'cli-database-clients', 'document-diagram-tools']],
-      ['개발·운영', ['cli-http-api-clients', 'browser-automation', 'terminal-system-monitors', 'container-tui']],
+      ['개발·운영', ['cli-http-api-clients', 'browser-automation', 'log-viewers', 'terminal-system-monitors', 'container-tui']],
       ['환경·설정', ['package-managers', 'development-environment-managers', 'dotfiles-managers', 'secret-management', 'task-runners', 'cli-benchmarking']],
       ['셸 플러그인', ['fish-plugins', 'zsh-plugins', 'shell-plugins']],
       ['도구 확장', ['neovim-plugins', 'tmux-plugins', 'yazi-plugins', 'fzf-ecosystem', 'xxh-ecosystem']],

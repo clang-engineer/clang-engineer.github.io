@@ -448,6 +448,24 @@ ecosystems:
     min_stars: 1000
     exclude_patterns:
       - '\b(?:REST API client|API client|HTTP client)\b'
+  - id: log-viewers
+    name: Log Viewers & Analyzers
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:log-viewer archived:false'
+      - '"log file viewer" in:description archived:false'
+      - '"log file navigator" in:description archived:false'
+      - '"web log analyzer" in:description archived:false'
+    repositories:
+      - allinurl/goaccess
+      - tstack/lnav
+      - bensadeh/tailspin
+      - variar/klogg
+      - logdyhq/logdy-core
+    limit: 100
+    min_stars: 1000
+
   - id: terminal-system-monitors
     discovery: topic
     searches:
