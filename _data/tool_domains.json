@@ -1,0 +1,34 @@
+[
+  {
+    "id": "domain:terminal",
+    "name": "터미널·셸"
+  },
+  {
+    "id": "domain:files",
+    "name": "파일·검색·텍스트"
+  },
+  {
+    "id": "domain:editor",
+    "name": "편집기·문서"
+  },
+  {
+    "id": "domain:vcs",
+    "name": "Git·버전 관리"
+  },
+  {
+    "id": "domain:database",
+    "name": "데이터베이스·검색 엔진"
+  },
+  {
+    "id": "domain:operations",
+    "name": "시스템·네트워크 운영"
+  },
+  {
+    "id": "domain:environment",
+    "name": "환경 설정·데스크톱"
+  },
+  {
+    "id": "domain:development",
+    "name": "개발·자동화"
+  }
+]

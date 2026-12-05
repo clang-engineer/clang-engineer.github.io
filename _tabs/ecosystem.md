@@ -31,18 +31,60 @@ redirect_from:
   const groups = dialog.querySelector('.ranking-picker-groups');
 
   if (rankings && typeof dialog.showModal === 'function') {
-    const layout = [
-      ['터미널·셸', ['terminal-emulators', 'shell-environments', 'shell-prompts', 'terminal-multiplexers']],
-      ['파일·코드 작업', ['cli-search-tools', 'terminal-file-managers', 'terminal-editors', 'git-tui', 'cli-file-text-utilities', 'cli-help']],
-      ['데이터·문서', ['cli-data-processing', 'cli-database-clients', 'document-diagram-tools']],
-      ['개발·운영', ['cli-http-api-clients', 'browser-automation', 'log-viewers', 'terminal-system-monitors']],
-      ['환경·설정', ['package-managers', 'development-environment-managers', 'dotfiles-managers', 'secret-management', 'task-runners', 'cli-benchmarking']],
-      ['셸 플러그인', ['fish-plugins', 'zsh-plugins', 'shell-plugins']],
-      ['도구 확장', ['neovim-plugins', 'tmux-plugins', 'yazi-plugins', 'fzf-ecosystem', 'xxh-ecosystem']],
-      ['화면·테마', ['developer-color-themes', 'terminal-effects', 'window-managers']],
-      ['AI', ['ai-coding-agents', 'ai-agent-ecosystem']]
-    ];
-    const shellLabels = new Map([['shell-plugins', '그 외 셸'], ['fish-plugins', 'Fish'], ['zsh-plugins', 'Zsh']]);
+    const categoriesByDomain = {
+      "domain:terminal": [
+        "terminal-emulators",
+        "terminal-multiplexers",
+        "tmux-plugins",
+        "shell-environments",
+        "shell-plugins",
+        "fish-plugins",
+        "zsh-plugins",
+        "shell-prompts",
+        "cli-help"
+      ],
+      "domain:files": [
+        "cli-search-tools",
+        "fzf-ecosystem",
+        "terminal-file-managers",
+        "yazi-plugins",
+        "cli-file-text-utilities",
+        "cli-data-processing"
+      ],
+      "domain:editor": [
+        "terminal-editors",
+        "neovim-plugins"
+      ],
+      "domain:vcs": [
+        "git-tui"
+      ],
+      "domain:database": [
+        "cli-database-clients"
+      ],
+      "domain:operations": [
+        "terminal-system-monitors",
+        "log-viewers",
+        "cli-http-api-clients",
+        "secret-management"
+      ],
+      "domain:environment": [
+        "package-managers",
+        "dotfiles-managers",
+        "window-managers",
+        "developer-color-themes",
+        "terminal-effects"
+      ],
+      "domain:development": [
+        "development-environment-managers",
+        "task-runners",
+        "cli-benchmarking",
+        "browser-automation",
+        "ai-coding-agents"
+      ]
+    };
+    const domains = {{ site.data.tool_domains | jsonify }};
+    const layout = domains.map(({id, name}) => [name, categoriesByDomain[id] ?? []]);
+    const categoryLabels = new Map([['shell-plugins', 'Bash·Nushell 확장'], ['fish-plugins', 'Fish 플러그인'], ['zsh-plugins', 'Zsh 플러그인'], ['cli-help', '명령어 예시·치트시트'], ['fzf-ecosystem', 'fzf 연동 도구']]);
 
     function addGroup(title, options, selected) {
       if (!options.length) return;
@@ -55,7 +97,7 @@ redirect_from:
         const button = document.createElement('button');
         button.type = 'button';
         button.dataset.rankingCategory = option.value;
-        button.textContent = shellLabels.get(option.value) ?? option.textContent;
+        button.textContent = categoryLabels.get(option.value) ?? option.textContent;
         if (option.value === selected) {
           button.setAttribute('aria-current', 'true');
           button.setAttribute('autofocus', '');
@@ -72,6 +114,8 @@ redirect_from:
       remaining.delete('declarative-system-managers');
       remaining.delete('theme-management');
       remaining.delete('container-tui');
+      remaining.delete('ai-agent-ecosystem');
+      remaining.delete('document-diagram-tools');
       for (const [title, ids] of layout) {
         const options = [];
         for (const id of ids) {
@@ -94,7 +138,7 @@ redirect_from:
       button.type = 'button';
       button.className = 'ranking-picker-trigger';
       const current = document.createElement('span');
-      current.textContent = select.selectedOptions[0]?.textContent ?? '분야 선택';
+      current.textContent = categoryLabels.get(select.value) ?? select.selectedOptions[0]?.textContent ?? '분야 선택';
       const caption = document.createElement('span');
       caption.className = 'ranking-picker-caption';
       caption.textContent = '분야';

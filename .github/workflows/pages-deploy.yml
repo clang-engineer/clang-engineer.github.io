@@ -64,6 +64,15 @@ jobs:
           test -s assets/js/dist/app.min.js
           test -s assets/js/dist/commons.min.js
 
+      - name: Refresh tool domains from Devkit
+        run: |
+          if curl -fsSL --retry 2 --max-time 15 https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json -o "$RUNNER_TEMP/devkit-catalog.json" &&
+             jq -e '[.tool_map.domains[] | {id, name}] | select(length > 0 and all(.[]; (.id | type) == "string" and (.name | type) == "string"))' "$RUNNER_TEMP/devkit-catalog.json" > "$RUNNER_TEMP/tool_domains.json"; then
+            cp "$RUNNER_TEMP/tool_domains.json" _data/tool_domains.json
+          else
+            echo "::warning::Using the bundled Devkit domain snapshot"
+          fi
+
       - name: Build site
         run: bundle exec jekyll b -d "_site${{ steps.pages.outputs.base_path }}"
         env:
