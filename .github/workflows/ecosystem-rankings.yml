@@ -5,6 +5,8 @@ on:
       - 'ecosystems.yml'
       - 'scripts/build-theme-families.py'
       - 'scripts/test-theme-families.py'
+      - 'scripts/audit-tool-coverage.py'
+      - 'scripts/test-tool-coverage.py'
       - '.github/workflows/ecosystem-rankings.yml'
   workflow_dispatch:
   schedule:
@@ -43,6 +45,24 @@ jobs:
         run: python3 scripts/test-theme-families.py
       - name: Build theme family metadata
         run: python3 scripts/build-theme-families.py data/rankings.json .tinted-schemes data/theme-families.json
+      - name: Fetch Devkit catalog
+        uses: actions/checkout@v4
+        with:
+          repository: clang-engineer/devkit
+          ref: main
+          path: .devkit-audit
+          persist-credentials: false
+      - name: Test coverage audit
+        run: python3 scripts/test-tool-coverage.py
+      - name: Audit tool coverage
+        run: python3 scripts/audit-tool-coverage.py .devkit-audit/reference/catalog.json data/rankings.json "${{ runner.temp }}/tool-coverage.json"
+      - name: Upload coverage report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tool-coverage
+          path: ${{ runner.temp }}/tool-coverage.json
+          if-no-files-found: ignore
       - name: Commit updated data
         run: |
           git config user.name 'github-actions[bot]'
