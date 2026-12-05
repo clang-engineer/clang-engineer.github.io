@@ -663,6 +663,10 @@ ecosystems:
     source: github
     discovery: topic
     searches:
+      - 'topic:ls cli archived:false'
+      - 'topic:disk-usage topic:cli archived:false'
+      - '"ls command" in:description archived:false'
+      - '"disk usage" "free" in:description archived:false'
       - '"file listing" cli in:description archived:false'
       - '"cat clone" in:description archived:false'
       - '"disk usage" terminal in:description archived:false'
@@ -718,6 +722,10 @@ ecosystems:
     source: github
     discovery: topic
     searches:
+      - 'topic:http-load-testing archived:false'
+      - 'topic:load-testing topic:cli archived:false'
+      - '"HTTP load testing tool" in:description archived:false'
+      - '"HTTP load generator" in:description archived:false'
       - '"command-line benchmarking" in:description archived:false'
       - '"http benchmarking" in:description archived:false'
       - '"benchmarking tool" cli in:description archived:false'
