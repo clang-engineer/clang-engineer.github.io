@@ -122,24 +122,23 @@ page_class: radar-page
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
-.radar-source-group {
+.radar-source-entry {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
-  padding: 1.1rem;
   border: 1px solid var(--main-border-color);
   border-radius: .65rem;
+  background: var(--card-bg, var(--main-bg));
 }
-.radar-source-group h3 {
-  margin: 0 0 .6rem !important;
-  color: var(--text-color);
-  font-size: .95rem !important;
-  font-weight: 650;
+.radar-source-entry:hover, .radar-source-entry:focus-within {
+  border-color: var(--link-color);
 }
-.radar-source-entry { border-top: 1px solid var(--main-border-color); }
 .radar-source {
   display: flex;
   gap: .7rem;
   position: relative;
-  padding: .75rem 1.25rem .15rem 0;
+  flex: 1;
+  padding: .9rem 2rem .35rem .9rem;
   border: 0 !important;
   color: var(--text-color) !important;
   text-decoration: none !important;
@@ -147,8 +146,8 @@ page_class: radar-page
 .radar-source::after {
   content: '↗';
   position: absolute;
-  top: .75rem;
-  right: 0;
+  top: .9rem;
+  right: .9rem;
   color: var(--text-muted-color);
 }
 .radar-source:hover strong, .radar-source:focus-visible strong { color: var(--link-color); }
@@ -177,7 +176,8 @@ page_class: radar-page
   background-size: 23px 23px;
 }
 .radar-source .radar-source-copy { min-width: 0; }
-.radar-source-entry .radar-facts { padding: .25rem 0 .65rem 2.7rem; }
+.radar-source .radar-source-category { margin-bottom: .2rem; font-size: .72rem; }
+.radar-source-entry .radar-facts { padding: .25rem .9rem .75rem 3.6rem; }
 .radar-discovery .radar-method {
   margin: 1rem 0 0;
   font-size: .78rem;
@@ -292,17 +292,19 @@ page_class: radar-page
 
 <section class="radar-discovery" aria-labelledby="discovery-sources">
   <div class="radar-section-heading"><h2 id="discovery-sources">Discovery Sources</h2><span>도구와 프로젝트를 찾는 참고 자료</span></div>
-  <p>아래 목록은 참고용이며, 별도로 표시한 후보도 아직 자동 수집에 연결하지 않았다. 실제 랭킹은 <a href="{{ '/rankings/' | relative_url }}">Rankings</a>에서 확인한다.</p>
+  <p>도구를 직접 둘러볼 수 있는 사이트 모음이다. 순위는 <a href="{{ '/rankings/' | relative_url }}">Rankings</a>에서 확인한다.</p>
 
   <div class="radar-discovery-grid">
     {% for group in site.data.radar_discovery %}
-    <section class="radar-source-group" aria-labelledby="radar-group-{{ forloop.index }}">
-      <h3 id="radar-group-{{ forloop.index }}">{{ group.name | escape }}</h3>
       {% for source in group.items %}
       <div class="radar-source-entry">
         <a class="radar-source" href="{{ source.url | escape }}" target="_blank" rel="noopener noreferrer">
           <span class="radar-source-logo" style="background-image: url('{{ source.icon_url | relative_url | escape }}');" aria-hidden="true"></span>
-          <span class="radar-source-copy"><strong>{{ source.name | escape }}</strong><span>{{ source.description | escape }}</span></span>
+          <span class="radar-source-copy">
+            <span class="radar-source-category">{{ group.name | escape }}</span>
+            <strong>{{ source.name | escape }}</strong>
+            <span>{{ source.description | escape }}</span>
+          </span>
         </a>
         {% if source.facts %}
         <div class="radar-facts">
@@ -313,7 +315,6 @@ page_class: radar-page
         {% endif %}
       </div>
       {% endfor %}
-    </section>
     {% endfor %}
   </div>
 
