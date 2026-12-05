@@ -219,6 +219,13 @@ page_class: radar-page
   </div>
 
   <div class="tech-radar-entry">
+    <a class="tech-radar-card" href="https://www.reddit.com/r/programming/" target="_blank" rel="noopener noreferrer">
+      <span class="tech-radar-logo" style="background-image: url('https://www.google.com/s2/favicons?domain_url=https://www.reddit.com&sz=64');" aria-hidden="true"></span>
+      <div><strong>Reddit · r/programming</strong><span>프로그래밍 전반의 개발 뉴스와 기술 토론을 폭넓게 탐색</span></div>
+    </a>
+  </div>
+
+  <div class="tech-radar-entry">
     <a class="tech-radar-card" href="https://lobste.rs/" target="_blank" rel="noopener noreferrer">
       <span class="tech-radar-logo" style="background-image: url('https://lobste.rs/favicon.ico');" aria-hidden="true"></span>
       <div><strong>Lobsters</strong><span>시스템·언어·오픈소스 중심의 밀도 높은 기술 글</span></div>
@@ -236,6 +243,13 @@ page_class: radar-page
       <div><strong>GeekNews</strong><span>개발·오픈소스·신기술을 빠르게 발견하는 국내 커뮤니티</span></div>
     </a>
     <div class="radar-facts"><a href="https://news.hada.io/blog/geeknews_3year">xguru 운영 · 2019 개설</a><a href="https://news.hada.io/blog/geeknews_3year">2022 뉴스레터 구독 4,901명</a></div>
+  </div>
+
+  <div class="tech-radar-entry">
+    <a class="tech-radar-card" href="https://okky.kr/community" target="_blank" rel="noopener noreferrer">
+      <span class="tech-radar-logo" style="background-image: url('https://www.google.com/s2/favicons?domain_url=https://okky.kr&sz=64');" aria-hidden="true"></span>
+      <div><strong>OKKY</strong><span>국내 개발자들의 기술 Q&amp;A와 경험 공유, 커뮤니티 토론</span></div>
+    </a>
   </div>
 
   <div class="tech-radar-entry">
