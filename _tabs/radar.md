@@ -240,7 +240,7 @@ page_class: radar-page
 
   <div class="tech-radar-entry">
     <a class="tech-radar-card" href="https://devday.kr/" target="_blank" rel="noopener noreferrer">
-      <span class="tech-radar-logo" style="background-image: url('https://devday.kr/favicon.ico');" aria-hidden="true"></span>
+      <span class="tech-radar-logo" style="background-image: url('https://www.google.com/s2/favicons?domain_url=https://devday.kr&sz=64');" aria-hidden="true"></span>
       <div><strong>DevDay</strong><span>국내외 기술 블로그를 한곳에서 보는 통합 큐레이션</span></div>
     </a>
   </div>
@@ -254,7 +254,7 @@ page_class: radar-page
 
   <div class="tech-radar-entry">
     <a class="tech-radar-card" href="https://toss.tech/" target="_blank" rel="noopener noreferrer">
-      <span class="tech-radar-logo" style="background-image: url('https://toss.tech/favicon.ico');" aria-hidden="true"></span>
+      <span class="tech-radar-logo" style="background-image: url('https://www.google.com/s2/favicons?domain_url=https://toss.tech&sz=64');" aria-hidden="true"></span>
       <div><strong>Toss Tech</strong><span>제품·서버·데이터·AI를 아우르는 실무 기술 글</span></div>
     </a>
   </div>
