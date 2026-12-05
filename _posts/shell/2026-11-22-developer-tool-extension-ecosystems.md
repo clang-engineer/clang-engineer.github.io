@@ -83,6 +83,8 @@ hidden      : false
 
 **Microkernel은 확장 가능한 호스트 구조**, **Ports and Adapters는 외부 의존성을 추상화하는 구조**, **Pipes and Filters는 독립 처리 단계를 조합하는 구조**다. 한 도구가 여러 패턴을 함께 사용할 수 있으며, 외부 프로세스로 실행되는 플러그인도 있으므로 실행 위치만으로 구분하지 않는다.
 
+예를 들어 zoxide는 방문 이력에서 디렉터리를 찾고, `zoxide query -i`는 fzf로 후보를 고르게 한다. Yazi도 zoxide와 연동해 방문했던 디렉터리로 이동한다. Yazi에서 Lua 플러그인을 로드하는 것과 외부 도구를 호출하는 것은 서로 다른 확장 방식이다.
+
 객체·모듈 수준에서는 **Strategy**(구현 교체), **Observer**(이벤트 구독), **Adapter**(인터페이스 변환), **Dependency Injection**(구현 주입)이 이런 구조를 뒷받침한다. 여기서 GoF의 Adapter와 Ports and Adapters는 이름이 비슷하지만 설계 범위가 다르다.
 
 ## 3. 주변 생태계의 다섯 영역

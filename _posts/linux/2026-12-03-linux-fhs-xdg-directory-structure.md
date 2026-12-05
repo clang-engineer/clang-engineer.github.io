@@ -154,7 +154,7 @@ assets/                        ~/.local/share/dotfiles/
 
 `dotfiles`는 XDG가 정한 이름이 아니라 관리자가 선택한 하위 경로다. ASCII 아트는 설정 로직이 아니라 여러 프로그램에서 읽는 리소스이므로 Data 영역에 둘 수 있다. 배포할 때 실제 복사본을 만들지 심볼릭 링크로 연결할지는 별도의 설계 선택이다. XDG는 Git 원본 위치나 배포 방법까지 규정하지 않는다.
 
-버전 관리도 디렉터리 이름만으로 결정하지 않는다. 직접 작성한 설정, 스크립트, 재사용할 리소스는 원본으로 관리할 가치가 있지만, 내려받은 플러그인과 캐시, 로그, 세션 상태는 일반적으로 제외한다. 비밀값이나 개인 데이터는 별도의 보안·백업 정책으로 다룬다. 배포 방식은 [chezmoi의 Source와 Apply](../shell/2026-07-08-chezmoi-usage-source-apply.md), [xxh 플러그인 구조](../terminal/2026-12-02-xxh-shell-independent-plugin-architecture.md)와 연결된다.
+버전 관리도 디렉터리 이름만으로 결정하지 않는다. 직접 작성한 설정, 스크립트, 재사용할 리소스는 원본으로 관리할 가치가 있지만, 내려받은 플러그인과 캐시, 로그, 세션 상태는 일반적으로 제외한다. 비밀값이나 개인 데이터는 별도의 보안·백업 정책으로 다룬다. 배포 방식은 [chezmoi의 Source와 Apply](../shell/2026-07-08-chezmoi-usage-source-apply.md), [xxh 플러그인 구조](../terminal/2026-12-02-xxh-prerun-shell-plugin-architecture.md)와 연결된다.
 
 ## 정리
 
