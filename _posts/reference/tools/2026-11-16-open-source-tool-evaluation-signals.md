@@ -2,7 +2,7 @@
 title       : "오픈소스 도구가 대세인지 판별하기 — 별·활동·사용 후기의 서로 다른 의미"
 description : "스타의 누적 인기와 최근 활동, 메인테이너 집중도, 실제 사용자 평판을 분리해 도구의 모멘텀과 내 작업 적합성을 판단한다."
 date        : 2026-11-16 00:00:00 +0900
-updated     : 2026-11-23 00:00:00 +0900
+updated     : 2026-12-04 00:00:00 +0900
 categories  : [reference, "도구 평가"]
 tags        : [open-source, github, tool-selection, maintainer]
 pin         : false
@@ -58,3 +58,19 @@ hidden      : false
 마지막에는 재검토 조건을 남긴다. 기기 간 동기화가 필요해지거나, 데이터 보관 정책이 바뀌거나, 핵심 의존성의 유지보수가 중단되는 경우처럼 **선택의 전제가 바뀌는 시점**이 기준이다. 설치·명령 참조는 치트시트에 두고, 비교 글에는 판단에 필요한 내용만 남긴다.
 
 구체적인 비교 글은 기존 [comparison 태그]({{ '/tags/comparison/' | relative_url }})에서 함께 찾을 수 있다.
+
+
+## 다시 살펴볼 도구
+
+아래는 도입 결론이 아니라 나중에 역할과 실제 필요를 다시 확인할 후보들이다. 셸·패키지·환경·프롬프트 도구는 역할이 겹쳐 보여도 같은 문제를 해결한다고 단정하지 않는다.
+
+| 후보 | 살펴볼 역할 | 다시 볼 질문 |
+|---|---|---|
+| [X-CMD](https://github.com/x-cmd/x-cmd) | 셸에서 쓰는 도구 모음과 모듈 생태계 | 테마·패키지 설치·유틸리티가 현재 도구들과 어디까지 겹치는가? |
+| [Nix](https://github.com/NixOS/nix) | 선언형 패키지·환경 관리 | 재현 가능한 개발 환경이 필요한 정도가 설정·학습 비용을 감당할 만큼 큰가? |
+| [pkgx](https://github.com/pkgxdev/pkgx) | 필요한 도구를 실행 환경과 함께 제공 | Homebrew·mise로 처리하는 흐름보다 간단해지는 작업이 있는가? |
+| [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) | Zsh 설정·플러그인 프레임워크 | 현재 셸 설정에서 프레임워크가 실제로 줄여 줄 관리 부담은 무엇인가? |
+| [Bash-it](https://github.com/Bash-it/bash-it) | Bash 설정·플러그인 프레임워크 | 현재 쓰는 Oh My Bash와 비교해 필요한 기능이나 유지 방식에 차이가 있는가? |
+| [Starship](https://github.com/starship/starship) | 크로스 셸 프롬프트 | Oh My Posh와 비교해 설정 이식성이나 필요한 기능에 차이가 있는가? |
+
+비교 기준으로 다시 확인할 현재 도구는 [Homebrew](https://github.com/Homebrew/brew), [mise](https://github.com/jdx/mise), [Atuin](https://github.com/atuinsh/atuin), [Oh My Posh](https://github.com/JanDeDobbeleer/oh-my-posh), [Oh My Bash](https://github.com/ohmybash/oh-my-bash)다. 이 목록은 순위가 아니며, 후보별 조사와 대표 작업 확인 뒤에 평가를 기록한다.
