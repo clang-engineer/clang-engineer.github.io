@@ -7,9 +7,7 @@ navigation: radar
 page_class: radar-page
 ---
 
-현재 공부 중인 기술 바깥의 흐름을 놓치지 않기 위한 기술 탐색 창구다.
-
-여기서는 깊게 공부하지 않는다. 새로운 기술·도구·개발 흐름을 발견하고, 반복해서 눈에 들어오는 대상이 생기면 그때 Roadmap이나 별도 글로 Zoom-in한다.
+개발 뉴스, 기술 커뮤니티, 오픈소스 프로젝트와 새로운 개발 도구를 탐색합니다.
 
 <style>
 .radar-facts {
@@ -178,19 +176,6 @@ page_class: radar-page
 .radar-source .radar-source-copy { min-width: 0; }
 .radar-source .radar-source-category { margin-bottom: .2rem; font-size: .72rem; }
 .radar-source-entry .radar-facts { padding: .25rem .9rem .75rem 3.6rem; }
-.radar-discovery .radar-method {
-  margin: 1rem 0 0;
-  font-size: .78rem;
-}
-.radar-principle {
-  margin-top: 1.5rem;
-  padding: .85rem 1rem;
-  border-left: 2px solid var(--main-border-color);
-  color: var(--text-muted-color);
-  font-size: .85rem;
-  line-height: 1.6;
-}
-.radar-principle strong { color: var(--text-color); }
 @media (max-width: 700px) {
   .radar-discovery-grid { grid-template-columns: 1fr; }
 }
@@ -318,7 +303,4 @@ page_class: radar-page
     {% endfor %}
   </div>
 
-  <p class="radar-method">작은 글씨는 공개 자료의 확인 시점·활동 지표다. 월 순방문 수는 운영자 발표치이며, 별점·구독자·이용자 수와 비교할 수 없다. 공개 자료가 없는 출처에는 수치를 붙이지 않았다.</p>
-
-  <aside class="radar-principle"><strong>사용 원칙</strong> · 여기서 발견한 기술을 바로 공부 목록에 넣지 않는다. 여러 경로에서 반복해서 보이거나 현재 문제와 연결될 때만 다음 탐색 대상으로 올린다.</aside>
 </section>
