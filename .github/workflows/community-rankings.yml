@@ -19,8 +19,17 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
+      - name: Checkout collector
+        uses: actions/checkout@v7
+        with:
+          repository: clang-engineer/ecosystem-rankings
+          ref: 2d11a317cd90ce45f7b0274d7241392ee7c84c6a
+          path: .community-collector
+          persist-credentials: false
       - name: Collect
-        run: npx --yes --package=github:clang-engineer/ecosystem-rankings#2d11a317cd90ce45f7b0274d7241392ee7c84c6a ecosystem-rankings community --limit 10
+        run: |
+          npm install --prefix .community-collector --omit=dev --no-audit --no-fund
+          node .community-collector/bin/cli.js community --limit 10
       - name: Commit data
         run: |
           git config user.name 'github-actions[bot]'
