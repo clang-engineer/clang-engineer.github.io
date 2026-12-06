@@ -23,13 +23,35 @@ ecosystems:
     searches:
       - "terminal emulator in:name,description"
       - "gpu accelerated terminal in:name,description"
-      - "terminal emulator topic:terminal"
+      - '"terminal emulator" in:description'
     name: Terminal Emulators
     source: github
     topic: terminal-emulator
+    repositories:
+      - kovidgoyal/kitty
     exclude:
       - Textualize/textual
       - Fincept-Corporation/FinceptTerminal
+      - altercation/solarized
+      - Gogh-Co/Gogh
+      - ChrisBuilds/terminaltexteffects
+      - Textualize/trogon
+      - Textualize/toolong
+      - openspug/spug
+      - HFO4/gameboy.live
+      - gabrielrcouto/php-terminal-gameboy-emulator
+      - cdleon/awesome-terminals
+      - Xed-Editor/Xed-Editor
+      - BlueM/cliclick
+      - gosuri/uiprogress
+      - npkgz/cli-progress
+      - libtcod/libtcod
+      - muesli/termenv
+      - Canop/termimad
+      - rensbreur/SwiftTUI
+      - ratatui/ratzilla
+      - termstandard/colors
+      - aws/amazon-q-developer-cli
     limit: 100
     min_stars: 1000
     exclude_patterns:
