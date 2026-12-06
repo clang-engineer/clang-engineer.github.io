@@ -8,8 +8,6 @@ redirect_from:
   - /browse/
 ---
 
-카테고리, 태그, 작성 시점으로 글을 찾아보세요.
-
 <div class="browse-menu">
 <a class="browse-entry" href="{{ '/categories/' | relative_url }}"><i class="fas fa-stream" aria-hidden="true"></i><span><strong>카테고리</strong><small>주제별로 글 찾기</small></span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
 <a class="browse-entry" href="{{ '/tags/' | relative_url }}"><i class="fas fa-tags" aria-hidden="true"></i><span><strong>태그</strong><small>키워드로 관련 글 찾기</small></span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
