@@ -195,10 +195,12 @@ ecosystems:
       - "tmux plugin in:name,description"
       - "tmux status bar in:name,description"
       - "tmux session manager in:name,description"
-      - "topic:tmux archived:false"
+      - "topic:tmux-plugin archived:false"
+      - 'tmux "sidebar" in:name,description archived:false'
+      - 'tmux "dashboard" in:description archived:false'
       - 'tmux "worktree" in:description archived:false'
       - 'tmux "agent" in:description archived:false'
-      - 'tmux "session" in:description archived:false'
+      - 'tmux "session manager" in:description archived:false'
     name: Tmux Ecosystem
     source: github
     topic: tmux-plugin
@@ -219,6 +221,17 @@ ecosystems:
     exclude:
       - tmux/tmux
       - rothgar/awesome-tmux
+      - herdrdev/herdr
+      - manaflow-ai/cmux
+      - kingToolbox/WindTerm
+      - psmux/psmux
+      - neurosnap/zmx
+      - aaronjanse/3mux
+      - martanne/abduco
+      - eugeneyan/news-agents
+      - qu8n/herdr-automatic-rename
+      - zszszszsz/.config
+      - CNTRUN/Termux-command
     exclude_patterns:
       - '^awesome[-_.]|\\bdotfiles?\\b'
     limit: 100
