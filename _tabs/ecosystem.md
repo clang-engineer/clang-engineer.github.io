@@ -66,14 +66,15 @@ redirect_from:
         "dotfiles-managers",
         "window-managers",
         "developer-color-themes",
-        "terminal-effects"
+        "development-environment-managers"
       ],
       "domain:development": [
-        "development-environment-managers",
+        "container-tui",
         "task-runners",
         "cli-benchmarking",
         "browser-automation",
-        "ai-coding-agents"
+        "ai-coding-agents",
+        "ai-agent-ecosystem"
       ]
     };
     const domains = {{ site.data.tool_domains | jsonify }};
@@ -107,10 +108,8 @@ redirect_from:
       groups.replaceChildren();
       const remaining = new Map(Array.from(select.options, option => [option.value, option]));
       remaining.delete('declarative-system-managers');
-      remaining.delete('theme-management');
-      remaining.delete('container-tui');
-      remaining.delete('ai-agent-ecosystem');
       remaining.delete('document-diagram-tools');
+      remaining.delete('terminal-effects');
       for (const [title, ids] of layout) {
         const options = [];
         for (const id of ids) {
