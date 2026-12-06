@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@7107ec95ede1cd17fe2472e4793c6ac9c2acc9dd/src/styles/explorer.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@9a142f4316769b8462cdcc15cdb74c237020284a/src/styles/explorer.css">
 <style>
   #devkit-root {
     --re-font: inherit;
@@ -9,7 +9,7 @@
     --re-line: var(--main-border-color, #dce0e5);
     --re-accent: var(--link-color, #448aff);
     --re-tint: var(--card-bg, var(--main-bg, #f5f5f5));
-    --re-edge: var(--main-border-color, #dce0e5);
+    --re-edge: color-mix(in srgb, var(--text-color, #747b86) 48%, var(--main-border-color, #dce0e5));
     --re-domain: var(--text-muted-color, #747b86);
     --re-root: var(--card-bg, var(--main-bg, #fff));
     --re-on-root: var(--text-color, inherit);
@@ -36,5 +36,5 @@
     if (!response.ok) return new Map();
     return radarMetadata(model, await response.json(), new URL("{{ '/assets/img/github-metadata.svg' | relative_url }}", document.baseURI).href);
   };
-  await import("https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@7107ec95ede1cd17fe2472e4793c6ac9c2acc9dd/src/element.js");
+  await import("https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@9a142f4316769b8462cdcc15cdb74c237020284a/src/element.js");
 </script>
