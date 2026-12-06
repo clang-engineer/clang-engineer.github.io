@@ -605,7 +605,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6469
+      "stars": 6468
     },
     "material": {
       "repositories": [
@@ -637,7 +637,7 @@
         "shaunsingh/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6927
+      "stars": 6928
     },
     "onedark": {
       "repositories": [
@@ -666,7 +666,7 @@
         "NLKNguyen/papercolor-theme"
       ],
       "representative": "NLKNguyen/papercolor-theme",
-      "stars": 2845
+      "stars": 2846
     },
     "rosepine": {
       "repositories": [
@@ -709,14 +709,14 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8383
+      "stars": 8386
     },
     "tomorrow": {
       "repositories": [
         "chriskempson/tomorrow-theme"
       ],
       "representative": "chriskempson/tomorrow-theme",
-      "stars": 13976
+      "stars": 13977
     },
     "zenbones": {
       "repositories": [
