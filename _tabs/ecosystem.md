@@ -13,7 +13,7 @@ redirect_from:
 
 개발 도구와 플러그인을 분야별로 발견하고, **GitHub Stars 변화**를 비교합니다.
 
-<ecosystem-rankings default-period="0" src="{{ '/data/rankings.json' | relative_url }}?v=20261125-plugin-framework-coverage"></ecosystem-rankings>
+<ecosystem-rankings default-period="0" src="{{ '/data/rankings.json' | relative_url }}?v={{ site.time | date: '%s' }}"></ecosystem-rankings>
 
 <script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@62dbd7214cdfdc8e4b5c5c9ebc7b78af6c8df5b5/viewer/element.js?v=20261123-ranking-skeleton"></script>
 
