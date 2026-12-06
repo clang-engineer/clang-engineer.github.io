@@ -15,7 +15,7 @@ redirect_from:
 
 <ecosystem-rankings default-period="0" src="{{ '/data/rankings.json' | relative_url }}?v=20261125-plugin-framework-coverage"></ecosystem-rankings>
 
-<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@5ff25c37f74bc2bebcc184d839dcced29dfd1bc0/viewer/element.js?v=20261123-ranking-skeleton"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@62dbd7214cdfdc8e4b5c5c9ebc7b78af6c8df5b5/viewer/element.js?v=20261123-ranking-skeleton"></script>
 
 <dialog id="ranking-category-dialog" aria-labelledby="ranking-category-heading">
   <form method="dialog" class="ranking-picker-header">
@@ -31,55 +31,6 @@ redirect_from:
   const groups = dialog.querySelector('.ranking-picker-groups');
 
   if (rankings && typeof dialog.showModal === 'function') {
-    const categoriesByDomain = {
-      "domain:terminal": [
-        "terminal-emulators",
-        "terminal-multiplexers",
-        "shell-environments",
-        "shell-prompts",
-        "cli-help"
-      ],
-      "domain:files": [
-        "cli-search-tools",
-        "fzf-ecosystem",
-        "terminal-file-managers",
-        "cli-file-text-utilities",
-        "cli-data-processing"
-      ],
-      "domain:editor": [
-        "terminal-editors"
-      ],
-      "domain:vcs": [
-        "git-tui"
-      ],
-      "domain:database": [
-        "cli-database-clients"
-      ],
-      "domain:operations": [
-        "terminal-system-monitors",
-        "log-viewers",
-        "cli-http-api-clients",
-        "secret-management"
-      ],
-      "domain:environment": [
-        "package-managers",
-        "dotfiles-managers",
-        "window-managers",
-        "developer-color-themes",
-        "development-environment-managers"
-      ],
-      "domain:development": [
-        "container-tui",
-        "task-runners",
-        "cli-benchmarking",
-        "browser-automation",
-        "ai-coding-agents",
-        "ai-agent-ecosystem"
-      ]
-    };
-    const domains = {{ site.data.tool_domains | jsonify }};
-    const layout = domains.map(({id, name}) => [name, categoriesByDomain[id] ?? []]);
-    layout.push(["플러그인", ["zsh-plugins", "fish-plugins", "neovim-plugins", "tmux-plugins", "yazi-plugins", "shell-plugins"]]);
     const categoryLabel = option => option?.textContent?.trim() || '분야 선택';
 
     function addGroup(title, options, selected) {
@@ -106,18 +57,14 @@ redirect_from:
 
     function openPicker(select) {
       groups.replaceChildren();
-      const remaining = new Map(Array.from(select.options, option => [option.value, option]));
-      for (const [title, ids] of layout) {
-        const options = [];
-        for (const id of ids) {
-          if (remaining.has(id)) {
-            options.push(remaining.get(id));
-            remaining.delete(id);
-          }
-        }
-        addGroup(title, options, select.value);
+      const sections = new Map();
+      for (const option of select.options) {
+        const parent = option.parentElement;
+        const title = parent?.tagName === 'OPTGROUP' ? parent.label : '기타 분야';
+        if (!sections.has(title)) sections.set(title, []);
+        sections.get(title).push(option);
       }
-      addGroup('기타 분야', [...remaining.values()], select.value);
+      for (const [title, options] of sections) addGroup(title, options, select.value);
       dialog.showModal();
       groups.querySelector('[aria-current="true"]')?.focus();
     }
