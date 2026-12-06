@@ -80,7 +80,7 @@ redirect_from:
     const domains = {{ site.data.tool_domains | jsonify }};
     const layout = domains.map(({id, name}) => [name, categoriesByDomain[id] ?? []]);
     layout.push(["플러그인", ["zsh-plugins", "fish-plugins", "neovim-plugins", "tmux-plugins", "yazi-plugins", "shell-plugins"]]);
-    const categoryLabels = new Map([['shell-plugins', 'Bash·Nushell 확장'], ['fish-plugins', 'Fish 플러그인'], ['zsh-plugins', 'Zsh 플러그인'], ['cli-help', '명령어 예시·치트시트'], ['fzf-ecosystem', 'fzf 연동 도구']]);
+    const categoryLabel = option => option?.textContent?.trim() || '분야 선택';
 
     function addGroup(title, options, selected) {
       if (!options.length) return;
@@ -93,7 +93,7 @@ redirect_from:
         const button = document.createElement('button');
         button.type = 'button';
         button.dataset.rankingCategory = option.value;
-        button.textContent = categoryLabels.get(option.value) ?? option.textContent;
+        button.textContent = categoryLabel(option);
         if (option.value === selected) {
           button.setAttribute('aria-current', 'true');
           button.setAttribute('autofocus', '');
@@ -107,9 +107,6 @@ redirect_from:
     function openPicker(select) {
       groups.replaceChildren();
       const remaining = new Map(Array.from(select.options, option => [option.value, option]));
-      remaining.delete('declarative-system-managers');
-      remaining.delete('document-diagram-tools');
-      remaining.delete('terminal-effects');
       for (const [title, ids] of layout) {
         const options = [];
         for (const id of ids) {
@@ -127,16 +124,27 @@ redirect_from:
 
     function enhanceSelect() {
       const select = rankings.querySelector('select[data-category]');
-      if (!select || select.parentElement.nextElementSibling?.matches('.ranking-picker-trigger')) return;
+      if (!select) return;
+      const existing = select.parentElement.nextElementSibling;
+      if (existing?.matches('.ranking-picker-trigger')) {
+        const current = existing.querySelector('.ranking-picker-current');
+        const name = categoryLabel(select.selectedOptions[0]);
+        if (current && current.textContent !== name) current.textContent = name;
+        return;
+      }
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'ranking-picker-trigger';
       const current = document.createElement('span');
-      current.textContent = categoryLabels.get(select.value) ?? select.selectedOptions[0]?.textContent ?? '분야 선택';
+      current.className = 'ranking-picker-current';
+      current.textContent = categoryLabel(select.selectedOptions[0]);
       const caption = document.createElement('span');
       caption.className = 'ranking-picker-caption';
       caption.textContent = '분야';
       button.append(caption, current);
+      select.addEventListener('change', () => {
+        current.textContent = categoryLabel(select.selectedOptions[0]);
+      });
       button.setAttribute('aria-haspopup', 'dialog');
       button.setAttribute('aria-controls', dialog.id);
       button.addEventListener('click', () => openPicker(select));
