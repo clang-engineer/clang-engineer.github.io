@@ -17,7 +17,7 @@ redirect_from:
 <style>
 .browse-menu {
   display: grid;
-  gap: 0.75rem;
+  gap: 0;
   margin: 1.5rem 0;
 }
 .browse-menu .browse-entry {
@@ -25,9 +25,10 @@ redirect_from:
   align-items: center;
   gap: 1rem;
   padding: 1rem 1.25rem;
-  border: 1px solid var(--main-border-color);
-  border-radius: 0.5rem;
-  background: var(--card-bg);
+  border: 0;
+  border-bottom: 1px solid var(--main-border-color);
+  border-radius: 0;
+  background: transparent;
   color: var(--text-color);
   text-decoration: none;
 }
@@ -44,7 +45,7 @@ redirect_from:
 }
 .browse-menu .browse-entry:hover,
 .browse-menu .browse-entry:focus-visible {
-  border-color: var(--link-color);
+  background: color-mix(in srgb, var(--text-color) 5%, transparent);
   color: var(--link-color);
 }
 .browse-entry > .fa-chevron-right {
