@@ -457,3 +457,8 @@ body:has(#rp-detail[open]) {
     transition: none;
   }
 }
+
+/* Shared minimal dialog action */
+#rp-detail .rp-close { display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; padding:0; border:0; border-radius:6px; background:transparent; color:var(--text-muted-color); cursor:pointer; }
+#rp-detail .rp-close:hover { background:color-mix(in srgb,currentColor 9%,transparent); color:var(--text-color); }
+#rp-detail .rp-close:focus-visible { outline:2px solid var(--link-color); outline-offset:2px; }
