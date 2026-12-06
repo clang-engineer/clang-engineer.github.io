@@ -3,6 +3,7 @@ viewer:
 periods: [0, 7, 30, 90]
 ecosystems:
   - id: terminal-file-managers
+    group: 파일·탐색
     discovery: topic
     searches:
       - "terminal file manager in:name,description"
@@ -17,6 +18,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: terminal-emulators
+    group: 터미널·셸
     discovery: topic
     searches:
       - "terminal emulator in:name,description"
@@ -33,6 +35,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:TUI|terminal user interface) (?:framework|library)\b'
   - id: terminal-multiplexers
+    group: 터미널·셸
     discovery: topic
     readme_searches:
       - "terminal multiplexer"
@@ -51,6 +54,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: developer-color-themes
+    group: 개발 환경
     name: Developer Color Themes
     source: github
     discovery: topic
@@ -81,6 +85,7 @@ ecosystems:
       - '\b(?:collection of wallpapers|find your next .{0,20}colou?r\s*s?cheme|design system into an agent plugin)\b'
       - '\b(?:customize .{0,30}system prompts|enable Acrylic|Solidity language support)\b'
   - id: shell-prompts
+    group: 터미널·셸
     name: Shell Prompts
     source: github
     discovery: topic
@@ -95,6 +100,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: window-managers
+    group: 개발 환경
     discovery: topic
     searches:
       - "tiling window manager in:name,description"
@@ -108,6 +114,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: cli-search-tools
+    group: 파일·탐색
     discovery: topic
     searches:
       - 'topic:fuzzy-finder'
@@ -128,6 +135,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:job search|career management|AI chat|chatbot|Vim plugin)\b'
   - id: neovim-plugins
+    group: 플러그인
     discovery: topic
     searches:
       - "neovim plugin in:name,description"
@@ -147,6 +155,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: tmux-plugins
+    group: 플러그인
     discovery: topic
     searches:
       - "tmux plugin in:name,description"
@@ -165,6 +174,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: yazi-plugins
+    group: 플러그인
     name: Yazi Plugins
     source: github
     discovery: topic
@@ -194,6 +204,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: fzf-ecosystem
+    group: 파일·탐색
     name: fzf Ecosystem
     source: github
     discovery: topic
@@ -228,6 +239,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: shell-environments
+    group: 터미널·셸
     name: Shells
     source: github
     discovery: curated
@@ -247,6 +259,7 @@ ecosystems:
       - tcsh-org/tcsh
       - ibara/oksh
   - id: zsh-plugins
+    group: 플러그인
     name: Zsh Plugins
     source: github
     discovery: topic
@@ -279,6 +292,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: fish-plugins
+    group: 플러그인
     name: Fish Plugins
     source: github
     discovery: topic
@@ -311,6 +325,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: shell-plugins
+    group: 플러그인
     name: Other Shell Plugins
     source: github
     discovery: topic
@@ -439,6 +454,7 @@ ecosystems:
       - oldratlee/hacker-quotes
       - TunaCuma/zsh-vi-man
   - id: git-tui
+    group: 에디터·Git
     discovery: topic
     searches:
       - '"git tui" in:name,description'
@@ -460,6 +476,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:REST API client|API client|HTTP client)\b'
   - id: log-viewers
+    group: 데이터·운영
     name: Log Viewers & Analyzers
     source: github
     discovery: topic
@@ -478,6 +495,7 @@ ecosystems:
     min_stars: 1000
 
   - id: terminal-system-monitors
+    group: 데이터·운영
     discovery: topic
     searches:
       - 'topic:system-monitoring topic:tui archived:false'
@@ -501,6 +519,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:desktop widget|menu bar|menubar|system tray|taskbar|phone simulator|smart screen)\b'
   - id: terminal-editors
+    group: 에디터·Git
     discovery: topic
     searches:
       - "terminal text editor in:name,description"
@@ -514,6 +533,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: cli-database-clients
+    group: 데이터·운영
     discovery: topic
     searches:
       - '"terminal database client" in:description'
@@ -534,6 +554,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:GUI|desktop|web-based) (?:SQL|database) (?:client|manager|tool)\b'
   - id: cli-http-api-clients
+    group: 데이터·운영
     name: CLI HTTP & API Clients
     source: github
     discovery: topic
@@ -554,6 +575,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: ai-coding-agents
+    group: AI·자동화
     discovery: topic
     searches:
       - '"coding agent" in:name,description archived:false'
@@ -576,6 +598,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: ai-agent-ecosystem
+    group: AI·자동화
     discovery: topic
     searches:
       - "ai agent framework in:name,description"
@@ -596,6 +619,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: package-managers
+    group: 개발 환경
     name: System Package Managers
     source: github
     discovery: topic
@@ -611,6 +635,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: development-environment-managers
+    group: 개발 환경
     name: Development Environment Managers
     source: github
     discovery: topic
@@ -628,6 +653,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: dotfiles-managers
+    group: 개발 환경
     name: Dotfiles Managers
     source: github
     discovery: topic
@@ -643,6 +669,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: cli-data-processing
+    group: 파일·탐색
     name: Data Processing
     source: github
     discovery: topic
@@ -666,6 +693,7 @@ ecosystems:
     min_stars: 1000
 
   - id: cli-file-text-utilities
+    group: 파일·탐색
     name: File & Text Utilities
     source: github
     discovery: topic
@@ -690,6 +718,7 @@ ecosystems:
     min_stars: 1000
 
   - id: browser-automation
+    group: AI·자동화
     name: Browser Automation
     source: github
     discovery: topic
@@ -706,6 +735,7 @@ ecosystems:
     min_stars: 1000
 
   - id: cli-benchmarking
+    group: 개발 환경
     name: Benchmarking
     source: github
     discovery: topic
@@ -721,6 +751,7 @@ ecosystems:
     min_stars: 1000
 
   - id: secret-management
+    group: 데이터·운영
     name: Secret Management
     source: github
     discovery: topic
@@ -736,6 +767,7 @@ ecosystems:
     min_stars: 1000
 
   - id: task-runners
+    group: 개발 환경
     name: Task Runners
     source: github
     discovery: topic
@@ -751,6 +783,7 @@ ecosystems:
     min_stars: 1000
 
   - id: cli-help
+    group: 터미널·셸
     name: Command Help
     source: github
     discovery: topic
@@ -762,6 +795,7 @@ ecosystems:
     min_stars: 1000
 
   - id: container-tui
+    group: 데이터·운영
     name: Container TUI
     source: github
     discovery: topic
