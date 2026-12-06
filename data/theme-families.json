@@ -548,7 +548,7 @@
         "dracula/dracula-theme"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23629
+      "stars": 23630
     },
     "edge": {
       "repositories": [
@@ -562,7 +562,7 @@
         "sainnhe/everforest"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4297
+      "stars": 4298
     },
     "flexoki": {
       "repositories": [
@@ -681,7 +681,7 @@
         "sindresorhus/hyper-snazzy"
       ],
       "representative": "sindresorhus/iterm2-snazzy",
-      "stars": 1572
+      "stars": 1573
     },
     "solarized": {
       "repositories": [
@@ -709,7 +709,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8382
+      "stars": 8383
     },
     "tomorrow": {
       "repositories": [
