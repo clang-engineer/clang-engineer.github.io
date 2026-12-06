@@ -12,7 +12,7 @@ navigation: devkit
 <link rel="stylesheet" href="{{ site.data.resource_previews.font_stylesheet | escape }}">
 
 <div id="resource-previews" class="resource-previews">
-  <p class="rp-intro">글자 모양을 둘러보세요. 견본을 누르면 크게 보고, 특징과 공식 사이트를 확인할 수 있습니다.</p>
+  <p class="rp-intro">견본을 선택하면 상세 정보와 공식 사이트를 확인할 수 있습니다.</p>
   <noscript><p>JavaScript 없이도 견본과 아래 자료의 공식 링크를 볼 수 있습니다. 큰 견본과 상세 보기를 열려면 JavaScript가 필요합니다.</p></noscript>
 
   <section id="rp-fonts" aria-label="폰트 견본">
