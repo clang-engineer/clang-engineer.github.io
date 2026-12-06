@@ -15,7 +15,7 @@ redirect_from:
 
 <ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="0" src="{{ '/data/rankings.json' | relative_url }}?v={{ site.time | date: '%s' }}"></ecosystem-rankings>
 
-<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@1a7bd6fab7cea9f7a58dd4b107c77ffecb94d769/viewer/element.js?v=20261123-ranking-skeleton"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@4f5439eb626a0aaf91eebcff9ab14faf9ad03561/viewer/element.js?v=20261123-ranking-skeleton"></script>
 
 <dialog id="ranking-category-dialog" aria-labelledby="ranking-category-heading">
   <form method="dialog" class="ranking-picker-header">
