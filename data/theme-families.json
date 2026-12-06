@@ -541,42 +541,42 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19993
+      "stars": 19992
     },
     "dracula": {
       "repositories": [
         "dracula/dracula-theme"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23628
+      "stars": 23629
     },
     "edge": {
       "repositories": [
         "sainnhe/edge"
       ],
       "representative": "sainnhe/edge",
-      "stars": 1044
+      "stars": 1045
     },
     "everforest": {
       "repositories": [
         "sainnhe/everforest"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4298
+      "stars": 4297
     },
     "flexoki": {
       "repositories": [
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3894
+      "stars": 3896
     },
     "github": {
       "repositories": [
         "projekt0n/github-nvim-theme"
       ],
       "representative": "projekt0n/github-nvim-theme",
-      "stars": 2476
+      "stars": 2477
     },
     "gotham": {
       "repositories": [
@@ -591,7 +591,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15851
+      "stars": 15858
     },
     "jellybeans": {
       "repositories": [
@@ -605,14 +605,14 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6468
+      "stars": 6469
     },
     "material": {
       "repositories": [
         "marko-cerovac/material.nvim"
       ],
       "representative": "marko-cerovac/material.nvim",
-      "stars": 1095
+      "stars": 1094
     },
     "molokai": {
       "repositories": [
@@ -645,7 +645,7 @@
         "navarasu/onedark.nvim"
       ],
       "representative": "joshdick/onedark.vim",
-      "stars": 4006
+      "stars": 4005
     },
     "onehalf": {
       "repositories": [
@@ -659,7 +659,7 @@
         "nyoom-engineering/oxocarbon.nvim"
       ],
       "representative": "nyoom-engineering/oxocarbon.nvim",
-      "stars": 1649
+      "stars": 1648
     },
     "papercolor": {
       "repositories": [
@@ -688,7 +688,7 @@
         "altercation/solarized"
       ],
       "representative": "altercation/solarized",
-      "stars": 16022
+      "stars": 16021
     },
     "spacegray": {
       "repositories": [
@@ -709,7 +709,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8369
+      "stars": 8382
     },
     "tomorrow": {
       "repositories": [
