@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T03:13:25.175Z",
+  "updatedAt": "2026-12-07T14:12:24.188Z",
   "failures": 0,
   "projects": {
     "sxyazi/yazi": {
-      "checkedAt": "2026-12-06T03:10:54.611Z",
+      "checkedAt": "2026-12-07T14:08:49.099Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -36,7 +36,7 @@
       ]
     },
     "yorukot/superfile": {
-      "checkedAt": "2026-12-06T03:10:55.058Z",
+      "checkedAt": "2026-12-07T14:08:50.079Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -59,7 +59,7 @@
       ]
     },
     "jarun/nnn": {
-      "checkedAt": "2026-12-06T03:10:55.535Z",
+      "checkedAt": "2026-12-07T14:08:52.234Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -316,7 +316,7 @@
       ]
     },
     "gokcehan/lf": {
-      "checkedAt": "2026-12-06T03:10:55.977Z",
+      "checkedAt": "2026-12-07T14:08:53.862Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -357,7 +357,7 @@
       ]
     },
     "kamiyaa/joshuto": {
-      "checkedAt": "2026-12-06T03:10:56.650Z",
+      "checkedAt": "2026-12-07T14:08:54.445Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -371,7 +371,7 @@
       ]
     },
     "antonmedv/walk": {
-      "checkedAt": "2026-12-06T03:10:57.100Z",
+      "checkedAt": "2026-12-07T14:08:55.304Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -421,15 +421,15 @@
       ]
     },
     "coderaiser/cloudcmd": {
-      "checkedAt": "2026-12-06T03:10:57.569Z",
+      "checkedAt": "2026-12-07T14:08:55.969Z",
       "posts": []
     },
     "mikavilpas/yazi.nvim": {
-      "checkedAt": "2026-12-06T03:10:58.008Z",
+      "checkedAt": "2026-12-07T14:10:15.168Z",
       "posts": []
     },
     "leo-arch/clifm": {
-      "checkedAt": "2026-12-06T03:10:58.500Z",
+      "checkedAt": "2026-12-07T14:08:56.612Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -506,7 +506,7 @@
       ]
     },
     "timhartmann7/omnyssh": {
-      "checkedAt": "2026-12-06T03:10:58.932Z",
+      "checkedAt": "2026-12-07T14:08:58.050Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -520,7 +520,7 @@
       ]
     },
     "alacritty/alacritty": {
-      "checkedAt": "2026-12-06T03:10:59.580Z",
+      "checkedAt": "2026-12-07T14:08:58.665Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -642,7 +642,7 @@
       ]
     },
     "termux/termux-app": {
-      "checkedAt": "2026-12-06T03:11:00.014Z",
+      "checkedAt": "2026-12-07T14:08:59.797Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -701,7 +701,7 @@
       ]
     },
     "ghostty-org/ghostty": {
-      "checkedAt": "2026-12-06T03:11:00.683Z",
+      "checkedAt": "2026-12-07T14:09:00.733Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -895,7 +895,7 @@
       ]
     },
     "wezterm/wezterm": {
-      "checkedAt": "2026-12-06T03:11:01.249Z",
+      "checkedAt": "2026-12-07T14:09:02.061Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -909,7 +909,7 @@
       ]
     },
     "swordfish90/cool-retro-term": {
-      "checkedAt": "2026-12-06T03:11:01.926Z",
+      "checkedAt": "2026-12-07T14:09:03.020Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1040,7 +1040,7 @@
       ]
     },
     "yudai/gotty": {
-      "checkedAt": "2026-12-06T03:11:02.373Z",
+      "checkedAt": "2026-12-07T14:09:03.955Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1117,7 +1117,7 @@
       ]
     },
     "gnachman/iterm2": {
-      "checkedAt": "2026-12-06T03:11:03.025Z",
+      "checkedAt": "2026-12-07T14:09:05.284Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1131,7 +1131,7 @@
       ]
     },
     "altercation/solarized": {
-      "checkedAt": "2026-12-06T03:11:03.540Z",
+      "checkedAt": "2026-12-07T14:09:20.935Z",
       "posts": []
     },
     "openspug/spug": {
@@ -1143,7 +1143,7 @@
       "posts": []
     },
     "herdrdev/herdr": {
-      "checkedAt": "2026-12-06T03:11:04.912Z",
+      "checkedAt": "2026-12-07T14:09:09.596Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1166,7 +1166,7 @@
       ]
     },
     "tmux/tmux": {
-      "checkedAt": "2026-12-06T03:11:05.457Z",
+      "checkedAt": "2026-12-07T14:09:10.407Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1261,7 +1261,7 @@
       ]
     },
     "zellij-org/zellij": {
-      "checkedAt": "2026-12-06T03:11:05.899Z",
+      "checkedAt": "2026-12-07T14:09:11.371Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1374,7 +1374,7 @@
       ]
     },
     "manaflow-ai/cmux": {
-      "checkedAt": "2026-12-06T03:11:06.427Z",
+      "checkedAt": "2026-12-07T14:09:12.943Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1388,11 +1388,11 @@
       ]
     },
     "binaricat/netcatty": {
-      "checkedAt": "2026-12-06T03:11:06.943Z",
+      "checkedAt": "2026-12-07T14:09:08.005Z",
       "posts": []
     },
     "gaurav-gosain/tuios": {
-      "checkedAt": "2026-12-06T03:11:07.384Z",
+      "checkedAt": "2026-12-07T14:09:13.781Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1406,19 +1406,19 @@
       ]
     },
     "outsourc-e/hermes-workspace": {
-      "checkedAt": "2026-12-06T03:11:07.835Z",
+      "checkedAt": "2026-12-07T14:09:14.724Z",
       "posts": []
     },
     "acassen/keepalived": {
-      "checkedAt": "2026-12-06T03:11:08.285Z",
+      "checkedAt": "2026-12-07T14:09:17.459Z",
       "posts": []
     },
     "psmux/psmux": {
-      "checkedAt": "2026-12-06T03:11:08.722Z",
+      "checkedAt": "2026-12-07T14:09:18.463Z",
       "posts": []
     },
     "dracula/dracula-theme": {
-      "checkedAt": "2026-12-06T03:11:09.217Z",
+      "checkedAt": "2026-12-07T14:09:19.376Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1432,7 +1432,7 @@
       ]
     },
     "catppuccin/catppuccin": {
-      "checkedAt": "2026-12-06T03:11:09.647Z",
+      "checkedAt": "2026-12-07T14:09:20.136Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1455,7 +1455,7 @@
       ]
     },
     "morhetz/gruvbox": {
-      "checkedAt": "2026-12-06T03:11:10.101Z",
+      "checkedAt": "2026-12-07T14:09:21.564Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1469,7 +1469,7 @@
       ]
     },
     "chriskempson/tomorrow-theme": {
-      "checkedAt": "2026-12-06T03:11:10.538Z",
+      "checkedAt": "2026-12-07T14:09:22.117Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1492,23 +1492,23 @@
       ]
     },
     "bwya77/vscode-dark-islands": {
-      "checkedAt": "2026-12-06T03:11:10.968Z",
+      "checkedAt": "2026-12-07T14:09:23.981Z",
       "posts": []
     },
     "folke/tokyonight.nvim": {
-      "checkedAt": "2026-12-06T03:11:11.399Z",
+      "checkedAt": "2026-12-07T14:09:24.563Z",
       "posts": []
     },
     "catppuccin/nvim": {
-      "checkedAt": "2026-12-06T03:11:11.839Z",
+      "checkedAt": "2026-12-07T14:09:25.156Z",
       "posts": []
     },
     "sublimetext/spacegray": {
-      "checkedAt": "2026-12-06T03:11:12.285Z",
+      "checkedAt": "2026-12-07T14:09:26.096Z",
       "posts": []
     },
     "nordtheme/nord": {
-      "checkedAt": "2026-12-06T03:11:12.767Z",
+      "checkedAt": "2026-12-07T14:09:26.818Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1522,7 +1522,7 @@
       ]
     },
     "starship/starship": {
-      "checkedAt": "2026-12-06T03:11:13.258Z",
+      "checkedAt": "2026-12-07T14:09:27.443Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1581,7 +1581,7 @@
       ]
     },
     "romkatv/powerlevel10k": {
-      "checkedAt": "2026-12-06T03:11:13.786Z",
+      "checkedAt": "2026-12-07T14:09:28.462Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1658,7 +1658,7 @@
       ]
     },
     "jandedobbeleer/oh-my-posh": {
-      "checkedAt": "2026-12-06T03:11:14.562Z",
+      "checkedAt": "2026-12-07T14:09:29.183Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1690,11 +1690,11 @@
       ]
     },
     "spaceship-prompt/spaceship-prompt": {
-      "checkedAt": "2026-12-06T03:11:14.989Z",
+      "checkedAt": "2026-12-07T14:09:29.782Z",
       "posts": []
     },
     "sindresorhus/pure": {
-      "checkedAt": "2026-12-06T03:11:15.477Z",
+      "checkedAt": "2026-12-07T14:09:30.359Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1726,11 +1726,11 @@
       ]
     },
     "b-ryan/powerline-shell": {
-      "checkedAt": "2026-12-06T03:11:15.915Z",
+      "checkedAt": "2026-12-07T14:09:31.353Z",
       "posts": []
     },
     "liquidprompt/liquidprompt": {
-      "checkedAt": "2026-12-06T03:11:16.350Z",
+      "checkedAt": "2026-12-07T14:09:31.906Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1744,15 +1744,15 @@
       ]
     },
     "ilancosman/tide": {
-      "checkedAt": "2026-12-06T03:11:16.804Z",
+      "checkedAt": "2026-12-07T14:09:32.397Z",
       "posts": []
     },
     "agnoster/agnoster-zsh-theme": {
-      "checkedAt": "2026-12-06T03:11:17.265Z",
+      "checkedAt": "2026-12-07T14:09:32.970Z",
       "posts": []
     },
     "justjanne/powerline-go": {
-      "checkedAt": "2026-12-06T03:11:17.731Z",
+      "checkedAt": "2026-12-07T14:09:34.043Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1766,7 +1766,7 @@
       ]
     },
     "asmvik/yabai": {
-      "checkedAt": "2026-12-06T03:11:18.154Z",
+      "checkedAt": "2026-12-07T14:09:35.517Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1789,7 +1789,7 @@
       ]
     },
     "niri-wm/niri": {
-      "checkedAt": "2026-12-06T03:11:18.596Z",
+      "checkedAt": "2026-12-07T14:09:36.288Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1803,7 +1803,7 @@
       ]
     },
     "nikitabobko/aerospace": {
-      "checkedAt": "2026-12-06T03:11:19.105Z",
+      "checkedAt": "2026-12-07T14:09:36.915Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1889,7 +1889,7 @@
       ]
     },
     "eythaann/seelen-ui": {
-      "checkedAt": "2026-12-06T03:11:19.526Z",
+      "checkedAt": "2026-12-07T14:09:37.752Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1903,7 +1903,7 @@
       ]
     },
     "ianyh/amethyst": {
-      "checkedAt": "2026-12-06T03:11:19.960Z",
+      "checkedAt": "2026-12-07T14:09:38.786Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -1953,7 +1953,7 @@
       ]
     },
     "lgug2z/komorebi": {
-      "checkedAt": "2026-12-06T03:11:20.408Z",
+      "checkedAt": "2026-12-07T14:09:39.332Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2039,7 +2039,7 @@
       ]
     },
     "polybar/polybar": {
-      "checkedAt": "2026-12-06T03:11:20.971Z",
+      "checkedAt": "2026-12-07T14:09:40.570Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2062,7 +2062,7 @@
       ]
     },
     "glzr-io/glazewm": {
-      "checkedAt": "2026-12-06T03:11:21.496Z",
+      "checkedAt": "2026-12-07T14:09:41.552Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2085,7 +2085,7 @@
       ]
     },
     "felixkratz/sketchybar": {
-      "checkedAt": "2026-12-06T03:11:21.925Z",
+      "checkedAt": "2026-12-07T14:09:42.668Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2171,11 +2171,11 @@
       ]
     },
     "i3/i3": {
-      "checkedAt": "2026-12-06T03:11:22.393Z",
+      "checkedAt": "2026-12-07T14:09:44.054Z",
       "posts": []
     },
     "junegunn/fzf": {
-      "checkedAt": "2026-12-06T03:11:22.855Z",
+      "checkedAt": "2026-12-07T14:09:44.962Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2423,7 +2423,7 @@
       ]
     },
     "burntsushi/ripgrep": {
-      "checkedAt": "2026-12-06T03:11:23.337Z",
+      "checkedAt": "2026-12-07T14:09:45.743Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2662,11 +2662,11 @@
       ]
     },
     "xerj-org/xerj": {
-      "checkedAt": "2026-12-06T03:11:23.881Z",
+      "checkedAt": "2026-12-07T14:09:46.354Z",
       "posts": []
     },
     "majd/ipatool": {
-      "checkedAt": "2026-12-06T03:11:24.327Z",
+      "checkedAt": "2026-12-07T14:09:48.265Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2680,7 +2680,7 @@
       ]
     },
     "sweepai/sweep": {
-      "checkedAt": "2026-12-06T03:11:24.801Z",
+      "checkedAt": "2026-12-07T14:09:49.612Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2721,7 +2721,7 @@
       ]
     },
     "kien/ctrlp.vim": {
-      "checkedAt": "2026-12-06T03:11:25.228Z",
+      "checkedAt": "2026-12-07T14:09:51.332Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2744,11 +2744,11 @@
       ]
     },
     "skim-rs/skim": {
-      "checkedAt": "2026-12-06T03:11:25.653Z",
+      "checkedAt": "2026-12-07T14:09:52.017Z",
       "posts": []
     },
     "minishlab/semble": {
-      "checkedAt": "2026-12-06T03:11:26.135Z",
+      "checkedAt": "2026-12-07T14:09:52.612Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2780,7 +2780,7 @@
       ]
     },
     "alexpasmantier/television": {
-      "checkedAt": "2026-12-06T03:11:26.587Z",
+      "checkedAt": "2026-12-07T14:09:53.060Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2803,11 +2803,11 @@
       ]
     },
     "pawanosman/opencursor": {
-      "checkedAt": "2026-12-06T03:11:27.014Z",
+      "checkedAt": "2026-12-07T14:09:53.585Z",
       "posts": []
     },
     "junegunn/vim-plug": {
-      "checkedAt": "2026-12-06T03:11:27.455Z",
+      "checkedAt": "2026-12-07T14:09:54.062Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2848,7 +2848,7 @@
       ]
     },
     "lazyvim/lazyvim": {
-      "checkedAt": "2026-12-06T03:11:27.933Z",
+      "checkedAt": "2026-12-07T14:09:55.369Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2862,7 +2862,7 @@
       ]
     },
     "neoclide/coc.nvim": {
-      "checkedAt": "2026-12-06T03:11:28.697Z",
+      "checkedAt": "2026-12-07T14:09:55.914Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2939,11 +2939,11 @@
       ]
     },
     "folke/lazy.nvim": {
-      "checkedAt": "2026-12-06T03:11:29.122Z",
+      "checkedAt": "2026-12-07T14:09:56.472Z",
       "posts": []
     },
     "nvim-telescope/telescope.nvim": {
-      "checkedAt": "2026-12-06T03:11:29.561Z",
+      "checkedAt": "2026-12-07T14:09:56.921Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -2984,7 +2984,7 @@
       ]
     },
     "nvim-treesitter/nvim-treesitter": {
-      "checkedAt": "2026-12-06T03:11:30.073Z",
+      "checkedAt": "2026-12-07T14:09:57.945Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3025,7 +3025,7 @@
       ]
     },
     "astronvim/astronvim": {
-      "checkedAt": "2026-12-06T03:11:30.509Z",
+      "checkedAt": "2026-12-07T14:09:58.543Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3057,7 +3057,7 @@
       ]
     },
     "dense-analysis/ale": {
-      "checkedAt": "2026-12-06T03:11:31.376Z",
+      "checkedAt": "2026-12-07T14:09:59.077Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3098,7 +3098,7 @@
       ]
     },
     "tmux-plugins/tpm": {
-      "checkedAt": "2026-12-06T03:11:32.816Z",
+      "checkedAt": "2026-12-07T14:10:00.115Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3112,7 +3112,7 @@
       ]
     },
     "powerline/powerline": {
-      "checkedAt": "2026-12-06T03:11:33.387Z",
+      "checkedAt": "2026-12-07T14:10:00.706Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3126,7 +3126,7 @@
       ]
     },
     "tmux-plugins/tmux-resurrect": {
-      "checkedAt": "2026-12-06T03:11:33.812Z",
+      "checkedAt": "2026-12-07T14:10:02.412Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3196,39 +3196,39 @@
       "posts": []
     },
     "yazi-rs/plugins": {
-      "checkedAt": "2026-12-06T03:11:37.468Z",
+      "checkedAt": "2026-12-07T14:10:15.690Z",
       "posts": []
     },
     "ndtoan96/ouch.yazi": {
-      "checkedAt": "2026-12-06T03:11:37.908Z",
+      "checkedAt": "2026-12-07T14:10:16.157Z",
       "posts": []
     },
     "dedukun/bookmarks.yazi": {
-      "checkedAt": "2026-12-06T03:11:38.342Z",
+      "checkedAt": "2026-12-07T14:10:17.045Z",
       "posts": []
     },
     "wylie102/duckdb.yazi": {
-      "checkedAt": "2026-12-06T03:11:38.841Z",
+      "checkedAt": "2026-12-07T14:10:18.348Z",
       "posts": []
     },
     "imsi32/yatline.yazi": {
-      "checkedAt": "2026-12-06T03:11:39.259Z",
+      "checkedAt": "2026-12-07T14:10:18.997Z",
       "posts": []
     },
     "rolv-apneseth/starship.yazi": {
-      "checkedAt": "2026-12-06T03:11:39.735Z",
+      "checkedAt": "2026-12-07T14:10:20.857Z",
       "posts": []
     },
     "kkv9/compress.yazi": {
-      "checkedAt": "2026-12-06T03:11:40.196Z",
+      "checkedAt": "2026-12-07T14:10:21.333Z",
       "posts": []
     },
     "dedukun/relative-motions.yazi": {
-      "checkedAt": "2026-12-06T03:11:40.643Z",
+      "checkedAt": "2026-12-07T14:10:21.848Z",
       "posts": []
     },
     "reledia/glow.yazi": {
-      "checkedAt": "2026-12-06T03:11:41.103Z",
+      "checkedAt": "2026-12-07T14:10:22.365Z",
       "posts": []
     },
     "h-hg/yamb.yazi": {
@@ -3236,7 +3236,7 @@
       "posts": []
     },
     "ajeetdsouza/zoxide": {
-      "checkedAt": "2026-12-06T03:11:42.110Z",
+      "checkedAt": "2026-12-07T14:10:23.719Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3313,7 +3313,7 @@
       ]
     },
     "denisidoro/navi": {
-      "checkedAt": "2026-12-06T03:11:42.601Z",
+      "checkedAt": "2026-12-07T14:10:24.312Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3345,7 +3345,7 @@
       ]
     },
     "pystardust/ani-cli": {
-      "checkedAt": "2026-12-06T03:11:43.053Z",
+      "checkedAt": "2026-12-07T14:10:24.829Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3368,7 +3368,7 @@
       ]
     },
     "junegunn/fzf.vim": {
-      "checkedAt": "2026-12-06T03:11:43.881Z",
+      "checkedAt": "2026-12-07T14:10:25.356Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3382,7 +3382,7 @@
       ]
     },
     "wfxr/forgit": {
-      "checkedAt": "2026-12-06T03:11:44.308Z",
+      "checkedAt": "2026-12-07T14:10:25.860Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3405,7 +3405,7 @@
       ]
     },
     "aloxaf/fzf-tab": {
-      "checkedAt": "2026-12-06T03:11:44.740Z",
+      "checkedAt": "2026-12-07T14:10:06.946Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3428,11 +3428,11 @@
       ]
     },
     "ibhagwan/fzf-lua": {
-      "checkedAt": "2026-12-06T03:11:45.173Z",
+      "checkedAt": "2026-12-07T14:10:26.342Z",
       "posts": []
     },
     "pystardust/ytfzf": {
-      "checkedAt": "2026-12-06T03:11:45.583Z",
+      "checkedAt": "2026-12-07T14:10:27.000Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3473,7 +3473,7 @@
       ]
     },
     "skywind3000/z.lua": {
-      "checkedAt": "2026-12-06T03:11:46.061Z",
+      "checkedAt": "2026-12-07T14:10:27.464Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3505,11 +3505,11 @@
       ]
     },
     "babarot/enhancd": {
-      "checkedAt": "2026-12-06T03:11:46.524Z",
+      "checkedAt": "2026-12-07T14:10:29.220Z",
       "posts": []
     },
     "powershell/powershell": {
-      "checkedAt": "2026-12-06T03:11:47.002Z",
+      "checkedAt": "2026-12-07T14:10:29.751Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3775,7 +3775,7 @@
       ]
     },
     "nushell/nushell": {
-      "checkedAt": "2026-12-06T03:11:47.492Z",
+      "checkedAt": "2026-12-07T14:10:30.284Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -3825,7 +3825,7 @@
       ]
     },
     "fish-shell/fish-shell": {
-      "checkedAt": "2026-12-06T03:11:48.201Z",
+      "checkedAt": "2026-12-07T14:10:30.775Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4100,7 +4100,7 @@
       ]
     },
     "xonsh/xonsh": {
-      "checkedAt": "2026-12-06T03:11:48.667Z",
+      "checkedAt": "2026-12-07T14:10:31.285Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4150,7 +4150,7 @@
       ]
     },
     "elves/elvish": {
-      "checkedAt": "2026-12-06T03:11:49.105Z",
+      "checkedAt": "2026-12-07T14:10:31.766Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4164,7 +4164,7 @@
       ]
     },
     "zsh-users/zsh": {
-      "checkedAt": "2026-12-06T03:11:49.634Z",
+      "checkedAt": "2026-12-07T14:10:32.878Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4187,7 +4187,7 @@
       ]
     },
     "oils-for-unix/oils": {
-      "checkedAt": "2026-12-06T03:11:50.060Z",
+      "checkedAt": "2026-12-07T14:10:33.898Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4228,7 +4228,7 @@
       ]
     },
     "liljencrantz/crush": {
-      "checkedAt": "2026-12-06T03:11:50.504Z",
+      "checkedAt": "2026-12-07T14:10:34.380Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4242,7 +4242,7 @@
       ]
     },
     "michaelmacinnis/oh": {
-      "checkedAt": "2026-12-06T03:11:50.982Z",
+      "checkedAt": "2026-12-07T14:10:34.913Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4292,7 +4292,7 @@
       ]
     },
     "mitnk/cicada": {
-      "checkedAt": "2026-12-06T03:11:51.404Z",
+      "checkedAt": "2026-12-07T14:10:35.416Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4324,7 +4324,7 @@
       ]
     },
     "ohmyzsh/ohmyzsh": {
-      "checkedAt": "2026-12-06T03:11:51.848Z",
+      "checkedAt": "2026-12-07T14:10:35.883Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4338,7 +4338,7 @@
       ]
     },
     "zsh-users/zsh-autosuggestions": {
-      "checkedAt": "2026-12-06T03:11:52.293Z",
+      "checkedAt": "2026-12-07T14:10:36.324Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4361,7 +4361,7 @@
       ]
     },
     "zsh-users/zsh-syntax-highlighting": {
-      "checkedAt": "2026-12-06T03:11:52.895Z",
+      "checkedAt": "2026-12-07T14:10:36.772Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4375,7 +4375,7 @@
       ]
     },
     "sorin-ionescu/prezto": {
-      "checkedAt": "2026-12-06T03:11:53.327Z",
+      "checkedAt": "2026-12-07T14:10:37.228Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4407,7 +4407,7 @@
       ]
     },
     "zsh-users/antigen": {
-      "checkedAt": "2026-12-06T03:11:53.822Z",
+      "checkedAt": "2026-12-07T14:10:37.701Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4439,7 +4439,7 @@
       ]
     },
     "zsh-users/zsh-completions": {
-      "checkedAt": "2026-12-06T03:11:54.256Z",
+      "checkedAt": "2026-12-07T14:10:38.254Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4453,7 +4453,7 @@
       ]
     },
     "marlonrichert/zsh-autocomplete": {
-      "checkedAt": "2026-12-06T03:11:54.686Z",
+      "checkedAt": "2026-12-07T14:10:38.852Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4485,11 +4485,11 @@
       ]
     },
     "zplug/zplug": {
-      "checkedAt": "2026-12-06T03:11:55.157Z",
+      "checkedAt": "2026-12-07T14:10:39.413Z",
       "posts": []
     },
     "oh-my-fish/oh-my-fish": {
-      "checkedAt": "2026-12-06T03:11:55.619Z",
+      "checkedAt": "2026-12-07T14:10:39.962Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4530,7 +4530,7 @@
       ]
     },
     "jorgebucaran/fisher": {
-      "checkedAt": "2026-12-06T03:11:56.039Z",
+      "checkedAt": "2026-12-07T14:10:40.429Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4562,15 +4562,15 @@
       ]
     },
     "jorgebucaran/nvm.fish": {
-      "checkedAt": "2026-12-06T03:11:56.494Z",
+      "checkedAt": "2026-12-07T14:10:40.871Z",
       "posts": []
     },
     "patrickf1/fzf.fish": {
-      "checkedAt": "2026-12-06T03:11:56.978Z",
+      "checkedAt": "2026-12-07T14:10:41.359Z",
       "posts": []
     },
     "edc/bass": {
-      "checkedAt": "2026-12-06T03:11:57.555Z",
+      "checkedAt": "2026-12-07T14:10:41.957Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4584,19 +4584,19 @@
       ]
     },
     "pure-fish/pure": {
-      "checkedAt": "2026-12-06T03:11:58.442Z",
+      "checkedAt": "2026-12-07T14:10:42.508Z",
       "posts": []
     },
     "jethrokuan/z": {
-      "checkedAt": "2026-12-06T03:11:58.881Z",
+      "checkedAt": "2026-12-07T14:10:43.540Z",
       "posts": []
     },
     "justinmayer/virtualfish": {
-      "checkedAt": "2026-12-06T03:11:59.330Z",
+      "checkedAt": "2026-12-07T14:10:44.272Z",
       "posts": []
     },
     "bash-it/bash-it": {
-      "checkedAt": "2026-12-06T03:11:59.802Z",
+      "checkedAt": "2026-12-07T14:10:45.340Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4619,7 +4619,7 @@
       ]
     },
     "ohmybash/oh-my-bash": {
-      "checkedAt": "2026-12-06T03:12:00.294Z",
+      "checkedAt": "2026-12-07T14:10:45.960Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4642,7 +4642,7 @@
       ]
     },
     "akinomyoga/ble.sh": {
-      "checkedAt": "2026-12-06T03:12:00.752Z",
+      "checkedAt": "2026-12-07T14:10:46.940Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4746,7 +4746,7 @@
       ]
     },
     "scop/bash-completion": {
-      "checkedAt": "2026-12-06T03:12:01.192Z",
+      "checkedAt": "2026-12-07T14:10:47.861Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4760,7 +4760,7 @@
       ]
     },
     "halfrgrd/flyline": {
-      "checkedAt": "2026-12-06T03:12:01.617Z",
+      "checkedAt": "2026-12-07T14:10:49.144Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4783,19 +4783,19 @@
       ]
     },
     "nushell/nu_scripts": {
-      "checkedAt": "2026-12-06T03:12:02.220Z",
+      "checkedAt": "2026-12-07T14:10:50.799Z",
       "posts": []
     },
     "gradle/gradle-completion": {
-      "checkedAt": "2026-12-06T03:12:02.673Z",
+      "checkedAt": "2026-12-07T14:10:51.280Z",
       "posts": []
     },
     "nushell/nupm": {
-      "checkedAt": "2026-12-06T03:12:03.168Z",
+      "checkedAt": "2026-12-07T14:10:52.576Z",
       "posts": []
     },
     "jesseduffield/lazygit": {
-      "checkedAt": "2026-12-06T03:12:03.623Z",
+      "checkedAt": "2026-12-07T14:10:53.086Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4917,7 +4917,7 @@
       ]
     },
     "cli/cli": {
-      "checkedAt": "2026-12-06T03:12:04.124Z",
+      "checkedAt": "2026-12-07T14:10:53.628Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -4931,7 +4931,7 @@
       ]
     },
     "dandavison/delta": {
-      "checkedAt": "2026-12-06T03:12:04.566Z",
+      "checkedAt": "2026-12-07T14:10:54.371Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5053,11 +5053,11 @@
       ]
     },
     "gitui-org/gitui": {
-      "checkedAt": "2026-12-06T03:12:05.239Z",
+      "checkedAt": "2026-12-07T14:10:54.846Z",
       "posts": []
     },
     "gitbutlerapp/gitbutler": {
-      "checkedAt": "2026-12-06T03:12:05.679Z",
+      "checkedAt": "2026-12-07T14:10:55.390Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5071,11 +5071,11 @@
       ]
     },
     "nanmicoder/cc-haha": {
-      "checkedAt": "2026-12-06T03:12:06.265Z",
+      "checkedAt": "2026-12-07T14:10:55.850Z",
       "posts": []
     },
     "l0ng-ai/openidea": {
-      "checkedAt": "2026-12-06T03:12:06.703Z",
+      "checkedAt": "2026-12-07T14:10:56.397Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5089,7 +5089,7 @@
       ]
     },
     "airblade/vim-gitgutter": {
-      "checkedAt": "2026-12-06T03:12:07.126Z",
+      "checkedAt": "2026-12-07T14:10:56.964Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5103,15 +5103,15 @@
       ]
     },
     "sourcegit-org/sourcegit": {
-      "checkedAt": "2026-12-06T03:12:07.561Z",
+      "checkedAt": "2026-12-07T14:10:57.468Z",
       "posts": []
     },
     "sindrets/diffview.nvim": {
-      "checkedAt": "2026-12-06T03:12:08.032Z",
+      "checkedAt": "2026-12-07T14:10:57.933Z",
       "posts": []
     },
     "allinurl/goaccess": {
-      "checkedAt": "2026-12-06T03:12:08.470Z",
+      "checkedAt": "2026-12-07T14:10:58.382Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5161,7 +5161,7 @@
       ]
     },
     "tstack/lnav": {
-      "checkedAt": "2026-12-06T03:12:09.015Z",
+      "checkedAt": "2026-12-07T14:10:58.923Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5202,7 +5202,7 @@
       ]
     },
     "graylog2/graylog2-server": {
-      "checkedAt": "2026-12-06T03:12:09.449Z",
+      "checkedAt": "2026-12-07T14:10:59.375Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5225,7 +5225,7 @@
       ]
     },
     "bensadeh/tailspin": {
-      "checkedAt": "2026-12-06T03:12:09.910Z",
+      "checkedAt": "2026-12-07T14:10:59.930Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5239,11 +5239,11 @@
       ]
     },
     "opcodesio/log-viewer": {
-      "checkedAt": "2026-12-06T03:12:10.354Z",
+      "checkedAt": "2026-12-07T14:11:00.428Z",
       "posts": []
     },
     "pamburus/hl": {
-      "checkedAt": "2026-12-06T03:12:10.771Z",
+      "checkedAt": "2026-12-07T14:11:01.018Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5257,15 +5257,15 @@
       ]
     },
     "rap2hpoutre/laravel-log-viewer": {
-      "checkedAt": "2026-12-06T03:12:11.247Z",
+      "checkedAt": "2026-12-07T14:11:01.765Z",
       "posts": []
     },
     "arcanedev/logviewer": {
-      "checkedAt": "2026-12-06T03:12:11.718Z",
+      "checkedAt": "2026-12-07T14:11:02.296Z",
       "posts": []
     },
     "logdyhq/logdy-core": {
-      "checkedAt": "2026-12-06T03:12:12.147Z",
+      "checkedAt": "2026-12-07T14:11:02.760Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5288,7 +5288,7 @@
       ]
     },
     "subhra74/snowflake": {
-      "checkedAt": "2026-12-06T03:12:12.623Z",
+      "checkedAt": "2026-12-07T14:11:03.304Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5302,7 +5302,7 @@
       ]
     },
     "aristocratos/btop": {
-      "checkedAt": "2026-12-06T03:12:13.047Z",
+      "checkedAt": "2026-12-07T14:11:03.965Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5370,7 +5370,7 @@
       ]
     },
     "aksakalli/gtop": {
-      "checkedAt": "2026-12-06T03:12:13.477Z",
+      "checkedAt": "2026-12-07T14:11:04.497Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5429,7 +5429,7 @@
       ]
     },
     "htop-dev/htop": {
-      "checkedAt": "2026-12-06T03:12:14.012Z",
+      "checkedAt": "2026-12-07T14:11:05.222Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5443,7 +5443,7 @@
       ]
     },
     "domcyrus/rustnet": {
-      "checkedAt": "2026-12-06T03:12:14.448Z",
+      "checkedAt": "2026-12-07T14:11:05.986Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5484,11 +5484,11 @@
       ]
     },
     "ray-lea/argus": {
-      "checkedAt": "2026-12-06T03:12:14.882Z",
+      "checkedAt": "2026-12-07T14:11:06.477Z",
       "posts": []
     },
     "vladkens/macmon": {
-      "checkedAt": "2026-12-06T03:12:15.343Z",
+      "checkedAt": "2026-12-07T14:11:07.198Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5511,7 +5511,7 @@
       ]
     },
     "caezium/burrow": {
-      "checkedAt": "2026-12-06T03:12:15.952Z",
+      "checkedAt": "2026-12-07T14:11:07.698Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5525,15 +5525,15 @@
       ]
     },
     "gsass1/ntop": {
-      "checkedAt": "2026-12-06T03:12:16.470Z",
+      "checkedAt": "2026-12-07T14:11:08.158Z",
       "posts": []
     },
     "ash793318/windows-hardware-monitor": {
-      "checkedAt": "2026-12-06T03:12:16.938Z",
+      "checkedAt": "2026-12-07T14:11:08.597Z",
       "posts": []
     },
     "kennss/siliconscope": {
-      "checkedAt": "2026-12-06T03:12:17.368Z",
+      "checkedAt": "2026-12-07T14:11:09.034Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5556,7 +5556,7 @@
       ]
     },
     "neovim/neovim": {
-      "checkedAt": "2026-12-06T03:12:17.823Z",
+      "checkedAt": "2026-12-07T14:11:09.576Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5804,7 +5804,7 @@
       ]
     },
     "helix-editor/helix": {
-      "checkedAt": "2026-12-06T03:12:18.277Z",
+      "checkedAt": "2026-12-07T14:11:10.129Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -5944,7 +5944,7 @@
       ]
     },
     "vim/vim": {
-      "checkedAt": "2026-12-06T03:12:18.752Z",
+      "checkedAt": "2026-12-07T14:11:10.776Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6111,11 +6111,11 @@
       ]
     },
     "micro-editor/micro": {
-      "checkedAt": "2026-12-06T03:12:19.188Z",
+      "checkedAt": "2026-12-07T14:11:11.260Z",
       "posts": []
     },
     "sinelaw/fresh": {
-      "checkedAt": "2026-12-06T03:12:19.631Z",
+      "checkedAt": "2026-12-07T14:11:11.701Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6138,7 +6138,7 @@
       ]
     },
     "purocean/yn": {
-      "checkedAt": "2026-12-06T03:12:20.044Z",
+      "checkedAt": "2026-12-07T14:11:12.156Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6152,7 +6152,7 @@
       ]
     },
     "lite-xl/lite-xl": {
-      "checkedAt": "2026-12-06T03:12:20.478Z",
+      "checkedAt": "2026-12-07T14:11:12.646Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6184,7 +6184,7 @@
       ]
     },
     "slap-editor/slap": {
-      "checkedAt": "2026-12-06T03:12:20.932Z",
+      "checkedAt": "2026-12-07T14:11:13.140Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6225,7 +6225,7 @@
       ]
     },
     "martanne/vis": {
-      "checkedAt": "2026-12-06T03:12:21.356Z",
+      "checkedAt": "2026-12-07T14:11:13.568Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6329,15 +6329,15 @@
       ]
     },
     "t8y2/dbx": {
-      "checkedAt": "2026-12-06T03:12:21.794Z",
+      "checkedAt": "2026-12-07T14:11:14.099Z",
       "posts": []
     },
     "ottermind/chat2db": {
-      "checkedAt": "2026-12-06T03:12:22.218Z",
+      "checkedAt": "2026-12-07T14:11:14.572Z",
       "posts": []
     },
     "tconbeer/harlequin": {
-      "checkedAt": "2026-12-06T03:12:22.652Z",
+      "checkedAt": "2026-12-07T14:11:15.013Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6360,7 +6360,7 @@
       ]
     },
     "tabularisdb/tabularis": {
-      "checkedAt": "2026-12-06T03:12:23.113Z",
+      "checkedAt": "2026-12-07T14:11:15.454Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6374,7 +6374,7 @@
       ]
     },
     "achristmascarl/rainfrog": {
-      "checkedAt": "2026-12-06T03:12:23.562Z",
+      "checkedAt": "2026-12-07T14:11:15.940Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6388,7 +6388,7 @@
       ]
     },
     "maxteabag/sqlit": {
-      "checkedAt": "2026-12-06T03:12:23.994Z",
+      "checkedAt": "2026-12-07T14:11:16.386Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6402,11 +6402,11 @@
       ]
     },
     "jorgerojas26/lazysql": {
-      "checkedAt": "2026-12-06T03:12:24.432Z",
+      "checkedAt": "2026-12-07T14:11:17.012Z",
       "posts": []
     },
     "tako8ki/gobang": {
-      "checkedAt": "2026-12-06T03:12:24.857Z",
+      "checkedAt": "2026-12-07T14:11:17.884Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6420,15 +6420,15 @@
       ]
     },
     "feigecode/navop": {
-      "checkedAt": "2026-12-06T03:12:25.337Z",
+      "checkedAt": "2026-12-07T14:11:18.356Z",
       "posts": []
     },
     "syngnat/gonavi": {
-      "checkedAt": "2026-12-06T03:12:25.776Z",
+      "checkedAt": "2026-12-07T14:11:18.801Z",
       "posts": []
     },
     "curl/curl": {
-      "checkedAt": "2026-12-06T03:12:26.275Z",
+      "checkedAt": "2026-12-07T14:11:19.414Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6676,11 +6676,11 @@
       ]
     },
     "httpie/cli": {
-      "checkedAt": "2026-12-06T03:12:26.715Z",
+      "checkedAt": "2026-12-07T14:11:20.036Z",
       "posts": []
     },
     "darrenburns/posting": {
-      "checkedAt": "2026-12-06T03:12:27.392Z",
+      "checkedAt": "2026-12-07T14:11:20.517Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6703,7 +6703,7 @@
       ]
     },
     "ducaale/xh": {
-      "checkedAt": "2026-12-06T03:12:27.818Z",
+      "checkedAt": "2026-12-07T14:11:20.976Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6717,7 +6717,7 @@
       ]
     },
     "julien-cpsn/atac": {
-      "checkedAt": "2026-12-06T03:12:28.322Z",
+      "checkedAt": "2026-12-07T14:11:21.509Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6749,7 +6749,7 @@
       ]
     },
     "unkn0wn-root/resterm": {
-      "checkedAt": "2026-12-06T03:12:28.796Z",
+      "checkedAt": "2026-12-07T14:11:21.937Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6763,7 +6763,7 @@
       ]
     },
     "affaan-m/ecc": {
-      "checkedAt": "2026-12-06T03:12:29.256Z",
+      "checkedAt": "2026-12-07T14:11:22.378Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6777,7 +6777,7 @@
       ]
     },
     "anomalyco/opencode": {
-      "checkedAt": "2026-12-06T03:12:29.732Z",
+      "checkedAt": "2026-12-07T14:11:23.441Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6899,7 +6899,7 @@
       ]
     },
     "dietrichgebert/ponytail": {
-      "checkedAt": "2026-12-06T03:12:30.178Z",
+      "checkedAt": "2026-12-07T14:11:23.910Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6913,7 +6913,7 @@
       ]
     },
     "anthropics/claude-code": {
-      "checkedAt": "2026-12-06T03:12:30.713Z",
+      "checkedAt": "2026-12-07T14:11:24.472Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -6999,7 +6999,7 @@
       ]
     },
     "garrytan/gstack": {
-      "checkedAt": "2026-12-06T03:12:31.191Z",
+      "checkedAt": "2026-12-07T14:11:24.944Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7094,7 +7094,7 @@
       ]
     },
     "openai/codex": {
-      "checkedAt": "2026-12-06T03:12:31.690Z",
+      "checkedAt": "2026-12-07T14:11:25.627Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7270,7 +7270,7 @@
       ]
     },
     "earendil-works/pi": {
-      "checkedAt": "2026-12-06T03:12:32.202Z",
+      "checkedAt": "2026-12-07T14:11:26.516Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7329,7 +7329,7 @@
       ]
     },
     "juliusbrussee/caveman": {
-      "checkedAt": "2026-12-06T03:12:32.648Z",
+      "checkedAt": "2026-12-07T14:11:26.942Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7361,11 +7361,11 @@
       ]
     },
     "pbakaus/impeccable": {
-      "checkedAt": "2026-12-06T03:12:33.070Z",
+      "checkedAt": "2026-12-07T14:11:27.409Z",
       "posts": []
     },
     "thedotmack/claude-mem": {
-      "checkedAt": "2026-12-06T03:12:33.516Z",
+      "checkedAt": "2026-12-07T14:11:27.966Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7397,7 +7397,7 @@
       ]
     },
     "deepseek-ai/deepseek-harness": {
-      "checkedAt": "2026-12-06T03:12:34.022Z",
+      "checkedAt": "2026-12-07T14:11:28.453Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7429,7 +7429,7 @@
       ]
     },
     "nousresearch/hermes-agent": {
-      "checkedAt": "2026-12-06T03:12:34.452Z",
+      "checkedAt": "2026-12-07T14:11:28.942Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7506,7 +7506,7 @@
       ]
     },
     "firecrawl/firecrawl": {
-      "checkedAt": "2026-12-06T03:12:34.972Z",
+      "checkedAt": "2026-12-07T14:11:29.576Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7520,7 +7520,7 @@
       ]
     },
     "significant-gravitas/autogpt": {
-      "checkedAt": "2026-12-06T03:12:35.558Z",
+      "checkedAt": "2026-12-07T14:11:30.088Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7543,7 +7543,7 @@
       ]
     },
     "stablyai/orca": {
-      "checkedAt": "2026-12-06T03:12:36.026Z",
+      "checkedAt": "2026-12-07T14:11:30.531Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7557,7 +7557,7 @@
       ]
     },
     "graphify-labs/graphify": {
-      "checkedAt": "2026-12-06T03:12:36.511Z",
+      "checkedAt": "2026-12-07T14:11:31.155Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7607,7 +7607,7 @@
       ]
     },
     "langchain-ai/langchain": {
-      "checkedAt": "2026-12-06T03:12:36.970Z",
+      "checkedAt": "2026-12-07T14:11:31.819Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7648,7 +7648,7 @@
       ]
     },
     "homebrew/brew": {
-      "checkedAt": "2026-12-06T03:12:37.428Z",
+      "checkedAt": "2026-12-07T14:11:32.735Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7824,7 +7824,7 @@
       ]
     },
     "yarnpkg/yarn": {
-      "checkedAt": "2026-12-06T03:12:37.888Z",
+      "checkedAt": "2026-12-07T14:11:33.197Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -7928,7 +7928,7 @@
       ]
     },
     "pnpm/pnpm": {
-      "checkedAt": "2026-12-06T03:12:38.418Z",
+      "checkedAt": "2026-12-07T14:11:33.755Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8023,7 +8023,7 @@
       ]
     },
     "python-poetry/poetry": {
-      "checkedAt": "2026-12-06T03:12:38.874Z",
+      "checkedAt": "2026-12-07T14:11:34.286Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8073,7 +8073,7 @@
       ]
     },
     "composer/composer": {
-      "checkedAt": "2026-12-06T03:12:39.456Z",
+      "checkedAt": "2026-12-07T14:11:34.778Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8177,7 +8177,7 @@
       ]
     },
     "microsoft/vcpkg": {
-      "checkedAt": "2026-12-06T03:12:39.917Z",
+      "checkedAt": "2026-12-07T14:11:35.226Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8236,7 +8236,7 @@
       ]
     },
     "devolutions/unigetui": {
-      "checkedAt": "2026-12-06T03:12:40.431Z",
+      "checkedAt": "2026-12-07T14:11:35.715Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8259,7 +8259,7 @@
       ]
     },
     "nixos/nixpkgs": {
-      "checkedAt": "2026-12-06T03:12:40.943Z",
+      "checkedAt": "2026-12-07T14:11:36.209Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8489,7 +8489,7 @@
       ]
     },
     "microsoft/winget-cli": {
-      "checkedAt": "2026-12-06T03:12:41.413Z",
+      "checkedAt": "2026-12-07T14:11:36.662Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8575,11 +8575,11 @@
       ]
     },
     "scoopinstaller/scoop": {
-      "checkedAt": "2026-12-06T03:12:41.830Z",
+      "checkedAt": "2026-12-07T14:11:37.136Z",
       "posts": []
     },
     "coder/code-server": {
-      "checkedAt": "2026-12-06T03:12:42.324Z",
+      "checkedAt": "2026-12-07T14:11:37.649Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8593,7 +8593,7 @@
       ]
     },
     "jdx/mise": {
-      "checkedAt": "2026-12-06T03:12:42.863Z",
+      "checkedAt": "2026-12-07T14:11:38.201Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8661,7 +8661,7 @@
       ]
     },
     "asdf-vm/asdf": {
-      "checkedAt": "2026-12-06T03:12:43.364Z",
+      "checkedAt": "2026-12-07T14:11:38.682Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8810,7 +8810,7 @@
       ]
     },
     "coder/coder": {
-      "checkedAt": "2026-12-06T03:12:43.912Z",
+      "checkedAt": "2026-12-07T14:11:39.273Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8878,7 +8878,7 @@
       ]
     },
     "direnv/direnv": {
-      "checkedAt": "2026-12-06T03:12:44.363Z",
+      "checkedAt": "2026-12-07T14:11:39.806Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8928,11 +8928,11 @@
       ]
     },
     "jetify-com/devbox": {
-      "checkedAt": "2026-12-06T03:12:44.816Z",
+      "checkedAt": "2026-12-07T14:11:40.261Z",
       "posts": []
     },
     "tilt-dev/tilt": {
-      "checkedAt": "2026-12-06T03:12:45.336Z",
+      "checkedAt": "2026-12-07T14:11:40.749Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8946,7 +8946,7 @@
       ]
     },
     "prefix-dev/pixi": {
-      "checkedAt": "2026-12-06T03:12:45.760Z",
+      "checkedAt": "2026-12-07T14:11:41.219Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8960,7 +8960,7 @@
       ]
     },
     "cachix/devenv": {
-      "checkedAt": "2026-12-06T03:12:46.247Z",
+      "checkedAt": "2026-12-07T14:11:41.769Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -8974,11 +8974,11 @@
       ]
     },
     "nix-darwin/nix-darwin": {
-      "checkedAt": "2026-12-06T03:12:46.685Z",
+      "checkedAt": "2026-12-07T14:11:42.236Z",
       "posts": []
     },
     "twpayne/chezmoi": {
-      "checkedAt": "2026-12-06T03:12:47.179Z",
+      "checkedAt": "2026-12-07T14:11:42.735Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9073,7 +9073,7 @@
       ]
     },
     "nix-community/home-manager": {
-      "checkedAt": "2026-12-06T03:12:47.649Z",
+      "checkedAt": "2026-12-07T14:11:43.212Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9096,7 +9096,7 @@
       ]
     },
     "yadm-dev/yadm": {
-      "checkedAt": "2026-12-06T03:12:48.148Z",
+      "checkedAt": "2026-12-07T14:11:43.644Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9110,7 +9110,7 @@
       ]
     },
     "richih/vcsh": {
-      "checkedAt": "2026-12-06T03:12:48.580Z",
+      "checkedAt": "2026-12-07T14:11:44.199Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9160,7 +9160,7 @@
       ]
     },
     "supercuber/dotter": {
-      "checkedAt": "2026-12-06T03:12:49.033Z",
+      "checkedAt": "2026-12-07T14:11:44.663Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9192,7 +9192,7 @@
       ]
     },
     "deadc0de6/dotdrop": {
-      "checkedAt": "2026-12-06T03:12:49.519Z",
+      "checkedAt": "2026-12-07T14:11:45.121Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9215,15 +9215,15 @@
       ]
     },
     "codelytv/dotly": {
-      "checkedAt": "2026-12-06T03:12:49.988Z",
+      "checkedAt": "2026-12-07T14:11:45.545Z",
       "posts": []
     },
     "aspiers/stow": {
-      "checkedAt": "2026-12-06T03:12:50.406Z",
+      "checkedAt": "2026-12-07T14:11:45.989Z",
       "posts": []
     },
     "jqlang/jq": {
-      "checkedAt": "2026-12-06T03:12:50.919Z",
+      "checkedAt": "2026-12-07T14:11:46.417Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9291,7 +9291,7 @@
       ]
     },
     "mikefarah/yq": {
-      "checkedAt": "2026-12-06T03:12:51.349Z",
+      "checkedAt": "2026-12-07T14:11:46.868Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9332,7 +9332,7 @@
       ]
     },
     "tomnomnom/gron": {
-      "checkedAt": "2026-12-06T03:12:51.771Z",
+      "checkedAt": "2026-12-07T14:11:47.339Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9400,7 +9400,7 @@
       ]
     },
     "harelba/q": {
-      "checkedAt": "2026-12-06T03:12:52.237Z",
+      "checkedAt": "2026-12-07T14:11:47.799Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9468,7 +9468,7 @@
       ]
     },
     "johnkerl/miller": {
-      "checkedAt": "2026-12-06T03:12:52.709Z",
+      "checkedAt": "2026-12-07T14:11:48.280Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9725,7 +9725,7 @@
       ]
     },
     "saulpw/visidata": {
-      "checkedAt": "2026-12-06T03:12:53.124Z",
+      "checkedAt": "2026-12-07T14:11:48.736Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9793,7 +9793,7 @@
       ]
     },
     "yonaskolb/xcodegen": {
-      "checkedAt": "2026-12-06T03:12:53.586Z",
+      "checkedAt": "2026-12-07T14:11:49.225Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9807,7 +9807,7 @@
       ]
     },
     "kellyjonbrazil/jc": {
-      "checkedAt": "2026-12-06T03:12:54.232Z",
+      "checkedAt": "2026-12-07T14:11:50.388Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9884,7 +9884,7 @@
       ]
     },
     "tomwright/dasel": {
-      "checkedAt": "2026-12-06T03:12:54.673Z",
+      "checkedAt": "2026-12-07T14:11:50.838Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9916,7 +9916,7 @@
       ]
     },
     "adbar/trafilatura": {
-      "checkedAt": "2026-12-06T03:12:55.117Z",
+      "checkedAt": "2026-12-07T14:11:51.258Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -9939,7 +9939,7 @@
       ]
     },
     "sharkdp/bat": {
-      "checkedAt": "2026-12-06T03:12:55.615Z",
+      "checkedAt": "2026-12-07T14:11:51.724Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10124,7 +10124,7 @@
       ]
     },
     "eza-community/eza": {
-      "checkedAt": "2026-12-06T03:12:56.058Z",
+      "checkedAt": "2026-12-07T14:11:52.172Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10147,7 +10147,7 @@
       ]
     },
     "lsd-rs/lsd": {
-      "checkedAt": "2026-12-06T03:12:56.488Z",
+      "checkedAt": "2026-12-07T14:11:52.597Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10170,7 +10170,7 @@
       ]
     },
     "muesli/duf": {
-      "checkedAt": "2026-12-06T03:12:56.914Z",
+      "checkedAt": "2026-12-07T14:11:53.055Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10193,7 +10193,7 @@
       ]
     },
     "bootandy/dust": {
-      "checkedAt": "2026-12-06T03:12:57.397Z",
+      "checkedAt": "2026-12-07T14:11:53.552Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10243,7 +10243,7 @@
       ]
     },
     "chmln/sd": {
-      "checkedAt": "2026-12-06T03:12:57.852Z",
+      "checkedAt": "2026-12-07T14:11:53.986Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10311,7 +10311,7 @@
       ]
     },
     "dundee/gdu": {
-      "checkedAt": "2026-12-06T03:12:58.285Z",
+      "checkedAt": "2026-12-07T14:11:54.459Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10334,7 +10334,7 @@
       ]
     },
     "athityakumar/colorls": {
-      "checkedAt": "2026-12-06T03:12:58.769Z",
+      "checkedAt": "2026-12-07T14:11:54.924Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10357,7 +10357,7 @@
       ]
     },
     "solidiquis/erdtree": {
-      "checkedAt": "2026-12-06T03:12:59.241Z",
+      "checkedAt": "2026-12-07T14:11:55.355Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10371,11 +10371,11 @@
       ]
     },
     "adileo/squirreldisk": {
-      "checkedAt": "2026-12-06T03:12:59.689Z",
+      "checkedAt": "2026-12-07T14:11:55.836Z",
       "posts": []
     },
     "browser-use/browser-use": {
-      "checkedAt": "2026-12-06T03:13:00.265Z",
+      "checkedAt": "2026-12-07T14:11:56.469Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10407,7 +10407,7 @@
       ]
     },
     "microsoft/playwright": {
-      "checkedAt": "2026-12-06T03:13:00.864Z",
+      "checkedAt": "2026-12-07T14:11:56.952Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10493,7 +10493,7 @@
       ]
     },
     "puppeteer/puppeteer": {
-      "checkedAt": "2026-12-06T03:13:01.424Z",
+      "checkedAt": "2026-12-07T14:11:57.463Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10525,7 +10525,7 @@
       ]
     },
     "vercel-labs/agent-browser": {
-      "checkedAt": "2026-12-06T03:13:02.029Z",
+      "checkedAt": "2026-12-07T14:11:57.976Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10557,7 +10557,7 @@
       ]
     },
     "cypress-io/cypress": {
-      "checkedAt": "2026-12-06T03:13:02.539Z",
+      "checkedAt": "2026-12-07T14:11:58.422Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10589,7 +10589,7 @@
       ]
     },
     "lightpanda-io/browser": {
-      "checkedAt": "2026-12-06T03:13:02.981Z",
+      "checkedAt": "2026-12-07T14:11:58.909Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10621,7 +10621,7 @@
       ]
     },
     "h4ckf0r0day/obscura": {
-      "checkedAt": "2026-12-06T03:13:03.408Z",
+      "checkedAt": "2026-12-07T14:11:59.361Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10671,11 +10671,11 @@
       ]
     },
     "cloakhq/cloakbrowser": {
-      "checkedAt": "2026-12-06T03:13:03.833Z",
+      "checkedAt": "2026-12-07T14:12:00.018Z",
       "posts": []
     },
     "seleniumhq/selenium": {
-      "checkedAt": "2026-12-06T03:13:04.297Z",
+      "checkedAt": "2026-12-07T14:12:00.567Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10725,11 +10725,11 @@
       ]
     },
     "feder-cr/jobs_applier_ai_agent": {
-      "checkedAt": "2026-12-06T03:13:04.835Z",
+      "checkedAt": "2026-12-07T14:12:01.076Z",
       "posts": []
     },
     "wg/wrk": {
-      "checkedAt": "2026-12-06T03:13:05.318Z",
+      "checkedAt": "2026-12-07T14:12:01.681Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10770,7 +10770,7 @@
       ]
     },
     "sharkdp/hyperfine": {
-      "checkedAt": "2026-12-06T03:13:05.906Z",
+      "checkedAt": "2026-12-07T14:12:02.264Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10856,7 +10856,7 @@
       ]
     },
     "tsenart/vegeta": {
-      "checkedAt": "2026-12-06T03:13:06.355Z",
+      "checkedAt": "2026-12-07T14:12:02.874Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10960,7 +10960,7 @@
       ]
     },
     "rakyll/hey": {
-      "checkedAt": "2026-12-06T03:13:06.897Z",
+      "checkedAt": "2026-12-07T14:12:03.764Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -10992,7 +10992,7 @@
       ]
     },
     "hatoo/oha": {
-      "checkedAt": "2026-12-06T03:13:07.345Z",
+      "checkedAt": "2026-12-07T14:12:04.195Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11024,7 +11024,7 @@
       ]
     },
     "codesenberg/bombardier": {
-      "checkedAt": "2026-12-06T03:13:07.764Z",
+      "checkedAt": "2026-12-07T14:12:04.711Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11056,7 +11056,7 @@
       ]
     },
     "six-ddc/plow": {
-      "checkedAt": "2026-12-06T03:13:08.173Z",
+      "checkedAt": "2026-12-07T14:12:05.393Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11070,15 +11070,15 @@
       ]
     },
     "tsliwowicz/go-wrk": {
-      "checkedAt": "2026-12-06T03:13:08.638Z",
+      "checkedAt": "2026-12-07T14:12:05.931Z",
       "posts": []
     },
     "httperf/httperf": {
-      "checkedAt": "2026-12-06T03:13:09.082Z",
+      "checkedAt": "2026-12-07T14:12:06.706Z",
       "posts": []
     },
     "infisical/infisical": {
-      "checkedAt": "2026-12-06T03:13:09.576Z",
+      "checkedAt": "2026-12-07T14:12:07.286Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11128,7 +11128,7 @@
       ]
     },
     "external-secrets/external-secrets": {
-      "checkedAt": "2026-12-06T03:13:10.080Z",
+      "checkedAt": "2026-12-07T14:12:07.773Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11178,7 +11178,7 @@
       ]
     },
     "infisical/agent-vault": {
-      "checkedAt": "2026-12-06T03:13:10.529Z",
+      "checkedAt": "2026-12-07T14:12:08.211Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11192,7 +11192,7 @@
       ]
     },
     "jdx/fnox": {
-      "checkedAt": "2026-12-06T03:13:10.969Z",
+      "checkedAt": "2026-12-07T14:12:08.655Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11206,11 +11206,11 @@
       ]
     },
     "jkroepke/helm-secrets": {
-      "checkedAt": "2026-12-06T03:13:11.429Z",
+      "checkedAt": "2026-12-07T14:12:09.146Z",
       "posts": []
     },
     "gitguardian/ggshield": {
-      "checkedAt": "2026-12-06T03:13:11.916Z",
+      "checkedAt": "2026-12-07T14:12:09.576Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11224,7 +11224,7 @@
       ]
     },
     "nilsteampassnet/teampass": {
-      "checkedAt": "2026-12-06T03:13:12.346Z",
+      "checkedAt": "2026-12-07T14:12:10.017Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11238,7 +11238,7 @@
       ]
     },
     "mprimi/portable-secret": {
-      "checkedAt": "2026-12-06T03:13:12.817Z",
+      "checkedAt": "2026-12-07T14:12:10.481Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11252,7 +11252,7 @@
       ]
     },
     "drduh/pwd.sh": {
-      "checkedAt": "2026-12-06T03:13:13.341Z",
+      "checkedAt": "2026-12-07T14:12:11.556Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11266,7 +11266,7 @@
       ]
     },
     "notinferred/keypaste": {
-      "checkedAt": "2026-12-06T03:13:13.961Z",
+      "checkedAt": "2026-12-07T14:12:11.105Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11280,7 +11280,7 @@
       ]
     },
     "casey/just": {
-      "checkedAt": "2026-12-06T03:13:14.550Z",
+      "checkedAt": "2026-12-07T14:12:12.124Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11456,11 +11456,11 @@
       ]
     },
     "air-verse/air": {
-      "checkedAt": "2026-12-06T03:13:15.011Z",
+      "checkedAt": "2026-12-07T14:12:12.572Z",
       "posts": []
     },
     "go-task/task": {
-      "checkedAt": "2026-12-06T03:13:15.479Z",
+      "checkedAt": "2026-12-07T14:12:13.250Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11537,15 +11537,15 @@
       ]
     },
     "oxequa/realize": {
-      "checkedAt": "2026-12-06T03:13:15.911Z",
+      "checkedAt": "2026-12-07T14:12:13.686Z",
       "posts": []
     },
     "moonrepo/moon": {
-      "checkedAt": "2026-12-06T03:13:16.426Z",
+      "checkedAt": "2026-12-07T14:12:14.243Z",
       "posts": []
     },
     "sagiegurari/cargo-make": {
-      "checkedAt": "2026-12-06T03:13:16.837Z",
+      "checkedAt": "2026-12-07T14:12:14.731Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11559,11 +11559,11 @@
       ]
     },
     "lukeed/taskr": {
-      "checkedAt": "2026-12-06T03:13:17.290Z",
+      "checkedAt": "2026-12-07T14:12:15.195Z",
       "posts": []
     },
     "nat-n/poethepoet": {
-      "checkedAt": "2026-12-06T03:13:17.717Z",
+      "checkedAt": "2026-12-07T14:12:15.686Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11577,11 +11577,11 @@
       ]
     },
     "pydoit/doit": {
-      "checkedAt": "2026-12-06T03:13:18.146Z",
+      "checkedAt": "2026-12-07T14:12:16.206Z",
       "posts": []
     },
     "welaika/wordmove": {
-      "checkedAt": "2026-12-06T03:13:18.614Z",
+      "checkedAt": "2026-12-07T14:12:16.842Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11604,7 +11604,7 @@
       ]
     },
     "tldr-pages/tldr": {
-      "checkedAt": "2026-12-06T03:13:19.093Z",
+      "checkedAt": "2026-12-07T14:12:17.539Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11735,7 +11735,7 @@
       ]
     },
     "chubin/cheat.sh": {
-      "checkedAt": "2026-12-06T03:13:19.526Z",
+      "checkedAt": "2026-12-07T14:12:17.961Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11803,7 +11803,7 @@
       ]
     },
     "cheat/cheat": {
-      "checkedAt": "2026-12-06T03:13:20.060Z",
+      "checkedAt": "2026-12-07T14:12:18.484Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11826,11 +11826,11 @@
       ]
     },
     "tealdeer-rs/tealdeer": {
-      "checkedAt": "2026-12-06T03:13:20.473Z",
+      "checkedAt": "2026-12-07T14:12:18.937Z",
       "posts": []
     },
     "isacikgoz/tldr": {
-      "checkedAt": "2026-12-06T03:13:20.895Z",
+      "checkedAt": "2026-12-07T14:12:19.466Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11853,11 +11853,11 @@
       ]
     },
     "tldr-pages/tlrc": {
-      "checkedAt": "2026-12-06T03:13:21.343Z",
+      "checkedAt": "2026-12-07T14:12:19.931Z",
       "posts": []
     },
     "wagoodman/dive": {
-      "checkedAt": "2026-12-06T03:13:21.825Z",
+      "checkedAt": "2026-12-07T14:12:20.367Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -11997,7 +11997,7 @@
       ]
     },
     "jesseduffield/lazydocker": {
-      "checkedAt": "2026-12-06T03:13:22.255Z",
+      "checkedAt": "2026-12-07T14:12:20.852Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -12092,7 +12092,7 @@
       ]
     },
     "derailed/k9s": {
-      "checkedAt": "2026-12-06T03:13:22.719Z",
+      "checkedAt": "2026-12-07T14:12:21.432Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -12187,7 +12187,7 @@
       ]
     },
     "pranshuparmar/witr": {
-      "checkedAt": "2026-12-06T03:13:23.143Z",
+      "checkedAt": "2026-12-07T14:12:22.006Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -12201,7 +12201,7 @@
       ]
     },
     "f1bonacc1/process-compose": {
-      "checkedAt": "2026-12-06T03:13:23.574Z",
+      "checkedAt": "2026-12-07T14:12:22.452Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -12269,7 +12269,7 @@
       ]
     },
     "kdash-rs/kdash": {
-      "checkedAt": "2026-12-06T03:13:24.013Z",
+      "checkedAt": "2026-12-07T14:12:22.993Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -12283,7 +12283,7 @@
       ]
     },
     "astefanutti/kubebox": {
-      "checkedAt": "2026-12-06T03:13:24.494Z",
+      "checkedAt": "2026-12-07T14:12:23.481Z",
       "posts": [
         {
           "source": "hacker-news",
@@ -12297,7 +12297,436 @@
       ]
     },
     "mrjackwills/oxker": {
-      "checkedAt": "2026-12-06T03:13:24.925Z",
+      "checkedAt": "2026-12-07T14:12:23.937Z",
+      "posts": []
+    },
+    "kovidgoyal/kitty": {
+      "checkedAt": "2026-12-07T14:09:01.427Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "13342341",
+          "title": "Show HN: Kitty – A modern, hackable, featureful, OpenGL based terminal emulator",
+          "url": "https://news.ycombinator.com/item?id=13342341",
+          "publishedAt": "2017-01-07T04:17:33Z",
+          "points": 192,
+          "comments": 88
+        },
+        {
+          "source": "hacker-news",
+          "id": "35585923",
+          "title": "Latest Kitty terminal release features SRGB correct linear gamma blending",
+          "url": "https://news.ycombinator.com/item?id=35585923",
+          "publishedAt": "2023-04-16T00:06:37Z",
+          "points": 56,
+          "comments": 52
+        },
+        {
+          "source": "hacker-news",
+          "id": "39030178",
+          "title": "Stop Wasting My Time",
+          "url": "https://news.ycombinator.com/item?id=39030178",
+          "publishedAt": "2024-01-17T16:48:41Z",
+          "points": 4,
+          "comments": 5
+        },
+        {
+          "source": "hacker-news",
+          "id": "29245847",
+          "title": "Kovidgoyal/kitty: Cross-platform, fast, feature-rich, GPU based terminal",
+          "url": "https://news.ycombinator.com/item?id=29245847",
+          "publishedAt": "2021-11-16T20:16:40Z",
+          "points": 4,
+          "comments": 1
+        },
+        {
+          "source": "hacker-news",
+          "id": "35717443",
+          "title": "Kitty: Fastest GPU based terminal emulator",
+          "url": "https://news.ycombinator.com/item?id=35717443",
+          "publishedAt": "2023-04-26T17:43:56Z",
+          "points": 4,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "15091358",
+          "title": "Extensions to the xterm protocol",
+          "url": "https://news.ycombinator.com/item?id=15091358",
+          "publishedAt": "2017-08-24T16:16:11Z",
+          "points": 3,
+          "comments": 4
+        },
+        {
+          "source": "hacker-news",
+          "id": "17116312",
+          "title": "Show HN: Side-by-side diff in the terminal with images and syntax highlighting",
+          "url": "https://news.ycombinator.com/item?id=17116312",
+          "publishedAt": "2018-05-21T05:24:09Z",
+          "points": 3,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "27579053",
+          "title": "Terminal multiplexers are a bad idea, do not use them, if at all possible",
+          "url": "https://news.ycombinator.com/item?id=27579053",
+          "publishedAt": "2021-06-21T13:40:55Z",
+          "points": 2,
+          "comments": 1
+        },
+        {
+          "source": "hacker-news",
+          "id": "27408781",
+          "title": "Kitty creator thinks terminal multiplexers are obsolete",
+          "url": "https://news.ycombinator.com/item?id=27408781",
+          "publishedAt": "2021-06-05T22:02:59Z",
+          "points": 2,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "15525247",
+          "title": "Kitty v0.4 terminal emulator adds graphics support",
+          "url": "https://news.ycombinator.com/item?id=15525247",
+          "publishedAt": "2017-10-22T05:07:04Z",
+          "points": 2,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "43307536",
+          "title": "[RFC] Allow terminal programs to display text in different sizes",
+          "url": "https://news.ycombinator.com/item?id=43307536",
+          "publishedAt": "2025-03-09T09:19:51Z",
+          "points": 1,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "31222490",
+          "title": "Terminal Multiplexers Are Hacks (2020)",
+          "url": "https://news.ycombinator.com/item?id=31222490",
+          "publishedAt": "2022-05-01T05:37:21Z",
+          "points": 1,
+          "comments": 0
+        }
+      ]
+    },
+    "felixse/fluentterminal": {
+      "checkedAt": "2026-12-07T14:09:06.341Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "19476228",
+          "title": "Fluent Terminal – Open-source, native Windows 10 tabbed terminal",
+          "url": "https://news.ycombinator.com/item?id=19476228",
+          "publishedAt": "2019-03-24T13:30:14Z",
+          "points": 187,
+          "comments": 54
+        },
+        {
+          "source": "hacker-news",
+          "id": "19131768",
+          "title": "A Terminal Emulator Based on UWP and Web Technologies",
+          "url": "https://news.ycombinator.com/item?id=19131768",
+          "publishedAt": "2019-02-11T03:08:55Z",
+          "points": 1,
+          "comments": 0
+        }
+      ]
+    },
+    "nvchad/nvchad": {
+      "checkedAt": "2026-12-07T14:09:54.837Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "28204220",
+          "title": "NvChad: An attempt to make Neovim TUI as functional as an IDE",
+          "url": "https://news.ycombinator.com/item?id=28204220",
+          "publishedAt": "2021-08-16T23:35:58Z",
+          "points": 173,
+          "comments": 82
+        },
+        {
+          "source": "hacker-news",
+          "id": "31132534",
+          "title": "NvChad is planning to remove custom configs",
+          "url": "https://news.ycombinator.com/item?id=31132534",
+          "publishedAt": "2022-04-23T08:54:46Z",
+          "points": 2,
+          "comments": 1
+        },
+        {
+          "source": "hacker-news",
+          "id": "28218467",
+          "title": "NvChad – neovim CLI as functional as an IDE while being beautiful and fast",
+          "url": "https://news.ycombinator.com/item?id=28218467",
+          "publishedAt": "2021-08-18T07:20:31Z",
+          "points": 2,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "28222929",
+          "title": "An attempt to make Neovim as functional as an IDE",
+          "url": "https://news.ycombinator.com/item?id=28222929",
+          "publishedAt": "2021-08-18T15:47:25Z",
+          "points": 1,
+          "comments": 0
+        }
+      ]
+    },
+    "neovide/neovide": {
+      "checkedAt": "2026-12-07T14:09:57.416Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "30156561",
+          "title": "Neovide – A GUI for Neovim written in Rust",
+          "url": "https://news.ycombinator.com/item?id=30156561",
+          "publishedAt": "2022-01-31T23:48:43Z",
+          "points": 9,
+          "comments": 2
+        },
+        {
+          "source": "hacker-news",
+          "id": "32010676",
+          "title": "Neovide: No Nonsense Neovim Client in Rust",
+          "url": "https://news.ycombinator.com/item?id=32010676",
+          "publishedAt": "2022-07-07T06:48:10Z",
+          "points": 5,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "33945308",
+          "title": "Neovide: A No Nonsense Neovim Client in Rust",
+          "url": "https://news.ycombinator.com/item?id=33945308",
+          "publishedAt": "2022-12-11T17:36:59Z",
+          "points": 1,
+          "comments": 0
+        }
+      ]
+    },
+    "gpakosz/.tmux": {
+      "checkedAt": "2026-12-07T14:09:59.532Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "8242933",
+          "title": "My self-contained Tmux configuration",
+          "url": "https://news.ycombinator.com/item?id=8242933",
+          "publishedAt": "2014-08-29T15:27:25Z",
+          "points": 45,
+          "comments": 23
+        },
+        {
+          "source": "hacker-news",
+          "id": "7342815",
+          "title": "The cream of tmux configuration",
+          "url": "https://news.ycombinator.com/item?id=7342815",
+          "publishedAt": "2014-03-04T20:17:10Z",
+          "points": 2,
+          "comments": 0
+        }
+      ]
+    },
+    "tmuxinator/tmuxinator": {
+      "checkedAt": "2026-12-07T14:10:01.504Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "12963101",
+          "title": "Tmuxinator",
+          "url": "https://news.ycombinator.com/item?id=12963101",
+          "publishedAt": "2016-11-15T22:58:36Z",
+          "points": 2,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "35971398",
+          "title": "Tmuxinator – manage tmux sessions easily",
+          "url": "https://news.ycombinator.com/item?id=35971398",
+          "publishedAt": "2023-05-17T04:53:40Z",
+          "points": 1,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "16635078",
+          "title": "Manage Complex Tmux Sessions Easily",
+          "url": "https://news.ycombinator.com/item?id=16635078",
+          "publishedAt": "2018-03-21T03:16:56Z",
+          "points": 1,
+          "comments": 0
+        }
+      ]
+    },
+    "mvschwarz/openrig": {
+      "checkedAt": "2026-12-07T14:10:03.440Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "47772935",
+          "title": "Show HN: OpenRig – agent harness that runs Claude Code and Codex as one system",
+          "url": "https://news.ycombinator.com/item?id=47772935",
+          "publishedAt": "2026-04-14T23:46:40Z",
+          "points": 8,
+          "comments": 5
+        },
+        {
+          "source": "hacker-news",
+          "id": "49872623",
+          "title": "OpenRig: Multi-Agent Harness",
+          "url": "https://news.ycombinator.com/item?id=49872623",
+          "publishedAt": "2026-09-28T01:48:09Z",
+          "points": 2,
+          "comments": 0
+        }
+      ]
+    },
+    "christoomey/vim-tmux-navigator": {
+      "checkedAt": "2026-12-07T14:10:05.528Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "6657889",
+          "title": "Vim-tmux-navigator: Seamless navigation between tmux panes and vim splits",
+          "url": "https://news.ycombinator.com/item?id=6657889",
+          "publishedAt": "2013-11-02T02:37:26Z",
+          "points": 2,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "11869527",
+          "title": "Vim Tmux Navigator: Seamless navigation between tmux panes and vim splits",
+          "url": "https://news.ycombinator.com/item?id=11869527",
+          "publishedAt": "2016-06-09T14:20:08Z",
+          "points": 2,
+          "comments": 0
+        }
+      ]
+    },
+    "agent-of-empires/agent-of-empires": {
+      "checkedAt": "2026-12-07T14:10:06.182Z",
+      "posts": []
+    },
+    "zenbu-labs/terminal-browser": {
+      "checkedAt": "2026-12-07T14:10:08.112Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "49514420",
+          "title": "Show HN: Terminal-browser – A real browser inside the terminal",
+          "url": "https://news.ycombinator.com/item?id=49514420",
+          "publishedAt": "2026-08-31T20:19:48Z",
+          "points": 4,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "50240933",
+          "title": "Terminal-browser – Chromium rendered in your terminal via Kitty graphics",
+          "url": "https://news.ycombinator.com/item?id=50240933",
+          "publishedAt": "2026-10-26T08:47:56Z",
+          "points": 2,
+          "comments": 0
+        },
+        {
+          "source": "hacker-news",
+          "id": "49752815",
+          "title": "Terminal browser in Claude Code",
+          "url": "https://news.ycombinator.com/item?id=49752815",
+          "publishedAt": "2026-09-18T11:28:24Z",
+          "points": 2,
+          "comments": 0
+        }
+      ]
+    },
+    "strukto-ai/mirage": {
+      "checkedAt": "2026-12-07T14:10:09.637Z",
+      "posts": []
+    },
+    "ovis-sh/ovis": {
+      "checkedAt": "2026-12-07T14:10:10.316Z",
+      "posts": []
+    },
+    "zenbu-labs/terminal-code": {
+      "checkedAt": "2026-12-07T14:10:11.287Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "49371439",
+          "title": "VS Code in the Terminal",
+          "url": "https://news.ycombinator.com/item?id=49371439",
+          "publishedAt": "2026-08-20T07:15:41Z",
+          "points": 3,
+          "comments": 3
+        }
+      ]
+    },
+    "altans/collie": {
+      "checkedAt": "2026-12-07T14:10:11.790Z",
+      "posts": []
+    },
+    "openclaw/crabbox": {
+      "checkedAt": "2026-12-07T14:10:12.336Z",
+      "posts": []
+    },
+    "eugenioenko/ttt": {
+      "checkedAt": "2026-12-07T14:10:13.031Z",
+      "posts": []
+    },
+    "furkankly/zoetrope": {
+      "checkedAt": "2026-12-07T14:10:13.585Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "49433990",
+          "title": "Show HN: Zoetrope – Watch a Claude Code session as a live flow graph",
+          "url": "https://news.ycombinator.com/item?id=49433990",
+          "publishedAt": "2026-08-25T13:44:26Z",
+          "points": 1,
+          "comments": 0
+        }
+      ]
+    },
+    "eliasstravik/shepherdr": {
+      "checkedAt": "2026-12-07T14:10:14.070Z",
+      "posts": []
+    },
+    "persiyanov/herdr-reviewr": {
+      "checkedAt": "2026-12-07T14:10:14.670Z",
+      "posts": []
+    },
+    "atuinsh/atuin": {
+      "checkedAt": "2026-12-07T14:10:44.759Z",
+      "posts": [
+        {
+          "source": "hacker-news",
+          "id": "38936102",
+          "title": "Atuin replaces your existing shell history with a SQLite database",
+          "url": "https://news.ycombinator.com/item?id=38936102",
+          "publishedAt": "2024-01-10T04:19:47Z",
+          "points": 108,
+          "comments": 10
+        },
+        {
+          "source": "hacker-news",
+          "id": "42525038",
+          "title": "Atuin Wrapped: Your year in shell history",
+          "url": "https://news.ycombinator.com/item?id=42525038",
+          "publishedAt": "2024-12-27T19:05:13Z",
+          "points": 4,
+          "comments": 0
+        }
+      ]
+    },
+    "carapace-sh/carapace-bin": {
+      "checkedAt": "2026-12-07T14:10:48.579Z",
       "posts": []
     }
   }
