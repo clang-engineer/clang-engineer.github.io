@@ -541,14 +541,14 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19992
+      "stars": 19997
     },
     "dracula": {
       "repositories": [
         "dracula/dracula-theme"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23630
+      "stars": 23629
     },
     "edge": {
       "repositories": [
@@ -569,7 +569,7 @@
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3896
+      "stars": 3898
     },
     "github": {
       "repositories": [
@@ -598,14 +598,14 @@
         "nanotech/jellybeans.vim"
       ],
       "representative": "nanotech/jellybeans.vim",
-      "stars": 1870
+      "stars": 1871
     },
     "kanagawa": {
       "repositories": [
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6468
+      "stars": 6467
     },
     "material": {
       "repositories": [
@@ -637,7 +637,7 @@
         "shaunsingh/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6928
+      "stars": 6927
     },
     "onedark": {
       "repositories": [
@@ -659,7 +659,7 @@
         "nyoom-engineering/oxocarbon.nvim"
       ],
       "representative": "nyoom-engineering/oxocarbon.nvim",
-      "stars": 1648
+      "stars": 1649
     },
     "papercolor": {
       "repositories": [
@@ -688,7 +688,7 @@
         "altercation/solarized"
       ],
       "representative": "altercation/solarized",
-      "stars": 16021
+      "stars": 16020
     },
     "spacegray": {
       "repositories": [
@@ -702,14 +702,14 @@
         "jacoborus/tender.vim"
       ],
       "representative": "jacoborus/tender.vim",
-      "stars": 1277
+      "stars": 1278
     },
     "tokyonight": {
       "repositories": [
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8388
+      "stars": 8399
     },
     "tomorrow": {
       "repositories": [
@@ -723,7 +723,7 @@
         "zenbones-theme/zenbones.nvim"
       ],
       "representative": "zenbones-theme/zenbones.nvim",
-      "stars": 1168
+      "stars": 1169
     }
   },
   "groups": {
