@@ -236,6 +236,26 @@ ecosystems:
       - '^awesome[-_.]|\\bdotfiles?\\b'
     limit: 100
     min_stars: 100
+  - id: herdr-plugins
+    group: 플러그인
+    name: Herdr Ecosystem
+    source: github
+    discovery: topic
+    # The marketplace also requires a valid herdr-plugin.toml; this ranking
+    # collects GitHub candidates, including related integrations, not vetted plugins.
+    topic: herdr-plugin
+    searches:
+      - '"herdr plugin" in:name,description archived:false'
+      - '"herdr integration" in:name,description archived:false'
+      - '"herdr navigation" in:name,description archived:false'
+    repositories:
+      - paulbkim-dev/vim-herdr-navigation
+    exclude:
+      - herdrdev/herdr
+    exclude_patterns:
+      - '^awesome[-_.]|\bdotfiles?\b'
+    limit: 100
+    min_stars: 10
   - id: yazi-plugins
     group: 플러그인
     name: Yazi Ecosystem
