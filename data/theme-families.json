@@ -562,7 +562,7 @@
         "sainnhe/everforest"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4298
+      "stars": 4297
     },
     "flexoki": {
       "repositories": [
@@ -583,7 +583,7 @@
         "whatyouhide/vim-gotham"
       ],
       "representative": "whatyouhide/vim-gotham",
-      "stars": 1323
+      "stars": 1322
     },
     "gruvbox": {
       "repositories": [
@@ -591,7 +591,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15858
+      "stars": 15856
     },
     "jellybeans": {
       "repositories": [
@@ -612,7 +612,7 @@
         "marko-cerovac/material.nvim"
       ],
       "representative": "marko-cerovac/material.nvim",
-      "stars": 1094
+      "stars": 1093
     },
     "molokai": {
       "repositories": [
@@ -666,7 +666,7 @@
         "NLKNguyen/papercolor-theme"
       ],
       "representative": "NLKNguyen/papercolor-theme",
-      "stars": 2846
+      "stars": 2847
     },
     "rosepine": {
       "repositories": [
@@ -702,14 +702,14 @@
         "jacoborus/tender.vim"
       ],
       "representative": "jacoborus/tender.vim",
-      "stars": 1278
+      "stars": 1277
     },
     "tokyonight": {
       "repositories": [
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8399
+      "stars": 8403
     },
     "tomorrow": {
       "repositories": [
