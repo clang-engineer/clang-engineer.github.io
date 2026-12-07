@@ -11,9 +11,9 @@ redirect_from:
   - /ecosystem/
 ---
 
-개발 도구와 플러그인을 분야별로 발견하고, **GitHub Stars 변화**를 비교합니다.
+개발 도구와 플러그인을 분야별로 발견하고, **GitHub Stars 변화**를 비교합니다. 명령어가 확인된 프로젝트의 상세보기에서는 tldr 사용 예시도 확인할 수 있습니다.
 
-<ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="0" src="{{ '/data/rankings.json' | relative_url }}?v={{ site.time | date: '%s' }}"></ecosystem-rankings>
+<ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="0" src="{{ '/data/rankings.json' | relative_url }}?v={{ site.time | date: '%s' }}" tldr-catalog="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"></ecosystem-rankings>
 
 <script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@999f3ef8d0100323d0ffb785b17461b45961e3c2/viewer/element.js?v=20261123-ranking-skeleton"></script>
 
@@ -121,6 +121,148 @@ redirect_from:
     enhanceSelect();
   }
 </script>
+<script type="module">
+  const rankings = document.querySelector('ecosystem-rankings');
+  const projectCommands = new Map();
+  const pages = new Map();
+  const repository = /^https:\/\/github\.com\/([^/#?]+\/[^/#?]+)\/?$/i;
+  const commandPath = /^(?:(?:common|linux|osx|windows|freebsd|openbsd|netbsd|android|sunos)\/)?[a-zA-Z0-9_.+-]+$/;
+
+  function enhanceDialog(dialog) {
+    if (dialog.dataset.tldrEnhanced) return;
+    const command = projectCommands.get(dialog.getAttribute('aria-label')?.toLowerCase());
+    const tabs = dialog.querySelector('.er-dialog-tabs');
+    const panel = dialog.querySelector('.er-dialog-panel');
+    if (!command || !tabs || !panel) return;
+    dialog.dataset.tldrEnhanced = 'true';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'tldr';
+    button.setAttribute('aria-pressed', 'false');
+    tabs.append(button);
+    let selection = 0;
+    tabs.addEventListener('click', event => {
+      if (event.target !== button) {
+        selection++;
+        button.setAttribute('aria-pressed', 'false');
+      }
+    });
+    button.addEventListener('click', async () => {
+      const current = ++selection;
+      tabs.querySelectorAll('[data-tab]').forEach(tab => tab.setAttribute('aria-pressed', 'false'));
+      button.setAttribute('aria-pressed', 'true');
+      panel.replaceChildren();
+      const status = document.createElement('p');
+      status.textContent = 'tldr 예시를 불러오는 중…';
+      panel.append(status);
+      try {
+        if (!pages.has(command)) pages.set(command, loadPage(command));
+        const page = await pages.get(command);
+        if (selection !== current || !panel.isConnected) return;
+        panel.replaceChildren();
+        if (!page) {
+          status.textContent = '이 명령의 tldr 페이지가 없습니다.';
+          panel.append(status);
+          return;
+        }
+        const heading = document.createElement('h3');
+        heading.textContent = `${command} · tldr`;
+        const list = document.createElement('ol');
+        list.className = 'er-tldr-examples';
+        for (const example of page.examples) {
+          const item = document.createElement('li');
+          const description = document.createElement('p');
+          description.textContent = example.description;
+          const pre = document.createElement('pre');
+          const code = document.createElement('code');
+          code.textContent = example.command;
+          pre.append(code);
+          item.append(description, pre);
+          list.append(item);
+        }
+        const source = document.createElement('p');
+        const link = document.createElement('a');
+        link.href = `https://github.com/tldr-pages/tldr/blob/main/pages/${page.path}.md`;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'tldr-pages 원문 · 기여자 ↗';
+        const license = document.createElement('a');
+        license.href = 'https://creativecommons.org/licenses/by/4.0/';
+        license.target = '_blank';
+        license.rel = 'noopener noreferrer';
+        license.textContent = 'CC BY 4.0';
+        source.append(link, ' · ', license);
+        panel.append(heading, list, source);
+      } catch {
+        pages.delete(command);
+        if (selection !== current || !panel.isConnected) return;
+        status.textContent = 'tldr를 불러오지 못했습니다. 탭을 다시 누르면 재시도합니다.';
+      }
+    });
+  }
+
+  async function loadPage(command) {
+    const paths = command.includes('/') ? [command] : ['common', 'linux', 'osx', 'windows'].map(platform => `${platform}/${command}`);
+    for (const path of paths) {
+      const response = await fetch(`https://raw.githubusercontent.com/tldr-pages/tldr/main/pages/${path}.md`, {
+        signal: AbortSignal.timeout(10000)
+      });
+      if (response.status === 404) continue;
+      if (!response.ok) throw new Error('tldr request failed');
+      const lines = (await response.text()).split(/\r?\n/);
+      const examples = [];
+      let description = '';
+      for (const line of lines) {
+        if (line.startsWith('- ')) description = line.slice(2).trim();
+        const match = /^\s*`([^`]+)`\s*$/.exec(line);
+        if (match) {
+          examples.push({ description, command: match[1] });
+          description = '';
+        }
+        if (examples.length === 6) break;
+      }
+      return { path, examples };
+    }
+    return null;
+  }
+
+  if (rankings) {
+    const observer = new MutationObserver(() => {
+      rankings.querySelectorAll('.er-project-dialog').forEach(enhanceDialog);
+    });
+    observer.observe(rankings, { childList: true });
+    try {
+      const response = await fetch(rankings.getAttribute('tldr-catalog'));
+      if (!response.ok) throw new Error('catalog request failed');
+      const catalog = await response.json();
+      const entries = catalog.tool_map.categories.flatMap(category => [
+        ...(category.commands || []), ...(category.relations || [])
+      ]);
+      const commands = new Map();
+      for (const entry of entries) {
+        const name = entry.name || entry.to;
+        if (name && commandPath.test(entry.tldr || '')) commands.set(name.toLowerCase(), entry.tldr);
+      }
+      for (const entry of entries) {
+        const match = repository.exec(entry.url || '');
+        const command = entry.tldr || commands.get((entry.name || entry.to || '').toLowerCase());
+        if (match && commandPath.test(command || '')) {
+          projectCommands.set(match[1].toLowerCase(), command);
+        }
+      }
+      rankings.querySelectorAll('.er-project-dialog').forEach(enhanceDialog);
+    } catch (error) {
+      console.warn('tldr catalog unavailable:', error);
+    }
+  }
+</script>
+
+<style>
+  .rankings-page .er-tldr-examples { padding-inline-start: 1.5rem; }
+  .rankings-page .er-tldr-examples li { padding: .35rem 0; }
+  .rankings-page .er-tldr-examples p { margin-bottom: .3rem; }
+  .rankings-page .er-tldr-examples pre { overflow-x: auto; margin: 0; }
+</style>
 
 <style>
   ecosystem-rankings label[hidden] { display: none; }
