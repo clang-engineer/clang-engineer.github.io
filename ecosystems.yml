@@ -238,7 +238,7 @@ ecosystems:
     min_stars: 100
   - id: herdr-plugins
     group: 플러그인
-    name: Herdr Ecosystem
+    name: Herdr Plugins
     source: github
     discovery: topic
     # The marketplace also requires a valid herdr-plugin.toml; this ranking
