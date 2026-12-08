@@ -541,7 +541,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19998
+      "stars": 19999
     },
     "dracula": {
       "repositories": [
@@ -562,14 +562,14 @@
         "sainnhe/everforest"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4297
+      "stars": 4298
     },
     "flexoki": {
       "repositories": [
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3901
+      "stars": 3902
     },
     "github": {
       "repositories": [
@@ -605,7 +605,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6468
+      "stars": 6469
     },
     "material": {
       "repositories": [
@@ -709,7 +709,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8409
+      "stars": 8414
     },
     "tomorrow": {
       "repositories": [
