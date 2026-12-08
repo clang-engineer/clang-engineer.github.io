@@ -4,7 +4,7 @@ description : "로컬 Prerun 패키지의 등록·갱신 방법부터 공통 CLI
 date        : 2026-12-02 19:40:00 +0900
 updated     : 2026-12-04 08:30:00 +0900
 categories  : [terminal, ssh]
-tags        : [xxh, ssh, shell, fish, zsh, bash, fzf, chezmoi]
+tags        : [xxh, ssh, shell, fish, zsh, bash, fzf, chezmoi, extension-development]
 pin         : false
 hidden      : false
 redirect_from:
