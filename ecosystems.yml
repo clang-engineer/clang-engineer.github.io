@@ -2,6 +2,15 @@ viewer:
   default_period: 0
 periods: [0, 7, 30, 90]
 ecosystems:
+  - id: github-top-stars
+    group: GitHub 전체
+    name: Stars 상위 저장소
+    source: github
+    discovery: topic
+    searches:
+      - 'fork:false archived:false'
+    limit: 1000
+    min_stars: 30000
   - id: terminal-file-managers
     group: 파일·탐색
     discovery: topic
@@ -12,6 +21,10 @@ ecosystems:
     name: Terminal File Managers
     source: github
     topic: terminal-file-manager
+    repositories:
+      - ranger/ranger
+      - Canop/broot
+      - vifm/vifm
     exclude:
       - cirosantilli/china-dictatorship
       - gege-circle/.github
@@ -30,6 +43,7 @@ ecosystems:
     topic: terminal-emulator
     repositories:
       - kovidgoyal/kitty
+      - warpdotdev/warp
     exclude:
       - Textualize/textual
       - Fincept-Corporation/FinceptTerminal
@@ -72,6 +86,8 @@ ecosystems:
     topic: terminal-multiplexer
     exclude:
       - openclaw/gogcli
+      - acassen/keepalived
+      - outsourc-e/hermes-workspace
       - cirosantilli/china-dictatorship
       - gege-circle/.github
     limit: 100
@@ -129,11 +145,18 @@ ecosystems:
       - "tiling window manager in:name,description"
       - "dynamic window manager in:name,description"
       - "topic:tiling-window-manager"
+      - '"tiling Wayland compositor" in:description archived:false'
     name: Window Managers
     source: github
     topic: window-manager
+    repositories:
+      - swaywm/sway
     exclude:
       - lwouis/alt-tab-macos
+      - polybar/polybar
+      - FelixKratz/SketchyBar
+      - abue-ammar/tinycast
+      - duxlabs-dev/dux-shell
     limit: 100
     min_stars: 1000
   - id: cli-search-tools
@@ -149,10 +172,18 @@ ecosystems:
       - '"directory navigation" in:description'
     name: CLI Search & Navigation
     source: github
+    repositories:
+      - sharkdp/fd
+      - ajeetdsouza/zoxide
     exclude:
       - LibreChat-AI/LibreChat
       - zilliztech/claude-context
       - Graphify-Labs/graphify
+      - majd/ipatool
+      - sweepai/sweep
+      - kien/ctrlp.vim
+      - PawanOsman/OpenCursor
+      - exa-labs/exa-mcp-server
     limit: 100
     min_stars: 1000
     exclude_patterns:
@@ -550,12 +581,21 @@ ecosystems:
     repositories:
       - cli/cli
       - dandavison/delta
+      - jonas/tig
     name: Git Tools
     source: github
     topic: git-tools
     exclude:
       - cirosantilli/china-dictatorship
       - gege-circle/.github
+      - gitbutlerapp/gitbutler
+      - NanmiCoder/cc-haha
+      - l0ng-ai/openidea
+      - airblade/vim-gitgutter
+      - sourcegit-org/sourcegit
+      - sindrets/diffview.nvim
+      - openbsd/src
+      - jisaacks/GitGutter
     limit: 100
     min_stars: 1000
     exclude_patterns:
@@ -599,6 +639,10 @@ ecosystems:
       - winsiderss/systeminformer
       - LibreHardwareMonitor/LibreHardwareMonitor
       - ersinkoc/phonebox
+      - Ray-lea/Argus
+      - caezium/burrow
+      - Ash793318/windows-hardware-monitor
+      - kennss/SiliconScope
     limit: 100
     min_stars: 1000
     exclude_patterns:
@@ -634,6 +678,11 @@ ecosystems:
       - l0ng-ai/openidea
       - cirosantilli/china-dictatorship
       - gege-circle/.github
+      - OtterMind/Chat2DB
+      - TabularisDB/tabularis
+      - feigeCode/navop
+      - Syngnat/GoNavi
+      - jimmy201602/webterminal
     limit: 100
     min_stars: 1000
     exclude_patterns:
@@ -671,9 +720,17 @@ ecosystems:
     name: AI Coding Agents
     source: github
     topic: coding-agent
+    repositories:
+      - Aider-AI/aider
     exclude:
       - cirosantilli/china-dictatorship
       - gege-circle/.github
+      - affaan-m/ECC
+      - DietrichGebert/ponytail
+      - garrytan/gstack
+      - pbakaus/impeccable
+      - thedotmack/claude-mem
+      - OpenMontageInc/OpenMontage
     exclude_patterns:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
@@ -724,6 +781,22 @@ ecosystems:
       - ScoopInstaller/Scoop
       - microsoft/winget-cli
       - NixOS/nixpkgs
+    exclude:
+      - yarnpkg/yarn
+      - pnpm/pnpm
+      - python-poetry/poetry
+      - composer/composer
+      - microsoft/vcpkg
+      - folke/lazy.nvim
+      - rust-lang/cargo
+      - Carthage/Carthage
+      - bower/bower
+      - CocoaPods/CocoaPods
+      - npm/cli
+      - mason-org/mason.nvim
+      - zsh-users/antigen
+      - ds300/patch-package
+      - volta-cli/volta
     limit: 100
     min_stars: 1000
   - id: development-environment-managers
@@ -734,6 +807,8 @@ ecosystems:
     searches:
       - '"development environment manager" in:name,description archived:false'
       - '"runtime version manager" in:name,description archived:false'
+      - '"node version manager" in:description archived:false'
+      - '"Python version management" in:description archived:false'
     repositories:
       - jdx/mise
       - asdf-vm/asdf
@@ -742,6 +817,11 @@ ecosystems:
       - prefix-dev/pixi
       - direnv/direnv
       - nix-darwin/nix-darwin
+      - nvm-windows/nvm
+      - rbenv/rbenv
+      - volta-cli/volta
+      - Schniz/fnm
+      - sdkman/sdkman-cli
     limit: 100
     min_stars: 1000
   - id: dotfiles-managers
@@ -778,9 +858,11 @@ ecosystems:
       - tomnomnom/gron
       - dathere/qsv
       - johnkerl/miller
+      - antonmedv/fx
     exclude:
       - urfave/cli
       - coleam00/Archon
+      - yonaskolb/XcodeGen
     limit: 100
     min_stars: 1000
 
@@ -804,6 +886,7 @@ ecosystems:
       - eza-community/eza
       - bootandy/dust
       - chmln/sd
+      - ouch-org/ouch
     exclude:
       - jarun/nnn
     limit: 100
@@ -851,6 +934,9 @@ ecosystems:
       - 'topic:secrets-management archived:false'
       - '"file encryption" cli in:description archived:false'
       - '"secrets manager" in:description archived:false'
+    repositories:
+      - hashicorp/vault
+      - getsops/sops
     exclude:
       - deepfence/SecretScanner
       - betterleaks/betterleaks

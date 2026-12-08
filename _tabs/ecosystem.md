@@ -11,7 +11,7 @@ redirect_from:
   - /ecosystem/
 ---
 
-개발 도구와 플러그인을 분야별로 발견하고, **GitHub Stars 변화**를 비교합니다. 명령어가 확인된 프로젝트의 상세보기에서는 tldr 사용 예시도 확인할 수 있습니다.
+GitHub 전체의 Stars 상위 저장소와 분야별 개발 도구·플러그인을 비교합니다. 전체 랭킹은 비포크·비아카이브 저장소 중 3만 Stars 이상에서 최대 1,000개를 검색하며, 7·30·90일 변화는 수집된 저장소의 기록을 기준으로 합니다. 명령어가 확인된 프로젝트의 상세보기에서는 tldr 사용 예시도 확인할 수 있습니다.
 
 <ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="0" src="{{ '/data/rankings.json' | relative_url }}?v={{ site.time | date: '%s' }}" tldr-catalog="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"></ecosystem-rankings>
 
