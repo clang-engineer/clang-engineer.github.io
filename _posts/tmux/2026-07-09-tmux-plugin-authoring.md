@@ -4,7 +4,7 @@ description : "tmux 플러그인엔 런타임도 SDK도 없다. TPM이 실행하
 date        : 2026-07-09 10:40:00 +0900
 updated     : 2026-11-18 00:00:00 +0900
 categories  : [tmux, "스크립트·플러그인"]
-tags        : [plugin, guide]
+tags        : [plugin, guide, extension-development]
 pin         : false
 hidden      : false
 ---
