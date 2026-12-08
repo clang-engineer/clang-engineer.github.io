@@ -265,3 +265,13 @@ fzf는 외부 명령을 조합해 Picker를 구성할 수 있다. 확장 프로�
 - [Devkit — 도구별 플러그인 생태계](https://github.com/clang-engineer/devkit/blob/main/reference/tool-plugin-ecosystems.md): 확장 사례 비교
 - [Devkit — 도구 확장 생태계 탐색 지도](https://github.com/clang-engineer/devkit/blob/main/reference/tool-ecosystem.md): 거시적 개념 지도
 - [Devkit — Cheatsheet 작성 원칙](https://github.com/clang-engineer/devkit/blob/main/reference/CHEATSHEET_GUIDELINES.md): 개별 도구의 생태계 표 기록 방식
+
+
+## 도구별 확장 개발 가이드
+
+확장 모델을 직접 구현하는 관점에서 비교하려면 다음 글을 참고한다. 관련 글은 `extension-development` 공통 태그로 연결한다.
+
+- [tmux — CLI와 TPM](/posts/tmux/2026-07-09-tmux-plugin-authoring/)
+- [Yazi — Lua 실행 모델](/posts/shell/2026-12-06-yazi-plugin-development/)
+- [xxh — 로컬 Prerun 개발](/posts/terminal/2026-12-02-xxh-prerun-shell-plugin-architecture/)
+- [Herdr — Manifest와 Socket API](/posts/terminal/2026-12-08-herdr-plugin-development/)
