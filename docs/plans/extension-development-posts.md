@@ -11,6 +11,7 @@
 | 기존 파일명 (날짜 생략) | 후보 |
 |---|---|
 | yazi-plugin-development.md | 유지 |
+| herdr-plugin-development.md | 신규: Manifest, 실행 모델, CLI/Socket API, Marketplace, spread-panes 사례 |
 | tmux-plugin-authoring.md | tmux-plugin-development.md |
 | vim-core-engine.md | neovim-core-architecture.md (본문 범위 확인 후) |
 | neovim-buffer-window-extmark.md | 유지 |
@@ -24,6 +25,10 @@
 - 파일명은 날짜-도구명-핵심주제.md. 유사 주제에만 architecture, plugin-development, plugin-distribution, plugin-documentation, configuration, integration 등의 어휘를 일관되게 사용한다.
 - Vim/Neovim, tmux, Yazi, Fish/Zsh, XXH, Pi/OpenCode 관련 글을 추가 조사하되 실제 개발 내용이 있는 글만 포함한다.
 - 중복 글은 병합 검토. 불필요한 새 글 생성 금지.
+
+## 허브 문서
+- 기존 개발자 도구의 확장 생태계 글을 거시적 허브로 유지하고, 도구별 확장 개발 글을 연결한다.
+- Herdr 개발 글도 기존 분야 카테고리에 배치하고 `extension-development` 태그를 사용한다.
 
 ## 실행 순서
 1. 기존 작성 규칙과 전체 관련 글의 본문, front matter, 링크를 조사한다.
