@@ -4,7 +4,7 @@ description : "신규 플러그인과 기존 Vimscript 생태계 확장에서 �
 date        : 2026-06-12 19:00:00 +0900
 updated     : 2026-12-03 19:45:00 +0900
 categories  : [neovim, "원리·언어"]
-tags        : [lua, vimscript, plugin, performance]
+tags        : [lua, vimscript, plugin, performance, extension-development]
 pin         : false
 hidden      : false
 redirect_from:
