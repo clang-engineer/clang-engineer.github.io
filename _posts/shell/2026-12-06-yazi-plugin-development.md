@@ -3,7 +3,7 @@ title       : "Yazi 플러그인 개발 — 확장 인터페이스와 Lua 실행
 description : "Yazi의 플러그인 역할, 동기·비동기 컨텍스트, Lua API와 최소 구현 예제를 정리한다."
 date        : 2026-12-06 11:00:00 +0900
 categories  : [shell, "검색·파일 처리"]
-tags        : [yazi, lua, plugin, architecture]
+tags        : [yazi, lua, plugin, architecture, extension-development]
 pin         : false
 hidden      : false
 ---
