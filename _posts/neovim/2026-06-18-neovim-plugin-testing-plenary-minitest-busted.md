@@ -4,7 +4,7 @@ description : "헤드리스 nvim 안에서 도는 세 가지 테스트 방식의
 date        : 2026-06-18 10:00:00 +0900
 updated     : 2026-11-16 00:00:00 +0900
 categories  : [neovim]
-tags        : [neovim, plugin, testing, lua, plenary, busted]
+tags        : [neovim, plugin, testing, lua, plenary, busted, extension-development]
 pin         : false
 hidden      : false
 ---
