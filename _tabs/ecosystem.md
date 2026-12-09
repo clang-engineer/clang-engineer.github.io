@@ -13,9 +13,9 @@ redirect_from:
 
 GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 및 성장 추이를 살펴봅니다.
 
-<ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="0" src="{{ '/data/rankings.json' | relative_url }}?v={{ site.time | date: '%s' }}" tldr-catalog="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"></ecosystem-rankings>
+<ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="combined" src="{{ '/data/rankings.json' | relative_url }}?v={{ site.time | date: '%s' }}" tldr-catalog="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"></ecosystem-rankings>
 
-<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@999f3ef8d0100323d0ffb785b17461b45961e3c2/viewer/element.js?v=20261123-ranking-skeleton"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@05c68df21d228f458cdea669a7104236c85c682c/viewer/element.js?v=20261210-combined"></script>
 
 <dialog id="ranking-category-dialog" aria-labelledby="ranking-category-heading">
   <form method="dialog" class="ranking-picker-header">
@@ -472,6 +472,7 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
   <p>GitHub 검색과 선별된 저장소 목록을 기반으로 집계합니다. 수집 범위와 최소 Stars 기준은 분야별로 다릅니다. 전체 랭킹은 포크 및 아카이브를 제외한 3만 Stars 이상 저장소 중 최대 1,000개를 검색합니다.</p>
   <p>플러그인 분야에는 매니저와 설정 프레임워크도 포함됩니다. Stars는 저장소 단위로 집계하며, 관련 분야에 중복 표시될 수 있습니다.</p>
   <p>Herdr Plugins는 GitHub의 <code>herdr-plugin</code> 토픽과 관련 검색 결과에서 플러그인 후보와 통합 저장소를 수집합니다. 공식 마켓플레이스와 달리 플러그인 manifest를 검증하지 않으므로 설치 가능한 플러그인 전체 목록으로 해석하지 마세요.</p>
+  <p>기본 종합 순위는 분야 내 누적 Stars 순위와 월평균 Stars 순위의 평균입니다. 동점이면 누적 Stars가 높은 저장소를 우선합니다. 월평균은 생성 이후 평균이며 최소 1개월을 적용합니다. 생성일 미확인 항목은 월평균 최하위 다음 순위로 계산합니다.</p>
   <p>7·30·90일 순위는 수집된 과거 Stars 기록과 비교합니다. 기록이 부족하면 누적 순위를 표시합니다.</p>
   <p>Stars는 관심도 지표이며 품질, 유지보수 상태, 실제 사용량을 의미하지 않습니다. 검색 범위에 따라 누락이나 오분류가 있을 수 있습니다.</p>
   <p><a href="https://github.com/clang-engineer/clang-engineer.github.io/blob/main/ecosystems.yml">수집 분야 설정</a> · <a href="https://github.com/clang-engineer/ecosystem-rankings">수집기 소스</a></p>
