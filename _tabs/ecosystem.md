@@ -302,9 +302,11 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
     transform: rotate(45deg);
   }
   #ranking-category-dialog {
-    width: min(46rem, calc(100% - 2rem));
-    max-height: 85vh;
-    max-height: 85dvh;
+    box-sizing: border-box;
+    width: min(76rem, calc(100% - 2rem));
+    max-width: none;
+    max-height: 90vh;
+    max-height: 90dvh;
     padding: 0;
     border: 1px solid var(--main-border-color, #888);
     border-radius: 1rem;
@@ -336,7 +338,8 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
   }
   .ranking-picker-groups {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    align-items: start;
     gap: .75rem;
     padding: 1rem 1.2rem 1.2rem;
   }
@@ -390,6 +393,11 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
     outline-offset: 2px;
   }
   @media (max-width: 640px) {
+    #ranking-category-dialog {
+      width: calc(100% - 1rem);
+      max-height: 94vh;
+      max-height: 94dvh;
+    }
     .ranking-picker-groups { grid-template-columns: 1fr; padding: .75rem; }
     .ranking-picker-header { padding: .6rem .85rem; }
   }
