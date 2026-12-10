@@ -717,7 +717,8 @@ ecosystems:
       - '"agentic coding tool" in:description archived:false'
       - "terminal ai agent in:name,description"
       - '"autonomous coding agent" in:description archived:false'
-    name: AI Coding Agents
+      - '"agent harness" in:name,description archived:false'
+    name: Agent Runtimes
     source: github
     topic: coding-agent
     repositories:
@@ -739,32 +740,96 @@ ecosystems:
       - '\b(?:a collection of DESIGN\.md files|production-grade engineering skills for AI coding agents|an agent skill for Claude Code|a coding-agent skill|agent skills that give coding agents)\b'
     limit: 100
     min_stars: 1000
-  - id: ai-agent-ecosystem
+  - id: agent-skills
     group: AI·자동화
+    name: Agent Skills
+    source: github
     discovery: topic
     searches:
-      - "ai agent framework in:name,description"
-      - "multi agent orchestration in:name,description"
-      - "agent workflow framework in:name,description"
-      - "model context protocol in:name,description"
-      - "mcp server in:name,description"
-      - '"terminal agents" in:description archived:false'
-      - '"agent sessions" in:description archived:false'
-      - '"parallel agents" in:description archived:false'
-    repositories:
-      - smtg-ai/claude-squad
-      - raine/workmux
-      - manaflow-ai/cmux
-    name: AI Agent Ecosystem
-    source: github
-    topic: ai-agents
-    exclude:
-      - cirosantilli/china-dictatorship
-      - gege-circle/.github
+      - 'topic:agent-skills archived:false'
+      - 'topic:claude-skills archived:false'
+      - '"agent skills" in:name,description archived:false'
+      - '"coding agent skills" in:description archived:false'
+      - '"SKILL.md" in:readme archived:false'
     exclude_patterns:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
-      - '^(?:a )?(?:curated )?(?:collection|list) of (?:MCP servers|system prompts|AI coding tools)\b'
+    limit: 100
+    min_stars: 1000
+  - id: agent-tools
+    group: AI·자동화
+    name: Agent Tools
+    source: github
+    discovery: topic
+    searches:
+      - '"context compression" in:description archived:false'
+      - '"token savings" in:description archived:false'
+      - '"code graph" in:description archived:false'
+      - '"coding agents" "CLI" in:description archived:false'
+      - '"knowledge graph" "code" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+    limit: 100
+    min_stars: 1000
+  - id: mcp-servers
+    group: AI·자동화
+    name: MCP Servers
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:mcp-server archived:false'
+      - '"mcp server" in:name,description archived:false'
+      - '"model context protocol" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+    limit: 100
+    min_stars: 1000
+  - id: agent-extensions
+    group: AI·자동화
+    name: Agent Extensions
+    source: github
+    discovery: topic
+    searches:
+      - '"agent plugin" in:name,description archived:false'
+      - '"agent extension" in:name,description archived:false'
+      - '"claude code hooks" in:description archived:false'
+      - '"agent memory" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+    limit: 100
+    min_stars: 1000
+  - id: agent-bundles
+    group: AI·자동화
+    name: Agent Bundles
+    source: github
+    discovery: topic
+    searches:
+      - '"agent harness" "skills" in:description archived:false'
+      - '"agent toolkit" in:description archived:false'
+      - '"spec-driven development" in:description archived:false'
+      - '"claude code" "configuration" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+    limit: 100
+    min_stars: 1000
+  - id: agent-orchestration
+    group: AI·자동화
+    name: Agent Orchestration
+    source: github
+    discovery: topic
+    searches:
+      - '"multi agent orchestration" in:name,description archived:false'
+      - '"agent sessions" in:description archived:false'
+      - '"parallel agents" in:description archived:false'
+      - '"terminal agents" in:description archived:false'
+      - '"agent workflow framework" in:name,description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
     min_stars: 1000
   - id: package-managers
@@ -852,6 +917,8 @@ ecosystems:
       - '"JSON processor" in:description archived:false'
       - '"CSV" "command-line" in:description archived:false'
       - '"data processing" cli in:description archived:false'
+      - '"analytical database" in:description archived:false'
+      - '"document" "markdown" in:description archived:false'
     repositories:
       - jqlang/jq
       - mikefarah/yq
@@ -881,6 +948,8 @@ ecosystems:
       - '"disk usage" terminal in:description archived:false'
       - '"find and replace" cli in:description archived:false'
       - '"file utilities" cli in:description archived:false'
+      - '"mac" "clean" in:description archived:false'
+      - '"system cleanup" in:description archived:false'
     repositories:
       - sharkdp/bat
       - eza-community/eza
