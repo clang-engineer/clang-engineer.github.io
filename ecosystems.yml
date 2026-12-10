@@ -1056,3 +1056,205 @@ ecosystems:
       - wagoodman/dive
     limit: 100
     min_stars: 1000
+
+  - id: command-history
+    group: Terminal
+    name: Command History
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:shell-history archived:false'
+      - '"shell history" in:name,description archived:false'
+      - '"command history" shell in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: language-servers
+    group: Editor
+    name: Language Servers
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:language-server archived:false'
+      - '"language server" in:name,description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:language server protocol (?:client|library|implementation)|editor plugin)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: build-tools
+    group: Software Development
+    name: Build Tools
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:build-system archived:false'
+      - 'topic:build-tool archived:false'
+      - '"build system" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: code-quality
+    group: Software Development
+    name: Code Quality
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:static-analysis archived:false'
+      - 'topic:linter archived:false'
+      - 'topic:code-formatter archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: desktop-launchers
+    group: Desktop & Workspace
+    name: Application Launchers
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:application-launcher archived:false'
+      - '"application launcher" in:name,description archived:false'
+      - '"app launcher" desktop in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: desktop-automation
+    group: Desktop & Workspace
+    name: Desktop Automation
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:desktop-automation archived:false'
+      - '"desktop automation" in:name,description archived:false'
+      - '"keyboard automation" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: remote-access
+    group: Network & API
+    name: Remote Access
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:ssh-client archived:false'
+      - '"ssh client" in:name,description archived:false'
+      - '"remote shell" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:ssh library|ssh server honeypot)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: container-runtimes
+    group: Container
+    name: Container Runtimes
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:container-runtime archived:false'
+      - '"container runtime" in:name,description archived:false'
+      - '"container engine" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: container-orchestration
+    group: Container
+    name: Container Orchestration
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:container-orchestration archived:false'
+      - '"container orchestration" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:dashboard|terminal ui|tutorial|cheat sheet)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: infrastructure-as-code
+    group: Infrastructure & Delivery
+    name: Infrastructure as Code
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:infrastructure-as-code archived:false'
+      - '"infrastructure as code" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:terraform provider|terraform module|tutorial)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: ci-cd
+    group: Infrastructure & Delivery
+    name: CI/CD & GitOps
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:continuous-integration archived:false'
+      - 'topic:continuous-delivery archived:false'
+      - 'topic:gitops archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:github action for|tutorial|example repository)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: databases
+    group: Data
+    name: Database Engines
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:database-engine archived:false'
+      - 'topic:embedded-database archived:false'
+      - '"relational database" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:database client|database driver|database gui|ORM)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: search-engines
+    group: Data
+    name: Search Engines
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:search-engine archived:false'
+      - '"full-text search engine" in:description archived:false'
+      - '"search server" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:search engine optimization|metasearch|web search aggregator|search client)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: observability-platforms
+    group: Observability
+    name: Observability Platforms & Collectors
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:observability archived:false'
+      - 'topic:opentelemetry-collector archived:false'
+      - '"metrics collection" in:description archived:false'
+      - '"distributed tracing" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:tutorial|client library|instrumentation library)\b'
+    limit: 100
+    min_stars: 1000
