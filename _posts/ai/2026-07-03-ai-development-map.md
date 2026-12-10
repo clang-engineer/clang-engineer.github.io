@@ -2,7 +2,7 @@
 title       : "AI 개발 지형 — 모델·하네스·외부 도구의 책임 나누기"
 description : "모델의 추론, 코딩 에이전트의 실행 환경, MCP 외부 연결, API 애플리케이션의 책임을 나누고 목적에 맞는 비교·사용 경험·설계 글로 연결한다."
 date        : 2026-07-03 21:30:00 +0900
-updated     : 2026-11-18 12:00:00 +0900
+updated     : 2026-12-10 18:07:00 +0900
 categories  : [ai, "개요·인덱스"]
 tags        : [ai, index, models, harness, claude-code, opencode, pi, omp, mcp]
 redirect_from:
@@ -31,6 +31,30 @@ AI 개발 도구를 익힐 때 서로 다른 질문을 한 줄에 놓기 쉽다.
 ```
 
 모델이 도구를 제안해도 실제 실행·승인·결과 보존은 실행 환경의 책임이다. 코딩 도구를 쓰면 이 루프를 제품으로 받아들이고, API 앱을 만들면 직접 구현할 책임이 늘어난다.
+
+## AI Agent 생태계의 큰 그림
+
+앞의 그림이 요청을 처리하는 실행 흐름이라면, 아래 Tree는 그 실행 환경을 구성하거나 보완하는 프로젝트의 역할을 보여준다. 두 그림은 서로 다른 관점이다.
+
+```text
+AI Agent Ecosystem
+├─ Core
+│  ├─ LLM                 : Claude, GPT, Gemini
+│  └─ Agent Runtime       : Pi, OMP, OpenCode, Codex
+├─ Harness / Extensions
+│  ├─ Rules & Prompts     : AGENTS.md, Ponytail
+│  ├─ Skills              : Impeccable, Superpowers
+│  ├─ Tools               : RTK, Graphify
+│  ├─ MCP                 : Context7, Serena
+│  ├─ Hooks & Plugins     : Runtime별 확장
+│  └─ Memory & Context    : 코드 관계 기억, Context 압축
+├─ Bundles                : ECC, oh-my-opencode
+└─ Orchestration          : 작업·세션 조정
+```
+
+Runtime과 Harness는 제품에 따라 하나의 프로그램에 통합된다. MCP는 외부 연결 규격이며, 프로젝트의 주목적과 제공 인터페이스를 구분해야 한다. 예를 들어 Context7은 문서 조회 기능을 MCP 또는 네이티브 확장으로 제공할 수 있다. Bundle은 여러 확장 요소를 구성해 배포하고, Orchestration은 작업·세션의 조정을 담당한다. 이 분류는 물리적인 포함 관계나 설치 순서를 뜻하지 않는다.
+
+도구 생태계 전체의 조망과 대표 프로젝트는 [Devkit README](https://github.com/clang-engineer/devkit#developer-ecosystems), 도구 간 관계는 [Devkit]({{ '/devkit/' | relative_url }}), 실제 성장 추세는 [Radar]({{ '/radar/' | relative_url }})에서 확인한다. 이 글은 생태계별 프로젝트 목록을 반복 관리하기보다 각 책임의 차이와 관련 글을 연결하는 진입점으로 유지한다.
 
 ## 1. 무엇을 선택하는지 먼저 나눈다
 
