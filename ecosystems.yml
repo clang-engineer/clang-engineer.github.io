@@ -12,7 +12,7 @@ ecosystems:
     limit: 1000
     min_stars: 30000
   - id: terminal-file-managers
-    group: 파일·탐색
+    group: Terminal
     discovery: topic
     searches:
       - "terminal file manager in:name,description"
@@ -32,7 +32,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: terminal-emulators
-    group: 터미널·셸
+    group: Terminal
     discovery: topic
     searches:
       - "terminal emulator in:name,description"
@@ -72,7 +72,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:TUI|terminal user interface) (?:framework|library)\b'
   - id: terminal-multiplexers
-    group: 터미널·셸
+    group: Terminal
     discovery: topic
     readme_searches:
       - "terminal multiplexer"
@@ -92,8 +92,27 @@ ecosystems:
       - gege-circle/.github
     limit: 100
     min_stars: 1000
+  - id: coding-fonts
+    group: Desktop & Workspace
+    name: 코딩 폰트
+    source: github
+    discovery: topic
+    topic: programming-font
+    searches:
+      - "topic:monospace-font archived:false"
+      - "topic:monospaced-font archived:false"
+      - "topic:coding-font archived:false"
+      - '"programming font" in:name,description archived:false'
+      - '"monospace font" in:name,description archived:false'
+    exclude_patterns:
+      - '\b(?:awesome|dotfiles|aggregator|font[- ]patcher|font[- ]manager)\b'
+      - '\b(?:list|collection) of\b'
+      - '^(?:top|awesome)[-_].*fonts?\b'
+      - '\b(?:emoji|hook tool|script to add)\b'
+    limit: 100
+    min_stars: 1000
   - id: developer-color-themes
-    group: 개발 환경
+    group: Desktop & Workspace
     name: Developer Color Themes
     source: github
     discovery: topic
@@ -124,7 +143,7 @@ ecosystems:
       - '\b(?:collection of wallpapers|find your next .{0,20}colou?r\s*s?cheme|design system into an agent plugin)\b'
       - '\b(?:customize .{0,30}system prompts|enable Acrylic|Solidity language support)\b'
   - id: shell-prompts
-    group: 터미널·셸
+    group: Terminal
     name: Shell Prompts
     source: github
     discovery: topic
@@ -139,7 +158,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: window-managers
-    group: 개발 환경
+    group: Desktop & Workspace
     discovery: topic
     searches:
       - "tiling window manager in:name,description"
@@ -160,7 +179,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: cli-search-tools
-    group: 파일·탐색
+    group: Terminal
     discovery: topic
     searches:
       - 'topic:fuzzy-finder'
@@ -189,7 +208,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:job search|career management|AI chat|chatbot|Vim plugin)\b'
   - id: neovim-plugins
-    group: 플러그인
+    group: Editor
     discovery: topic
     searches:
       - "neovim plugin in:name,description"
@@ -220,7 +239,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: tmux-plugins
-    group: 플러그인
+    group: Terminal
     discovery: topic
     searches:
       - "tmux plugin in:name,description"
@@ -268,7 +287,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: herdr-plugins
-    group: 플러그인
+    group: Terminal
     name: Herdr Plugins
     source: github
     discovery: topic
@@ -288,7 +307,7 @@ ecosystems:
     limit: 100
     min_stars: 10
   - id: yazi-plugins
-    group: 플러그인
+    group: Terminal
     name: Yazi Ecosystem
     source: github
     discovery: topic
@@ -318,7 +337,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: fzf-ecosystem
-    group: 파일·탐색
+    group: Terminal
     name: fzf Ecosystem
     source: github
     discovery: topic
@@ -353,7 +372,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: shell-environments
-    group: 터미널·셸
+    group: Terminal
     name: Shells
     source: github
     discovery: curated
@@ -373,7 +392,7 @@ ecosystems:
       - tcsh-org/tcsh
       - ibara/oksh
   - id: zsh-plugins
-    group: 플러그인
+    group: Terminal
     name: Zsh Plugins
     source: github
     discovery: topic
@@ -406,7 +425,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: fish-plugins
-    group: 플러그인
+    group: Terminal
     name: Fish Plugins
     source: github
     discovery: topic
@@ -439,7 +458,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: shell-plugins
-    group: 플러그인
+    group: Terminal
     name: Other Shell Plugins
     source: github
     discovery: topic
@@ -570,7 +589,7 @@ ecosystems:
       - oldratlee/hacker-quotes
       - TunaCuma/zsh-vi-man
   - id: git-tui
-    group: 에디터·Git
+    group: Version Control & Collaboration
     discovery: topic
     searches:
       - '"git tui" in:name,description'
@@ -601,7 +620,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:REST API client|API client|HTTP client)\b'
   - id: log-viewers
-    group: 데이터·운영
+    group: Observability
     name: Log Viewers & Analyzers
     source: github
     discovery: topic
@@ -620,7 +639,7 @@ ecosystems:
     min_stars: 1000
 
   - id: terminal-system-monitors
-    group: 데이터·운영
+    group: Desktop & Workspace
     discovery: topic
     searches:
       - 'topic:system-monitoring topic:tui archived:false'
@@ -648,7 +667,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:desktop widget|menu bar|menubar|system tray|taskbar|phone simulator|smart screen)\b'
   - id: terminal-editors
-    group: 에디터·Git
+    group: Editor
     discovery: topic
     searches:
       - "terminal text editor in:name,description"
@@ -662,7 +681,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: cli-database-clients
-    group: 데이터·운영
+    group: Data
     discovery: topic
     searches:
       - '"terminal database client" in:description'
@@ -688,7 +707,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:GUI|desktop|web-based) (?:SQL|database) (?:client|manager|tool)\b'
   - id: cli-http-api-clients
-    group: 데이터·운영
+    group: Network & API
     name: CLI HTTP & API Clients
     source: github
     discovery: topic
@@ -709,7 +728,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: ai-coding-agents
-    group: AI·자동화
+    group: AI Agent
     discovery: topic
     searches:
       - '"coding agent" in:name,description archived:false'
@@ -717,7 +736,8 @@ ecosystems:
       - '"agentic coding tool" in:description archived:false'
       - "terminal ai agent in:name,description"
       - '"autonomous coding agent" in:description archived:false'
-    name: AI Coding Agents
+      - '"agent harness" in:name,description archived:false'
+    name: Agent Runtimes
     source: github
     topic: coding-agent
     repositories:
@@ -739,36 +759,100 @@ ecosystems:
       - '\b(?:a collection of DESIGN\.md files|production-grade engineering skills for AI coding agents|an agent skill for Claude Code|a coding-agent skill|agent skills that give coding agents)\b'
     limit: 100
     min_stars: 1000
-  - id: ai-agent-ecosystem
-    group: AI·자동화
+  - id: agent-skills
+    group: AI Agent
+    name: Agent Skills
+    source: github
     discovery: topic
     searches:
-      - "ai agent framework in:name,description"
-      - "multi agent orchestration in:name,description"
-      - "agent workflow framework in:name,description"
-      - "model context protocol in:name,description"
-      - "mcp server in:name,description"
-      - '"terminal agents" in:description archived:false'
-      - '"agent sessions" in:description archived:false'
-      - '"parallel agents" in:description archived:false'
-    repositories:
-      - smtg-ai/claude-squad
-      - raine/workmux
-      - manaflow-ai/cmux
-    name: AI Agent Ecosystem
-    source: github
-    topic: ai-agents
-    exclude:
-      - cirosantilli/china-dictatorship
-      - gege-circle/.github
+      - 'topic:agent-skills archived:false'
+      - 'topic:claude-skills archived:false'
+      - '"agent skills" in:name,description archived:false'
+      - '"coding agent skills" in:description archived:false'
+      - '"SKILL.md" in:readme archived:false'
     exclude_patterns:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
-      - '^(?:a )?(?:curated )?(?:collection|list) of (?:MCP servers|system prompts|AI coding tools)\b'
+    limit: 100
+    min_stars: 1000
+  - id: agent-tools
+    group: AI Agent
+    name: Agent Tools
+    source: github
+    discovery: topic
+    searches:
+      - '"context compression" in:description archived:false'
+      - '"token savings" in:description archived:false'
+      - '"code graph" in:description archived:false'
+      - '"coding agents" "CLI" in:description archived:false'
+      - '"knowledge graph" "code" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+    limit: 100
+    min_stars: 1000
+  - id: mcp-servers
+    group: AI Agent
+    name: MCP Servers
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:mcp-server archived:false'
+      - '"mcp server" in:name,description archived:false'
+      - '"model context protocol" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+    limit: 100
+    min_stars: 1000
+  - id: agent-extensions
+    group: AI Agent
+    name: Agent Extensions
+    source: github
+    discovery: topic
+    searches:
+      - '"agent plugin" in:name,description archived:false'
+      - '"agent extension" in:name,description archived:false'
+      - '"claude code hooks" in:description archived:false'
+      - '"agent memory" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+    limit: 100
+    min_stars: 1000
+  - id: agent-bundles
+    group: AI Agent
+    name: Agent Bundles
+    source: github
+    discovery: topic
+    searches:
+      - '"agent harness" "skills" in:description archived:false'
+      - '"agent toolkit" in:description archived:false'
+      - '"spec-driven development" in:description archived:false'
+      - '"claude code" "configuration" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
+    limit: 100
+    min_stars: 1000
+  - id: agent-orchestration
+    group: AI Agent
+    name: Agent Orchestration
+    source: github
+    discovery: topic
+    searches:
+      - '"multi agent orchestration" in:name,description archived:false'
+      - '"agent sessions" in:description archived:false'
+      - '"parallel agents" in:description archived:false'
+      - '"terminal agents" in:description archived:false'
+      - '"agent workflow framework" in:name,description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
     min_stars: 1000
   - id: package-managers
-    group: 개발 환경
+    group: Developer Environment
     name: System Package Managers
     source: github
     discovery: topic
@@ -800,7 +884,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: development-environment-managers
-    group: 개발 환경
+    group: Developer Environment
     name: Development Environment Managers
     source: github
     discovery: topic
@@ -825,7 +909,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: dotfiles-managers
-    group: 개발 환경
+    group: Developer Environment
     name: Dotfiles Managers
     source: github
     discovery: topic
@@ -841,7 +925,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
   - id: cli-data-processing
-    group: 파일·탐색
+    group: Data
     name: Data Processing
     source: github
     discovery: topic
@@ -852,6 +936,8 @@ ecosystems:
       - '"JSON processor" in:description archived:false'
       - '"CSV" "command-line" in:description archived:false'
       - '"data processing" cli in:description archived:false'
+      - '"analytical database" in:description archived:false'
+      - '"document" "markdown" in:description archived:false'
     repositories:
       - jqlang/jq
       - mikefarah/yq
@@ -867,7 +953,7 @@ ecosystems:
     min_stars: 1000
 
   - id: cli-file-text-utilities
-    group: 파일·탐색
+    group: Terminal
     name: File & Text Utilities
     source: github
     discovery: topic
@@ -881,6 +967,8 @@ ecosystems:
       - '"disk usage" terminal in:description archived:false'
       - '"find and replace" cli in:description archived:false'
       - '"file utilities" cli in:description archived:false'
+      - '"mac" "clean" in:description archived:false'
+      - '"system cleanup" in:description archived:false'
     repositories:
       - sharkdp/bat
       - eza-community/eza
@@ -893,7 +981,7 @@ ecosystems:
     min_stars: 1000
 
   - id: browser-automation
-    group: AI·자동화
+    group: Network & API
     name: Browser Automation
     source: github
     discovery: topic
@@ -910,7 +998,7 @@ ecosystems:
     min_stars: 1000
 
   - id: cli-benchmarking
-    group: 개발 환경
+    group: Software Development
     name: Benchmarking
     source: github
     discovery: topic
@@ -926,7 +1014,7 @@ ecosystems:
     min_stars: 1000
 
   - id: secret-management
-    group: 데이터·운영
+    group: Developer Environment
     name: Secret Management
     source: github
     discovery: topic
@@ -945,7 +1033,7 @@ ecosystems:
     min_stars: 1000
 
   - id: task-runners
-    group: 개발 환경
+    group: Developer Environment
     name: Task Runners
     source: github
     discovery: topic
@@ -961,7 +1049,7 @@ ecosystems:
     min_stars: 1000
 
   - id: cli-help
-    group: 터미널·셸
+    group: Terminal
     name: Command Help
     source: github
     discovery: topic
@@ -973,7 +1061,7 @@ ecosystems:
     min_stars: 1000
 
   - id: container-tui
-    group: 데이터·운영
+    group: Container
     name: Container TUI
     source: github
     discovery: topic
@@ -985,5 +1073,207 @@ ecosystems:
       - jesseduffield/lazydocker
       - derailed/k9s
       - wagoodman/dive
+    limit: 100
+    min_stars: 1000
+
+  - id: command-history
+    group: Terminal
+    name: Command History
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:shell-history archived:false'
+      - '"shell history" in:name,description archived:false'
+      - '"command history" shell in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: language-servers
+    group: Editor
+    name: Language Servers
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:language-server archived:false'
+      - '"language server" in:name,description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:language server protocol (?:client|library|implementation)|editor plugin)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: build-tools
+    group: Software Development
+    name: Build Tools
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:build-system archived:false'
+      - 'topic:build-tool archived:false'
+      - '"build system" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: code-quality
+    group: Software Development
+    name: Code Quality
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:static-analysis archived:false'
+      - 'topic:linter archived:false'
+      - 'topic:code-formatter archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: desktop-launchers
+    group: Desktop & Workspace
+    name: Application Launchers
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:application-launcher archived:false'
+      - '"application launcher" in:name,description archived:false'
+      - '"app launcher" desktop in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: desktop-automation
+    group: Desktop & Workspace
+    name: Desktop Automation
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:desktop-automation archived:false'
+      - '"desktop automation" in:name,description archived:false'
+      - '"keyboard automation" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: remote-access
+    group: Network & API
+    name: Remote Access
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:ssh-client archived:false'
+      - '"ssh client" in:name,description archived:false'
+      - '"remote shell" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:ssh library|ssh server honeypot)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: container-runtimes
+    group: Container
+    name: Container Runtimes
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:container-runtime archived:false'
+      - '"container runtime" in:name,description archived:false'
+      - '"container engine" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+
+  - id: container-orchestration
+    group: Container
+    name: Container Orchestration
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:container-orchestration archived:false'
+      - '"container orchestration" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:dashboard|terminal ui|tutorial|cheat sheet)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: infrastructure-as-code
+    group: Infrastructure & Delivery
+    name: Infrastructure as Code
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:infrastructure-as-code archived:false'
+      - '"infrastructure as code" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:terraform provider|terraform module|tutorial)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: ci-cd
+    group: Infrastructure & Delivery
+    name: CI/CD & GitOps
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:continuous-integration archived:false'
+      - 'topic:continuous-delivery archived:false'
+      - 'topic:gitops archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:github action for|tutorial|example repository)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: databases
+    group: Data
+    name: Database Engines
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:database-engine archived:false'
+      - 'topic:embedded-database archived:false'
+      - '"relational database" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:database client|database driver|database gui|ORM)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: search-engines
+    group: Data
+    name: Search Engines
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:search-engine archived:false'
+      - '"full-text search engine" in:description archived:false'
+      - '"search server" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:search engine optimization|metasearch|web search aggregator|search client)\b'
+    limit: 100
+    min_stars: 1000
+
+  - id: observability-platforms
+    group: Observability
+    name: Observability Platforms & Collectors
+    source: github
+    discovery: topic
+    searches:
+      - 'topic:observability archived:false'
+      - 'topic:opentelemetry-collector archived:false'
+      - '"metrics collection" in:description archived:false'
+      - '"distributed tracing" in:description archived:false'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:tutorial|client library|instrumentation library)\b'
     limit: 100
     min_stars: 1000

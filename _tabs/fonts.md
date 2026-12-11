@@ -13,6 +13,8 @@ navigation: devkit
 
 <div id="resource-previews" class="resource-previews">
   <p class="rp-intro">견본을 선택하면 상세 정보와 공식 사이트를 확인할 수 있습니다.</p>
+  <p>인기도는 <a href="{{ '/rankings/' | relative_url }}">Rankings의 코딩 폰트 분야</a>에서 확인하세요. 아래 견본은 비교용 샘플이며 순위가 아닙니다. GitHub 저장소의 Stars는 가독성 점수가 아니고, 여러 서체를 담은 저장소는 전체 인기도를 나타냅니다.</p>
+  <p>순위 밖에서도 비교할 폰트: <a href="https://fonts.google.com/specimen/PT+Mono">PT Mono</a>. GitHub 검색에 잡히지 않는 폰트도 있으니 순위만으로 선택하지 마세요.</p>
   <noscript><p>JavaScript 없이도 견본과 아래 자료의 공식 링크를 볼 수 있습니다. 큰 견본과 상세 보기를 열려면 JavaScript가 필요합니다.</p></noscript>
 
   <section id="rp-fonts" aria-label="폰트 견본">

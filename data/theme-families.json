@@ -541,14 +541,14 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 19999
+      "stars": 20006
     },
     "dracula": {
       "repositories": [
         "dracula/dracula-theme"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23629
+      "stars": 23630
     },
     "edge": {
       "repositories": [
@@ -562,14 +562,14 @@
         "sainnhe/everforest"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4298
+      "stars": 4300
     },
     "flexoki": {
       "repositories": [
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3902
+      "stars": 3903
     },
     "github": {
       "repositories": [
@@ -591,7 +591,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15858
+      "stars": 15860
     },
     "jellybeans": {
       "repositories": [
@@ -605,7 +605,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6469
+      "stars": 6468
     },
     "material": {
       "repositories": [
@@ -637,7 +637,7 @@
         "shaunsingh/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6927
+      "stars": 6928
     },
     "onedark": {
       "repositories": [
@@ -673,7 +673,7 @@
         "rose-pine/rose-pine-theme"
       ],
       "representative": "rose-pine/rose-pine-theme",
-      "stars": 1640
+      "stars": 1641
     },
     "snazzy": {
       "repositories": [
@@ -709,7 +709,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8414
+      "stars": 8419
     },
     "tomorrow": {
       "repositories": [
