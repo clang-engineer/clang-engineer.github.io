@@ -32934,6 +32934,635 @@
       ]
     },
     {
+      "id": "coding-fonts",
+      "name": "코딩 폰트",
+      "group": "Desktop & Workspace",
+      "source": "github",
+      "topic": "programming-font",
+      "searches": [
+        "topic:monospace-font archived:false",
+        "topic:monospaced-font archived:false",
+        "topic:coding-font archived:false",
+        "\"programming font\" in:name,description archived:false",
+        "\"monospace font\" in:name,description archived:false"
+      ],
+      "readmeSearches": [],
+      "readmeStats": {
+        "candidates": 0,
+        "accepted": 0
+      },
+      "searchSort": "stars",
+      "searchLimit": 100,
+      "minStars": 1000,
+      "discovery": "topic",
+      "metric": "stars",
+      "items": [
+        {
+          "id": "tonsky/FiraCode",
+          "name": "FiraCode",
+          "description": "Free monospaced font with programming ligatures",
+          "url": "https://github.com/tonsky/FiraCode",
+          "stars": 82237,
+          "forks": 3196,
+          "createdAt": "2014-11-11T19:32:38Z",
+          "pushedAt": "2026-11-30T21:03:00Z",
+          "updatedAt": "2026-12-10T22:10:49Z",
+          "language": "Clojure",
+          "license": "OFL-1.1",
+          "topics": [
+            "font",
+            "ligatures",
+            "programming-ligatures"
+          ],
+          "homepage": null,
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "subframe7536/maple-font",
+          "name": "maple-font",
+          "description": "Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项",
+          "url": "https://github.com/subframe7536/maple-font",
+          "stars": 30210,
+          "forks": 1246,
+          "createdAt": "2022-04-08T15:51:22Z",
+          "pushedAt": "2026-12-06T23:55:55Z",
+          "updatedAt": "2026-12-11T02:35:07Z",
+          "language": "Python",
+          "license": "OFL-1.1",
+          "topics": [
+            "coding-font",
+            "font",
+            "ligatures",
+            "monospace",
+            "monospace-font",
+            "opentype",
+            "programming-font",
+            "programming-ligatures",
+            "typeface",
+            "typography",
+            "variable-font"
+          ],
+          "homepage": "https://font.subf.dev",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "microsoft/cascadia-code",
+          "name": "cascadia-code",
+          "description": "This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal.",
+          "url": "https://github.com/microsoft/cascadia-code",
+          "stars": 27978,
+          "forks": 845,
+          "createdAt": "2019-07-10T22:50:20Z",
+          "pushedAt": "2025-03-06T03:26:32Z",
+          "updatedAt": "2026-12-10T16:46:48Z",
+          "language": "Python",
+          "license": null,
+          "topics": [],
+          "homepage": null,
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "be5invis/Iosevka",
+          "name": "Iosevka",
+          "description": "Versatile typeface for code, from code.",
+          "url": "https://github.com/be5invis/Iosevka",
+          "stars": 23529,
+          "forks": 711,
+          "createdAt": "2015-07-18T23:10:59Z",
+          "pushedAt": "2026-12-11T01:50:16Z",
+          "updatedAt": "2026-12-11T01:03:05Z",
+          "language": "JavaScript",
+          "license": "OFL-1.1",
+          "topics": [
+            "font",
+            "iosevka",
+            "ligatures",
+            "monospace-font",
+            "opentype-features",
+            "programming-font",
+            "programming-ligatures",
+            "typeface"
+          ],
+          "homepage": "http://be5invis.github.io/Iosevka",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "adobe-fonts/source-code-pro",
+          "name": "source-code-pro",
+          "description": "Monospaced font family for user interface and coding environments",
+          "url": "https://github.com/adobe-fonts/source-code-pro",
+          "stars": 20466,
+          "forks": 1637,
+          "createdAt": "2012-08-09T23:14:02Z",
+          "pushedAt": "2025-10-28T23:34:52Z",
+          "updatedAt": "2026-12-10T22:48:59Z",
+          "language": "CSS",
+          "license": "OFL-1.1",
+          "topics": [
+            "afdko",
+            "fonts",
+            "opentype-fonts",
+            "otf",
+            "ttf-fonts",
+            "variable-fonts"
+          ],
+          "homepage": "https://adobe-fonts.github.io/source-code-pro/",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "JetBrains/JetBrainsMono",
+          "name": "JetBrainsMono",
+          "description": "JetBrains Mono – the free and open-source typeface for developers",
+          "url": "https://github.com/JetBrains/JetBrainsMono",
+          "stars": 13255,
+          "forks": 385,
+          "createdAt": "2019-03-01T14:23:25Z",
+          "pushedAt": "2025-01-31T14:05:22Z",
+          "updatedAt": "2026-12-11T01:03:52Z",
+          "language": "Shell",
+          "license": "OFL-1.1",
+          "topics": [
+            "coding-font",
+            "font",
+            "ligatures",
+            "monospaced-font",
+            "programming-font",
+            "programming-ligatures"
+          ],
+          "homepage": "https://jetbrains.com/mono",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "IdreesInc/Monocraft",
+          "name": "Monocraft",
+          "description": "A monospaced programming font inspired by the Minecraft typeface",
+          "url": "https://github.com/IdreesInc/Monocraft",
+          "stars": 11614,
+          "forks": 167,
+          "createdAt": "2022-08-08T00:32:42Z",
+          "pushedAt": "2026-05-27T21:49:03Z",
+          "updatedAt": "2026-12-11T00:55:43Z",
+          "language": "Python",
+          "license": "OFL-1.1",
+          "topics": [
+            "font",
+            "fonts",
+            "homebrew",
+            "ligatures",
+            "minecraft",
+            "typeface"
+          ],
+          "homepage": "https://discord.gg/6yxE9prcNc",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "belluzj/fantasque-sans",
+          "name": "fantasque-sans",
+          "description": "A font family with a great monospaced variant for programmers.",
+          "url": "https://github.com/belluzj/fantasque-sans",
+          "stars": 7486,
+          "forks": 169,
+          "createdAt": "2013-11-18T09:47:04Z",
+          "pushedAt": "2026-03-15T16:37:54Z",
+          "updatedAt": "2026-12-10T15:36:30Z",
+          "language": "Python",
+          "license": "OFL-1.1",
+          "topics": [
+            "font",
+            "monospace-font"
+          ],
+          "homepage": "http://openfontlibrary.org/en/font/fantasque-sans-mono",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "the-moonwitch/Cozette",
+          "name": "Cozette",
+          "description": "A bitmap programming font optimized for coziness 💜",
+          "url": "https://github.com/the-moonwitch/Cozette",
+          "stars": 3911,
+          "forks": 59,
+          "createdAt": "2020-02-01T01:49:02Z",
+          "pushedAt": "2026-08-14T16:28:24Z",
+          "updatedAt": "2026-12-10T23:01:07Z",
+          "language": "Python",
+          "license": "MIT",
+          "topics": [
+            "bdf",
+            "bitmap-font",
+            "bitmap-fonts",
+            "font",
+            "nerd-fonts",
+            "otb",
+            "powerline-font",
+            "powerline-fonts",
+            "programming-font"
+          ],
+          "homepage": null,
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "rubjo/victor-mono",
+          "name": "victor-mono",
+          "description": "A free programming font with cursive italics and ligatures. Donations welcome ❤️",
+          "url": "https://github.com/rubjo/victor-mono",
+          "stars": 3845,
+          "forks": 52,
+          "createdAt": "2019-05-10T06:36:07Z",
+          "pushedAt": "2026-07-18T15:41:27Z",
+          "updatedAt": "2026-12-08T10:34:53Z",
+          "language": "Vue",
+          "license": "OFL-1.1",
+          "topics": [
+            "coding-font",
+            "cursive",
+            "cursive-italics",
+            "download",
+            "font",
+            "free",
+            "italics",
+            "ligatures",
+            "monospace-font",
+            "programming-font",
+            "typeface",
+            "victor-mono"
+          ],
+          "homepage": "https://rubjo.github.io/victor-mono",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "ahatem/IoskeleyMono",
+          "name": "IoskeleyMono",
+          "description": "An open programming typeface built on Iosevka. Compact, geometric, and tuned for editors and terminals.",
+          "url": "https://github.com/ahatem/IoskeleyMono",
+          "stars": 3088,
+          "forks": 78,
+          "createdAt": "2025-09-05T20:45:03Z",
+          "pushedAt": "2026-11-09T13:47:26Z",
+          "updatedAt": "2026-12-10T14:28:11Z",
+          "language": "HTML",
+          "license": "OFL-1.1",
+          "topics": [
+            "coding-font",
+            "font",
+            "iosevka",
+            "iosevka-custom",
+            "iosevka-font",
+            "monospace",
+            "monospace-font",
+            "programming-font",
+            "typeface"
+          ],
+          "homepage": "https://ahatem.github.io/IoskeleyMono/",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "0xType/0xProto",
+          "name": "0xProto",
+          "description": "A high-legibility programming font engineered to minimize cognitive load.",
+          "url": "https://github.com/0xType/0xProto",
+          "stars": 2998,
+          "forks": 27,
+          "createdAt": "2023-05-07T01:35:24Z",
+          "pushedAt": "2026-03-21T10:01:37Z",
+          "updatedAt": "2026-12-10T19:02:05Z",
+          "language": "Python",
+          "license": "OFL-1.1",
+          "topics": [
+            "design",
+            "font",
+            "programming-font",
+            "typeface"
+          ],
+          "homepage": null,
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "evilmartians/mono",
+          "name": "mono",
+          "description": "Free and open-source monospaced font from Evil Martians",
+          "url": "https://github.com/evilmartians/mono",
+          "stars": 2763,
+          "forks": 27,
+          "createdAt": "2022-03-28T12:40:17Z",
+          "pushedAt": "2026-07-23T18:37:35Z",
+          "updatedAt": "2026-12-10T09:45:25Z",
+          "language": null,
+          "license": "OFL-1.1",
+          "topics": [],
+          "homepage": null,
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "andreberg/Meslo-Font",
+          "name": "Meslo-Font",
+          "description": "Customized version of Apple's Menlo font. Great monospaced font for development work. Should also work with the Windows Console (see Wiki for Windows infos).",
+          "url": "https://github.com/andreberg/Meslo-Font",
+          "stars": 2741,
+          "forks": 136,
+          "createdAt": "2010-03-26T03:02:19Z",
+          "pushedAt": "2019-01-22T02:22:41Z",
+          "updatedAt": "2026-12-04T09:13:55Z",
+          "language": null,
+          "license": null,
+          "topics": [],
+          "homepage": null,
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "eigilnikolajsen/commit-mono",
+          "name": "commit-mono",
+          "description": "Commit Mono is an anonymous and neutral programming typeface.",
+          "url": "https://github.com/eigilnikolajsen/commit-mono",
+          "stars": 2229,
+          "forks": 31,
+          "createdAt": "2023-02-16T10:00:03Z",
+          "pushedAt": "2025-09-24T12:10:17Z",
+          "updatedAt": "2026-12-11T02:06:11Z",
+          "language": "JavaScript",
+          "license": "MIT",
+          "topics": [
+            "coding-font",
+            "coding-typeface",
+            "font",
+            "programming-font",
+            "programming-typeface",
+            "typeface"
+          ],
+          "homepage": "https://commitmono.com/",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "rbanffy/3270font",
+          "name": "3270font",
+          "description": "A 3270 font in a modern format",
+          "url": "https://github.com/rbanffy/3270font",
+          "stars": 2024,
+          "forks": 80,
+          "createdAt": "2012-09-23T15:36:01Z",
+          "pushedAt": "2026-02-13T04:07:55Z",
+          "updatedAt": "2026-12-06T01:21:23Z",
+          "language": "Python",
+          "license": null,
+          "topics": [
+            "font",
+            "font-files",
+            "fontforge",
+            "ibm",
+            "mainframe",
+            "programming-font",
+            "programming-fonts",
+            "sfd",
+            "typography"
+          ],
+          "homepage": null,
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "tywr/Nordwand-Mono",
+          "name": "Nordwand-Mono",
+          "description": "A compact monospace neo-grotesque font designed for developers (and adventurers).",
+          "url": "https://github.com/tywr/Nordwand-Mono",
+          "stars": 1843,
+          "forks": 34,
+          "createdAt": "2026-03-28T02:22:22Z",
+          "pushedAt": "2026-12-07T22:58:32Z",
+          "updatedAt": "2026-12-10T08:22:23Z",
+          "language": "Python",
+          "license": "MIT",
+          "topics": [
+            "monospace-font"
+          ],
+          "homepage": "https://tywr.github.io/Nordwand-Mono/",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "mishamyrt/Lilex",
+          "name": "Lilex",
+          "description": "🤘Open source programming font",
+          "url": "https://github.com/mishamyrt/Lilex",
+          "stars": 1837,
+          "forks": 26,
+          "createdAt": "2019-10-09T20:05:17Z",
+          "pushedAt": "2026-10-12T06:44:48Z",
+          "updatedAt": "2026-12-09T12:00:26Z",
+          "language": "Astro",
+          "license": "OFL-1.1",
+          "topics": [
+            "font",
+            "ligatures",
+            "opentype-features",
+            "programming-ligatures"
+          ],
+          "homepage": "https://lilex.myrt.co",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "adobe-fonts/source-han-code-jp",
+          "name": "source-han-code-jp",
+          "description": "Source Han Code JP | 源ノ角ゴシック Code",
+          "url": "https://github.com/adobe-fonts/source-han-code-jp",
+          "stars": 1752,
+          "forks": 53,
+          "createdAt": "2015-05-30T06:10:49Z",
+          "pushedAt": "2022-04-19T12:05:02Z",
+          "updatedAt": "2026-12-04T08:12:40Z",
+          "language": "PostScript",
+          "license": "OFL-1.1",
+          "topics": [
+            "cff",
+            "font",
+            "japanese",
+            "monospace-font",
+            "opentype",
+            "otc",
+            "otf",
+            "source-han"
+          ],
+          "homepage": "https://ccjktype.fonts.adobe.com/2015/06/source-han-code-jp.html",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "cormullion/juliamono",
+          "name": "juliamono",
+          "description": "JuliaMono is a monospaced font for scientific and technical users, with comprehensive Unicode support.",
+          "url": "https://github.com/cormullion/juliamono",
+          "stars": 1718,
+          "forks": 34,
+          "createdAt": "2020-05-22T11:02:30Z",
+          "pushedAt": "2026-12-07T14:46:26Z",
+          "updatedAt": "2026-12-09T01:13:12Z",
+          "language": "CSS",
+          "license": "OFL-1.1",
+          "topics": [
+            "font",
+            "fonts",
+            "franklin",
+            "julia",
+            "julialang",
+            "typography"
+          ],
+          "homepage": "https://juliamono.netlify.app/",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "IdreesInc/Miracode",
+          "name": "Miracode",
+          "description": "A sharp, readable, vector-y version of Monocraft, the programming font based on Minecraft",
+          "url": "https://github.com/IdreesInc/Miracode",
+          "stars": 1423,
+          "forks": 16,
+          "createdAt": "2024-02-04T18:49:21Z",
+          "pushedAt": "2025-08-05T21:13:43Z",
+          "updatedAt": "2026-12-10T16:29:59Z",
+          "language": "Python",
+          "license": "OFL-1.1",
+          "topics": [
+            "font",
+            "fonts",
+            "ligatures",
+            "minecraft",
+            "typeface"
+          ],
+          "homepage": "https://discord.gg/6yxE9prcNc",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "blobject/agave",
+          "name": "agave",
+          "description": "succulent monospace programming font",
+          "url": "https://github.com/blobject/agave",
+          "stars": 1131,
+          "forks": 17,
+          "createdAt": "2015-11-05T04:23:32Z",
+          "pushedAt": "2026-09-15T13:39:24Z",
+          "updatedAt": "2026-12-07T02:29:43Z",
+          "language": "Tcl",
+          "license": "OFL-1.1",
+          "topics": [
+            "font",
+            "monospace",
+            "monospace-font",
+            "programming-font",
+            "typeface"
+          ],
+          "homepage": "https://b.agaric.net/page/agave",
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        },
+        {
+          "id": "sunaku/tamzen-font",
+          "name": "tamzen-font",
+          "description": "💌 Bitmapped programming font, based on Tamsyn",
+          "url": "https://github.com/sunaku/tamzen-font",
+          "stars": 1101,
+          "forks": 36,
+          "createdAt": "2011-12-17T23:24:00Z",
+          "pushedAt": "2023-02-28T08:54:51Z",
+          "updatedAt": "2026-12-08T01:05:20Z",
+          "language": "Ruby",
+          "license": null,
+          "topics": [
+            "bitmap-font",
+            "font",
+            "monospace-font"
+          ],
+          "homepage": null,
+          "periods": {
+            "7": null,
+            "30": null,
+            "90": null
+          }
+        }
+      ]
+    },
+    {
       "id": "developer-color-themes",
       "name": "Developer Color Themes",
       "group": "개발 환경",
@@ -100492,6 +101121,721 @@
         }
       ]
     },
+    "subframe7536": {
+      "login": "subframe7536",
+      "name": "Song",
+      "type": "User",
+      "followers": 582,
+      "publicRepos": 81,
+      "createdAt": "2021-02-01T05:39:16Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "subframe7536/maple-font",
+          "stars": 30210
+        },
+        {
+          "id": "subframe7536/obsidian-theme-maple",
+          "stars": 884
+        },
+        {
+          "id": "subframe7536/vscode-custom-ui-style",
+          "stars": 390
+        },
+        {
+          "id": "subframe7536/vscode-theme-maple",
+          "stars": 303
+        },
+        {
+          "id": "subframe7536/vscode-codeimg",
+          "stars": 152
+        },
+        {
+          "id": "subframe7536/kysely-sqlite-tools",
+          "stars": 108
+        }
+      ]
+    },
+    "be5invis": {
+      "login": "be5invis",
+      "name": "Belleve",
+      "type": "User",
+      "followers": 3461,
+      "publicRepos": 64,
+      "createdAt": "2010-04-09T07:09:08Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "be5invis/Iosevka",
+          "stars": 23529
+        },
+        {
+          "id": "be5invis/Sarasa-Gothic",
+          "stars": 13135
+        },
+        {
+          "id": "be5invis/vscode-custom-css",
+          "stars": 1066
+        },
+        {
+          "id": "be5invis/vscode-iconset",
+          "stars": 77
+        },
+        {
+          "id": "be5invis/PatEL",
+          "stars": 58
+        },
+        {
+          "id": "be5invis/patrisika",
+          "stars": 50
+        }
+      ]
+    },
+    "adobe-fonts": {
+      "login": "adobe-fonts",
+      "name": "Adobe Fonts",
+      "type": "Organization",
+      "followers": 1723,
+      "publicRepos": 41,
+      "createdAt": "2013-04-01T17:37:55Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "adobe-fonts/source-code-pro",
+          "stars": 20466
+        },
+        {
+          "id": "adobe-fonts/source-han-sans",
+          "stars": 17575
+        },
+        {
+          "id": "adobe-fonts/source-han-serif",
+          "stars": 9887
+        },
+        {
+          "id": "adobe-fonts/source-sans",
+          "stars": 3787
+        },
+        {
+          "id": "adobe-fonts/source-serif",
+          "stars": 2416
+        },
+        {
+          "id": "adobe-fonts/source-han-code-jp",
+          "stars": 1752
+        }
+      ]
+    },
+    "idreesinc": {
+      "login": "IdreesInc",
+      "name": "Idrees",
+      "type": "User",
+      "followers": 464,
+      "publicRepos": 55,
+      "createdAt": "2013-06-29T00:48:26Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "IdreesInc/Monocraft",
+          "stars": 11614
+        },
+        {
+          "id": "IdreesInc/Miracode",
+          "stars": 1423
+        },
+        {
+          "id": "IdreesInc/Waypoint",
+          "stars": 865
+        },
+        {
+          "id": "IdreesInc/Apple-Watch-Poketch",
+          "stars": 390
+        },
+        {
+          "id": "IdreesInc/Pocket-Bird",
+          "stars": 183
+        },
+        {
+          "id": "IdreesInc/Celeste",
+          "stars": 74
+        }
+      ]
+    },
+    "belluzj": {
+      "login": "belluzj",
+      "name": "Jany Belluz",
+      "type": "User",
+      "followers": 113,
+      "publicRepos": 34,
+      "createdAt": "2013-02-17T10:08:55Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "belluzj/fantasque-sans",
+          "stars": 7486
+        },
+        {
+          "id": "belluzj/charterish-small-caps",
+          "stars": 5
+        },
+        {
+          "id": "belluzj/starouarze.js",
+          "stars": 2
+        }
+      ]
+    },
+    "the-moonwitch": {
+      "login": "the-moonwitch",
+      "name": "samhain",
+      "type": "User",
+      "followers": 132,
+      "publicRepos": 18,
+      "createdAt": "2018-01-06T16:44:33Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "the-moonwitch/Cozette",
+          "stars": 3911
+        },
+        {
+          "id": "the-moonwitch/madoromi",
+          "stars": 22
+        },
+        {
+          "id": "the-moonwitch/snecs",
+          "stars": 20
+        },
+        {
+          "id": "the-moonwitch/selfmate",
+          "stars": 17
+        },
+        {
+          "id": "the-moonwitch/jsom",
+          "stars": 15
+        },
+        {
+          "id": "the-moonwitch/godot_pid_controller",
+          "stars": 10
+        }
+      ]
+    },
+    "rubjo": {
+      "login": "rubjo",
+      "name": null,
+      "type": "User",
+      "followers": 108,
+      "publicRepos": 56,
+      "createdAt": "2018-08-10T11:36:00Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "rubjo/victor-mono",
+          "stars": 3845
+        },
+        {
+          "id": "rubjo/ultimate-dark-neo-vs-code",
+          "stars": 19
+        },
+        {
+          "id": "rubjo/ultimate-dark-neo-zed",
+          "stars": 18
+        },
+        {
+          "id": "rubjo/victor-mono-font",
+          "stars": 18
+        },
+        {
+          "id": "rubjo/zed-vue-snippets",
+          "stars": 15
+        },
+        {
+          "id": "rubjo/ultimate-dark",
+          "stars": 15
+        }
+      ]
+    },
+    "ahatem": {
+      "login": "ahatem",
+      "name": "Ahmed Hatem",
+      "type": "User",
+      "followers": 49,
+      "publicRepos": 12,
+      "createdAt": "2016-08-26T17:28:39Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "ahatem/IoskeleyMono",
+          "stars": 3088
+        },
+        {
+          "id": "ahatem/QTranslate",
+          "stars": 338
+        },
+        {
+          "id": "ahatem/vscode-kintsugi",
+          "stars": 50
+        },
+        {
+          "id": "ahatem/eclipse-themes-plugin",
+          "stars": 16
+        },
+        {
+          "id": "ahatem/Free-Youtube-Downloader-Kotlin-Swing",
+          "stars": 2
+        },
+        {
+          "id": "ahatem/java-dsa",
+          "stars": 1
+        }
+      ]
+    },
+    "0xtype": {
+      "login": "0xType",
+      "name": "0xType",
+      "type": "Organization",
+      "followers": 77,
+      "publicRepos": 5,
+      "createdAt": "2023-05-04T05:14:49Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "0xType/0xProto",
+          "stars": 2998
+        },
+        {
+          "id": "0xType/Gamut",
+          "stars": 68
+        },
+        {
+          "id": "0xType/0xPropo",
+          "stars": 47
+        },
+        {
+          "id": "0xType/0xtype.dev",
+          "stars": 4
+        },
+        {
+          "id": "0xType/font-scripts",
+          "stars": 1
+        }
+      ]
+    },
+    "evilmartians": {
+      "login": "evilmartians",
+      "name": "Evil Martians",
+      "type": "Organization",
+      "followers": 1465,
+      "publicRepos": 89,
+      "createdAt": "2009-01-14T18:11:46Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "evilmartians/lefthook",
+          "stars": 9102
+        },
+        {
+          "id": "evilmartians/mono",
+          "stars": 2763
+        },
+        {
+          "id": "evilmartians/oklch-picker",
+          "stars": 2038
+        },
+        {
+          "id": "evilmartians/terraforming-rails",
+          "stars": 738
+        },
+        {
+          "id": "evilmartians/evil-seed",
+          "stars": 568
+        },
+        {
+          "id": "evilmartians/agent-prism",
+          "stars": 411
+        }
+      ]
+    },
+    "andreberg": {
+      "login": "andreberg",
+      "name": "André Berg",
+      "type": "User",
+      "followers": 111,
+      "publicRepos": 34,
+      "createdAt": "2009-07-07T23:24:04Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "andreberg/Meslo-Font",
+          "stars": 2741
+        },
+        {
+          "id": "andreberg/PoE-Item-Info",
+          "stars": 29
+        },
+        {
+          "id": "andreberg/py4dlib",
+          "stars": 26
+        },
+        {
+          "id": "andreberg/BMScript",
+          "stars": 14
+        },
+        {
+          "id": "andreberg/C4D-Plugin-Wizard",
+          "stars": 13
+        },
+        {
+          "id": "andreberg/Wildcard-HUD",
+          "stars": 8
+        }
+      ]
+    },
+    "eigilnikolajsen": {
+      "login": "eigilnikolajsen",
+      "name": "Eigil Nikolajsen",
+      "type": "User",
+      "followers": 108,
+      "publicRepos": 20,
+      "createdAt": "2020-09-09T07:55:50Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "eigilnikolajsen/commit-mono",
+          "stars": 2229
+        },
+        {
+          "id": "eigilnikolajsen/achtung-die-kurve",
+          "stars": 7
+        },
+        {
+          "id": "eigilnikolajsen/4is10-solver",
+          "stars": 4
+        },
+        {
+          "id": "eigilnikolajsen/ase-reader",
+          "stars": 1
+        },
+        {
+          "id": "eigilnikolajsen/vite-plugin-lit-lightningcss",
+          "stars": 1
+        }
+      ]
+    },
+    "rbanffy": {
+      "login": "rbanffy",
+      "name": "Ricardo Bánffy",
+      "type": "User",
+      "followers": 296,
+      "publicRepos": 114,
+      "createdAt": "2010-01-18T16:05:16Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "rbanffy/3270font",
+          "stars": 2024
+        },
+        {
+          "id": "rbanffy/pip-chill",
+          "stars": 597
+        },
+        {
+          "id": "rbanffy/selectric-mode",
+          "stars": 169
+        },
+        {
+          "id": "rbanffy/fonts-1",
+          "stars": 45
+        },
+        {
+          "id": "rbanffy/nsaname",
+          "stars": 38
+        },
+        {
+          "id": "rbanffy/vm370",
+          "stars": 30
+        }
+      ]
+    },
+    "tywr": {
+      "login": "tywr",
+      "name": "Tanguy VIVIER",
+      "type": "User",
+      "followers": 28,
+      "publicRepos": 23,
+      "createdAt": "2015-08-14T10:41:54Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "tywr/Nordwand-Mono",
+          "stars": 1843
+        },
+        {
+          "id": "tywr/orbital-bass-engine",
+          "stars": 18
+        },
+        {
+          "id": "tywr/Nord-zsh",
+          "stars": 10
+        },
+        {
+          "id": "tywr/dotfiles",
+          "stars": 3
+        },
+        {
+          "id": "tywr/orbital-drive",
+          "stars": 2
+        },
+        {
+          "id": "tywr/nbodies",
+          "stars": 1
+        }
+      ]
+    },
+    "mishamyrt": {
+      "login": "mishamyrt",
+      "name": "Mikhael Khrustik",
+      "type": "User",
+      "followers": 55,
+      "publicRepos": 146,
+      "createdAt": "2016-05-03T05:26:06Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "mishamyrt/Lilex",
+          "stars": 1837
+        },
+        {
+          "id": "mishamyrt/honeymate",
+          "stars": 33
+        },
+        {
+          "id": "mishamyrt/nuga-lib",
+          "stars": 8
+        },
+        {
+          "id": "mishamyrt/astro-typograf",
+          "stars": 7
+        },
+        {
+          "id": "mishamyrt/lockdock",
+          "stars": 5
+        },
+        {
+          "id": "mishamyrt/hesoyam",
+          "stars": 4
+        }
+      ]
+    },
+    "cormullion": {
+      "login": "cormullion",
+      "name": "cormullion",
+      "type": "User",
+      "followers": 230,
+      "publicRepos": 64,
+      "createdAt": "2009-02-06T09:30:07Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "cormullion/juliamono",
+          "stars": 1718
+        },
+        {
+          "id": "cormullion/Karnak.jl",
+          "stars": 72
+        },
+        {
+          "id": "cormullion/Glyphy.jl",
+          "stars": 63
+        },
+        {
+          "id": "cormullion/Zalgo.jl",
+          "stars": 50
+        },
+        {
+          "id": "cormullion/Lindenmayer.jl",
+          "stars": 48
+        },
+        {
+          "id": "cormullion/know-your-fonts",
+          "stars": 45
+        }
+      ]
+    },
+    "blobject": {
+      "login": "blobject",
+      "name": null,
+      "type": "User",
+      "followers": 52,
+      "publicRepos": 21,
+      "createdAt": "2015-11-03T02:46:12Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "blobject/agave",
+          "stars": 1131
+        },
+        {
+          "id": "blobject/ino",
+          "stars": 22
+        },
+        {
+          "id": "blobject/cemant",
+          "stars": 21
+        },
+        {
+          "id": "blobject/dotfiles",
+          "stars": 13
+        },
+        {
+          "id": "blobject/autonoe",
+          "stars": 12
+        },
+        {
+          "id": "blobject/stipe",
+          "stars": 11
+        }
+      ]
+    },
+    "sunaku": {
+      "login": "sunaku",
+      "name": "Suraj N. Kurapati",
+      "type": "User",
+      "followers": 423,
+      "publicRepos": 169,
+      "createdAt": "2008-05-10T06:50:23Z",
+      "fetchedAt": "2026-12-11T02:47:50.570Z",
+      "projects": [
+        {
+          "id": "sunaku/tamzen-font",
+          "stars": 1101
+        },
+        {
+          "id": "sunaku/dasht",
+          "stars": 865
+        },
+        {
+          "id": "sunaku/glove80-keymaps",
+          "stars": 765
+        },
+        {
+          "id": "sunaku/md2man",
+          "stars": 373
+        },
+        {
+          "id": "sunaku/vim-shortcut",
+          "stars": 187
+        },
+        {
+          "id": "sunaku/enthium",
+          "stars": 181
+        }
+      ]
+    },
+    "microsoft": {
+      "login": "microsoft",
+      "name": "Microsoft",
+      "type": "Organization",
+      "followers": 135340,
+      "publicRepos": 8519,
+      "createdAt": "2013-12-10T19:06:48Z",
+      "fetchedAt": "2026-12-05T08:59:38.651Z",
+      "projects": [
+        {
+          "id": "microsoft/markitdown",
+          "stars": 199844
+        },
+        {
+          "id": "microsoft/vscode",
+          "stars": 195409
+        },
+        {
+          "id": "microsoft/PowerToys",
+          "stars": 141792
+        },
+        {
+          "id": "microsoft/generative-ai-for-beginners",
+          "stars": 124884
+        },
+        {
+          "id": "microsoft/TypeScript",
+          "stars": 111996
+        },
+        {
+          "id": "microsoft/terminal",
+          "stars": 105593
+        }
+      ]
+    },
+    "jetbrains": {
+      "login": "JetBrains",
+      "name": "JetBrains",
+      "type": "Organization",
+      "followers": 14242,
+      "publicRepos": 906,
+      "createdAt": "2011-06-27T10:06:52Z",
+      "fetchedAt": "2026-12-05T08:59:38.651Z",
+      "projects": [
+        {
+          "id": "JetBrains/kotlin",
+          "stars": 53762
+        },
+        {
+          "id": "JetBrains/intellij-community",
+          "stars": 20786
+        },
+        {
+          "id": "JetBrains/compose-multiplatform",
+          "stars": 19510
+        },
+        {
+          "id": "JetBrains/JetBrainsMono",
+          "stars": 13242
+        },
+        {
+          "id": "JetBrains/ideavim",
+          "stars": 10297
+        },
+        {
+          "id": "JetBrains/Exposed",
+          "stars": 9304
+        }
+      ]
+    },
+    "tonsky": {
+      "login": "tonsky",
+      "name": "Nikita Prokopov",
+      "type": "User",
+      "followers": 5874,
+      "publicRepos": 142,
+      "createdAt": "2010-05-24T05:43:30Z",
+      "fetchedAt": "2026-12-08T03:27:54.764Z",
+      "projects": [
+        {
+          "id": "tonsky/FiraCode",
+          "stars": 82223
+        },
+        {
+          "id": "tonsky/AnyBar",
+          "stars": 6037
+        },
+        {
+          "id": "tonsky/datascript",
+          "stars": 5798
+        },
+        {
+          "id": "tonsky/rum",
+          "stars": 1831
+        },
+        {
+          "id": "tonsky/vscode-theme-alabaster",
+          "stars": 730
+        },
+        {
+          "id": "tonsky/sublime-scheme-alabaster",
+          "stars": 689
+        }
+      ]
+    },
     "debpalash": {
       "login": "debpalash",
       "name": "Palash Debnath",
@@ -130821,41 +132165,6 @@
         }
       ]
     },
-    "microsoft": {
-      "login": "microsoft",
-      "name": "Microsoft",
-      "type": "Organization",
-      "followers": 135340,
-      "publicRepos": 8519,
-      "createdAt": "2013-12-10T19:06:48Z",
-      "fetchedAt": "2026-12-05T08:59:38.651Z",
-      "projects": [
-        {
-          "id": "microsoft/markitdown",
-          "stars": 199844
-        },
-        {
-          "id": "microsoft/vscode",
-          "stars": 195409
-        },
-        {
-          "id": "microsoft/PowerToys",
-          "stars": 141792
-        },
-        {
-          "id": "microsoft/generative-ai-for-beginners",
-          "stars": 124884
-        },
-        {
-          "id": "microsoft/TypeScript",
-          "stars": 111996
-        },
-        {
-          "id": "microsoft/terminal",
-          "stars": 105593
-        }
-      ]
-    },
     "langchain-ai": {
       "login": "langchain-ai",
       "name": "LangChain",
@@ -130958,41 +132267,6 @@
         {
           "id": "HKUDS/RAG-Anything",
           "stars": 25417
-        }
-      ]
-    },
-    "jetbrains": {
-      "login": "JetBrains",
-      "name": "JetBrains",
-      "type": "Organization",
-      "followers": 14242,
-      "publicRepos": 906,
-      "createdAt": "2011-06-27T10:06:52Z",
-      "fetchedAt": "2026-12-05T08:59:38.651Z",
-      "projects": [
-        {
-          "id": "JetBrains/kotlin",
-          "stars": 53762
-        },
-        {
-          "id": "JetBrains/intellij-community",
-          "stars": 20786
-        },
-        {
-          "id": "JetBrains/compose-multiplatform",
-          "stars": 19510
-        },
-        {
-          "id": "JetBrains/JetBrainsMono",
-          "stars": 13242
-        },
-        {
-          "id": "JetBrains/ideavim",
-          "stars": 10297
-        },
-        {
-          "id": "JetBrains/Exposed",
-          "stars": 9304
         }
       ]
     },
@@ -165983,41 +167257,6 @@
         {
           "id": "Z4nzu/Frappe-Quick-Workspace",
           "stars": 3
-        }
-      ]
-    },
-    "tonsky": {
-      "login": "tonsky",
-      "name": "Nikita Prokopov",
-      "type": "User",
-      "followers": 5874,
-      "publicRepos": 142,
-      "createdAt": "2010-05-24T05:43:30Z",
-      "fetchedAt": "2026-12-08T03:27:54.764Z",
-      "projects": [
-        {
-          "id": "tonsky/FiraCode",
-          "stars": 82223
-        },
-        {
-          "id": "tonsky/AnyBar",
-          "stars": 6037
-        },
-        {
-          "id": "tonsky/datascript",
-          "stars": 5798
-        },
-        {
-          "id": "tonsky/rum",
-          "stars": 1831
-        },
-        {
-          "id": "tonsky/vscode-theme-alabaster",
-          "stars": 730
-        },
-        {
-          "id": "tonsky/sublime-scheme-alabaster",
-          "stars": 689
         }
       ]
     },

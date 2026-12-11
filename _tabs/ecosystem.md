@@ -13,6 +13,8 @@ redirect_from:
 
 GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 및 성장 추이를 살펴봅니다.
 
+코딩 폰트는 GitHub 검색으로 발견한 저장소의 인기도 순위이며 가독성 점수가 아닙니다. 여러 서체를 담은 저장소는 전체 Stars로 집계되고, 검색에 잡히지 않는 폰트는 누락될 수 있습니다. 실제 글자 모양은 [폰트 견본]({{ '/fonts/' | relative_url }})에서 별도로 비교하세요.
+
 <ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="combined" src="{{ '/data/rankings.json' | relative_url }}?v={{ site.time | date: '%s' }}" tldr-catalog="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"></ecosystem-rankings>
 
 <script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@05c68df21d228f458cdea669a7104236c85c682c/viewer/element.js?v=20261210-combined"></script>

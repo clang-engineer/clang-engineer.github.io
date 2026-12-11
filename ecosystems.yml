@@ -92,6 +92,25 @@ ecosystems:
       - gege-circle/.github
     limit: 100
     min_stars: 1000
+  - id: coding-fonts
+    group: Desktop & Workspace
+    name: 코딩 폰트
+    source: github
+    discovery: topic
+    topic: programming-font
+    searches:
+      - "topic:monospace-font archived:false"
+      - "topic:monospaced-font archived:false"
+      - "topic:coding-font archived:false"
+      - '"programming font" in:name,description archived:false'
+      - '"monospace font" in:name,description archived:false'
+    exclude_patterns:
+      - '\b(?:awesome|dotfiles|aggregator|font[- ]patcher|font[- ]manager)\b'
+      - '\b(?:list|collection) of\b'
+      - '^(?:top|awesome)[-_].*fonts?\b'
+      - '\b(?:emoji|hook tool|script to add)\b'
+    limit: 100
+    min_stars: 1000
   - id: developer-color-themes
     group: Desktop & Workspace
     name: Developer Color Themes

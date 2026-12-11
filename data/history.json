@@ -156098,5 +156098,120 @@
     "id": "furkan/dockerlings",
     "date": "2026-12-09",
     "stars": 1045
+  },
+  {
+    "id": "tonsky/FiraCode",
+    "date": "2026-12-11",
+    "stars": 82237
+  },
+  {
+    "id": "subframe7536/maple-font",
+    "date": "2026-12-11",
+    "stars": 30210
+  },
+  {
+    "id": "microsoft/cascadia-code",
+    "date": "2026-12-11",
+    "stars": 27978
+  },
+  {
+    "id": "be5invis/Iosevka",
+    "date": "2026-12-11",
+    "stars": 23529
+  },
+  {
+    "id": "adobe-fonts/source-code-pro",
+    "date": "2026-12-11",
+    "stars": 20466
+  },
+  {
+    "id": "JetBrains/JetBrainsMono",
+    "date": "2026-12-11",
+    "stars": 13255
+  },
+  {
+    "id": "IdreesInc/Monocraft",
+    "date": "2026-12-11",
+    "stars": 11614
+  },
+  {
+    "id": "belluzj/fantasque-sans",
+    "date": "2026-12-11",
+    "stars": 7486
+  },
+  {
+    "id": "the-moonwitch/Cozette",
+    "date": "2026-12-11",
+    "stars": 3911
+  },
+  {
+    "id": "rubjo/victor-mono",
+    "date": "2026-12-11",
+    "stars": 3845
+  },
+  {
+    "id": "ahatem/IoskeleyMono",
+    "date": "2026-12-11",
+    "stars": 3088
+  },
+  {
+    "id": "0xType/0xProto",
+    "date": "2026-12-11",
+    "stars": 2998
+  },
+  {
+    "id": "evilmartians/mono",
+    "date": "2026-12-11",
+    "stars": 2763
+  },
+  {
+    "id": "andreberg/Meslo-Font",
+    "date": "2026-12-11",
+    "stars": 2741
+  },
+  {
+    "id": "eigilnikolajsen/commit-mono",
+    "date": "2026-12-11",
+    "stars": 2229
+  },
+  {
+    "id": "rbanffy/3270font",
+    "date": "2026-12-11",
+    "stars": 2024
+  },
+  {
+    "id": "tywr/Nordwand-Mono",
+    "date": "2026-12-11",
+    "stars": 1843
+  },
+  {
+    "id": "mishamyrt/Lilex",
+    "date": "2026-12-11",
+    "stars": 1837
+  },
+  {
+    "id": "adobe-fonts/source-han-code-jp",
+    "date": "2026-12-11",
+    "stars": 1752
+  },
+  {
+    "id": "cormullion/juliamono",
+    "date": "2026-12-11",
+    "stars": 1718
+  },
+  {
+    "id": "IdreesInc/Miracode",
+    "date": "2026-12-11",
+    "stars": 1423
+  },
+  {
+    "id": "blobject/agave",
+    "date": "2026-12-11",
+    "stars": 1131
+  },
+  {
+    "id": "sunaku/tamzen-font",
+    "date": "2026-12-11",
+    "stars": 1101
   }
 ]
