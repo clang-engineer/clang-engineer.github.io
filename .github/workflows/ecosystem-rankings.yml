@@ -44,7 +44,7 @@ jobs:
             console.log("Validated", data.categories.length, "categories, default period", data.defaultPeriod);
           '
       - name: Fetch Tinted schemes
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: tinted-theming/schemes
           ref: spec-0.11
@@ -54,7 +54,7 @@ jobs:
       - name: Build theme family metadata
         run: python3 scripts/build-theme-families.py data/rankings.json .tinted-schemes data/theme-families.json
       - name: Fetch Devkit catalog
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: clang-engineer/devkit
           ref: main
@@ -65,7 +65,7 @@ jobs:
       - name: Audit tool coverage
         run: python3 scripts/audit-tool-coverage.py .devkit-audit/reference/catalog.json data/rankings.json "${{ runner.temp }}/tool-coverage.json"
       - name: Upload coverage report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: tool-coverage
