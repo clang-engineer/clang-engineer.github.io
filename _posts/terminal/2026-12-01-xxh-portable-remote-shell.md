@@ -30,7 +30,7 @@ xxh
 
 xxh는 새로운 원격 접속 프로토콜이 아니다. SSH 인증과 원격 계정의 권한을 그대로 사용하면서, 접속할 때 별도의 셸 실행 환경을 준비한다.
 
-터미널 에뮬레이터와 tmux, SSH가 각각 담당하는 역할은 [터미널 전체 스택](2026-09-05-tmux-ssh-terminal-stack.md)에서 확인할 수 있다. xxh는 그중 SSH를 통해 들어가는 원격 작업 환경을 구성하는 도구다.
+터미널 에뮬레이터와 tmux, SSH가 각각 담당하는 역할은 [터미널 전체 스택](2026-09-05-tmux-ssh-terminal-stack.md)에서 확인할 수 있다. xxh는 그중 SSH를 통해 들어가는 원격 작업 환경을 구성하는 도구다. 하나의 호스트에서 작업 상태를 유지하는 방식과의 차이는 [원격 개발 환경](2026-12-12-remote-development.md)에서 비교한다.
 
 ## 왜 dotfiles만 복사하지 않는가
 
@@ -81,58 +81,11 @@ Shell plugin은 특정 셸의 초기화와 확장을 담당한다. Prerun plugin
 
 실제 [dotfiles의 config.xxhc](https://github.com/clang-engineer/dotfiles/blob/main/chezmoi/dot_config/xxh/config.xxhc)는 Fish 런타임, 공식 Fish 사용자 설정 플러그인, 자체 공통 Prerun 플러그인을 선언한다.
 
-```yaml
-hosts:
-  ".*":
-    +s: fish
-    +I:
-      - xxh-shell-fish
-      - xxh-plugin-fish-userconfig
-      - "xxh-plugin-prerun-tools+path+~/.xxh/.xxh/config/xxh-plugin-prerun-tools"
-```
+패키지 선언과 실제 배포 경로, 공통 Prerun과 셸별 설정의 분리, 빌드·재배포 절차는 [로컬 Prerun 개발과 셸별 설정 책임 분리](2026-12-02-xxh-prerun-shell-plugin-architecture.md)에서 설명한다.
 
-`xxh myhost`로 접속하면 설정을 읽고 누락된 로컬 패키지를 설치한다. 기존 패키지가 있으면 재사용한다. `+I`가 로컬의 모든 dotfiles나 CLI 도구를 자동 수집하는 것은 아니다.
+외부 CLI 도구는 반드시 Prerun으로 배포할 필요는 없다. Shell plugin에도 동봉할 수 있지만 여러 셸에서 재사용하려면 공통 Prerun으로 분리하는 편이 적합하다. chezmoi externals는 대상 Linux용 바이너리 다운로드와 체크섬 검증을 담당한다.
 
-```text
-로컬 PC — chezmoi가 준비
-~/.xxh/.xxh/config/
-├── xxh-plugin-prerun-tools/       공통 bin, vim-plug, build/prerun 훅
-└── xxh-plugin-fish-userconfig/
-    └── fish/                      config.fish, functions, greeting
-           │
-           │ 각 패키지의 build.sh → build/ → xxh 전송
-           ▼
-원격 계정의 ~/.xxh/
-├── .xxh/shells/                   Fish 실행 환경
-├── .xxh/plugins/
-│   ├── xxh-plugin-prerun-tools/build/
-│   │   ├── bin/                   PATH로 직접 사용
-│   │   └── vim/                   VIMINIT으로 직접 사용
-│   └── xxh-plugin-fish-userconfig/build/fish/
-├── .config/fish/                  userconfig가 복사한 Fish 설정
-└── .vim/                          플러그인·undo 등 영속 데이터
-```
-
-공통 Prerun과 Fish userconfig는 독립적으로 빌드·전송된다. 한 플러그인의 빌드 결과를 다른 플러그인에 복사하지 않는다. Vim 실행 파일은 서버 설치본을 사용한다. 자세한 훅 실행 순서와 분리 이유는 [로컬 Prerun 개발과 셸별 설정 책임 분리](2026-12-02-xxh-prerun-shell-plugin-architecture.md)에서 설명한다.
-
-### 외부 CLI 도구는 반드시 Prerun plugin으로 배포해야 하는가
-
-아니다. Shell plugin에도 바이너리와 설정을 동봉할 수 있다. 초기 Fish 중심 구성에서는 그렇게 했지만, 지금은 Bash·Zsh에서도 공통 도구를 재사용할 수 있도록 별도 Prerun으로 분리했다. Fish userconfig는 공식 플러그인의 설정 배치 기능만 활용한다.
-
-chezmoi externals는 Linux x86_64용 fzf, rg, fd, bat, jq, zoxide, Starship, Lazygit의 다운로드와 체크섬 검증을 담당한다. 클라이언트의 macOS 실행 파일을 그대로 보내는 것이 아니다.
-
-### 설치와 설정 변경의 구분
-
-```sh
-chezmoi apply --exclude=scripts ~/.config/xxh ~/.xxh
-xxh +RI "xxh-plugin-prerun-tools+path+$HOME/.xxh/.xxh/config/xxh-plugin-prerun-tools"
-xxh +RI xxh-plugin-fish-userconfig
-xxh myhost +if
-```
-
-위는 두 플러그인을 모두 갱신하는 경우다. 변경한 패키지만 재빌드해도 된다. `+RI`는 로컬 패키지를 다시 만들고 `+if`는 원격 패키지를 다시 전송한다. 일반 재접속에서는 기존 패키지를 사용한다. Fish userconfig는 Fish 시작 설정을 읽은 뒤 파일을 복사하므로, 최초 배포나 설정 갱신 후에는 종료하고 다시 접속한다.
-
-원격 HOME에는 이력과 플러그인 데이터가 남는다. 일상적인 갱신에 HOME 전체를 삭제하는 `+iff`는 사용하지 않는다. 구체적인 적용 절차는 [dotfiles 설치 문서](https://github.com/clang-engineer/dotfiles/blob/main/docs/setup.md#optional-portable-remote-shells-xxh)를 참고한다.
+로컬 패키지 재빌드(`+RI`)와 원격 재배포(`+if`)는 별개다. 일반 재접속에서는 기존 패키지를 사용하며, 일상적인 갱신에 원격 HOME 전체를 삭제하는 `+iff`는 사용하지 않는다.
 
 ## HOME 격리는 무엇을 보호하는가
 
