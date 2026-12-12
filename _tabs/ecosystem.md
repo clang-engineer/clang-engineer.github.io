@@ -315,6 +315,7 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
     background: var(--main-bg, Canvas);
     color: var(--text-color, CanvasText);
     box-shadow: 0 1.5rem 5rem rgb(0 0 0 / 28%);
+    overflow-y: auto;
     overscroll-behavior: contain;
   }
   #ranking-category-dialog::backdrop { background: rgb(12 18 30 / 58%); }
@@ -339,14 +340,14 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
     line-height: 1;
   }
   .ranking-picker-groups {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-    align-items: start;
-    gap: .75rem;
+    column-width: 15rem;
+    column-gap: .75rem;
     padding: 1rem 1.2rem 1.2rem;
   }
   .ranking-picker-groups section {
-    padding: .75rem;
+    break-inside: avoid;
+    margin-block-end: .75rem;
+    padding: .65rem;
     border: 1px solid var(--main-border-color, #888);
     border-radius: .75rem;
     background: var(--card-bg, var(--main-bg, Canvas));
@@ -364,8 +365,8 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
     gap: .5rem;
-    min-height: 2.75rem;
-    padding: .4rem .5rem;
+    min-height: 2.25rem;
+    padding: .3rem .5rem;
     border-color: transparent;
     background: transparent;
     font-size: .92rem;
@@ -400,7 +401,8 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
       max-height: 94vh;
       max-height: 94dvh;
     }
-    .ranking-picker-groups { grid-template-columns: 1fr; padding: .75rem; }
+    .ranking-picker-groups { column-count: 1; column-width: auto; padding: .75rem; }
+    #ranking-category-dialog .ranking-picker-items button { min-height: 2.75rem; }
     .ranking-picker-header { padding: .6rem .85rem; }
   }
 
