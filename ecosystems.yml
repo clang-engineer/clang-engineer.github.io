@@ -706,6 +706,34 @@ ecosystems:
     min_stars: 1000
     exclude_patterns:
       - '\b(?:GUI|desktop|web-based) (?:SQL|database) (?:client|manager|tool)\b'
+  - id: mesh-vpn
+    group: Network & API
+    name: Mesh VPN & Overlay Networks
+    source: github
+    discovery: topic
+    topic: mesh-vpn
+    searches:
+      - 'topic:overlay-network archived:false'
+      - 'topic:mesh-vpn archived:false'
+      - '"mesh vpn" in:name,description archived:false'
+      - '"overlay network" vpn in:description archived:false'
+      - '"wireguard" mesh in:description archived:false'
+      - '"peer-to-peer vpn" in:description archived:false'
+    # Established projects whose descriptions or topics may not match discovery.
+    repositories:
+      - tailscale/tailscale
+      - juanfont/headscale
+      - netbirdio/netbird
+      - slackhq/nebula
+      - zerotier/ZeroTierOne
+      - EasyTier/EasyTier
+      - gravitl/netmaker
+      - tonarino/innernet
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:curated list|tutorial|dotfiles|service mesh|container network interface)\b'
+    limit: 100
+    min_stars: 1000
   - id: cli-http-api-clients
     group: Network & API
     name: CLI HTTP & API Clients
