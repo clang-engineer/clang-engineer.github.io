@@ -748,6 +748,17 @@ SSH
 
 이게 터미널 생태계가 오래 살아남은 가장 재미있는 구조 중 하나다.
 
+## Mosh를 사용하는 경우
+
+SSH는 원격 PTY의 출력 스트림을 전달하지만 Mosh는 서버에서 해석한 터미널 상태를 클라이언트와 동기화한다.
+
+```text
+SSH  : 원격 앱 → PTY → 출력 바이트 → 로컬 에뮬레이터
+Mosh : 원격 앱 → PTY → 서버 화면 모델 → 상태 동기화 → 클라이언트
+```
+
+Mosh에서는 중간 화면 상태가 생략될 수 있으므로 전체 출력 이력이 보장되지 않는다. tmux나 Herdr의 페인 이력은 호스트에서 별도로 관리된다. 마우스 보고 모드가 연결 계층에서 제대로 반영되지 않으면 스크롤이 방향키로 전달될 수도 있다. [ANSI/VT의 마우스 입력](2026-09-05-ansi-vt-escape-sequences.md)과 [실제 모바일 접속 사례](2026-12-12-remote-development.md)를 참고한다.
+
 ## 참고
 
 - tmux manual / Getting Started — server/client 구조, 각 Pane의 Pseudoterminal
