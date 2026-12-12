@@ -38,7 +38,7 @@ jobs:
             if (!Array.isArray(data.periods) || !data.periods.includes(0)) throw Error("Missing all-time period");
             if (data.categories.some(c => typeof c.group !== "string" || !c.group.trim())) throw Error("Missing ranking group metadata");
             const categoryIds = new Set(data.categories.map(({ id }) => id));
-            for (const id of ["zsh-plugins", "fish-plugins", "coding-fonts"]) {
+            for (const id of ["zsh-plugins", "fish-plugins", "coding-fonts", "mesh-vpn"]) {
               if (!categoryIds.has(id)) throw Error("Missing ranking category: " + id);
             }
             console.log("Validated", data.categories.length, "categories, default period", data.defaultPeriod);
