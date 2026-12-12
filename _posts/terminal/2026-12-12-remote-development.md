@@ -59,6 +59,35 @@ mosh home-mac -- tmux new-session -A -s main
 
 Mosh가 연결을 복구하는 것과 tmux가 작업 프로세스를 유지하는 것은 별개의 기능이다. 모바일 앱이 종료되어도 호스트의 tmux 서버가 살아 있으면 다시 접속할 수 있다. 호스트 재부팅까지 실행 중인 프로세스가 보존되는 것은 아니다.
 
+## macOS 호스트와 모바일 기기 설정
+
+### 접속 대상 Mac
+
+1. Homebrew로 Mosh와 Tailscale 앱을 설치한다. [dotfiles](https://github.com/clang-engineer/dotfiles)를 사용한다면 패키지 목록에 포함되어 있다.
+2. Tailscale 앱에서 로그인하고 VPN 구성 추가를 허용한다. 관리 정책에 따라 기기 승인이 필요할 수 있다.
+3. 시스템 설정 → 일반 → 공유 → 원격 로그인을 활성화하고 접속을 허용할 사용자를 제한한다.
+4. 필요하면 Fish를 로그인 셸로 선택한다. 기존 셸을 유지해도 SSH와 Mosh를 사용할 수 있다.
+5. 무인 접속이 필요하면 전원과 절전 설정을 확인한다. 호스트가 잠들거나 종료되면 접속이 끊길 수 있다.
+
+### 접속 기기
+
+1. iPhone/iPad에 Tailscale과 Termius를 설치한다.
+2. 같은 Tailnet에 접근할 수 있는 계정으로 로그인하고 VPN 구성을 허용한다.
+3. Termius에 호스트의 Tailscale IP 또는 MagicDNS 이름, macOS 사용자명, SSH 인증 정보를 등록한다. 기본 SSH 포트는 22다.
+4. 먼저 SSH 접속을 확인하고, 필요할 때 Use Mosh를 활성화한다.
+5. tmux 또는 Herdr에서 작업을 시작하거나 기존 세션에 다시 연결한다.
+
+### 연결 검증
+
+```sh
+ssh user@host
+ssh user@host 'command -v mosh-server'
+```
+
+위 사용자명과 호스트는 예시다. SSH가 실패하면 원격 로그인, 사용자 권한, Tailnet 접근 정책을 확인한다. SSH만 성공하면 Mosh 서버의 PATH와 UDP 통신을 확인한다. Mosh는 기본적으로 UDP 60000~61000 범위에서 포트를 선택한다. Tailnet 내부 접근을 위해 인터넷에 해당 포트를 공개할 필요는 없다.
+
+연결 경로는 Tailscale의 status, ping, netcheck로 진단한다. 모바일 스크롤 문제는 아래 호환성 사례를 참고한다. 회사 장비에서는 관리자 승인과 보안 정책을 먼저 확인한다.
+
 ## 모바일 클라이언트
 
 Mosh 자체는 무료 오픈소스지만 모바일 앱의 가격 정책은 별개다. 다음은 비교 후보이며 현재 무료 기능이나 순위를 확정한 목록은 아니다.
