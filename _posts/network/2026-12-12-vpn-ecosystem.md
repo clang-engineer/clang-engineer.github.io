@@ -51,6 +51,18 @@ WireGuard 자체는 공개키와 피어 설정을 바탕으로 IP 패킷을 암�
 
 NetBird와 Netmaker는 Headscale과 달리 독립적인 네트워크 솔루션이다.
 
+### 직접 연결과 DERP 중계
+
+Tailscale은 NAT 통과를 시도해 직접 UDP 연결을 구성하고, 직접 연결이 어려우면 DERP 등의 중계 경로를 사용할 수 있다. 중계에서도 피어 간 암호화는 유지되지만 경로에 따라 지연이 증가할 수 있다.
+
+```text
+tailscale status   → 피어별 direct / relay 연결 상태
+tailscale ping     → 대상 피어의 연결 경로와 응답
+tailscale netcheck → UDP, NAT 및 DERP 접근성 진단
+```
+
+개인 모바일 접속 테스트에서는 일시적으로 UDP 탐지 실패와 DERP 중계가 관찰되었으며 Tailscale 재연결 후 접속이 회복되었다. 단일 진단 결과만으로 방화벽 차단이나 장애 원인을 확정할 수는 없다. [연결 유형 공식 문서](https://tailscale.com/kb/1257/connection-types)를 참고한다.
+
 ## 4. WireGuard 이외의 오버레이
 
 | 프로젝트 | 기반 및 특징 |
