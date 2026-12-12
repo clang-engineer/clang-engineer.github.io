@@ -1,5 +1,5 @@
 ---
-title       : "현대 TUI 프레임워크 비교 — 무엇을 얼마나 추상화하는가"
+title       : "TUI 프레임워크와 실제 앱의 구현 구조"
 description : "Bubble Tea, Ratatui, Textual, OpenTUI를 기능표가 아니라 이벤트 루프, 상태, 레이아웃, 렌더러, 컴포넌트의 추상화 수준으로 비교한다."
 date        : 2026-09-05 14:50:00 +0900
 updated     : 2026-09-13 23:02:00 +0900
@@ -690,25 +690,29 @@ TypeScript + 컴포넌트 UI       → OpenTUI
 
 로 출발점을 잡을 수 있다.
 
-## 다음 단계 — 실제 앱은 무엇을 선택했나
+## 실제 앱의 구현 선택
 
-이제 프레임워크 이론을 실제 도구에 꽂아본다.
+프레임워크 선택은 언어뿐 아니라 제품의 요구사항과 직접 소유해야 할 제어 범위에 따라 달라진다. 아래는 기존 앱 구조 분석에서 정리한 사례이며 구현은 버전에 따라 달라질 수 있다.
+
+| 앱 | UI 구현 | 주요 설계 관점 |
+| --- | --- | --- |
+| fzf | 자체 TUI 계층, light/tcell 렌더러 | 빠른 검색, 미리보기, 시작 비용 |
+| btop | 자체 C++ 화면·입력 처리 | 주기적 지표 갱신, 그래프, 표현 제어 |
+| lazygit | 프로젝트 내부 gocui | Git 도메인과 View·이벤트 처리 분리 |
+| Yazi | Rust TUI 및 비동기 I/O | 파일 탐색, 미리보기, 백그라운드 작업 |
+| Harlequin | Textual | SQL 편집기, 결과 표, 위젯 및 비동기 질의 |
+| OpenCode | OpenTUI/Solid | 컴포넌트, 레이아웃, Zig 렌더러 |
+| Neovim | 내장 TUI와 UI protocol | 편집기 코어와 UI 분리, 플러그인 API |
 
 ```text
-fzf
-btop
-lazygit
-Yazi
-Harlequin
-OpenCode
-Neovim
+fzf       : 검색 상태 → 자체 렌더러 → 터미널
+lazygit   : Git 로직 → gocui → 터미널
+Harlequin : SQL 로직 → Textual → 터미널
+OpenCode  : 세션 상태 → Solid → OpenTUI → 터미널
+Neovim    : Editor Core → UI Protocol → 내장 TUI / 외부 GUI
 ```
 
-흥미로운 점은 유명 TUI 앱이 모두 최신 프레임워크를 쓰는 것이 아니라는 것이다.
-
-일부는 자체 렌더러를 만들고, 일부는 중간 수준 라이브러리를 쓰고, 일부는 고수준 프레임워크를 사용한다.
-
-그 차이를 보면 **언제 추상화를 가져다 쓰고 언제 직접 구현하는지**가 보인다.
+자체 렌더러가 구식이라는 뜻은 아니다. 성능, 시작 비용, 특수한 레이아웃, 기존 코드베이스, 터미널 호환성에 따라 직접 구현이 유리할 수 있다. Neovim의 편집기 API와 플러그인 UI는 [Neovim TUI 플랫폼](2026-09-05-neovim-as-tui-platform.md)에서 더 자세히 다룬다.
 
 ## 참고
 
