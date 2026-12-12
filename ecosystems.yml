@@ -1304,3 +1304,22 @@ ecosystems:
       - '\b(?:tutorial|client library|instrumentation library)\b'
     limit: 100
     min_stars: 1000
+
+  - id: mobile-ssh-clients
+    group: Mobile
+    name: Mobile SSH Clients
+    source: appstore
+    country: us
+    searches:
+      - 'ssh client'
+      - 'ssh terminal'
+      - 'mosh terminal'
+      - 'Blink Shell'
+      - 'Termius'
+      - 'WebSSH'
+      - 'Secure ShellFish'
+      - 'Moshi SSH'
+    include_patterns:
+      - '\b(?:ssh|mosh|secure shell)\b'
+    min_ratings: 10
+    limit: 100
