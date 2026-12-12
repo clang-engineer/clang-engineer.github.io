@@ -541,7 +541,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 20019
+      "stars": 20020
     },
     "dracula": {
       "repositories": [
@@ -562,14 +562,14 @@
         "sainnhe/everforest"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4302
+      "stars": 4304
     },
     "flexoki": {
       "repositories": [
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3911
+      "stars": 3912
     },
     "github": {
       "repositories": [
@@ -591,7 +591,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15867
+      "stars": 15868
     },
     "jellybeans": {
       "repositories": [
@@ -681,7 +681,7 @@
         "sindresorhus/hyper-snazzy"
       ],
       "representative": "sindresorhus/iterm2-snazzy",
-      "stars": 1573
+      "stars": 1574
     },
     "solarized": {
       "repositories": [
@@ -709,7 +709,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8409
+      "stars": 8408
     },
     "tomorrow": {
       "repositories": [
