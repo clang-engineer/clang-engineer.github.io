@@ -42,14 +42,7 @@ iPad / iPhone / Laptop
 
 제어 서버는 기기 인증과 연결 조율을 담당한다. 실제 데이터 경로와 제어 경로는 구분된다. 동일 계정 로그인은 개인 Tailnet에 기기를 등록하는 한 방법이며 조직에서는 사용자별 접근 정책을 적용할 수 있다.
 
-| 프로젝트 | 특징 |
-| --- | --- |
-| [Tailscale](https://github.com/tailscale/tailscale) | 관리형 제어 서비스 |
-| [Headscale](https://github.com/juanfont/headscale) | Tailscale 호환 자체 호스팅 제어 서버 |
-| [NetBird](https://github.com/netbirdio/netbird) | WireGuard 기반 메시 네트워크 |
-| [ZeroTier](https://github.com/zerotier/ZeroTierOne) | 가상 네트워크 |
-| [Nebula](https://github.com/slackhq/nebula) | 인증서 기반 오버레이 네트워크 |
-| [EasyTier](https://github.com/EasyTier/EasyTier) | 분산형 메시 네트워크 |
+다른 VPN 솔루션과 Headscale의 관계는 [VPN 기술과 도구 생태계](../network/2026-12-12-vpn-ecosystem.md)를 참고한다.
 
 ## 원격 터미널 — SSH와 Mosh
 
@@ -78,7 +71,7 @@ Mosh 자체는 무료 오픈소스지만 모바일 앱의 가격 정책은 별�
 | [Moshi](https://getmoshi.app/) | 멀티플렉서 및 에이전트 연동 |
 | [Shell Drop](https://shelldrop.sh/) | Mosh 및 세션 연동 |
 
-선택할 때는 iPad 외장 키보드, Ctrl/Esc 입력, 터미널 호환성, 네트워크 전환, 재접속과 가격을 확인한다. 실제 모바일 통합 테스트는 아직 수행하지 않았다. 우선 SSH와 tmux만으로 충분한지 확인하고 필요할 때 Mosh를 추가하는 접근도 가능하다.
+선택할 때는 iPad 외장 키보드, Ctrl/Esc 입력, 터미널 호환성, 네트워크 전환, 재접속과 가격을 확인한다. tmux에서 `set -g mouse on`을 사용하면 터미널 클라이언트가 터치 입력을 마우스 이벤트로 전달하는 경우 페인 선택과 윈도우 전환을 터치로 수행할 수 있다. 앱별 지원 여부와 Herdr의 터치 동작은 실제 확인이 필요하다. 실제 모바일 통합 테스트는 아직 수행하지 않았다. 우선 SSH와 tmux만으로 충분한지 확인하고 필요할 때 Mosh를 추가하는 접근도 가능하다.
 
 ## 작업 상태와 환경 이식의 차이
 
