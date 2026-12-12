@@ -995,7 +995,6 @@ ecosystems:
       - '"disk usage" terminal in:description archived:false'
       - '"find and replace" cli in:description archived:false'
       - '"file utilities" cli in:description archived:false'
-      - '"mac" "clean" in:description archived:false'
       - '"system cleanup" in:description archived:false'
     repositories:
       - sharkdp/bat
