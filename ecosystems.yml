@@ -1305,3 +1305,28 @@ ecosystems:
       - '\b(?:tutorial|client library|instrumentation library)\b'
     limit: 100
     min_stars: 1000
+  - id: mesh-vpns
+    group: Networking
+    name: Mesh VPNs
+    source: github
+    discovery: topic
+    topic: mesh-vpn
+    searches:
+      - 'topic:overlay-network archived:false'
+      - '"mesh vpn" in:name,description archived:false'
+      - '"mesh network" vpn in:description archived:false'
+      - '"wireguard" "mesh" in:description archived:false'
+    # Supplement discovery with established implementations and control planes.
+    repositories:
+      - tailscale/tailscale
+      - juanfont/headscale
+      - netbirdio/netbird
+      - zerotier/ZeroTierOne
+      - slackhq/nebula
+      - EasyTier/EasyTier
+      - gravitl/netmaker
+      - tonarino/innernet
+    exclude_patterns:
+      - '^awesome[-_.]|\b(?:dotfiles|curated list)\b'
+    limit: 100
+    min_stars: 1000
