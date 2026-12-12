@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@8631859034fb88fa27312a9781223c191234ae7e/src/styles/explorer.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@09cfff69584c2d549a4aae7bf02735c58cc83595/src/styles/explorer.css">
 <style>
   #devkit-root {
     --re-font: inherit;
@@ -36,5 +36,5 @@
     if (!response.ok) return new Map();
     return radarMetadata(model, await response.json(), new URL("{{ '/assets/img/github-metadata.svg' | relative_url }}", document.baseURI).href);
   };
-  await import("https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@8631859034fb88fa27312a9781223c191234ae7e/src/element.js");
+  await import("https://cdn.jsdelivr.net/gh/clang-engineer/reference-explorer@09cfff69584c2d549a4aae7bf02735c58cc83595/src/element.js");
 </script>
