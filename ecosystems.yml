@@ -23,6 +23,7 @@ ecosystems:
     source: github
     topic: terminal-file-manager
     repositories:
+      - sayanarijit/xplr
       - ranger/ranger
       - Canop/broot
       - vifm/vifm
@@ -44,6 +45,7 @@ ecosystems:
     source: github
     topic: terminal-emulator
     repositories:
+      - microsoft/terminal
       - kovidgoyal/kitty
       - warpdotdev/warp
     exclude:
@@ -618,6 +620,8 @@ ecosystems:
       - 'topic:git-cli'
       - 'topic:git-tui'
     repositories:
+      - jj-vcs/jj
+      - idursun/jjui
       - cli/cli
       - dandavison/delta
       - jonas/tig
@@ -684,6 +688,8 @@ ecosystems:
       - caezium/burrow
       - Ash793318/windows-hardware-monitor
       - kennss/SiliconScope
+    repositories:
+      - dalance/procs
     limit: 100
     min_stars: 1000
     exclude_patterns:
@@ -1038,6 +1044,7 @@ ecosystems:
       - '"file utilities" cli in:description archived:false'
       - '"system cleanup" in:description archived:false'
     repositories:
+      - tw93/Mole
       - sharkdp/bat
       - eza-community/eza
       - bootandy/dust
@@ -1210,6 +1217,8 @@ ecosystems:
       - 'topic:code-formatter archived:false'
     exclude_patterns:
       - '^awesome[-_.]'
+    repositories:
+      - j178/prek
     limit: 100
     min_stars: 1000
 
