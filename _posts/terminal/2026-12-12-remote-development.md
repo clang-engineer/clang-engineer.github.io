@@ -88,6 +88,45 @@ ssh user@host 'command -v mosh-server'
 
 연결 경로는 Tailscale의 status, ping, netcheck로 진단한다. 모바일 스크롤 문제는 아래 호환성 사례를 참고한다. 회사 장비에서는 관리자 승인과 보안 정책을 먼저 확인한다.
 
+## 선택 설정 — Subnet Router와 Exit Node
+
+기본 SSH/Mosh 접속에는 두 기능 모두 필요하지 않다. 아래는 추가 활용 방법이며 실제 개인 장비에서의 검증은 아직 수행하지 않았다.
+
+### Subnet Router
+
+집 내부의 Tailscale 미설치 장비에 접근할 때 사용한다.
+
+```text
+외부 iPad → Tailnet → Mac (Subnet Router) → NAS / 프린터
+```
+
+Mac에서 `netstat -rn -f inet`으로 내부 네트워크를 확인한다. 다음은 내부 서브넷이 192.168.0.0/24인 경우의 예시다.
+
+```sh
+tailscale set --advertise-routes=192.168.0.0/24
+```
+
+[Tailscale 관리 페이지](https://login.tailscale.com/admin/machines)에서 해당 기기의 Edit route settings를 열고 광고한 서브넷을 승인한다. 접근 정책도 허용해야 한다. iOS/iPadOS는 일반적으로 승인된 서브넷 경로를 자동 수락한다. 외부 네트워크에서 NAS 등의 내부 IP로 접속해 확인한다. 접속지와 집의 서브넷이 겹치면 경로 충돌도 확인한다.
+
+### Exit Node
+
+```text
+외부 iPad → Tailnet → Mac (Exit Node) → 집 공유기 → 인터넷
+```
+
+Mac의 Tailscale 메뉴에서 Run Exit Node를 선택하거나 CLI로 광고한다.
+
+```sh
+tailscale set --advertise-exit-node
+```
+
+관리 페이지의 Edit route settings에서 Use as exit node를 승인한 뒤 iPad의 Tailscale 앱에서 Exit Node로 해당 Mac을 선택한다. 활성화 전후 [공인 IP](https://ifconfig.me/)를 비교한다. 사용하지 않을 때는 iPad에서 Exit Node 선택을 해제한다.
+
+CLI 사용 가능 여부와 권한은 macOS 앱 배포 방식에 따라 다를 수 있다. 명령을 찾지 못하면 앱의 CLI 설치 안내를 확인한다. 호스트의 전원과 네트워크가 유지되어야 하며, 조직 장비에서는 관리자 승인 없이 서브넷 광고나 인터넷 중계를 활성화하지 않는다.
+
+- [Subnet Router 공식 문서](https://tailscale.com/kb/1019/subnets)
+- [Exit Node 공식 문서](https://tailscale.com/kb/1103/exit-nodes)
+
 ## 모바일 클라이언트
 
 Mosh 자체는 무료 오픈소스지만 모바일 앱의 가격 정책은 별개다. 다음은 비교 후보이며 현재 무료 기능이나 순위를 확정한 목록은 아니다.
