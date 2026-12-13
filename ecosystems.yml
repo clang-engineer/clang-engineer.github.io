@@ -14,6 +14,7 @@ ecosystems:
   - id: terminal-file-managers
     group: Terminal
     discovery: topic
+    retain_previous: false
     searches:
       - "terminal file manager in:name,description"
       - "tui file manager in:name,description"
@@ -34,6 +35,7 @@ ecosystems:
   - id: terminal-emulators
     group: Terminal
     discovery: topic
+    retain_previous: false
     searches:
       - "terminal emulator in:name,description"
       - "gpu accelerated terminal in:name,description"
@@ -74,6 +76,7 @@ ecosystems:
   - id: terminal-multiplexers
     group: Terminal
     discovery: topic
+    retain_previous: false
     readme_searches:
       - "terminal multiplexer"
     searches:
@@ -97,6 +100,7 @@ ecosystems:
     name: 코딩 폰트
     source: github
     discovery: topic
+    retain_previous: false
     topic: programming-font
     searches:
       - "topic:monospace-font archived:false"
@@ -116,6 +120,7 @@ ecosystems:
     name: Developer Color Themes
     source: github
     discovery: topic
+    retain_previous: false
     topic: colorscheme
     searches:
       - "topic:color-scheme archived:false"
@@ -147,6 +152,7 @@ ecosystems:
     name: Shell Prompts
     source: github
     discovery: topic
+    retain_previous: false
     topic: shell-prompt
     searches:
       - "topic:zsh-prompt"
@@ -160,6 +166,7 @@ ecosystems:
   - id: window-managers
     group: Desktop & Workspace
     discovery: topic
+    retain_previous: false
     searches:
       - "tiling window manager in:name,description"
       - "dynamic window manager in:name,description"
@@ -181,6 +188,7 @@ ecosystems:
   - id: cli-search-tools
     group: Terminal
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:fuzzy-finder'
       - 'topic:file-finder archived:false'
@@ -211,6 +219,7 @@ ecosystems:
   - id: neovim-plugins
     group: Extension Ecosystems
     discovery: topic
+    retain_previous: false
     searches:
       - "neovim plugin in:name,description"
       - "neovim extension in:name,description"
@@ -242,6 +251,7 @@ ecosystems:
   - id: tmux-plugins
     group: Extension Ecosystems
     discovery: topic
+    retain_previous: false
     searches:
       - "tmux plugin in:name,description"
       - "tmux status bar in:name,description"
@@ -292,6 +302,7 @@ ecosystems:
     name: Herdr Plugins
     source: github
     discovery: topic
+    retain_previous: false
     # The marketplace also requires a valid herdr-plugin.toml; this ranking
     # collects GitHub candidates, including related integrations, not vetted plugins.
     topic: herdr-plugin
@@ -312,6 +323,7 @@ ecosystems:
     name: Yazi Ecosystem
     source: github
     discovery: topic
+    retain_previous: false
     topic: yazi-plugin
     searches:
       - '"yazi plugin" in:description'
@@ -342,6 +354,7 @@ ecosystems:
     name: fzf Ecosystem
     source: github
     discovery: topic
+    retain_previous: false
     topic: fzf
     searches:
       - "fzf in:name,description"
@@ -397,6 +410,7 @@ ecosystems:
     name: Zsh Plugins
     source: github
     discovery: topic
+    retain_previous: false
     topic: zsh-plugin
     searches:
       - '"zsh plugin" in:description'
@@ -430,6 +444,7 @@ ecosystems:
     name: Fish Plugins
     source: github
     discovery: topic
+    retain_previous: false
     topic: fish-plugin
     searches:
       - '"fish plugin" in:description'
@@ -463,6 +478,7 @@ ecosystems:
     name: Other Shell Plugins
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - "topic:nushell-plugin -topic:fish-plugin -topic:zsh-plugin"
       - "topic:bash-plugin -topic:fish-plugin -topic:zsh-plugin"
@@ -592,6 +608,7 @@ ecosystems:
   - id: git-tui
     group: Version Control & Collaboration
     discovery: topic
+    retain_previous: false
     searches:
       - '"git tui" in:name,description'
       - '"git terminal" in:description'
@@ -625,6 +642,7 @@ ecosystems:
     name: Log Viewers & Analyzers
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:log-viewer archived:false'
       - '"log file viewer" in:description archived:false'
@@ -642,6 +660,7 @@ ecosystems:
   - id: terminal-system-monitors
     group: Desktop & Workspace
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:system-monitoring topic:tui archived:false'
       - 'topic:process topic:terminal topic:viewer archived:false'
@@ -670,6 +689,7 @@ ecosystems:
   - id: terminal-editors
     group: Editor
     discovery: topic
+    retain_previous: false
     searches:
       - "terminal text editor in:name,description"
       - "topic:text-editor topic:c"
@@ -684,6 +704,7 @@ ecosystems:
   - id: cli-database-clients
     group: Data
     discovery: topic
+    retain_previous: false
     searches:
       - '"terminal database client" in:description'
       - '"sql cli" in:description'
@@ -712,6 +733,7 @@ ecosystems:
     name: Mesh VPN & Overlay Networks
     source: github
     discovery: topic
+    retain_previous: false
     topic: mesh-vpn
     searches:
       - 'topic:overlay-network archived:false'
@@ -740,6 +762,7 @@ ecosystems:
     name: CLI HTTP & API Clients
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - '"http client" terminal in:description archived:false'
       - '"http client" cli in:description archived:false'
@@ -759,6 +782,7 @@ ecosystems:
   - id: ai-coding-agents
     group: AI Agent
     discovery: topic
+    retain_previous: false
     searches:
       - '"coding agent" in:name,description archived:false'
       - "ai coding assistant in:name,description"
@@ -793,6 +817,7 @@ ecosystems:
     name: Agent Skills
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:agent-skills archived:false'
       - 'topic:claude-skills archived:false'
@@ -808,6 +833,7 @@ ecosystems:
     name: Agent Tools
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - '"context compression" in:description archived:false'
       - '"token savings" in:description archived:false'
@@ -827,6 +853,7 @@ ecosystems:
     name: MCP Servers
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:mcp-server archived:false'
       - '"mcp server" in:name,description archived:false'
@@ -840,6 +867,7 @@ ecosystems:
     name: Agent Extensions
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - '"agent plugin" in:name,description archived:false'
       - '"agent extension" in:name,description archived:false'
@@ -855,6 +883,7 @@ ecosystems:
     name: Agent Bundles
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - '"agent harness" "skills" in:description archived:false'
       - '"agent toolkit" in:description archived:false'
@@ -870,6 +899,7 @@ ecosystems:
     name: Agent Orchestration
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - '"multi agent orchestration" in:name,description archived:false'
       - '"agent sessions" in:description archived:false'
@@ -886,6 +916,7 @@ ecosystems:
     name: System Package Managers
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - '"system package manager" in:name,description archived:false'
       - '"cross-platform package manager" in:name,description archived:false'
@@ -918,6 +949,7 @@ ecosystems:
     name: Development Environment Managers
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - '"development environment manager" in:name,description archived:false'
       - '"runtime version manager" in:name,description archived:false'
@@ -943,6 +975,7 @@ ecosystems:
     name: Dotfiles Managers
     source: github
     discovery: topic
+    retain_previous: false
     topic: dotfiles-manager
     searches:
       - '"dotfiles manager" in:name,description archived:false'
@@ -959,6 +992,7 @@ ecosystems:
     name: Data Processing
     source: github
     discovery: topic
+    retain_previous: false
     topic: json-processing
     searches:
       - 'topic:csv cli archived:false'
@@ -985,6 +1019,7 @@ ecosystems:
     name: File & Text Utilities
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:ls cli archived:false'
       - 'topic:disk-usage topic:cli archived:false'
@@ -1012,6 +1047,7 @@ ecosystems:
     name: Browser Automation
     source: github
     discovery: topic
+    retain_previous: false
     topic: browser-automation
     searches:
       - '"browser automation" in:name,description archived:false'
@@ -1029,6 +1065,7 @@ ecosystems:
     name: Benchmarking
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:http-load-testing archived:false'
       - 'topic:load-testing topic:cli archived:false'
@@ -1045,6 +1082,7 @@ ecosystems:
     name: Secret Management
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:secrets-management archived:false'
       - '"file encryption" cli in:description archived:false'
@@ -1064,6 +1102,7 @@ ecosystems:
     name: Task Runners
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:task-runner archived:false'
       - '"command runner" in:description archived:false'
@@ -1080,6 +1119,7 @@ ecosystems:
     name: Command Help
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - '"command line" "cheatsheet" in:description archived:false'
       - '"command line" "help pages" in:description archived:false'
@@ -1092,6 +1132,7 @@ ecosystems:
     name: Container TUI
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:docker topic:tui archived:false'
       - 'topic:kubernetes topic:tui archived:false'
@@ -1108,6 +1149,7 @@ ecosystems:
     name: Command History
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:shell-history archived:false'
       - '"shell history" in:name,description archived:false'
@@ -1122,6 +1164,7 @@ ecosystems:
     name: Language Servers
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:language-server archived:false'
       - '"language server" in:name,description archived:false'
@@ -1136,6 +1179,7 @@ ecosystems:
     name: Build Tools
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:build-system archived:false'
       - 'topic:build-tool archived:false'
@@ -1150,6 +1194,7 @@ ecosystems:
     name: Code Quality
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:static-analysis archived:false'
       - 'topic:linter archived:false'
@@ -1164,6 +1209,7 @@ ecosystems:
     name: Application Launchers
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:application-launcher archived:false'
       - '"application launcher" in:name,description archived:false'
@@ -1178,6 +1224,7 @@ ecosystems:
     name: Desktop Automation
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:desktop-automation archived:false'
       - '"desktop automation" in:name,description archived:false'
@@ -1192,6 +1239,7 @@ ecosystems:
     name: Remote Access
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:ssh-client archived:false'
       - '"ssh client" in:name,description archived:false'
@@ -1207,6 +1255,7 @@ ecosystems:
     name: Container Runtimes
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:container-runtime archived:false'
       - '"container runtime" in:name,description archived:false'
@@ -1225,6 +1274,7 @@ ecosystems:
     name: Container Orchestration
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:container-orchestration archived:false'
       - '"container orchestration" in:description archived:false'
@@ -1242,6 +1292,7 @@ ecosystems:
     name: Infrastructure as Code
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:infrastructure-as-code archived:false'
       - '"infrastructure as code" in:description archived:false'
@@ -1256,6 +1307,7 @@ ecosystems:
     name: CI/CD & GitOps
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:continuous-integration archived:false'
       - 'topic:continuous-delivery archived:false'
@@ -1271,6 +1323,7 @@ ecosystems:
     name: Database Engines
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:database-engine archived:false'
       - 'topic:embedded-database archived:false'
@@ -1292,6 +1345,7 @@ ecosystems:
     name: Search Engines
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:search-engine archived:false'
       - '"full-text search engine" in:description archived:false'
@@ -1309,6 +1363,7 @@ ecosystems:
     name: Observability Platforms & Collectors
     source: github
     discovery: topic
+    retain_previous: false
     searches:
       - 'topic:observability archived:false'
       - 'topic:opentelemetry-collector archived:false'
