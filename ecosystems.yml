@@ -1768,6 +1768,8 @@ ecosystems:
     exclude:
       - 'cirosantilli/china-dictatorship'
       - 'gege-circle/.github'
+      - masterking32/MasterDnsVPN
+      - c0m4r/kula
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:curated list|tutorial|learning resources|client library|network simulator)\b'
