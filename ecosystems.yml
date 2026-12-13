@@ -137,6 +137,7 @@ ecosystems:
     min_stars: 1000
     # Stars belong to repositories. Independently maintained ports can rank separately.
     exclude_patterns:
+      - '\b(?:shell prompt|statusline|learning resources|development resources)\b'
       - '\b(?:console emulator|terminal emulator)\b'
       - '^awesome-|\bdotfiles?\b|\bpersonal (?:configurations?|configs?|setups?)\b'
       - '\b(?:collection|megapack|curated list|repository) of (?:(?:awesome|Vim|Neovim|terminal) )?(?:themes|color\s*schemes)\b'
@@ -215,6 +216,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
     exclude_patterns:
+      - '\b(?:ACME|certificate automation|shell script analysis|static analysis|RetroPie)\b'
       - '\b(?:job search|career management|AI chat|chatbot|Vim plugin|ACME client|static analysis tool|source code search|AI search engine|code search for agents|codebase|mass refactoring|Z-Library|RetroArch|managing your todo|set up a macOS laptop|search across your workspace)\b'
   - id: neovim-plugins
     group: Extension Ecosystems
@@ -699,6 +701,8 @@ ecosystems:
     name: Terminal Editors
     source: github
     topic: terminal-editor
+    exclude_patterns:
+      - '\b(?:graphical text editor|GUI text editor|Markdown note-taking|curated list)\b'
     limit: 100
     min_stars: 1000
   - id: cli-database-clients
@@ -727,6 +731,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
     exclude_patterns:
+      - '\b(?:database driver|SQL client library|data provider for)\b'
       - '\b(?:GUI|desktop|web-based) (?:SQL|database) (?:client|manager|tool)\b'
   - id: mesh-vpn
     group: Network & API
@@ -753,6 +758,7 @@ ecosystems:
       - gravitl/netmaker
       - tonarino/innernet
     exclude_patterns:
+      - '\b(?:Kubernetes network|container network|CNI plugin|pod network)\b'
       - '^awesome[-_.]'
       - '\b(?:curated list|tutorial|dotfiles|service mesh|container network interface)\b'
     limit: 100
@@ -940,6 +946,8 @@ ecosystems:
       - zsh-users/antigen
       - ds300/patch-package
       - volta-cli/volta
+    exclude_patterns:
+      - '\b(?:JavaScript package manager|Python package manager|C\+\+ package manager)\b'
     limit: 100
     min_stars: 1000
   - id: development-environment-managers
@@ -1139,6 +1147,8 @@ ecosystems:
       - jesseduffield/lazydocker
       - derailed/k9s
       - wagoodman/dive
+    exclude_patterns:
+      - '\b(?:network monitoring tool|network monitor|HTTP API client)\b'
     limit: 100
     min_stars: 1000
 
@@ -1167,6 +1177,7 @@ ecosystems:
       - 'topic:language-server archived:false'
       - '"language server" in:name,description archived:false'
     exclude_patterns:
+      - '\b(?:LSP client|LSP configuration|language server configurations|language server protocol specification)\b'
       - '^awesome[-_.]'
       - '\b(?:language server protocol (?:client|library|implementation)|editor plugin)\b'
     limit: 100
@@ -1213,6 +1224,7 @@ ecosystems:
       - '"application launcher" in:name,description archived:false'
       - '"app launcher" desktop in:description archived:false'
     exclude_patterns:
+      - '\b(?:desktop panel|taskbar|GNOME Shell extension)\b'
       - '^awesome[-_.]'
     limit: 100
     min_stars: 1000
@@ -1368,6 +1380,7 @@ ecosystems:
       - '"metrics collection" in:description archived:false'
       - '"distributed tracing" in:description archived:false'
     exclude_patterns:
+      - '\b(?:self-hosting guide|curated list|learning resources)\b'
       - '^awesome[-_.]'
       - '\b(?:tutorial|client library|instrumentation library)\b'
     limit: 100
