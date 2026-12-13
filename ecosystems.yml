@@ -998,6 +998,10 @@ ecosystems:
       - '"knowledge graph" "code" in:description archived:false'
       - '"code search" "agents" in:description archived:false'
       - '"codebase" "agents" in:description archived:false'
+    exclude:
+      - google/visualblocks
+      - unum-cloud/UForm
+      - Mininglamp-OSS/octo-web
     exclude_patterns:
       - '\b(?:agentic coding tool|AI agent toolkit|autonomous coding agent)\b'
       - '\b(?:coding agent runtime|AI coding assistant|coding agent harness)\b'
@@ -1047,6 +1051,9 @@ ecosystems:
       - '"agent extension" in:name,description archived:false'
       - '"claude code hooks" in:description archived:false'
       - '"agent memory" in:description archived:false'
+    exclude:
+      - agentplugins/agent-plugins-spec
+      - NirDiamant/Agent_Memory_Techniques
     exclude_patterns:
       - '\b(?:HTTP bypasser|verb tampering|default credentials)\b'
       - '^awesome[-_.]'
@@ -1658,6 +1665,15 @@ ecosystems:
       - '"search server" in:description archived:false'
       - '"AI search engine" in:description archived:false'
       - '"source code search" in:description archived:false'
+    exclude:
+      - arpit-omprakash/100ProjectsOfCode
+      - unsplash/datasets
+      - ChenglongChen/kaggle-CrowdFlower
+      - sethblack/python-seo-analyzer
+      - F9y4ng/GreasyFork-Scripts
+      - iorate/ublacklist
+      - hoothin/SearchJumper
+      - NikolaiT/GoogleScraper
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:search engine optimization|metasearch|web search aggregator|search client)\b'
