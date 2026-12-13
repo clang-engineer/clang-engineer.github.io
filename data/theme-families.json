@@ -541,7 +541,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 20022
+      "stars": 20023
     },
     "dracula": {
       "repositories": [
@@ -716,7 +716,7 @@
         "chriskempson/tomorrow-theme"
       ],
       "representative": "chriskempson/tomorrow-theme",
-      "stars": 13980
+      "stars": 13981
     },
     "zenbones": {
       "repositories": [
