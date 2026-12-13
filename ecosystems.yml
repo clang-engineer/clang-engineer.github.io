@@ -190,11 +190,8 @@ ecosystems:
       - '"directory navigation" in:description'
       - '"shell scripts" in:description archived:false fork:false'
       - '"interactive selection" in:description archived:false fork:false'
-      - '"interactive filter" in:description archived:false fork:false'
       - 'topic:directory-jumper'
       - '"command-line search" in:description'
-      - '"search tool" "recursive" in:description'
-      - '"file finder" in:description'
     name: CLI Search & Interaction
     source: github
     repositories:
