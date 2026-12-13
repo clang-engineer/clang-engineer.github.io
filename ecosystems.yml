@@ -1337,6 +1337,9 @@ ecosystems:
       - 'topic:continuous-integration archived:false'
       - 'topic:continuous-delivery archived:false'
       - 'topic:gitops archived:false'
+      - 'topic:ci archived:false'
+      - '"GitHub Actions" "locally" in:description archived:false'
+      - '"GitHub Actions" "runner" in:description archived:false'
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:github action for|tutorial|example repository)\b'
