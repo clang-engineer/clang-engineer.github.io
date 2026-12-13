@@ -1232,6 +1232,12 @@ ecosystems:
       - 'topic:application-launcher archived:false'
       - '"application launcher" in:name,description archived:false'
       - '"app launcher" desktop in:description archived:false'
+      - '"macOS launcher" in:description archived:false'
+      - '"app launcher" in:description archived:false'
+      - '"productivity launcher" in:description archived:false'
+      - '"command palette" launcher in:description archived:false'
+    repositories:
+      - abue-ammar/tinycast
     exclude_patterns:
       - '\b(?:desktop panel|taskbar|GNOME Shell extension)\b'
       - '^awesome[-_.]'
