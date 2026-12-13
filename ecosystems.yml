@@ -625,7 +625,7 @@ ecosystems:
       - cli/cli
       - dandavison/delta
       - jonas/tig
-    name: Git Tools
+    name: Version Control Tools
     source: github
     topic: git-tools
     exclude:
@@ -1413,3 +1413,37 @@ ecosystems:
       - '\b(?:ssh|mosh|secure shell)\b'
     min_ratings: 10
     limit: 100
+
+  - id: theme-managers
+    group: Desktop & Workspace
+    name: Theme Managers
+    source: github
+    discovery: topic
+    retain_previous: false
+    searches:
+      - '"theme manager" terminal in:description archived:false'
+      - '"color scheme generator" terminal in:description archived:false'
+      - 'topic:base16 topic:cli archived:false'
+    repositories:
+      - tinted-theming/tinty
+      - dylanaraps/pywal
+      - explosion-mental/wallust
+    limit: 100
+    min_stars: 1000
+  - id: network-diagnostics
+    group: Network & API
+    name: Network Diagnostics
+    source: github
+    discovery: topic
+    retain_previous: false
+    searches:
+      - '"network diagnostic" cli in:description archived:false'
+      - '"DNS client" command-line in:description archived:false'
+      - '"ping" terminal in:description archived:false'
+    repositories:
+      - orf/gping
+      - ogham/dog
+      - mtr/mtr
+      - trippy-rs/trippy
+    limit: 100
+    min_stars: 1000
