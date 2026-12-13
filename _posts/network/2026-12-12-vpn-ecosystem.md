@@ -63,6 +63,25 @@ tailscale netcheck → UDP, NAT 및 DERP 접근성 진단
 
 개인 모바일 접속 테스트에서는 일시적으로 UDP 탐지 실패와 DERP 중계가 관찰되었으며 Tailscale 재연결 후 접속이 회복되었다. 단일 진단 결과만으로 방화벽 차단이나 장애 원인을 확정할 수는 없다. [연결 유형 공식 문서](https://tailscale.com/kb/1257/connection-types)를 참고한다.
 
+### Tailscale의 라우팅 역할
+
+```text
+Tailnet
+├─ 기본 피어 연결 → 등록된 기기의 Tailscale IP
+├─ Subnet Router → 지정된 사설망의 IP
+└─ Exit Node     → 일반 인터넷 목적지
+```
+
+| 역할 | 경로 | 활용 |
+| --- | --- | --- |
+| 기본 피어 연결 | Tailnet 주소 | 원격 개발 호스트 접속 |
+| Subnet Router | 광고·승인된 서브넷 | Tailscale 미설치 NAS, 프린터 접근 |
+| Exit Node | 인터넷 기본 경로 | 외부에서 집 인터넷 회선을 경유 |
+
+Subnet Router는 특정 네트워크로 패킷을 전달하는 게이트웨이다. Exit Node는 선택한 클라이언트의 일반 인터넷 트래픽을 중계하며 외부 서비스에는 일반적으로 출구 네트워크의 공인 IP가 보인다. 이는 IP 위조가 아니라 라우팅과 NAT의 결과다. 특정 서브넷만 터널링하는 방식과 기본 경로를 터널링하는 방식은 각각 Split Tunnel과 Full Tunnel의 사례로 볼 수 있다. Tailnet 자체 경로와 로컬 LAN 접근 예외는 별도로 적용될 수 있다.
+
+두 역할은 한 장비에서 함께 제공할 수 있으며 기존 공유기를 대체할 필요는 없다. 설정은 [원격 개발 환경](../terminal/2026-12-12-remote-development.md)을 참고한다.
+
 ## 4. WireGuard 이외의 오버레이
 
 | 프로젝트 | 기반 및 특징 |
