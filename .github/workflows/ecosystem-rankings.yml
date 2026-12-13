@@ -10,7 +10,7 @@ on:
       - '.github/workflows/ecosystem-rankings.yml'
   workflow_dispatch:
   schedule:
-    - cron: '17 1 * * *'
+    - cron: '17 1 * * 1'
 concurrency:
   group: ecosystem-rankings-${{ github.ref }}
   cancel-in-progress: false
