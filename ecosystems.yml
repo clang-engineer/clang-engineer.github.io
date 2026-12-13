@@ -1,6 +1,11 @@
 viewer:
   default_period: 0
 periods: [0, 7, 30, 90]
+owner_refresh_limit: 20
+# Coverage guards reject incomplete output; expected_repositories never seeds discovery.
+quality:
+  reject_empty: true
+  max_drop_fraction: 0.5
 ecosystems:
   - id: github-top-stars
     group: GitHub 전체
@@ -11,10 +16,13 @@ ecosystems:
       - 'fork:false archived:false'
     limit: 1000
     min_stars: 30000
+    expected_repositories:
+      - codecrafters-io/build-your-own-x
+
   - id: terminal-file-managers
     group: Terminal
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - "terminal file manager in:name,description"
       - "tui file manager in:name,description"
@@ -33,10 +41,14 @@ ecosystems:
       - mikavilpas/yazi.nvim
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - sxyazi/yazi
+      - ranger/ranger
+
   - id: terminal-emulators
     group: Terminal
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - "terminal emulator in:name,description"
       - "gpu accelerated terminal in:name,description"
@@ -75,10 +87,14 @@ ecosystems:
     min_stars: 1000
     exclude_patterns:
       - '\b(?:TUI|terminal user interface) (?:framework|library)\b'
+    expected_repositories:
+      - microsoft/terminal
+      - ghostty-org/ghostty
+
   - id: terminal-multiplexers
     group: Terminal
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     readme_searches:
       - "terminal multiplexer"
     searches:
@@ -97,12 +113,17 @@ ecosystems:
       - gege-circle/.github
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - tmux/tmux
+      - zellij-org/zellij
+      - herdrdev/herdr
+
   - id: coding-fonts
     group: Desktop & Workspace
     name: 코딩 폰트
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: programming-font
     searches:
       - "topic:monospace-font archived:false"
@@ -117,12 +138,15 @@ ecosystems:
       - '\b(?:emoji|hook tool|script to add)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - tonsky/FiraCode
+
   - id: developer-color-themes
     group: Desktop & Workspace
     name: Developer Color Themes
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: colorscheme
     searches:
       - "topic:color-scheme archived:false"
@@ -150,12 +174,16 @@ ecosystems:
       - '\b(?:over )?\d{2,} (?:terminal )?color\s*schemes\b|^manually ported color themes\b'
       - '\b(?:collection of wallpapers|find your next .{0,20}colou?r\s*s?cheme|design system into an agent plugin)\b'
       - '\b(?:customize .{0,30}system prompts|enable Acrylic|Solidity language support)\b'
+    expected_repositories:
+      - catppuccin/catppuccin
+      - dracula/dracula-theme
+
   - id: shell-prompts
     group: Terminal
     name: Shell Prompts
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: shell-prompt
     searches:
       - "topic:zsh-prompt"
@@ -166,10 +194,13 @@ ecosystems:
       - unixorn/awesome-zsh-plugins
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - starship/starship
+
   - id: window-managers
     group: Desktop & Workspace
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - "tiling window manager in:name,description"
       - "dynamic window manager in:name,description"
@@ -188,11 +219,16 @@ ecosystems:
       - duxlabs-dev/dux-shell
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - swaywm/sway
+      - nikitabobko/AeroSpace
+
   - id: cli-search-tools
     group: Terminal
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
+      - '"fuzzy finder" in:description archived:false'
       - 'topic:fuzzy-finder'
       - 'topic:file-finder archived:false'
       - '"find entries" "filesystem" in:description archived:false'
@@ -207,6 +243,9 @@ ecosystems:
       - sharkdp/fd
       - ajeetdsouza/zoxide
     exclude:
+      - 'liuchengxu/vim-clap'
+      - 'Yggdroot/LeaderF'
+      - 'fisadev/fisa-vim-config'
       - LibreChat-AI/LibreChat
       - zilliztech/claude-context
       - Graphify-Labs/graphify
@@ -218,12 +257,19 @@ ecosystems:
     limit: 100
     min_stars: 1000
     exclude_patterns:
+      - '\b(?:Vim|Neovim|PowerShell) (?:plugin|wrapper)\b'
+      - '\b(?:dotfiles|personal configuration)\b'
       - '\b(?:ACME|certificate automation|shell script analysis|static analysis|RetroPie)\b'
       - '\b(?:job search|career management|AI chat|chatbot|Vim plugin|ACME client|static analysis tool|source code search|AI search engine|code search for agents|codebase|mass refactoring|Z-Library|RetroArch|managing your todo|set up a macOS laptop|search across your workspace)\b'
+    expected_repositories:
+      - junegunn/fzf
+      - BurntSushi/ripgrep
+      - sharkdp/fd
+
   - id: neovim-plugins
     group: Extension Ecosystems
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - "neovim plugin in:name,description"
       - "neovim extension in:name,description"
@@ -252,10 +298,14 @@ ecosystems:
       - rockerBOO/awesome-neovim
     limit: 100
     min_stars: 100
+    expected_repositories:
+      - folke/lazy.nvim
+      - LazyVim/LazyVim
+
   - id: tmux-plugins
     group: Extension Ecosystems
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - "tmux plugin in:name,description"
       - "tmux status bar in:name,description"
@@ -298,17 +348,21 @@ ecosystems:
       - zszszszsz/.config
       - CNTRUN/Termux-command
     exclude_patterns:
-      - '^awesome[-_.]|\\bdotfiles?\\b'
+      - '^awesome[-_.]|\bdotfiles?\b'
     limit: 100
     min_stars: 100
+    expected_repositories:
+      - tmux-plugins/tpm
+      - hiroppy/tmux-agent-sidebar
+      - raine/workmux
+
   - id: herdr-plugins
     group: Extension Ecosystems
     name: Herdr Plugins
     source: github
     discovery: topic
-    retain_previous: false
-    # The marketplace also requires a valid herdr-plugin.toml; this ranking
-    # collects GitHub candidates, including related integrations, not vetted plugins.
+    retain_previous: validated
+    # Discover candidates broadly, then validate a manifest at the root or in a subdirectory.
     topic: herdr-plugin
     searches:
       - '"herdr plugin" in:name,description archived:false'
@@ -322,12 +376,17 @@ ecosystems:
       - '^awesome[-_.]|\bdotfiles?\b'
     limit: 100
     min_stars: 10
+    validation: herdr-plugin
+    expected_repositories:
+      - zenbu-labs/terminal-browser
+      - persiyanov/herdr-reviewr
+
   - id: yazi-plugins
     group: Extension Ecosystems
     name: Yazi Ecosystem
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: yazi-plugin
     searches:
       - '"yazi plugin" in:description'
@@ -353,12 +412,16 @@ ecosystems:
       - catppuccin/yazi
     limit: 100
     min_stars: 100
+    expected_repositories:
+      - yazi-rs/plugins
+      - wylie102/duckdb.yazi
+
   - id: fzf-ecosystem
     group: Extension Ecosystems
     name: fzf Ecosystem
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: fzf
     searches:
       - "fzf in:name,description"
@@ -389,6 +452,11 @@ ecosystems:
       - nvim-telescope/telescope-fzf-native.nvim
     limit: 100
     min_stars: 100
+    expected_repositories:
+      - Aloxaf/fzf-tab
+      - PatrickF1/fzf.fish
+      - denisidoro/navi
+
   - id: shell-environments
     group: Terminal
     name: Shells
@@ -409,12 +477,16 @@ ecosystems:
       - michaelmacinnis/oh
       - tcsh-org/tcsh
       - ibara/oksh
+    expected_repositories:
+      - fish-shell/fish-shell
+      - zsh-users/zsh
+
   - id: zsh-plugins
     group: Extension Ecosystems
     name: Zsh Plugins
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: zsh-plugin
     searches:
       - '"zsh plugin" in:description'
@@ -443,12 +515,16 @@ ecosystems:
       - ryanb/dotfiles
     limit: 100
     min_stars: 100
+    expected_repositories:
+      - ohmyzsh/ohmyzsh
+      - zsh-users/zsh-autosuggestions
+
   - id: fish-plugins
     group: Extension Ecosystems
     name: Fish Plugins
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: fish-plugin
     searches:
       - '"fish plugin" in:description'
@@ -477,12 +553,16 @@ ecosystems:
       - UE4-OceanProject/OceanProject
     limit: 100
     min_stars: 100
+    expected_repositories:
+      - jorgebucaran/fisher
+      - PatrickF1/fzf.fish
+
   - id: shell-plugins
     group: Extension Ecosystems
     name: Other Shell Plugins
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - "topic:nushell-plugin -topic:fish-plugin -topic:zsh-plugin"
       - "topic:bash-plugin -topic:fish-plugin -topic:zsh-plugin"
@@ -609,11 +689,16 @@ ecosystems:
       - zthxxx/zsh-history-enquirer
       - oldratlee/hacker-quotes
       - TunaCuma/zsh-vi-man
+    expected_repositories:
+      - Bash-it/bash-it
+      - nushell/nupm
+
   - id: git-tui
     group: Version Control & Collaboration
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
+      - 'git "terminal UI" in:description archived:false'
       - '"git tui" in:name,description'
       - '"git terminal" in:description'
       - '"git diff pager" in:description'
@@ -643,12 +728,17 @@ ecosystems:
     min_stars: 1000
     exclude_patterns:
       - '\b(?:REST API client|API client|HTTP client)\b'
+    expected_repositories:
+      - jesseduffield/lazygit
+      - gitui-org/gitui
+      - jj-vcs/jj
+
   - id: log-viewers
     group: Observability
     name: Log Viewers & Analyzers
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:log-viewer archived:false'
       - '"log file viewer" in:description archived:false'
@@ -662,12 +752,19 @@ ecosystems:
       - logdyhq/logdy-core
     limit: 100
     min_stars: 1000
+    exclude_patterns:
+      - '\bGPS log file\b'
+    expected_repositories:
+      - tstack/lnav
+      - bensadeh/tailspin
 
   - id: terminal-system-monitors
     group: Desktop & Workspace
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
+      - '"system monitor" topic:terminal archived:false'
+      - 'topic:system-monitor topic:tui archived:false'
       - 'topic:system-monitoring topic:tui archived:false'
       - 'topic:process topic:terminal topic:viewer archived:false'
       - '"interactive process viewer" in:description archived:false'
@@ -694,10 +791,15 @@ ecosystems:
     min_stars: 1000
     exclude_patterns:
       - '\b(?:desktop widget|menu bar|menubar|system tray|taskbar|phone simulator|smart screen)\b'
+    expected_repositories:
+      - aristocratos/btop
+      - htop-dev/htop
+      - ClementTsang/bottom
+
   - id: terminal-editors
     group: Editor
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - "terminal text editor in:name,description"
       - "topic:text-editor topic:c"
@@ -711,11 +813,23 @@ ecosystems:
       - '\b(?:graphical text editor|GUI text editor|Markdown note-taking|curated list)\b'
     limit: 100
     min_stars: 1000
+    exclude:
+      - 'lite-xl/lite-xl'
+    expected_repositories:
+      - neovim/neovim
+      - vim/vim
+      - helix-editor/helix
+
   - id: cli-database-clients
     group: Data
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
+      - '"SQL IDE" terminal in:description archived:false'
+      - '"database tool" terminal in:description archived:false'
+      - 'database tui in:description archived:false'
+      - 'sql tui in:description archived:false'
+      - 'topic:db-client topic:tui archived:false'
       - '"terminal database client" in:description'
       - '"sql cli" in:description'
       - '"terminal SQL client" in:description'
@@ -739,12 +853,17 @@ ecosystems:
     exclude_patterns:
       - '\b(?:database driver|SQL client library|data provider for)\b'
       - '\b(?:GUI|desktop|web-based) (?:SQL|database) (?:client|manager|tool)\b'
+    expected_repositories:
+      - tconbeer/harlequin
+      - achristmascarl/rainfrog
+      - Maxteabag/sqlit
+
   - id: mesh-vpn
     group: Network & API
     name: Mesh VPN & Overlay Networks
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: mesh-vpn
     searches:
       - 'topic:overlay-network archived:false'
@@ -764,17 +883,24 @@ ecosystems:
       - gravitl/netmaker
       - tonarino/innernet
     exclude_patterns:
+      - '\bnetwork fabric for containers\b'
       - '\b(?:Kubernetes network|container network|CNI plugin|pod network)\b'
       - '^awesome[-_.]'
       - '\b(?:curated list|tutorial|dotfiles|service mesh|container network interface)\b'
     limit: 100
     min_stars: 1000
+    exclude:
+      - 'kubeovn/kube-ovn'
+    expected_repositories:
+      - tailscale/tailscale
+      - netbirdio/netbird
+
   - id: cli-http-api-clients
     group: Network & API
     name: CLI HTTP & API Clients
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - '"http client" terminal in:description archived:false'
       - '"http client" cli in:description archived:false'
@@ -791,10 +917,15 @@ ecosystems:
       - gege-circle/.github
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - curl/curl
+      - httpie/cli
+      - darrenburns/posting
+
   - id: ai-coding-agents
     group: AI Agent
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - '"coding agent" in:name,description archived:false'
       - "ai coding assistant in:name,description"
@@ -807,6 +938,7 @@ ecosystems:
     repositories:
       - Aider-AI/aider
     exclude:
+      - 'bojieli/ai-agent-book'
       - cirosantilli/china-dictatorship
       - gege-circle/.github
       - affaan-m/ECC
@@ -816,6 +948,10 @@ ecosystems:
       - thedotmack/claude-mem
       - OpenMontageInc/OpenMontage
     exclude_patterns:
+      - '^(?:an? )?skill\b'
+      - '\b(?:skill|plugin|proxy|devtools|MCP toolkit) for (?:your )?(?:AI )?coding agents?\b'
+      - '^compress (?:tool outputs|logs|files)\b'
+      - '\b(?:build system for coding agents|team workspace for coding agents|a collection of .*skills)\b'
       - '\b(?:IT automation|infrastructure automation|context compression|code graph|spec-driven development)\b'
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
@@ -824,12 +960,17 @@ ecosystems:
       - '\b(?:a collection of DESIGN\.md files|production-grade engineering skills for AI coding agents|an agent skill for Claude Code|a coding-agent skill|agent skills that give coding agents)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - openai/codex
+      - anthropics/claude-code
+      - anomalyco/opencode
+
   - id: agent-skills
     group: AI Agent
     name: Agent Skills
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:agent-skills archived:false'
       - 'topic:claude-skills archived:false'
@@ -840,13 +981,17 @@ ecosystems:
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - anthropics/skills
+
   - id: agent-tools
     group: AI Agent
     name: Agent Tools
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
+      - '"token consumption" CLI in:description archived:false'
       - '"context compression" in:description archived:false'
       - '"token savings" in:description archived:false'
       - '"code graph" in:description archived:false'
@@ -854,48 +999,69 @@ ecosystems:
       - '"code search" "agents" in:description archived:false'
       - '"codebase" "agents" in:description archived:false'
     exclude_patterns:
+      - '\b(?:agentic coding tool|AI agent toolkit|autonomous coding agent)\b'
       - '\b(?:coding agent runtime|AI coding assistant|coding agent harness)\b'
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - Graphify-Labs/graphify
+      - xerj-org/xerj
+      - rtk-ai/rtk
+
   - id: mcp-servers
     group: AI Agent
     name: MCP Servers
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
+      - '"Model Context Protocol" server in:description archived:false'
       - 'topic:mcp-server archived:false'
       - '"mcp server" in:name,description archived:false'
     exclude_patterns:
+      - '(?:^|[-_.])sdk$'
+      - '\b(?:SDK for|registry for|registry of)\b'
+      - '\b(?:client for|interacting with) (?:MCP|Model Context Protocol) servers\b'
       - '\b(?:MCP SDK|MCP client library|workflow automation platform)\b'
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
     min_stars: 1000
+    exclude:
+      - 'google-gemini/gemini-cli'
+    expected_repositories:
+      - modelcontextprotocol/servers
+      - upstash/context7
+      - ChromeDevTools/chrome-devtools-mcp
+
   - id: agent-extensions
     group: AI Agent
     name: Agent Extensions
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - '"agent plugin" in:name,description archived:false'
       - '"agent extension" in:name,description archived:false'
       - '"claude code hooks" in:description archived:false'
       - '"agent memory" in:description archived:false'
     exclude_patterns:
+      - '\b(?:HTTP bypasser|verb tampering|default credentials)\b'
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - hindsightai/hindsight
+
   - id: agent-bundles
     group: AI Agent
     name: Agent Bundles
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - '"agent harness" "skills" in:description archived:false'
       - '"spec-driven development" in:description archived:false'
@@ -905,12 +1071,16 @@ ecosystems:
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - affaan-m/ECC
+      - Fission-AI/OpenSpec
+
   - id: agent-orchestration
     group: AI Agent
     name: Agent Orchestration
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - '"multi agent orchestration" in:name,description archived:false'
       - '"parallel agents" in:description archived:false'
@@ -921,12 +1091,15 @@ ecosystems:
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - Yeachan-Heo/oh-my-claudecode
+
   - id: package-managers
     group: Developer Environment
     name: System Package Managers
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - '"system package manager" in:name,description archived:false'
       - '"cross-platform package manager" in:name,description archived:false'
@@ -956,12 +1129,17 @@ ecosystems:
       - '\b(?:JavaScript package manager|Python package manager|C\+\+ package manager)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - Homebrew/brew
+      - NixOS/nix
+      - ScoopInstaller/Scoop
+
   - id: development-environment-managers
     group: Developer Environment
     name: Development Environment Managers
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - '"development environment manager" in:name,description archived:false'
       - '"runtime version manager" in:name,description archived:false'
@@ -982,12 +1160,17 @@ ecosystems:
       - sdkman/sdkman-cli
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - jdx/mise
+      - asdf-vm/asdf
+      - direnv/direnv
+
   - id: dotfiles-managers
     group: Developer Environment
     name: Dotfiles Managers
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: dotfiles-manager
     searches:
       - '"dotfiles manager" in:name,description archived:false'
@@ -995,16 +1178,20 @@ ecosystems:
     repositories:
       - twpayne/chezmoi
       - nix-community/home-manager
-      - TheLocehiliosan/yadm
+      - yadm-dev/yadm
       - aspiers/stow
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - twpayne/chezmoi
+      - yadm-dev/yadm
+
   - id: cli-data-processing
     group: Data
     name: Data Processing
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: json-processing
     searches:
       - 'topic:csv cli archived:false'
@@ -1025,13 +1212,16 @@ ecosystems:
       - yonaskolb/XcodeGen
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - jqlang/jq
+      - mikefarah/yq
 
   - id: cli-file-text-utilities
     group: Terminal
     name: File & Text Utilities
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:ls cli archived:false'
       - 'topic:disk-usage topic:cli archived:false'
@@ -1054,13 +1244,17 @@ ecosystems:
       - jarun/nnn
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - sharkdp/bat
+      - eza-community/eza
+      - tw93/Mole
 
   - id: browser-automation
     group: Network & API
     name: Browser Automation
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     topic: browser-automation
     searches:
       - '"browser automation" in:name,description archived:false'
@@ -1072,13 +1266,16 @@ ecosystems:
       - vercel-labs/agent-browser
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - microsoft/playwright
+      - puppeteer/puppeteer
 
   - id: cli-benchmarking
     group: Software Development
     name: Benchmarking
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:http-load-testing archived:false'
       - 'topic:load-testing topic:cli archived:false'
@@ -1089,13 +1286,16 @@ ecosystems:
       - '"benchmarking tool" cli in:description archived:false'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - sharkdp/hyperfine
+      - wg/wrk
 
   - id: secret-management
     group: Developer Environment
     name: Secret Management
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:secrets-management archived:false'
       - '"file encryption" cli in:description archived:false'
@@ -1109,13 +1309,17 @@ ecosystems:
       - eth0izzle/shhgit
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - hashicorp/vault
+      - getsops/sops
+      - Infisical/infisical
 
   - id: task-runners
     group: Developer Environment
     name: Task Runners
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:task-runner archived:false'
       - '"command runner" in:description archived:false'
@@ -1126,26 +1330,32 @@ ecosystems:
       - NomicFoundation/hardhat
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - casey/just
+      - go-task/task
 
   - id: cli-help
     group: Terminal
     name: Command Help
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - '"command line" "cheatsheet" in:description archived:false'
       - '"command line" "help pages" in:description archived:false'
       - 'topic:tldr archived:false'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - denisidoro/navi
+      - tldr-pages/tldr
 
   - id: container-tui
     group: Container
     name: Container TUI
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:docker topic:tui archived:false'
       - 'topic:kubernetes topic:tui archived:false'
@@ -1155,16 +1365,26 @@ ecosystems:
       - derailed/k9s
       - wagoodman/dive
     exclude_patterns:
+      - '\bnon-containerized applications\b'
+      - '\bnetwork monitoring(?: [\w-]+){0,2} tool\b'
+      - '\bAPI client for (?:HTTP|GraphQL|gRPC)\b'
+      - '\b(?:learn docker|bite[- ]sized exercises)\b'
       - '\b(?:network monitoring tool|network monitor|HTTP API client)\b'
     limit: 100
     min_stars: 1000
+    exclude:
+      - domcyrus/rustnet
+    expected_repositories:
+      - jesseduffield/lazydocker
+      - derailed/k9s
+      - wagoodman/dive
 
   - id: command-history
     group: Terminal
     name: Command History
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:shell-history archived:false'
       - '"shell history" in:name,description archived:false'
@@ -1173,29 +1393,47 @@ ecosystems:
       - '^awesome[-_.]'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - atuinsh/atuin
+      - cantino/mcfly
 
   - id: language-servers
     group: Editor
     name: Language Servers
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:language-server archived:false'
       - '"language server" in:name,description archived:false'
     exclude_patterns:
+      - '\b(?:linter plugin for|extension host for|client/library for|quickstart configs for)\b'
       - '\b(?:LSP client|LSP configuration|language server configurations|language server protocol specification)\b'
       - '^awesome[-_.]'
-      - '\b(?:language server protocol (?:client|library|implementation)|editor plugin)\b'
+      - '\b(?:language server protocol (?:client|library)|editor plugin)\b'
     limit: 100
     min_stars: 1000
+    exclude:
+      - 'oraios/serena'
+      - 'neoclide/coc.nvim'
+      - 'dense-analysis/ale'
+      - 'neovim/nvim-lspconfig'
+      - 'microsoft/language-server-protocol'
+      - 'emacs-lsp/lsp-mode'
+      - 'autozimu/LanguageClient-neovim'
+      - 'prabirshrestha/vim-lsp'
+      - 'mfussenegger/nvim-lint'
+    expected_repositories:
+      - astral-sh/ty
+      - pyrefly-org/pyrefly
+      - LuaLS/lua-language-server
 
   - id: build-tools
     group: Software Development
     name: Build Tools
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:build-system archived:false'
       - 'topic:build-tool archived:false'
@@ -1204,31 +1442,40 @@ ecosystems:
       - '^awesome[-_.]'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - vitejs/vite
+      - webpack/webpack
 
   - id: code-quality
     group: Software Development
     name: Code Quality
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:static-analysis archived:false'
       - 'topic:linter archived:false'
       - 'topic:code-formatter archived:false'
     exclude_patterns:
+      - '\bhex editor\b'
       - '^awesome[-_.]'
     repositories:
       - j178/prek
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - astral-sh/ruff
+      - koalaman/shellcheck
 
   - id: desktop-launchers
     group: Desktop & Workspace
     name: Application Launchers
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
+      - 'topic:app-launcher archived:false'
+      - 'launcher productivity in:description archived:false'
       - 'topic:application-launcher archived:false'
       - '"application launcher" in:name,description archived:false'
       - '"app launcher" desktop in:description archived:false'
@@ -1237,19 +1484,25 @@ ecosystems:
       - '"productivity launcher" in:description archived:false'
       - '"command palette" launcher in:description archived:false'
     repositories:
+      # Upstream has no launcher topic and describes itself only as project source.
+      - 'quicksilver/Quicksilver'
       - abue-ammar/tinycast
     exclude_patterns:
       - '\b(?:desktop panel|taskbar|GNOME Shell extension)\b'
       - '^awesome[-_.]'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - Wox-launcher/Wox
+      - vicinaehq/vicinae
+      - abue-ammar/tinycast
 
   - id: desktop-automation
     group: Desktop & Workspace
     name: Desktop Automation
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:desktop-automation archived:false'
       - '"desktop automation" in:name,description archived:false'
@@ -1258,13 +1511,16 @@ ecosystems:
       - '^awesome[-_.]'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - Hammerspoon/hammerspoon
+      - autokey/autokey
 
   - id: remote-access
     group: Network & API
     name: Remote Access
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:ssh-client archived:false'
       - '"ssh client" in:name,description archived:false'
@@ -1274,32 +1530,39 @@ ecosystems:
       - '\b(?:ssh library|ssh server honeypot)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - MisterTea/EternalTerminal
+      - trzsz/trzsz-ssh
 
   - id: container-runtimes
     group: Container
     name: Container Runtimes
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:container-runtime archived:false'
       - '"container runtime" in:name,description archived:false'
       - '"container engine" in:description archived:false'
     repositories:
-      - containers/podman
+      - podman-container-tools/podman
       - moby/moby
       - opencontainers/runc
     exclude_patterns:
       - '^awesome[-_.]'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - containerd/containerd
+      - opencontainers/runc
+      - podman-container-tools/podman
 
   - id: container-orchestration
     group: Container
     name: Container Orchestration
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:container-orchestration archived:false'
       - '"container orchestration" in:description archived:false'
@@ -1307,17 +1570,21 @@ ecosystems:
       - kubernetes/kubernetes
       - hashicorp/nomad
     exclude_patterns:
+      - '\b(?:devops journey|csi storage|storage driver|learning resources)\b'
       - '^awesome[-_.]'
       - '\b(?:dashboard|terminal ui|tutorial|cheat sheet)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - kubernetes/kubernetes
+      - hashicorp/nomad
 
   - id: infrastructure-as-code
     group: Infrastructure & Delivery
     name: Infrastructure as Code
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:infrastructure-as-code archived:false'
       - '"infrastructure as code" in:description archived:false'
@@ -1326,13 +1593,16 @@ ecosystems:
       - '\b(?:terraform provider|terraform module|tutorial)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - hashicorp/terraform
+      - pulumi/pulumi
 
   - id: ci-cd
     group: Infrastructure & Delivery
     name: CI/CD & GitOps
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:continuous-integration archived:false'
       - 'topic:continuous-delivery archived:false'
@@ -1341,17 +1611,21 @@ ecosystems:
       - '"GitHub Actions" "locally" in:description archived:false'
       - '"GitHub Actions" "runner" in:description archived:false'
     exclude_patterns:
+      - '\b(?:DevOps roadmap|learning resources|learning path)\b'
       - '^awesome[-_.]'
       - '\b(?:github action for|tutorial|example repository)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - jenkinsci/jenkins
+      - argoproj/argo-cd
 
   - id: databases
     group: Data
     name: Database Engines
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:database-engine archived:false'
       - 'topic:embedded-database archived:false'
@@ -1367,13 +1641,17 @@ ecosystems:
       - '\b(?:database client|database driver|database gui|ORM)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - postgres/postgres
+      - mysql/mysql-server
+      - duckdb/duckdb
 
   - id: search-engines
     group: Data
     name: Search Engines
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:search-engine archived:false'
       - '"full-text search engine" in:description archived:false'
@@ -1385,13 +1663,16 @@ ecosystems:
       - '\b(?:search engine optimization|metasearch|web search aggregator|search client)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - elastic/elasticsearch
+      - meilisearch/meilisearch
 
   - id: observability-platforms
     group: Observability
     name: Observability Platforms & Collectors
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
       - 'topic:observability archived:false'
       - 'topic:opentelemetry-collector archived:false'
@@ -1403,6 +1684,9 @@ ecosystems:
       - '\b(?:tutorial|client library|instrumentation library)\b'
     limit: 100
     min_stars: 1000
+    expected_repositories:
+      - netdata/netdata
+      - SigNoz/signoz
 
   - id: mobile-ssh-clients
     group: Mobile
@@ -1428,8 +1712,10 @@ ecosystems:
     name: Theme Managers
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
+      - 'topic:color-scheme-generator archived:false'
+      - '"color generation tool" in:description archived:false'
       - '"theme manager" terminal in:description archived:false'
       - '"color scheme generator" terminal in:description archived:false'
       - 'topic:base16 topic:cli archived:false'
@@ -1439,20 +1725,37 @@ ecosystems:
       - explosion-mental/wallust
     limit: 100
     min_stars: 1000
+    # Empty output is valid when no active generator/manager meets 1,000 Stars.
+    allow_empty: true
+
   - id: network-diagnostics
     group: Network & API
     name: Network Diagnostics
     source: github
     discovery: topic
-    retain_previous: false
+    retain_previous: validated
     searches:
+      - 'topic:network-monitoring topic:tui archived:false'
+      - '"network diagnostic tool" in:description archived:false'
+      - 'topic:dns-client archived:false'
+      - 'topic:traceroute topic:cli archived:false'
       - '"network diagnostic" cli in:description archived:false'
       - '"DNS client" command-line in:description archived:false'
       - '"ping" terminal in:description archived:false'
     repositories:
       - orf/gping
       - ogham/dog
-      - mtr/mtr
-      - trippy-rs/trippy
+      - traviscross/mtr
+      - fujiapple852/trippy
     limit: 100
     min_stars: 1000
+    exclude:
+      - 'cirosantilli/china-dictatorship'
+      - 'gege-circle/.github'
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:curated list|tutorial|learning resources|client library|network simulator)\b'
+    expected_repositories:
+      - traviscross/mtr
+      - fujiapple852/trippy
+      - orf/gping

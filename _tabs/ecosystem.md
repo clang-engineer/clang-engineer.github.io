@@ -17,7 +17,7 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
 
 <ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="0" owners-src="{{ '/data/ranking-owners.json' | relative_url }}?v={{ site.time | date: '%s' }}" src="{{ '/data/ranking-index.json' | relative_url }}?v={{ site.time | date: '%s' }}" tldr-catalog="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"></ecosystem-rankings>
 
-<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@8241afaee7d4ef3a3a87f48a5534438d7741e372/viewer/element.js?v=20261213-lazy"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@77700bcb2df983ad38f25da46561d4926c9d2a4b/viewer/element.js?v=20261213-verified"></script>
 
 <dialog id="ranking-category-dialog" aria-labelledby="ranking-category-heading">
   <form method="dialog" class="ranking-picker-header">
@@ -483,9 +483,9 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
   <summary>랭킹 안내</summary>
   <p>GitHub 분야는 GitHub 검색과 선별된 저장소 목록을 기반으로 집계합니다. 모바일 SSH 분야는 미국 App Store 공개 검색 API의 누적 평가 수와 평균 평점을 수집합니다. 수집 범위와 최소 Stars 기준은 분야별로 다릅니다. 전체 랭킹은 포크 및 아카이브를 제외한 3만 Stars 이상 저장소 중 최대 1,000개를 검색합니다.</p>
   <p>플러그인 분야에는 매니저와 설정 프레임워크도 포함됩니다. Stars는 저장소 단위로 집계하며, 관련 분야에 중복 표시될 수 있습니다.</p>
-  <p>Herdr Plugins는 GitHub의 <code>herdr-plugin</code> 토픽과 관련 검색 결과에서 플러그인 후보와 통합 저장소를 수집합니다. 공식 마켓플레이스와 달리 플러그인 manifest를 검증하지 않으므로 설치 가능한 플러그인 전체 목록으로 해석하지 마세요.</p>
+  <p>Herdr Plugins는 관련 검색 결과에서 <code>herdr-plugin.toml</code>의 필수 정보와 실행 항목을 확인한 저장소를 집계합니다. 하위 폴더의 플러그인과 설치 가능한 예제 모음도 포함될 수 있습니다. 실제 설치·실행 여부나 버전 호환성까지 보장하는 목록은 아닙니다.</p>
   <p>기본 종합 순위는 분야 내 누적 인기도 순위 30%와 월평균 인기도 순위 70%의 가중평균입니다. App Store 분야는 Stars 대신 평가 수를 사용합니다. 동점이면 누적 Stars가 높은 저장소를 우선합니다. 월평균은 생성 이후 평균이며 최소 1개월을 적용합니다. 생성일 미확인 항목은 월평균 최하위 다음 순위로 계산합니다.</p>
-  <p>7·30·90일 순위는 수집된 과거 Stars 또는 App Store 평가 수 기록과 비교합니다. 기록이 부족하면 누적 순위를 표시합니다.</p>
+  <p>7·30·90일 순위는 수집된 과거 Stars 또는 App Store 평가 수 기록과 비교합니다. 기록이 부족하면 누적 순위를 표시합니다. 이번 수집에서 갱신하지 못한 GitHub 항목은 ‘이전 수집값’으로 표시하고 기간별 증가량에서 제외합니다.</p>
   <p>Stars는 관심도 지표이며 품질, 유지보수 상태, 실제 사용량을 의미하지 않습니다. 검색 범위에 따라 누락이나 오분류가 있을 수 있습니다.</p>
   <p><a href="https://github.com/clang-engineer/clang-engineer.github.io/blob/main/ecosystems.yml">수집 분야 설정</a> · <a href="https://github.com/clang-engineer/ecosystem-rankings">수집기 소스</a></p>
 </details>

@@ -13,7 +13,7 @@ on:
     - cron: '17 1 * * 1'
 concurrency:
   group: ecosystem-rankings-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
@@ -27,8 +27,11 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
+      - name: Record collection revision
+        id: revision
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Collect
-        uses: clang-engineer/ecosystem-rankings@main
+        uses: clang-engineer/ecosystem-rankings@77700bcb2df983ad38f25da46561d4926c9d2a4b
         with:
           token: ${{ github.token }}
       - name: Validate generated rankings
@@ -40,6 +43,12 @@ jobs:
             if (data.defaultPeriod !== 0) throw Error("Expected cumulative Stars as default");
             if (!Array.isArray(data.periods) || !data.periods.includes(0)) throw Error("Missing all-time period");
             if (data.categories.some(c => typeof c.group !== "string" || !c.group.trim())) throw Error("Missing ranking group metadata");
+            for (const category of data.categories.filter(c => c.source === "github")) {
+              if (!/^[a-f0-9]{64}$/.test(category.policyHash || "")) throw Error("Missing collection policy: " + category.id);
+              if (category.items.some(item => typeof item.stale !== "boolean" || (!item.stale && !item.lastObservedAt))) throw Error("Missing observation status: " + category.id);
+            }
+            const herdr = data.categories.find(c => c.id === "herdr-plugins");
+            if (!herdr || herdr.items.some(item => item.validation?.kind !== "herdr-plugin" || item.validation.valid !== true || !item.validation.paths?.length)) throw Error("Unvalidated Herdr plugin in generated rankings");
             const categoryIds = new Set(data.categories.map(({ id }) => id));
             for (const id of ["zsh-plugins", "fish-plugins", "coding-fonts", "mesh-vpn", "mobile-ssh-clients"]) {
               if (!categoryIds.has(id)) throw Error("Missing ranking category: " + id);
@@ -75,12 +84,19 @@ jobs:
           path: ${{ runner.temp }}/tool-coverage.json
           if-no-files-found: ignore
       - name: Commit updated data
+        env:
+          RANKINGS_BASE_SHA: ${{ steps.revision.outputs.sha }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin "${GITHUB_REF_NAME}"
+          if ! git diff --quiet "$RANKINGS_BASE_SHA" "origin/${GITHUB_REF_NAME}" -- ecosystems.yml .github/workflows/ecosystem-rankings.yml scripts/build-theme-families.py scripts/test-theme-families.py scripts/audit-tool-coverage.py scripts/test-tool-coverage.py data/rankings.json data/history.json data/theme-families.json; then
+            echo "::notice::Collection inputs or generated data changed during this run; keeping the newer branch state."
+            exit 0
+          fi
           git add data/rankings.json data/history.json data/theme-families.json
           if ! git diff --cached --quiet; then
             git commit -m 'chore: update ecosystem rankings'
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git rebase "origin/${GITHUB_REF_NAME}"
             git push
           fi
