@@ -188,7 +188,9 @@ ecosystems:
       - '"file search" cli in:description'
       - '"recursive search" in:description'
       - '"directory navigation" in:description'
-      - '"shell scripts" in:description archived:false fork:false'
+      - '"glamorous shell scripts" in:description archived:false fork:false'
+      - '"interactive shell scripts" in:description archived:false fork:false'
+      - 'topic:interactive-cli archived:false'
       - '"interactive selection" in:description archived:false fork:false'
       - 'topic:directory-jumper'
       - '"command-line search" in:description'
@@ -209,7 +211,7 @@ ecosystems:
     limit: 100
     min_stars: 1000
     exclude_patterns:
-      - '\b(?:job search|career management|AI chat|chatbot|Vim plugin)\b'
+      - '\b(?:job search|career management|AI chat|chatbot|Vim plugin|ACME client|static analysis tool|source code search|AI search engine|code search for agents|codebase|mass refactoring|Z-Library|RetroArch|managing your todo|set up a macOS laptop|search across your workspace)\b'
   - id: neovim-plugins
     group: Editor
     discovery: topic
@@ -817,6 +819,9 @@ ecosystems:
       - '"code graph" in:description archived:false'
       - '"coding agents" "CLI" in:description archived:false'
       - '"knowledge graph" "code" in:description archived:false'
+      - '"code search" "agents" in:description archived:false'
+      - '"codebase" "agents" in:description archived:false'
+      - '"search" "AI agents" in:description archived:false'
     exclude_patterns:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
@@ -1286,6 +1291,8 @@ ecosystems:
       - 'topic:search-engine archived:false'
       - '"full-text search engine" in:description archived:false'
       - '"search server" in:description archived:false'
+      - '"AI search engine" in:description archived:false'
+      - '"source code search" in:description archived:false'
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:search engine optimization|metasearch|web search aggregator|search client)\b'
