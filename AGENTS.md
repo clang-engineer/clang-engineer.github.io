@@ -12,7 +12,8 @@ WRITING_STYLE · DOCUMENT_TYPES · KNOWLEDGE_ORGANIZATION · LINKING_POLICY
 기술사 Knowledge라면 _archive/정보관리기술사/_meta/
   ├─ 00-문서작성-공통원칙.md
   ├─ 개념지도 → 00-개념지도-공통원칙.md
-  └─ 세부학습 → 00-세부학습-작성규칙.md
+  ├─ 세부학습 → 00-세부학습-작성규칙.md
+  └─ 혼동 개념 → 00-혼동개념-작성규칙.md
   ↓
 대상 원문·관련 문서 확인 → 수정 → Diff·링크·원문 보존 검증
 ```
