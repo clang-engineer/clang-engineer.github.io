@@ -541,7 +541,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 20023
+      "stars": 20022
     },
     "dracula": {
       "repositories": [
@@ -605,7 +605,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6472
+      "stars": 6474
     },
     "material": {
       "repositories": [
