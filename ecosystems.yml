@@ -789,7 +789,6 @@ ecosystems:
       - '"agentic coding tool" in:description archived:false'
       - "terminal ai agent in:name,description"
       - '"autonomous coding agent" in:description archived:false'
-      - '"agent harness" in:name,description archived:false'
     name: Agent Runtimes
     source: github
     topic: coding-agent
@@ -805,6 +804,7 @@ ecosystems:
       - thedotmack/claude-mem
       - OpenMontageInc/OpenMontage
     exclude_patterns:
+      - '\b(?:IT automation|infrastructure automation|context compression|code graph|spec-driven development)\b'
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
       - '^(?:a )?(?:curated )?(?:collection|list) of (?:MCP servers|system prompts|AI coding tools)\b'
@@ -838,12 +838,11 @@ ecosystems:
       - '"context compression" in:description archived:false'
       - '"token savings" in:description archived:false'
       - '"code graph" in:description archived:false'
-      - '"coding agents" "CLI" in:description archived:false'
       - '"knowledge graph" "code" in:description archived:false'
       - '"code search" "agents" in:description archived:false'
       - '"codebase" "agents" in:description archived:false'
-      - '"search" "AI agents" in:description archived:false'
     exclude_patterns:
+      - '\b(?:coding agent runtime|AI coding assistant|coding agent harness)\b'
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
@@ -858,6 +857,7 @@ ecosystems:
       - 'topic:mcp-server archived:false'
       - '"mcp server" in:name,description archived:false'
     exclude_patterns:
+      - '\b(?:MCP SDK|MCP client library|workflow automation platform)\b'
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
@@ -886,10 +886,9 @@ ecosystems:
     retain_previous: false
     searches:
       - '"agent harness" "skills" in:description archived:false'
-      - '"agent toolkit" in:description archived:false'
       - '"spec-driven development" in:description archived:false'
-      - '"claude code" "configuration" in:description archived:false'
     exclude_patterns:
+      - '\b(?:reinforcement learning|machine learning agents)\b'
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
@@ -902,11 +901,10 @@ ecosystems:
     retain_previous: false
     searches:
       - '"multi agent orchestration" in:name,description archived:false'
-      - '"agent sessions" in:description archived:false'
       - '"parallel agents" in:description archived:false'
-      - '"terminal agents" in:description archived:false'
       - '"agent workflow framework" in:name,description archived:false'
     exclude_patterns:
+      - '\b(?:shell history|command history)\b'
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
