@@ -183,13 +183,19 @@ ecosystems:
     discovery: topic
     searches:
       - 'topic:fuzzy-finder'
-      - 'topic:code-search'
       - 'topic:file-finder archived:false'
       - '"find entries" "filesystem" in:description archived:false'
       - '"file search" cli in:description'
       - '"recursive search" in:description'
       - '"directory navigation" in:description'
-    name: CLI Search & Navigation
+      - '"shell scripts" in:description archived:false fork:false'
+      - '"interactive selection" in:description archived:false fork:false'
+      - '"interactive filter" in:description archived:false fork:false'
+      - 'topic:directory-jumper'
+      - '"command-line search" in:description'
+      - '"search tool" "recursive" in:description'
+      - '"file finder" in:description'
+    name: CLI Search & Interaction
     source: github
     repositories:
       - sharkdp/fd
