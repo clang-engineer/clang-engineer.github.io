@@ -2,7 +2,7 @@
 title       : "TUI 프레임워크와 실제 앱의 구현 구조"
 description : "Bubble Tea, Ratatui, Textual, OpenTUI를 기능표가 아니라 이벤트 루프, 상태, 레이아웃, 렌더러, 컴포넌트의 추상화 수준으로 비교한다."
 date        : 2026-09-05 14:50:00 +0900
-updated     : 2026-09-13 23:02:00 +0900
+updated     : 2026-12-13 10:09:00 +0900
 categories  : [terminal]
 tags        : [tui, bubble-tea, ratatui, textual, opentui, architecture, framework]
 pin         : false
@@ -692,6 +692,31 @@ TypeScript + 컴포넌트 UI       → OpenTUI
 
 ## 실제 앱의 구현 선택
 
+언어와 UI 구현 기술은 별개의 분류 축이다. Go로 작성했다고 Bubble Tea를 사용하는 것은 아니며, Rust로 작성했다고 Ratatui를 사용하는 것도 아니다. CLI는 결과를 순차 출력하는 것만으로 충분한 경우가 많고, 대화형 TUI도 필요한 저수준 라이브러리만 조합하거나 자체 렌더러를 구현할 수 있다.
+
+```text
+터미널 도구
+├─ CLI 중심 (범용 TUI 불필요)
+│  ├─ Rust: fd, ripgrep, bat, eza
+│  └─ Go: chezmoi, duf
+└─ 대화형 TUI
+   ├─ 범용 UI 라이브러리/프레임워크
+   │  ├─ Ratatui: Yazi
+   │  ├─ Bubble Tea: Glow
+   │  └─ Textual: Harlequin
+   ├─ 저수준 UI 라이브러리 조합
+   │  └─ gocui 계열: lazygit, lazydocker
+   └─ 자체 UI 계층
+      ├─ fzf (light/tcell 렌더러)
+      ├─ btop
+      └─ tmux (멀티플렉서)
+```
+
+자체 UI 계층은 외부 의존성이 없다는 뜻이 아니다. 입력 처리, 터미널 제어, 렌더링 등 필요한 부분만 라이브러리에 맡길 수 있다. 또한 CLI와 TUI의 경계는 절대적이지 않으며 한 도구가 두 인터페이스를 제공할 수도 있다.
+
+프레임워크는 터미널 앱의 필수 조건이 아니라 반복되는 구현을 재사용하기 위한 선택이다. Go와 Rust의 도구 생태계를 비교할 때도 언어의 인기와 특정 TUI 프레임워크의 채택률을 동일시하지 않아야 한다.
+
+
 프레임워크 선택은 언어뿐 아니라 제품의 요구사항과 직접 소유해야 할 제어 범위에 따라 달라진다. 아래는 기존 앱 구조 분석에서 정리한 사례이며 구현은 버전에 따라 달라질 수 있다.
 
 | 앱 | UI 구현 | 주요 설계 관점 |
@@ -699,7 +724,7 @@ TypeScript + 컴포넌트 UI       → OpenTUI
 | fzf | 자체 TUI 계층, light/tcell 렌더러 | 빠른 검색, 미리보기, 시작 비용 |
 | btop | 자체 C++ 화면·입력 처리 | 주기적 지표 갱신, 그래프, 표현 제어 |
 | lazygit | 프로젝트 내부 gocui | Git 도메인과 View·이벤트 처리 분리 |
-| Yazi | Rust TUI 및 비동기 I/O | 파일 탐색, 미리보기, 백그라운드 작업 |
+| Yazi | Ratatui 및 비동기 I/O | 파일 탐색, 미리보기, 백그라운드 작업 |
 | Harlequin | Textual | SQL 편집기, 결과 표, 위젯 및 비동기 질의 |
 | OpenCode | OpenTUI/Solid | 컴포넌트, 레이아웃, Zig 렌더러 |
 | Neovim | 내장 TUI와 UI protocol | 편집기 코어와 UI 분리, 플러그인 API |
@@ -713,6 +738,14 @@ Neovim    : Editor Core → UI Protocol → 내장 TUI / 외부 GUI
 ```
 
 자체 렌더러가 구식이라는 뜻은 아니다. 성능, 시작 비용, 특수한 레이아웃, 기존 코드베이스, 터미널 호환성에 따라 직접 구현이 유리할 수 있다. Neovim의 편집기 API와 플러그인 UI는 [Neovim TUI 플랫폼](2026-09-05-neovim-as-tui-platform.md)에서 더 자세히 다룬다.
+
+## 생태계 탐색
+
+- [Ratatui 공식 앱 쇼케이스](https://ratatui.rs/showcase/apps/) · [awesome-ratatui](https://github.com/ratatui/awesome-ratatui)
+- [Bubble Tea](https://github.com/charmbracelet/bubbletea) · [Charm 프로젝트](https://github.com/charmbracelet)
+- [Textual](https://github.com/Textualize/textual) · [OpenTUI](https://github.com/sst/opentui)
+
+쇼케이스는 대표 앱을 발견하는 출발점이지 전체 생태계의 순위나 시장 점유율을 나타내지는 않는다. 발견한 앱은 [Radar](/radar/)에서 구현 기술보다 실제 용도별로 비교하는 편이 도구 선택에 유용하다.
 
 ## 참고
 
