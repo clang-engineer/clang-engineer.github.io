@@ -1,0 +1,3637 @@
+{
+  "scope": "rankings.json Herdr Plugins 140 repositories",
+  "snapshotUpdatedAt": "2026-12-13T04:20:31.686Z",
+  "checkedAt": "2026-12-13",
+  "summary": {
+    "repositories": 140,
+    "with_manifest": 125,
+    "manifest_files": 132,
+    "toml_parse_success": 132,
+    "required_fields_present": 132,
+    "without_manifest": 15,
+    "runtime_tested": false
+  },
+  "repositories": [
+    {
+      "repo": "zenbu-labs/terminal-browser",
+      "stars": 5377,
+      "topic": true,
+      "sha": "7894c9beec274860cb0afe4e2eb1352321a2872f",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "zenbu-labs/terminal-browser",
+          "path": "herdr-plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "zenbu-labs.terminal-browser",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "strukto-ai/mirage",
+      "stars": 4039,
+      "topic": true,
+      "treeStatus": "subdirectory_verified",
+      "paths": [
+        "plugins/herdr/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "strukto-ai/mirage",
+          "path": "plugins/herdr/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "mirage",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 2,
+            "panes": 6,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ovis-sh/ovis",
+      "stars": 2399,
+      "topic": true,
+      "sha": "4887660233809744f3e4dc4c7e243274c3a72cd1",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ovis-sh/ovis",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "devswha.ovis",
+          "entrypoints": {
+            "build": 4,
+            "startup": 2,
+            "actions": 8,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "zenbu-labs/terminal-code",
+      "stars": 2327,
+      "topic": true,
+      "sha": "0cc5174d372a6d7f562db820aa37f3db7ef76aaa",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "zenbu-labs/terminal-code",
+          "path": "herdr-plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "zenbu-labs.tode",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "AltanS/collie",
+      "stars": 1757,
+      "topic": true,
+      "sha": "17cd0a384dc8fb350b708f0a81a86722f53459d1",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "AltanS/collie",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr.collie",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 11,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "openclaw/crabbox",
+      "stars": 1567,
+      "topic": true,
+      "sha": "829cb441ca2cf861f5c5619e6eb55f2d6dd5807a",
+      "treeStatus": "complete",
+      "paths": [
+        "plugins/herdr/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "openclaw/crabbox",
+          "path": "plugins/herdr/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "crabbox",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 6,
+            "panes": 6,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "eugenioenko/ttt",
+      "stars": 1281,
+      "topic": true,
+      "sha": "eed272eef673c13eef93b5463a434c8be4f53578",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "eugenioenko/ttt",
+          "path": "herdr-plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "ttt.editor",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 2,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "furkankly/zoetrope",
+      "stars": 1242,
+      "topic": true,
+      "sha": "b1f31dd26bd4e9e513885e39edb78d0850a5d1fe",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "furkankly/zoetrope",
+          "path": "herdr-plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "furkankly.zoetrope",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 5,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "persiyanov/herdr-reviewr",
+      "stars": 1056,
+      "topic": true,
+      "sha": "bb71050caa5d3a0b1a414527783eb7a772447f9f",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "persiyanov/herdr-reviewr",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "persiyanov.reviewr",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 3,
+            "panes": 1,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ZingerLittleBee/Heeler",
+      "stars": 1019,
+      "topic": true,
+      "sha": "ea0629ee25448e3a911fcfe54da6595b91a1e957",
+      "treeStatus": "complete",
+      "paths": [
+        "plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ZingerLittleBee/Heeler",
+          "path": "plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "heeler",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 3,
+            "panes": 1,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "plannotator/herdr-annotate",
+      "stars": 835,
+      "topic": true,
+      "sha": "66d652ee6fb9dc030f10d102219dda8f9ee103ea",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml",
+        "links/herdr-plugin.toml",
+        "lite/herdr-plugin.toml",
+        "windows-full/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "plannotator/herdr-annotate",
+          "path": "lite/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "annotate",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 6,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        },
+        {
+          "repo": "plannotator/herdr-annotate",
+          "path": "windows-full/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "annotate",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 11,
+            "panes": 3,
+            "events": 0,
+            "link_handlers": 0
+          }
+        },
+        {
+          "repo": "plannotator/herdr-annotate",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "annotate",
+          "entrypoints": {
+            "build": 3,
+            "startup": 0,
+            "actions": 13,
+            "panes": 3,
+            "events": 0,
+            "link_handlers": 0
+          }
+        },
+        {
+          "repo": "plannotator/herdr-annotate",
+          "path": "links/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "annotate-links",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 2,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 2
+          }
+        }
+      ]
+    },
+    {
+      "repo": "smarzban/herdr-file-viewer",
+      "stars": 742,
+      "topic": true,
+      "sha": "d17a068ee753daf5ba205bafd59c130b81b8c6c0",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "smarzban/herdr-file-viewer",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-file-viewer",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 6,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "cloudmanic/herdr-plus",
+      "stars": 390,
+      "topic": true,
+      "sha": "f38df3570bea8f7ca71dc1ba11bce3b123d14402",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "cloudmanic/herdr-plus",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "cloudmanic.herdr-plus",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 6,
+            "panes": 4,
+            "events": 4,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ChmaraX/herdr-nvim",
+      "stars": 408,
+      "topic": true,
+      "sha": "7c6af25a9344cd01c7e20f6ff0305fc7753ade6b",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ChmaraX/herdr-nvim",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "chmarax.herdr-nvim",
+          "entrypoints": {
+            "build": 2,
+            "startup": 1,
+            "actions": 3,
+            "panes": 2,
+            "events": 2,
+            "link_handlers": 2
+          }
+        }
+      ]
+    },
+    {
+      "repo": "alexarthurs/herdr-sidebar",
+      "stars": 572,
+      "topic": true,
+      "sha": "d2fedf522079a0cca67e9aada8ab84e991ec1fcc",
+      "treeStatus": "complete",
+      "paths": [
+        "plugins/herdr-sidebar/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "alexarthurs/herdr-sidebar",
+          "path": "plugins/herdr-sidebar/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-sidebar",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 18,
+            "panes": 2,
+            "events": 16,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "dcolinmorgan/herdr-remote",
+      "stars": 461,
+      "topic": true,
+      "sha": "44f1a8ae9b52672d941525af8a10a70a40e8fc08",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml",
+        "relay/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "dcolinmorgan/herdr-remote",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-remote.relay",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 0,
+            "panes": 0,
+            "events": 1,
+            "link_handlers": 0
+          }
+        },
+        {
+          "repo": "dcolinmorgan/herdr-remote",
+          "path": "relay/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-remote.relay",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 0,
+            "panes": 0,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "0cv/herdr-mobile-relay",
+      "stars": 405,
+      "topic": true,
+      "sha": "7e468ca1191fc1a7d5f2ff0b98fd0cefc56e2fc4",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "0cv/herdr-mobile-relay",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-mobile-relay.events",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 9,
+            "panes": 9,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "eliasstravik/shepherdr",
+      "stars": 1209,
+      "topic": false,
+      "sha": "2f2f4be3cf08ea08dafcfc7d0afbe00018754152",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "madarco/agentbox",
+      "stars": 598,
+      "topic": true,
+      "sha": "195a7d01e0b08d3c9d60995ff1f1c187f2f338eb",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "madarco/agentbox",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "agentbox",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "osolmaz/pi-workflows",
+      "stars": 375,
+      "topic": true,
+      "sha": "2cb8ab3a9c2e52d0c193d572728a9ccd7afdb77a",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "osolmaz/pi-workflows",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "osolmaz.pi-workflows",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 0,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ogulcancelik/herdr-browser",
+      "stars": 367,
+      "topic": true,
+      "sha": "ab5c60b1e15521ff4ac4a168ccd80b5b0133edc8",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "uwuclxdy/clauth",
+      "stars": 366,
+      "topic": true,
+      "sha": "07d924459b9c8c44e03d56de75a0fde44da50205",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "uwuclxdy/clauth",
+          "path": "herdr-plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "clauth",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 2,
+            "panes": 1,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "powerfooI/roamgate",
+      "stars": 331,
+      "topic": true,
+      "sha": "5b7038640e754cec57e02828bdcf38d98f158b85",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "powerfooI/roamgate",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "roamgate",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 6,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "nicosuave/memex",
+      "stars": 346,
+      "topic": true,
+      "sha": "20daa54696f1edaaacabd4979974ef6de03dd2a0",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "nicosuave/memex",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "nicosuave.memex",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 7,
+            "panes": 3,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "kryptamine/herdr-auto-title",
+      "stars": 319,
+      "topic": true,
+      "sha": "32bd1b8c571b97e73287eb3c341823cfc6a826df",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "kryptamine/herdr-auto-title",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr.auto-title",
+          "entrypoints": {
+            "build": 2,
+            "startup": 2,
+            "actions": 1,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ThorstenRhau/token",
+      "stars": 323,
+      "topic": true,
+      "sha": "46c6c2caa33e39badf6489ffc213168c70cd1087",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "smarzban/tsk",
+      "stars": 315,
+      "topic": true,
+      "sha": "d5b1e7f3cef1d7f70569573c99b52e928f70811f",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "smarzban/tsk",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-tsk",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 4,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "nikok6/herdr-mirror",
+      "stars": 268,
+      "topic": true,
+      "sha": "195398c1275f9f3d18ddff70282149005a2bec01",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "nikok6/herdr-mirror",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "mirror",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 13,
+            "panes": 1,
+            "events": 4,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "jeffarese/herdr-bar",
+      "stars": 230,
+      "topic": true,
+      "sha": "c349e9ae0806c2613491a11edf93fedb7e77b44d",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "jeffarese/herdr-bar",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-bar",
+          "entrypoints": {
+            "build": 2,
+            "startup": 1,
+            "actions": 4,
+            "panes": 1,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "hhdebb/herdr-radar",
+      "stars": 216,
+      "topic": true,
+      "sha": "8619655557a4d2c2852e819d424e4af4ed83e4b1",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "hhdebb/herdr-radar",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "hhdebb.herdr-radar",
+          "entrypoints": {
+            "build": 1,
+            "startup": 3,
+            "actions": 12,
+            "panes": 1,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "qu8n/herdr-automatic-rename",
+      "stars": 210,
+      "topic": true,
+      "sha": "a99754357fdea3119c430fd0cad822eef9047895",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "qu8n/herdr-automatic-rename",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-automatic-rename",
+          "entrypoints": {
+            "build": 0,
+            "startup": 1,
+            "actions": 3,
+            "panes": 0,
+            "events": 20,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "nelsonPires5/herdr-board",
+      "stars": 202,
+      "topic": true,
+      "sha": "7a215a179acb4e098dd1c2971332497806309360",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "nelsonPires5/herdr-board",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-board",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "vekexasia/pi-extensible-workflows",
+      "stars": 255,
+      "topic": true,
+      "sha": "a8c3e7384031316e14fa38a633d78a607023e9b5",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "thanhdat77/herdr-navigator",
+      "stars": 193,
+      "topic": true,
+      "sha": "313b753b1f98f802b7d861430a13cb95a86e8dd3",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "thanhdat77/herdr-navigator",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-navigator",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "devashish2203/herdr-worktrunk",
+      "stars": 199,
+      "topic": true,
+      "sha": "f9df9ba700b8a4f4d97ddfe3ea3eb345e80b880b",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "devashish2203/herdr-worktrunk",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "worktrunk",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 12,
+            "panes": 12,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "levi-qiao/herdr-agent-usage",
+      "stars": 172,
+      "topic": true,
+      "sha": "d8ed27f0dc54f61126c8b6a7fd98324237bc790e",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "levi-qiao/herdr-agent-usage",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-agent-usage",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 5,
+            "panes": 2,
+            "events": 9,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "aemrebarut/herdr-dagr",
+      "stars": 161,
+      "topic": true,
+      "sha": "52991f9a95a2b8c11518ed66f9530d938c1ba254",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "aemrebarut/herdr-dagr",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-dagr",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 10,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "arronKler/pairfob",
+      "stars": 186,
+      "topic": true,
+      "sha": "b38322aa0ee7693a30970885b58e78deb3ada4d1",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "arronKler/pairfob",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "pairfob",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 5,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "hermes-labs-ai/lintlang",
+      "stars": 155,
+      "topic": true,
+      "sha": "3756261989b7ba8c9b255ba591d5ad15995173c5",
+      "treeStatus": "complete",
+      "paths": [
+        "integrations/herdr/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "hermes-labs-ai/lintlang",
+          "path": "integrations/herdr/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "hermes-labs.lintlang",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 0,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "jhochenbaum/herdr-hunk-diff",
+      "stars": 153,
+      "topic": true,
+      "sha": "2a3075c66b2739be286c9e2f03501c993b7b8b05",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "jhochenbaum/herdr-hunk-diff",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "jhochenbaum.hunkdiff",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 14,
+            "panes": 10,
+            "events": 4,
+            "link_handlers": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "yuk1ty/herdr-spreader",
+      "stars": 149,
+      "topic": true,
+      "sha": "1e2d1b082e6436a280594da15eecf228b17f45b5",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "yuk1ty/herdr-spreader",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-spreader",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "nidhi-singh02/agent-router",
+      "stars": 125,
+      "topic": true,
+      "sha": "f5d1100234fcff8d6bb96618796e5ef8e01d5f00",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "nidhi-singh02/agent-router",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "nidhi-singh02.agent-router",
+          "entrypoints": {
+            "build": 3,
+            "startup": 0,
+            "actions": 5,
+            "panes": 4,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "NazzarenoGiannelli/tuiboard",
+      "stars": 136,
+      "topic": false,
+      "sha": "9b712fb84066529c81d7bfd0830d43216dd90324",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "permgps/herdr-telegram-agents",
+      "stars": 99,
+      "topic": true,
+      "sha": "bfda2db606e39cb8796bb85710cdb66750d3bec8",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "permgps/herdr-telegram-agents",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "permgps.telegram-agents",
+          "entrypoints": {
+            "build": 2,
+            "startup": 1,
+            "actions": 9,
+            "panes": 3,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "speardragon/herdr-plugin-manager",
+      "stars": 91,
+      "topic": true,
+      "sha": "8ed222ab7efe735b3ef5e037e7ee81d6d7650e4e",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "speardragon/herdr-plugin-manager",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "ray.plugin-manager",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 2,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "cobanov/herdrchat",
+      "stars": 90,
+      "topic": true,
+      "sha": "1913690e6a918d6f8411914c5c881b457b6ca6bf",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "paulbkim-dev/vim-herdr-navigation",
+      "stars": 118,
+      "topic": true,
+      "sha": "7873100eb47212269005c693effb2a844986b30f",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "paulbkim-dev/vim-herdr-navigation",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "vim-herdr-navigation",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 4,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "osolmaz/ghzinga",
+      "stars": 90,
+      "topic": true,
+      "sha": "6ed5266b20dd9eba362b84b982907a49111b519d",
+      "treeStatus": "complete",
+      "paths": [
+        "plugins/herdr/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "osolmaz/ghzinga",
+          "path": "plugins/herdr/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "dutifuldev.ghzinga",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "robbyrussell/herdr-ohmyzsh",
+      "stars": 88,
+      "topic": true,
+      "sha": "bbc072ada531e6306276900a866a4b44a9b92e74",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "robbyrussell/herdr-ohmyzsh",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "ohmyzsh.shell",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 2,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "deimantasnork/captains-deck",
+      "stars": 82,
+      "topic": true,
+      "sha": "3628cda7f75e2ddf2a65d91a360045c27067ed4b",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "deimantasnork/captains-deck",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-firstmate-flow",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 2,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "lamngockhuong/termote",
+      "stars": 80,
+      "topic": true,
+      "sha": "caa1dc4072aa2e7d7ab5bb749b56724291b875ae",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "lamngockhuong/termote",
+          "path": "herdr-plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "lamngockhuong.termote",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 12,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "iurysza/herdr-tab-smart-rename",
+      "stars": 79,
+      "topic": true,
+      "sha": "49c6bbb81512060c5b4e472c0d7ee60a2cffa0c9",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "iurysza/herdr-tab-smart-rename",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "tab-smart-rename",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 12,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "aigorahub/herdr-lantern",
+      "stars": 78,
+      "topic": true,
+      "sha": "072287ada9c54503761925ad790aabc863684429",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "aigorahub/herdr-lantern",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "aigora.lantern",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 2,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "iurysza/termscope",
+      "stars": 71,
+      "topic": true,
+      "sha": "6b15318b417571f67d20d783acfa67725cfbbabe",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "iurysza/termscope",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "termscope",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 2,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "IvoryHeart/herdr-world",
+      "stars": 119,
+      "topic": true,
+      "sha": "fd77a3c3fbdee2f21ecd2f47a3b5b17aceeb74bd",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "IvoryHeart/herdr-world",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "ivoryheart.herdr-world",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 6,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "lmilojevicc/herdr-splits.nvim",
+      "stars": 69,
+      "topic": true,
+      "sha": "4556fc0e7d4895fd8c86a1727dd9104c39e6e7d4",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "lmilojevicc/herdr-splits.nvim",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-splits",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 8,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ChmaraX/herdr-gitview",
+      "stars": 75,
+      "topic": true,
+      "sha": "ec167de276ce591a041a460c39027fcf7e0c73cd",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ChmaraX/herdr-gitview",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "chmarax.gitview",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 2,
+            "panes": 4,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "senna-lang/herdr-agent-usage",
+      "stars": 76,
+      "topic": true,
+      "sha": "0660ad7bbaf7bf0d0335e4169b3da7f9838da47b",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "senna-lang/herdr-agent-usage",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "usagebar",
+          "entrypoints": {
+            "build": 2,
+            "startup": 2,
+            "actions": 5,
+            "panes": 1,
+            "events": 8,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "JonasBaeumer/herdr-file-annotator",
+      "stars": 65,
+      "topic": true,
+      "sha": "93a63e46e572fae0d3c935fbb0996967f1c6baaf",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "JonasBaeumer/herdr-file-annotator",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "jonasbaeumer.file-annotator",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 0,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "MattJColes/herdr-web-browser",
+      "stars": 64,
+      "topic": true,
+      "sha": "280c398580d53300aa0df8979648a8bde71a6ebd",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "MattJColes/herdr-web-browser",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-web-browser",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 10,
+            "panes": 2,
+            "events": 2,
+            "link_handlers": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "fkiene/llmtrim-herdr",
+      "stars": 62,
+      "topic": true,
+      "sha": "88ed6fbeab1cfc1224bece3744b207659bc1123b",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "fkiene/llmtrim-herdr",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "llmtrim.proxy",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 5,
+            "panes": 3,
+            "events": 6,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "sh1ma/herdr-auto-title",
+      "stars": 56,
+      "topic": true,
+      "sha": "e72251444ae4a89069bacf7fd1d5e7be033e0e1d",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "aorumbayev/herdr-workflows",
+      "stars": 55,
+      "topic": true,
+      "sha": "2eb7a2a880049a7e25a423885b2c3edb7fbb89a1",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "aorumbayev/herdr-workflows",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-workflows",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 1,
+            "panes": 3,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "andrewchng/herdr-sessionizer",
+      "stars": 54,
+      "topic": true,
+      "sha": "fd126c27e3bf26bf75990a1949f3afa05c7ec7bc",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "andrewchng/herdr-sessionizer",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "sessionizer",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 3,
+            "panes": 3,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "fullerzz/herdr-plugin-sesh",
+      "stars": 54,
+      "topic": true,
+      "sha": "562e1fb743503f64906cab7a44d47b99f45565e4",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "fullerzz/herdr-plugin-sesh",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "fullerzz.sesh",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 3,
+            "panes": 2,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "DnzzL/herdr-automations",
+      "stars": 50,
+      "topic": true,
+      "sha": "dbb3e7d6d0d9e94f698eaf458285db2e1b0f0977",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "DnzzL/herdr-automations",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "dnzzl.automations",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 2,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "NathanFlurry/herdr-plugin-jj-workspace",
+      "stars": 49,
+      "topic": true,
+      "sha": "ee71c3ce112ce97b494f4f77a92ac8589df12274",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "NathanFlurry/herdr-plugin-jj-workspace",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "nathanflurry.jj-workspace",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "razajamil/herdr-plugin-workspace-manager",
+      "stars": 49,
+      "topic": true,
+      "sha": "8302970a088b8dff4aca9a3d9034907d66be80a7",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "razajamil/herdr-plugin-workspace-manager",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-plugin-workspace-manager",
+          "entrypoints": {
+            "build": 0,
+            "startup": 1,
+            "actions": 3,
+            "panes": 0,
+            "events": 3,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ChmaraX/herdr-chat",
+      "stars": 48,
+      "topic": true,
+      "sha": "28fdf430ab6f8b764959294d017770ebb3e85b01",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "JanTvrdik/herdr-command-palette",
+      "stars": 48,
+      "topic": true,
+      "sha": "eab940018c2135ac23718efa11e23e9dddcd2a75",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "JanTvrdik/herdr-command-palette",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "jt.command-palette",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "oborchers/proqi",
+      "stars": 48,
+      "topic": true,
+      "sha": "01b0957b87ec19a46ec58ae4d25a8dc96e9c4509",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "oborchers/proqi",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "proqi",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ericbust/namedrop",
+      "stars": 61,
+      "topic": true,
+      "sha": "d1950a73963fa4e0be698db8db22bb5c431dced5",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ericbust/namedrop",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "namedrop",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 12,
+            "panes": 7,
+            "events": 7,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "Crokily/herdr-lazygit",
+      "stars": 47,
+      "topic": true,
+      "sha": "ac955e59caae5cbc34b74ccf949e11f085269b4d",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "Crokily/herdr-lazygit",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-lazygit",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 2,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "miiraheart/herdr-beads",
+      "stars": 45,
+      "topic": true,
+      "sha": "72f59e1318875462b4f9d3f0073b09a9d8b1c045",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "miiraheart/herdr-beads",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-beads",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 2,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ntindle/herdr-resurrect",
+      "stars": 45,
+      "topic": true,
+      "sha": "dab5bed632ccb28b480ae1bd601b4f60a41f66f1",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ntindle/herdr-resurrect",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "ntindle.herdr-resurrect",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 7,
+            "panes": 4,
+            "events": 6,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ragamo/herdr-flock",
+      "stars": 45,
+      "topic": true,
+      "sha": "e9a8f3ecca7304f3f868765194edf334242696a3",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ragamo/herdr-flock",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "flock.farm",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "brogrammerMW/herdr-voice",
+      "stars": 42,
+      "topic": true,
+      "sha": "1f0df5613f548d508e7b3be3cf641b200ecf3429",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "brogrammerMW/herdr-voice",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "brogrammermw.herdr-voice",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 2,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "fivetaku/whosup",
+      "stars": 42,
+      "topic": true,
+      "sha": "638468a807401affc09ca09dd397d06a8c7ef007",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "fivetaku/whosup",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "fivetaku.whosup",
+          "entrypoints": {
+            "build": 2,
+            "startup": 2,
+            "actions": 15,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "rjyo/herdr-window-title-sync",
+      "stars": 40,
+      "topic": true,
+      "sha": "b07f1140b7308d66487b2f4be546c0c7db065569",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "rjyo/herdr-window-title-sync",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "rjyo.window-title-sync",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 11,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "chalk-ai/chalk-herdr",
+      "stars": 39,
+      "topic": false,
+      "sha": "b568c4bc1505e2c6f3ebc8e8c8cf4b19a8f3d750",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "chalk-ai/chalk-herdr",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "chalk.sandbox",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 4,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ImArtisann/zed-herdr",
+      "stars": 39,
+      "topic": true,
+      "sha": "60513f36508cc84005badbd0031826f0a61d1f2d",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ImArtisann/zed-herdr",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "artisann.zed-herdr",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "junghan0611/entwurf",
+      "stars": 42,
+      "topic": true,
+      "sha": "b6a75efa4ad683bf16534a3ddba7aa8116b137a2",
+      "treeStatus": "complete",
+      "paths": [
+        "plugins/herdr/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "junghan0611/entwurf",
+          "path": "plugins/herdr/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "junghan0611.entwurf",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 0,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "speardragon/herdr-yazi",
+      "stars": 37,
+      "topic": true,
+      "sha": "54aa4e6dff480189630fa3593146cdcc2768ade9",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "speardragon/herdr-yazi",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "ray.file-explorer",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 2,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "pinkpixel-dev/quota",
+      "stars": 39,
+      "topic": true,
+      "sha": "ac660bd3caf9eaf4fc9b22d7ca03f16e33bd730e",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "pinkpixel-dev/quota",
+          "path": "herdr-plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "pinkpixel.quota",
+          "entrypoints": {
+            "build": 0,
+            "startup": 1,
+            "actions": 1,
+            "panes": 0,
+            "events": 3,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "digitaltracer/herdr-plugins",
+      "stars": 36,
+      "topic": false,
+      "sha": "9beb28ef35977eed36fd346ae5007486e719bbc8",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "ezcorp-org/herdr-pc-ram-and-cpu-usage-overlay",
+      "stars": 36,
+      "topic": true,
+      "sha": "c1e61c2f18c7d631bb88f3204f5d27a1d957abd5",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ezcorp-org/herdr-pc-ram-and-cpu-usage-overlay",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "ez-corp.space-usage",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 6,
+            "panes": 2,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "CodeForBreakfast/beady-eye",
+      "stars": 36,
+      "topic": true,
+      "sha": "be29aa42b987fadebaa5068859c1ace5fa023d01",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "CodeForBreakfast/beady-eye",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "codeforbreakfast.beady-eye",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "FlorisKr/herdr-openspec",
+      "stars": 36,
+      "topic": true,
+      "sha": "240a28e937283214e5317a0e89fbb714bae88629",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "FlorisKr/herdr-openspec",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "openspec",
+          "entrypoints": {
+            "build": 0,
+            "startup": 1,
+            "actions": 1,
+            "panes": 1,
+            "events": 4,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "madarco/agentbox-herdr-plugin",
+      "stars": 36,
+      "topic": true,
+      "sha": "d92b7bb57a9a4c618881d2598f1c4a71decdbc04",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "madarco/agentbox-herdr-plugin",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "agentbox",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "StructuPath/herdr-browser",
+      "stars": 36,
+      "topic": true,
+      "sha": "df6922fd4d2401ee6e5d5b5cff2ead59207940b0",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "StructuPath/herdr-browser",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "structupath.browser",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 5,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "SaifHarding/herdr-cloudflare",
+      "stars": 35,
+      "topic": true,
+      "sha": "9a2a522c1792830b28c5efa5a1ffc99a4269ac0c",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "SaifHarding/herdr-cloudflare",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "cloudflare.deploys",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 3,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "eliasstravik/herdr-agent-progress",
+      "stars": 35,
+      "topic": true,
+      "sha": "7f3a3fe4f197686703749f65d48bc281caca5df8",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "eliasstravik/herdr-agent-progress",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "agent-progress",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 6,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "karnull/switchboard.nvim",
+      "stars": 34,
+      "topic": true,
+      "sha": "c8053d757330b1caccb6c2ddb3132de9134ed9af",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "plannotator/herdr-plannotator",
+      "stars": 34,
+      "topic": true,
+      "sha": "e10b969ea1655dbfce25d1464eef6f27c790bb79",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "plannotator/herdr-plannotator",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "official.plannotator",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "taxueseek/session-digger",
+      "stars": 34,
+      "topic": true,
+      "sha": "b9a7187a6b3fbaeee02074c0792e32e16c04e340",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "taxueseek/session-digger",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "taxueseek.session-digger",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 8,
+            "panes": 1,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "timvdhoorn/stream-deck-herdr-plugin",
+      "stars": 34,
+      "topic": false,
+      "sha": "6a5171b39a681ac2ffac08bac825eec34c8a1b74",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "tdi/herdr-worktree-setup",
+      "stars": 36,
+      "topic": true,
+      "sha": "c13ef573452b211b6097ddd0ce197be88e9a4b53",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "tdi/herdr-worktree-setup",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "tdi.worktree-setup",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 0,
+            "panes": 0,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "Tyru5/herdr-floax",
+      "stars": 33,
+      "topic": true,
+      "sha": "0c6df492bf5b66deb62b8841568ade4cd5c9b01f",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "Tyru5/herdr-floax",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-floax",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 3,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "yankewei/herdr-focus-notify",
+      "stars": 34,
+      "topic": true,
+      "sha": "eaf6e104566df798e98670679e96510249e77109",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "yankewei/herdr-focus-notify",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-focus-notify",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 2,
+            "panes": 0,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "natori-hrj/herdr-lazy",
+      "stars": 32,
+      "topic": true,
+      "sha": "1ce8d05214f70092f3261111ad9a129a0cf34348",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "natori-hrj/herdr-lazy",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-lazy",
+          "entrypoints": {
+            "build": 2,
+            "startup": 1,
+            "actions": 6,
+            "panes": 2,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "Davidcreador/herdr-token-dashboard",
+      "stars": 30,
+      "topic": true,
+      "sha": "2623504549c0e40e3636bb59d0ac8af2ac996ace",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "Davidcreador/herdr-token-dashboard",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "dave.token-dashboard",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "Unayung/herdr-watch",
+      "stars": 32,
+      "topic": true,
+      "sha": "782f9d1e15e76e9bc17965074cb9aa87681ee4bf",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "Unayung/herdr-watch",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-watch",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 2,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "code-yeongyu/web-terminal",
+      "stars": 25,
+      "topic": false,
+      "sha": "81440a0313a6e94958ed64c1f936b66bba47497d",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "0xGosu/herdr-auto-pilot",
+      "stars": 32,
+      "topic": true,
+      "sha": "e6fa18459ad3969a5a3975ff0ffed9e6f9b7d096",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "0xGosu/herdr-auto-pilot",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herd-auto-prompter",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 1,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "termaxa/termaxa",
+      "stars": 29,
+      "topic": true,
+      "sha": "19b03a07880faa4d125e4890d8d40833ad00748c",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "termaxa/termaxa",
+          "path": "herdr-plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "termaxa.gate",
+          "entrypoints": {
+            "build": 0,
+            "startup": 1,
+            "actions": 3,
+            "panes": 1,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "dirien/herdr-sbx-plugin",
+      "stars": 22,
+      "topic": true,
+      "sha": "369c420ed49a918513766dd2d804560bcc023948",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "dirien/herdr-sbx-plugin",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "sbx.sandbox",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 14,
+            "panes": 2,
+            "events": 1,
+            "link_handlers": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "sanirudh17/herdr-agent-handoff",
+      "stars": 22,
+      "topic": true,
+      "sha": "2f2baf9c79f511b1d69815b7d9535f254b3d4e5c",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "sanirudh17/herdr-agent-handoff",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "agent-handoff",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 5,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "wenhanweime/herdr-plugin-renamer",
+      "stars": 25,
+      "topic": false,
+      "sha": "35fadca7713810c0c9488293376bdf157c341385",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "wenhanweime/herdr-plugin-renamer",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-plugin-renamer",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 0,
+            "panes": 0,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ogulcancelik/herdr-plugin-examples",
+      "stars": 22,
+      "topic": false,
+      "sha": "18709cdc851dd63ed0543eb8388343a5446fd8d8",
+      "treeStatus": "complete",
+      "paths": [
+        "agent-telegram-notify/herdr-plugin.toml",
+        "dev-layout-bootstrap/herdr-plugin.toml",
+        "github-link-preview/herdr-plugin.toml",
+        "rust-release-check/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ogulcancelik/herdr-plugin-examples",
+          "path": "dev-layout-bootstrap/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "examples.dev-layout-bootstrap",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        },
+        {
+          "repo": "ogulcancelik/herdr-plugin-examples",
+          "path": "agent-telegram-notify/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "examples.agent-telegram-notify",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 3,
+            "panes": 0,
+            "events": 1,
+            "link_handlers": 0
+          }
+        },
+        {
+          "repo": "ogulcancelik/herdr-plugin-examples",
+          "path": "github-link-preview/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "examples.github-link-preview",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 1
+          }
+        },
+        {
+          "repo": "ogulcancelik/herdr-plugin-examples",
+          "path": "rust-release-check/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "examples.rust-release-check",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "wyattjoh/herdr-plugin-renamer",
+      "stars": 22,
+      "topic": true,
+      "sha": "e8d6dcd1fe1443c75175ea57ae86a09d30b66af6",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "wyattjoh/herdr-plugin-renamer",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-plugin-renamer",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 0,
+            "panes": 0,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "wyattjoh/herdr-plugin-gh-pr",
+      "stars": 22,
+      "topic": true,
+      "sha": "6fe22de9a90c569f2186595cfddc3707f55ba1bd",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "wyattjoh/herdr-plugin-gh-pr",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "gh-pr",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 2,
+            "panes": 0,
+            "events": 3,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "e2b-dev/herdr-e2b-sandbox",
+      "stars": 21,
+      "topic": true,
+      "sha": "be667cc20a66a0771580d4a7d0e80c813d3ed78e",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "e2b-dev/herdr-e2b-sandbox",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "e2b-dev.herdr-e2b",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 11,
+            "panes": 5,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "travisjeffery/herdr-quartermaster",
+      "stars": 20,
+      "topic": true,
+      "sha": "648b519a37ce9cbd29966bd269a5058a01180d30",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "travisjeffery/herdr-quartermaster",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "quartermaster",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 10,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "iviaxpow3r/herdr-session-parker",
+      "stars": 14,
+      "topic": true,
+      "sha": "7c9c6a5b3d9152ad71ea024952be49a034f16f16",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "iviaxpow3r/herdr-session-parker",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-session-parker",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 5,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "bayoudhi/herdr-shell-progress",
+      "stars": 18,
+      "topic": true,
+      "sha": "80aac4d08ba75d312b9e2959c72e2fccad2fc317",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "bayoudhi/herdr-shell-progress",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "bayoudhi.shell-progress",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "shibayu36/herdr-equalize-panes",
+      "stars": 14,
+      "topic": true,
+      "sha": "0c1d940e9af09c632a48a5b179753ef25056ff13",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "shibayu36/herdr-equalize-panes",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "shibayu36.equalize-panes",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 3,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "edmundmiller/herdr-plugin-hunk",
+      "stars": 15,
+      "topic": true,
+      "sha": "11ba5dcca4358203ca68f160becf6870cf016c18",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "edmundmiller/herdr-plugin-hunk",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "hunk.diff",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 6,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "jpolec/herdr-plugin-odysseus",
+      "stars": 14,
+      "topic": true,
+      "sha": "e739fa5079b68189893c3b85a50b37c6c6f03403",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "jpolec/herdr-plugin-odysseus",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "jpolec.herdr-orchestrator",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 4,
+            "panes": 2,
+            "events": 2,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ogulcancelik/herdr-plugin-github-start",
+      "stars": 17,
+      "topic": true,
+      "sha": "a254543224f748bc048ad2d8178846ccd752b4c3",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ogulcancelik/herdr-plugin-github-start",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "ogulcancelik.github-start",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "decocms/chat",
+      "stars": 17,
+      "topic": true,
+      "sha": "0777a2d7c5c9feba730a1f141dfeec6a2768ed83",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin/herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "decocms/chat",
+          "path": "herdr-plugin/herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "deco-chat",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 2,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "DIodide/herdr-telemetry",
+      "stars": 13,
+      "topic": true,
+      "sha": "819f15f6531752a13db52a0809f1ee785df03d02",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "DIodide/herdr-telemetry",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-telemetry",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 6,
+            "panes": 0,
+            "events": 3,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "Matovidlo/herdr-pr-tracker",
+      "stars": 12,
+      "topic": true,
+      "sha": "3be900bd95246677407afca3110f0efb769c05b1",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "Matovidlo/herdr-pr-tracker",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "martinv.pr-tracker",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "gambtho/herdr-devcontainer",
+      "stars": 12,
+      "topic": true,
+      "sha": "1b368427d7a19928a7e057db5d4b13882aed502a",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "gambtho/herdr-devcontainer",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "devcontainer",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 3,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ythx-101/herdr-social-glass",
+      "stars": 13,
+      "topic": true,
+      "sha": "1a37e1f05bd9a5017c3522349682e8e74ed37396",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ythx-101/herdr-social-glass",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "linyu.social-glass",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 6,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "MIDO-ruby7/herdr-plugins-directory",
+      "stars": 13,
+      "topic": true,
+      "sha": "74ef772ac255e741c647c21fb9d576980e76f4da",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "michaellandi/herdr-office",
+      "stars": 12,
+      "topic": true,
+      "sha": "a06fbd640951ae679b71054f3bccef81100b9b11",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "michaellandi/herdr-office",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "office.view",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 2,
+            "panes": 2,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "afogel/shepherdr",
+      "stars": 11,
+      "topic": true,
+      "sha": "a502f14f71129c08ea9e52e185a627dd27c1da71",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "afogel/shepherdr",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "afogel.shepherdr",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 3,
+            "panes": 1,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "second-state/vibetty",
+      "stars": 12,
+      "topic": true,
+      "sha": "32858a2d8356f6ed6a513220ae9da95c10c1eaa1",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "second-state/vibetty",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "vibetty",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "anomius/nerv-magi",
+      "stars": 11,
+      "topic": false,
+      "sha": "bed9c42b87d1b1fe77288970639ec3c27c54c340",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "anomius/nerv-magi",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "nerv.magi",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 11,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "ezcorp-org/herdr-git-status",
+      "stars": 11,
+      "topic": true,
+      "sha": "f144c8dac2860e344b6b379d2bcfee229dcf10ad",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "ezcorp-org/herdr-git-status",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "ez-corp.git-status",
+          "entrypoints": {
+            "build": 1,
+            "startup": 1,
+            "actions": 4,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "mrcndz/herdr-routines",
+      "stars": 11,
+      "topic": true,
+      "sha": "cd504512d2f1976d39668fbdc0fe9b86cf3eff85",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "mrcndz/herdr-routines",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-routines",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 5,
+            "panes": 0,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "neon-solutions/neon-herdr",
+      "stars": 11,
+      "topic": true,
+      "sha": "c64120977a5c9fe4c44f703509be70ca796a6db6",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "neon-solutions/neon-herdr",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "neon.herdr",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 5,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "den-tanui/herdr-zoxide",
+      "stars": 11,
+      "topic": true,
+      "sha": "7be842fe84d8d017c80e54f8d7eb7f0f6ef28c44",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "den-tanui/herdr-zoxide",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr-zoxide",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 1,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "lachieh/herdr-plugin-cmux",
+      "stars": 11,
+      "topic": true,
+      "sha": "1da27d3d62feb7009ead9a77767fbb7bc3e5a6f8",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "lachieh/herdr-plugin-cmux",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "lachieh.cmux-bridge",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 2,
+            "panes": 1,
+            "events": 4,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "jjangsky/herdr-pr-flow",
+      "stars": 11,
+      "topic": false,
+      "sha": "87b430aca1c530306631e3c0c481880fcb839a0f",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "benkraus/herdr-plugin-mobile-relay",
+      "stars": 11,
+      "topic": true,
+      "sha": "0195d7d959df5d7df163cf1e25c598aaab9720ef",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "benkraus/herdr-plugin-mobile-relay",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr.control",
+          "entrypoints": {
+            "build": 1,
+            "startup": 0,
+            "actions": 8,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "speardragon/herdr-bot",
+      "stars": 11,
+      "topic": true,
+      "sha": "07be73af423204b29f09a11629d4b3d281afe22b",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "speardragon/herdr-bot",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "speardragon.herdr-bot",
+          "entrypoints": {
+            "build": 2,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 0,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "VHemanth45/herdr_agents_tracker",
+      "stars": 10,
+      "topic": true,
+      "sha": "e080e6ff8e56ecb415b3e6f352af20cb733fdbea",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "VHemanth45/herdr_agents_tracker",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr_agents_tracker",
+          "entrypoints": {
+            "build": 1,
+            "startup": 2,
+            "actions": 4,
+            "panes": 3,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "choplin/herdr-plugins",
+      "stars": 10,
+      "topic": false,
+      "sha": "6ff39f77ed206e6f38d3d275c187f7cd3b177d0b",
+      "treeStatus": "complete",
+      "paths": [],
+      "manifests": []
+    },
+    {
+      "repo": "dcolinmorgan/herdr-push",
+      "stars": 10,
+      "topic": true,
+      "sha": "f4fdb06d5413ac2d96ca225ea33f288f41bfc001",
+      "treeStatus": "complete",
+      "paths": [
+        "herdr-plugin.toml"
+      ],
+      "manifests": [
+        {
+          "repo": "dcolinmorgan/herdr-push",
+          "path": "herdr-plugin.toml",
+          "parse": "ok",
+          "missing": [],
+          "id": "herdr.push",
+          "entrypoints": {
+            "build": 0,
+            "startup": 0,
+            "actions": 1,
+            "panes": 0,
+            "events": 1,
+            "link_handlers": 0
+          }
+        }
+      ]
+    }
+  ]
+}
