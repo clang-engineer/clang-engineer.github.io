@@ -107,6 +107,46 @@ Update
 
 그래서 복잡한 대화형 CLI/TUI에서도 상태 전이의 경계가 명확해진다.
 
+## Go TUI의 다른 계층 — gocui, tcell, tview
+
+Go의 TUI 생태계는 Bubble Tea 하나로 대표되지 않는다. 터미널 입출력, 화면 영역, 위젯, 애플리케이션 상태 흐름을 각각 다른 수준에서 추상화하는 라이브러리가 존재한다.
+
+| 라이브러리 | 제공하는 추상화 | 앱이 직접 설계하는 부분 |
+|---|---|---|
+| termbox-go | 셀 출력, 키 이벤트 | 화면 구성, 상태, 이벤트 처리 |
+| tcell | Screen, 셀 스타일, 입력 이벤트 | 레이아웃, 위젯, 상태 |
+| gocui | View, MainLoop, 키 바인딩 | 화면 배치, 도메인 상태, 동작 |
+| tview | Application, Primitive, Form, Table, Flex/Grid | 도메인 상태, 위젯 조합 |
+| Bubble Tea | Model/Update/View, Cmd/Msg, 런타임 | 메시지와 상태 전이, 화면 표현 |
+
+```text
+Go TUI 애플리케이션
+├─ gocui 계열 → View / Keybinding / MainLoop
+├─ tview      → Widget / Layout / Application
+│   └─ tcell  → Screen / Cell / Event
+├─ Bubble Tea → Model / Update / View / Cmd
+└─ 자체 UI    → 필요한 터미널 라이브러리 선택
+```
+
+이 그림은 역사적 계승 관계나 필수 호출 스택이 아니다. tview는 tcell을 기반으로 하지만, gocui 계열의 하위 구현은 버전과 포크에 따라 달라질 수 있다.
+
+### gocui와 Bubble Tea의 차이
+
+```text
+gocui                         Bubble Tea
+키 입력                       키 입력
+  ↓                             ↓
+View에 등록된 handler         Msg
+  ↓                             ↓
+앱 상태 변경 / View 갱신      Update → Model
+  ↓                             ↓
+화면 출력                     View → 렌더러
+```
+
+gocui는 좌표 기반 화면 영역과 키 바인딩을 중심으로 앱을 구성한다. lazygit과 lazydocker는 gocui 계열을 활용하는 대표적인 사례다. Bubble Tea는 메시지와 상태 전이를 중심으로 앱의 실행 구조를 제시한다. tview는 표, 폼, 트리 등 미리 제공되는 위젯을 조합하는 방식에 가깝다. 어느 방식도 다른 방식보다 반드시 우월한 것은 아니다.
+
+공식 저장소: [termbox-go](https://github.com/nsf/termbox-go), [tcell](https://github.com/gdamore/tcell), [gocui](https://github.com/jroimartin/gocui), [tview](https://github.com/rivo/tview), [Bubble Tea](https://github.com/charmbracelet/bubbletea).
+
 ## Ratatui — 렌더링은 강하지만 앱 구조는 자유롭다
 
 Ratatui는 Bubble Tea보다 애플리케이션 아키텍처를 덜 강제한다.
