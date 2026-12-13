@@ -188,10 +188,6 @@ ecosystems:
       - '"file search" cli in:description'
       - '"recursive search" in:description'
       - '"directory navigation" in:description'
-      - '"glamorous shell scripts" in:description archived:false fork:false'
-      - '"interactive shell scripts" in:description archived:false fork:false'
-      - 'topic:interactive-cli archived:false'
-      - '"interactive selection" in:description archived:false fork:false'
       - 'topic:directory-jumper'
       - '"command-line search" in:description'
     name: CLI Search & Interaction
@@ -213,7 +209,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:job search|career management|AI chat|chatbot|Vim plugin|ACME client|static analysis tool|source code search|AI search engine|code search for agents|codebase|mass refactoring|Z-Library|RetroArch|managing your todo|set up a macOS laptop|search across your workspace)\b'
   - id: neovim-plugins
-    group: Editor
+    group: Extension Ecosystems
     discovery: topic
     searches:
       - "neovim plugin in:name,description"
@@ -244,7 +240,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: tmux-plugins
-    group: Terminal
+    group: Extension Ecosystems
     discovery: topic
     searches:
       - "tmux plugin in:name,description"
@@ -292,7 +288,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: herdr-plugins
-    group: Terminal
+    group: Extension Ecosystems
     name: Herdr Plugins
     source: github
     discovery: topic
@@ -312,7 +308,7 @@ ecosystems:
     limit: 100
     min_stars: 10
   - id: yazi-plugins
-    group: Terminal
+    group: Extension Ecosystems
     name: Yazi Ecosystem
     source: github
     discovery: topic
@@ -342,7 +338,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: fzf-ecosystem
-    group: Terminal
+    group: Extension Ecosystems
     name: fzf Ecosystem
     source: github
     discovery: topic
@@ -397,7 +393,7 @@ ecosystems:
       - tcsh-org/tcsh
       - ibara/oksh
   - id: zsh-plugins
-    group: Terminal
+    group: Extension Ecosystems
     name: Zsh Plugins
     source: github
     discovery: topic
@@ -430,7 +426,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: fish-plugins
-    group: Terminal
+    group: Extension Ecosystems
     name: Fish Plugins
     source: github
     discovery: topic
@@ -463,7 +459,7 @@ ecosystems:
     limit: 100
     min_stars: 100
   - id: shell-plugins
-    group: Terminal
+    group: Extension Ecosystems
     name: Other Shell Plugins
     source: github
     discovery: topic
@@ -802,7 +798,6 @@ ecosystems:
       - 'topic:claude-skills archived:false'
       - '"agent skills" in:name,description archived:false'
       - '"coding agent skills" in:description archived:false'
-      - '"SKILL.md" in:readme archived:false'
     exclude_patterns:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
@@ -835,7 +830,6 @@ ecosystems:
     searches:
       - 'topic:mcp-server archived:false'
       - '"mcp server" in:name,description archived:false'
-      - '"model context protocol" in:description archived:false'
     exclude_patterns:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
@@ -972,8 +966,6 @@ ecosystems:
       - '"JSON processor" in:description archived:false'
       - '"CSV" "command-line" in:description archived:false'
       - '"data processing" cli in:description archived:false'
-      - '"analytical database" in:description archived:false'
-      - '"document" "markdown" in:description archived:false'
     repositories:
       - jqlang/jq
       - mikefarah/yq
@@ -1219,6 +1211,10 @@ ecosystems:
       - 'topic:container-runtime archived:false'
       - '"container runtime" in:name,description archived:false'
       - '"container engine" in:description archived:false'
+    repositories:
+      - containers/podman
+      - moby/moby
+      - opencontainers/runc
     exclude_patterns:
       - '^awesome[-_.]'
     limit: 100
@@ -1232,6 +1228,9 @@ ecosystems:
     searches:
       - 'topic:container-orchestration archived:false'
       - '"container orchestration" in:description archived:false'
+    repositories:
+      - kubernetes/kubernetes
+      - hashicorp/nomad
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:dashboard|terminal ui|tutorial|cheat sheet)\b'
@@ -1276,6 +1275,12 @@ ecosystems:
       - 'topic:database-engine archived:false'
       - 'topic:embedded-database archived:false'
       - '"relational database" in:description archived:false'
+    repositories:
+      - postgres/postgres
+      - mysql/mysql-server
+      - ClickHouse/ClickHouse
+      - duckdb/duckdb
+      - sqlite/sqlite
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:database client|database driver|database gui|ORM)\b'
