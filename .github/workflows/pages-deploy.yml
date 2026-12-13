@@ -79,6 +79,27 @@ jobs:
             echo "::warning::Using the bundled Devkit domain snapshot"
           fi
 
+      - name: Split ranking data for lazy loading
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path('data')
+          data = json.loads((root / 'rankings.json').read_text())
+          target = root / 'ranking-categories'
+          target.mkdir(exist_ok=True)
+          def write(path, value):
+              path.write_text(json.dumps(value, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+          write(root / 'ranking-owners.json', {'owners': data.pop('owners', {})})
+          for category in data['categories']:
+              key = category['id']
+              assert key and all(c.isascii() and (c.isalnum() or c in '-_') for c in key)
+              items = category.pop('items')
+              write(target / (key + '.json'), {'items': items})
+              category['src'] = 'ranking-categories/' + key + '.json'
+          write(root / 'ranking-index.json', data)
+          PY
+
       - name: Build site
         run: bundle exec jekyll b -d "_site${{ steps.pages.outputs.base_path }}"
         env:
