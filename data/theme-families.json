@@ -541,14 +541,14 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 20023
+      "stars": 20024
     },
     "dracula": {
       "repositories": [
         "dracula/dracula-theme"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23631
+      "stars": 23632
     },
     "edge": {
       "repositories": [
@@ -569,7 +569,7 @@
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3912
+      "stars": 3923
     },
     "github": {
       "repositories": [
@@ -591,7 +591,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15870
+      "stars": 15872
     },
     "jellybeans": {
       "repositories": [
@@ -626,7 +626,7 @@
         "EdenEast/nightfox.nvim"
       ],
       "representative": "EdenEast/nightfox.nvim",
-      "stars": 4109
+      "stars": 4110
     },
     "nord": {
       "repositories": [
@@ -637,7 +637,7 @@
         "shaunsingh/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6927
+      "stars": 6929
     },
     "onedark": {
       "repositories": [
@@ -652,21 +652,21 @@
         "sonph/onehalf"
       ],
       "representative": "sonph/onehalf",
-      "stars": 1908
+      "stars": 1907
     },
     "oxocarbon": {
       "repositories": [
         "nyoom-engineering/oxocarbon.nvim"
       ],
       "representative": "nyoom-engineering/oxocarbon.nvim",
-      "stars": 1652
+      "stars": 1653
     },
     "papercolor": {
       "repositories": [
         "NLKNguyen/papercolor-theme"
       ],
       "representative": "NLKNguyen/papercolor-theme",
-      "stars": 2848
+      "stars": 2849
     },
     "rosepine": {
       "repositories": [
@@ -688,7 +688,7 @@
         "altercation/solarized"
       ],
       "representative": "altercation/solarized",
-      "stars": 16020
+      "stars": 16018
     },
     "spacegray": {
       "repositories": [
@@ -702,28 +702,28 @@
         "jacoborus/tender.vim"
       ],
       "representative": "jacoborus/tender.vim",
-      "stars": 1278
+      "stars": 1277
     },
     "tokyonight": {
       "repositories": [
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8412
+      "stars": 8422
     },
     "tomorrow": {
       "repositories": [
         "chriskempson/tomorrow-theme"
       ],
       "representative": "chriskempson/tomorrow-theme",
-      "stars": 13981
+      "stars": 13980
     },
     "zenbones": {
       "repositories": [
         "zenbones-theme/zenbones.nvim"
       ],
       "representative": "zenbones-theme/zenbones.nvim",
-      "stars": 1169
+      "stars": 1170
     }
   },
   "groups": {
