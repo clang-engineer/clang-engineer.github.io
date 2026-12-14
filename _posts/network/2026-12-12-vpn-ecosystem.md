@@ -2,6 +2,7 @@
 title: "VPN 기술과 도구 생태계"
 description: "VPN 프로토콜, 설정 관리 도구, Mesh VPN과 자체 호스팅 제어 서버의 관계"
 date: 2026-12-12 18:00:00 +0900
+updated: 2026-12-14
 categories: [network]
 tags: [vpn, wireguard, tailscale, headscale, mesh-vpn]
 ---
@@ -35,6 +36,41 @@ VPN
 | 보안 접근 관리 | [Firezone](https://github.com/firezone/firezone), [Defguard](https://github.com/DefGuard/defguard) | 사용자·리소스 접근 정책 |
 
 WireGuard 자체는 공개키와 피어 설정을 바탕으로 IP 패킷을 암호화한다. 관리 UI는 이러한 설정을 편하게 만들고, Mesh VPN은 피어 발견과 연결 조율까지 자동화하는 방향으로 발전했다. 자동 NAT 통과와 중계 지원 범위는 제품마다 다르다.
+
+### WireGuard 설정에서 터널 주소와 Endpoint 읽기
+
+공용 인터넷에서 UDP로 도달 가능한 게이트웨이에 NAT 뒤 노트북이 먼저 연결하는 `wg-quick` 설정 예다. 주소와 키 자리표시자는 문서용이다. 각 기기의 개인키는 해당 기기에만 둔다.
+
+```ini
+# 게이트웨이 wg0.conf
+[Interface]
+Address = 192.0.2.1/24
+PrivateKey = <gateway-private-key>
+ListenPort = 51820
+
+[Peer]
+PublicKey = <laptop-public-key>
+AllowedIPs = 192.0.2.2/32
+```
+
+```ini
+# 노트북 wg0.conf
+[Interface]
+Address = 192.0.2.2/24
+PrivateKey = <laptop-private-key>
+
+[Peer]
+PublicKey = <gateway-public-key>
+AllowedIPs = 192.0.2.1/32
+Endpoint = 198.51.100.20:51820
+PersistentKeepalive = 25
+```
+
+`Address`는 터널 인터페이스의 IP이고 `Endpoint`는 암호화된 UDP 패킷을 보낼 외부 IP 또는 호스트 이름과 포트다. `AllowedIPs`는 송신 시 터널 안의 목적지 IP로 피어를 고르고, 수신 시 해당 피어가 사용할 수 있는 내부 출발지 IP를 제한한다. 예시는 두 터널 IP 사이의 통신만 설정한다. 게이트웨이 뒤 서브넷까지 연결하려면 그 서브넷을 노트북 쪽 `AllowedIPs`에 포함하고 게이트웨이의 IP 포워딩·방화벽 정책과 내부망의 반환 경로도 구성한다.
+
+노트북이 설정된 Endpoint로 먼저 패킷을 보내면 게이트웨이는 인증된 패킷의 출발지 IP·UDP 포트에서 노트북의 Endpoint를 학습한다. 그래서 이 구성에서는 게이트웨이의 피어 항목에 노트북 Endpoint를 미리 지정하지 않는다. 게이트웨이가 공유기 뒤에 있다면 공유기 외부에서 도달 가능한 주소와 WireGuard 수신 포트로의 UDP 전달 매핑이 필요하다.
+
+`PersistentKeepalive = 25`는 유휴 중에도 피어에 주기적으로 빈 인증 패킷을 보내 NAT·상태 기반 방화벽의 매핑을 유지하는 설정이다. NAT 뒤 기기가 한동안 송신하지 않아도 상대의 패킷을 받아야 할 때 그 기기에 설정한다. 25초는 일반적인 예시 값이고 기본값은 꺼짐이다. 초기 UDP 경로 확보는 별개다. 양쪽이 인바운드 도달이 어려운 NAT 뒤에 있다면 피어 간 연결 조율이나 중계가 필요할 수 있다. [WireGuard Quick Start](https://www.wireguard.com/quickstart/), [wg(8) 설정 레퍼런스](https://man7.org/linux/man-pages/man8/wg.8.html).
 
 ## 3. Tailscale과 Headscale
 
