@@ -17,7 +17,7 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
 
 <ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="0" owners-src="{{ '/data/ranking-owners.json' | relative_url }}?v={{ site.time | date: '%s' }}" src="{{ '/data/ranking-index.json' | relative_url }}?v={{ site.time | date: '%s' }}" tldr-catalog="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"></ecosystem-rankings>
 
-<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@77700bcb2df983ad38f25da46561d4926c9d2a4b/viewer/element.js?v=20261213-verified"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@03a7ccc36d07ddd6de90f31e1cda5db452033f6f/viewer/element.js?v=20261216-sort"></script>
 
 <dialog id="ranking-category-dialog" aria-labelledby="ranking-category-heading">
   <form method="dialog" class="ranking-picker-header">
