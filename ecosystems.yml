@@ -922,6 +922,50 @@ ecosystems:
       - httpie/cli
       - darrenburns/posting
 
+  - id: gui-api-clients
+    group: Network & API
+    name: GUI API Clients
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - '"api client" desktop in:description archived:false'
+      - '"postman alternative" in:description archived:false'
+      - '"api development environment" in:description archived:false'
+    repositories:
+      - hoppscotch/hoppscotch
+      - usebruno/bruno
+      - Kong/insomnia
+      - mountain-loop/yaak
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - hoppscotch/hoppscotch
+      - usebruno/bruno
+      - Kong/insomnia
+
+  - id: llm-runtimes-serving
+    group: AI Infrastructure
+    name: LLM Runtimes & Serving
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - '"llm inference server" in:description archived:false'
+      - '"inference and serving engine" in:description archived:false'
+    repositories:
+      - ollama/ollama
+      - ggml-org/llama.cpp
+      - vllm-project/vllm
+      - sgl-project/sglang
+      - mudler/LocalAI
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - ollama/ollama
+      - ggml-org/llama.cpp
+      - vllm-project/vllm
+
   - id: ai-coding-agents
     group: AI Agent
     discovery: topic
@@ -1277,6 +1321,36 @@ ecosystems:
       - microsoft/playwright
       - puppeteer/puppeteer
 
+  - id: bookmark-managers
+    group: Network & API
+    name: Bookmark Managers
+    source: github
+    discovery: topic
+    retain_previous: validated
+    topic: bookmark-manager
+    searches:
+      - '"bookmark manager" in:description archived:false'
+      - '"sync bookmarks" in:description archived:false'
+    repositories:
+      - karakeep-app/karakeep
+      - linkwarden/linkwarden
+      - go-shiori/shiori
+      - sissbruecker/linkding
+      - floccusaddon/floccus
+      - jarun/buku
+      - raindropio/app
+    exclude:
+      - AmintaCCCP/GithubStarsManager
+      - import-ai/omnibox
+      - josh-berry/tab-stash
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - karakeep-app/karakeep
+      - linkwarden/linkwarden
+      - sissbruecker/linkding
+      - floccusaddon/floccus
+
   - id: cli-benchmarking
     group: Software Development
     name: Benchmarking
@@ -1603,6 +1677,30 @@ ecosystems:
     expected_repositories:
       - hashicorp/terraform
       - pulumi/pulumi
+
+  - id: self-hosted-deployment-platforms
+    group: Infrastructure & Delivery
+    name: Self-hosted Deployment Platforms
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - 'topic:paas topic:self-hosted archived:false'
+      - '"self-hosted paas" in:description archived:false'
+    repositories:
+      - coollabsio/coolify
+      - Dokploy/dokploy
+      - dokku/dokku
+      - caprover/caprover
+    exclude:
+      - 1backend/1backend
+      - tastyeffectco/sandboxd
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - coollabsio/coolify
+      - Dokploy/dokploy
+      - dokku/dokku
 
   - id: ci-cd
     group: Infrastructure & Delivery
