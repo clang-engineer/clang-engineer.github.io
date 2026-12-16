@@ -9,6 +9,12 @@
           url: "https://terminaltrove.com/blog/welcome-to-terminal-trove/"
         - label: "월 순방문 10.4만+ · 자체 발표"
           url: "https://terminaltrove.com/advertise/"
+- name: "Browser Extensions"
+  items:
+    - name: "Chrome Web Store · Top Charts"
+      url: "https://chromewebstore.google.com/top-charts/trending"
+      icon_url: "https://www.google.com/s2/favicons?domain_url=https://chromewebstore.google.com&sz=64"
+      description: "Chrome 웹 스토어의 급상승·인기 확장 프로그램을 탐색."
 - name: "Open Source"
   items:
     - name: "LibHunt"
