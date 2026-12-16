@@ -541,35 +541,35 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 20024
+      "stars": 20031
     },
     "dracula": {
       "repositories": [
         "dracula/dracula-theme"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23632
+      "stars": 23635
     },
     "edge": {
       "repositories": [
         "sainnhe/edge"
       ],
       "representative": "sainnhe/edge",
-      "stars": 1045
+      "stars": 1046
     },
     "everforest": {
       "repositories": [
         "sainnhe/everforest"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4304
+      "stars": 4305
     },
     "flexoki": {
       "repositories": [
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3923
+      "stars": 3935
     },
     "github": {
       "repositories": [
@@ -591,7 +591,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15872
+      "stars": 15873
     },
     "jellybeans": {
       "repositories": [
@@ -605,7 +605,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6474
+      "stars": 6477
     },
     "material": {
       "repositories": [
@@ -626,7 +626,7 @@
         "EdenEast/nightfox.nvim"
       ],
       "representative": "EdenEast/nightfox.nvim",
-      "stars": 4110
+      "stars": 4108
     },
     "nord": {
       "repositories": [
@@ -637,7 +637,7 @@
         "shaunsingh/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6929
+      "stars": 6928
     },
     "onedark": {
       "repositories": [
@@ -666,14 +666,14 @@
         "NLKNguyen/papercolor-theme"
       ],
       "representative": "NLKNguyen/papercolor-theme",
-      "stars": 2849
+      "stars": 2848
     },
     "rosepine": {
       "repositories": [
         "rose-pine/rose-pine-theme"
       ],
       "representative": "rose-pine/rose-pine-theme",
-      "stars": 1643
+      "stars": 1644
     },
     "snazzy": {
       "repositories": [
@@ -709,14 +709,14 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8422
+      "stars": 8356
     },
     "tomorrow": {
       "repositories": [
         "chriskempson/tomorrow-theme"
       ],
       "representative": "chriskempson/tomorrow-theme",
-      "stars": 13980
+      "stars": 13978
     },
     "zenbones": {
       "repositories": [
