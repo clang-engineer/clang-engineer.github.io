@@ -266,6 +266,47 @@ ecosystems:
       - BurntSushi/ripgrep
       - sharkdp/fd
 
+  - id: browser-extensions
+    group: Extension Ecosystems
+    name: Browser Extensions
+    source: github
+    discovery: topic
+    retain_previous: validated
+    topic: browser-extension
+    searches:
+      - "topic:chrome-extension archived:false"
+      - "topic:firefox-addon archived:false"
+      - "topic:webextension archived:false"
+      - '"browser extension" in:description archived:false'
+      - '"chrome extension" in:description archived:false'
+    # Installable end-user extensions only; exclude extension development frameworks and lists.
+    repositories:
+      - floccusaddon/floccus
+      - philc/vimium
+      - darkreader/darkreader
+      - gildas-lormeau/SingleFile
+      - refined-github/refined-github
+      - openstyles/stylus
+    exclude:
+      - plasmo-foss/plasmo
+      - wxt-dev/wxt
+      - extension-js/extension.js
+      - mozilla/webextension-polyfill
+      - GoogleChrome/chrome-extensions-samples
+      - GoogleChrome/developer.chrome.com
+      - awesome-selfhosted/awesome-selfhosted
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:curated list|list of (?:chrome|browser|firefox) extensions)\b'
+      - '\b(?:browser|chrome|firefox|web)[ -]?extensions? (?:boilerplate|starter|template|framework|sdk|toolkit|sample(?:s)?|development framework)\b'
+      - '\b(?:boilerplate|starter template|framework|sdk|toolkit|sample(?:s)?) (?:for|to (?:build|create)) (?:building |creating )?(?:browser|chrome|firefox|web)[ -]?extensions?\b'
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - philc/vimium
+      - darkreader/darkreader
+      - gildas-lormeau/SingleFile
+
   - id: neovim-plugins
     group: Extension Ecosystems
     discovery: topic
