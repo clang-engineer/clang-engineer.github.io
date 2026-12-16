@@ -15,6 +15,11 @@
       url: "https://chromewebstore.google.com/top-charts/trending"
       icon_url: "https://www.google.com/s2/favicons?domain_url=https://chromewebstore.google.com&sz=64"
       description: "Chrome 웹 스토어의 급상승·인기 확장 프로그램을 탐색."
+      facts:
+        - label: "에디터 추천"
+          url: "https://chromewebstore.google.com/collection/editors_picks_extensions"
+        - label: "새로 주목받는 확장"
+          url: "https://chromewebstore.google.com/top-charts/notable"
 - name: "Open Source"
   items:
     - name: "LibHunt"
