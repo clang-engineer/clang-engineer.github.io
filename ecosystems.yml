@@ -40,7 +40,7 @@ ecosystems:
       - gege-circle/.github
       - mikavilpas/yazi.nvim
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - sxyazi/yazi
       - ranger/ranger
@@ -84,7 +84,7 @@ ecosystems:
       - termstandard/colors
       - aws/amazon-q-developer-cli
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude_patterns:
       - '\b(?:TUI|terminal user interface) (?:framework|library)\b'
     expected_repositories:
@@ -112,7 +112,7 @@ ecosystems:
       - cirosantilli/china-dictatorship
       - gege-circle/.github
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - tmux/tmux
       - zellij-org/zellij
@@ -137,7 +137,7 @@ ecosystems:
       - '^(?:top|awesome)[-_].*fonts?\b'
       - '\b(?:emoji|hook tool|script to add)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - tonsky/FiraCode
 
@@ -159,8 +159,8 @@ ecosystems:
       - '"color scheme" vim in:description archived:false'
       - '"all platforms" theme in:description archived:false'
       - '"color palette" theme in:description archived:false'
-    limit: 300
-    min_stars: 1000
+    limit: 100
+    min_stars: 100
     # Stars belong to repositories. Independently maintained ports can rank separately.
     exclude_patterns:
       - '\b(?:shell prompt|statusline|learning resources|development resources)\b'
@@ -193,7 +193,7 @@ ecosystems:
     exclude:
       - unixorn/awesome-zsh-plugins
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - starship/starship
 
@@ -218,7 +218,7 @@ ecosystems:
       - abue-ammar/tinycast
       - duxlabs-dev/dux-shell
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - swaywm/sway
       - nikitabobko/AeroSpace
@@ -255,7 +255,7 @@ ecosystems:
       - PawanOsman/OpenCursor
       - exa-labs/exa-mcp-server
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude_patterns:
       - '\b(?:Vim|Neovim|PowerShell) (?:plugin|wrapper)\b'
       - '\b(?:dotfiles|personal configuration)\b'
@@ -301,7 +301,7 @@ ecosystems:
       - '\b(?:browser|chrome|firefox|web)[ -]?extensions? (?:boilerplate|starter|template|framework|sdk|toolkit|sample(?:s)?|development framework)\b'
       - '\b(?:boilerplate|starter template|framework|sdk|toolkit|sample(?:s)?) (?:for|to (?:build|create)) (?:building |creating )?(?:browser|chrome|firefox|web)[ -]?extensions?\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - philc/vimium
       - darkreader/darkreader
@@ -766,7 +766,7 @@ ecosystems:
       - openbsd/src
       - jisaacks/GitGutter
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude_patterns:
       - '\b(?:REST API client|API client|HTTP client)\b'
     expected_repositories:
@@ -792,7 +792,7 @@ ecosystems:
       - variar/klogg
       - logdyhq/logdy-core
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude_patterns:
       - '\bGPS log file\b'
     expected_repositories:
@@ -829,7 +829,7 @@ ecosystems:
     repositories:
       - dalance/procs
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude_patterns:
       - '\b(?:desktop widget|menu bar|menubar|system tray|taskbar|phone simulator|smart screen)\b'
     expected_repositories:
@@ -853,7 +853,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:graphical text editor|GUI text editor|Markdown note-taking|curated list)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude:
       - 'lite-xl/lite-xl'
     expected_repositories:
@@ -890,7 +890,7 @@ ecosystems:
       - Syngnat/GoNavi
       - jimmy201602/webterminal
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude_patterns:
       - '\b(?:database driver|SQL client library|data provider for)\b'
       - '\b(?:GUI|desktop|web-based) (?:SQL|database) (?:client|manager|tool)\b'
@@ -915,7 +915,7 @@ ecosystems:
       - beekeeper-studio/beekeeper-studio
       - sqlitebrowser/sqlitebrowser
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - dbeaver/dbeaver
       - OtterMind/Chat2DB
@@ -951,7 +951,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:curated list|tutorial|dotfiles|service mesh|container network interface)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude:
       - 'kubeovn/kube-ovn'
     expected_repositories:
@@ -974,7 +974,7 @@ ecosystems:
       - NginxProxyManager/nginx-proxy-manager
       - haproxy/haproxy
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - caddyserver/caddy
       - traefik/traefik
@@ -1001,7 +1001,7 @@ ecosystems:
       - cirosantilli/china-dictatorship
       - gege-circle/.github
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - curl/curl
       - httpie/cli
@@ -1023,7 +1023,7 @@ ecosystems:
       - Kong/insomnia
       - mountain-loop/yaak
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - hoppscotch/hoppscotch
       - usebruno/bruno
@@ -1045,7 +1045,7 @@ ecosystems:
       - sgl-project/sglang
       - mudler/LocalAI
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - ollama/ollama
       - ggml-org/llama.cpp
@@ -1088,7 +1088,7 @@ ecosystems:
       - '\b(?:job search agent|job finder|agent-managed museum exhibit)\b'
       - '\b(?:a collection of DESIGN\.md files|production-grade engineering skills for AI coding agents|an agent skill for Claude Code|a coding-agent skill|agent skills that give coding agents)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - openai/codex
       - anthropics/claude-code
@@ -1109,7 +1109,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - anthropics/skills
 
@@ -1137,7 +1137,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - Graphify-Labs/graphify
       - xerj-org/xerj
@@ -1161,7 +1161,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude:
       - 'google-gemini/gemini-cli'
     expected_repositories:
@@ -1188,7 +1188,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - hindsightai/hindsight
 
@@ -1206,7 +1206,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - affaan-m/ECC
       - Fission-AI/OpenSpec
@@ -1226,7 +1226,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '^system[-_. ]prompts(?:[-_. ]|$)'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - Yeachan-Heo/oh-my-claudecode
 
@@ -1264,7 +1264,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:JavaScript package manager|Python package manager|C\+\+ package manager)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - Homebrew/brew
       - NixOS/nix
@@ -1295,7 +1295,7 @@ ecosystems:
       - Schniz/fnm
       - sdkman/sdkman-cli
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - jdx/mise
       - asdf-vm/asdf
@@ -1317,7 +1317,7 @@ ecosystems:
       - yadm-dev/yadm
       - aspiers/stow
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - twpayne/chezmoi
       - yadm-dev/yadm
@@ -1347,7 +1347,7 @@ ecosystems:
       - coleam00/Archon
       - yonaskolb/XcodeGen
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - jqlang/jq
       - mikefarah/yq
@@ -1379,7 +1379,7 @@ ecosystems:
     exclude:
       - jarun/nnn
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - sharkdp/bat
       - eza-community/eza
@@ -1401,7 +1401,7 @@ ecosystems:
       - puppeteer/puppeteer
       - vercel-labs/agent-browser
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - microsoft/playwright
       - puppeteer/puppeteer
@@ -1429,7 +1429,7 @@ ecosystems:
       - import-ai/omnibox
       - josh-berry/tab-stash
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - karakeep-app/karakeep
       - linkwarden/linkwarden
@@ -1456,7 +1456,7 @@ ecosystems:
     exclude_patterns:
       - '^awesome[-_.]'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - laurent22/joplin
       - siyuan-note/siyuan
@@ -1477,7 +1477,7 @@ ecosystems:
       - '"http benchmarking" in:description archived:false'
       - '"benchmarking tool" cli in:description archived:false'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - sharkdp/hyperfine
       - wg/wrk
@@ -1500,7 +1500,7 @@ ecosystems:
       - betterleaks/betterleaks
       - eth0izzle/shhgit
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - hashicorp/vault
       - getsops/sops
@@ -1521,7 +1521,7 @@ ecosystems:
       - Bogdanp/dramatiq
       - NomicFoundation/hardhat
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - casey/just
       - go-task/task
@@ -1542,7 +1542,7 @@ ecosystems:
       - automatisch/automatisch
       - windmill-labs/windmill
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - n8n-io/n8n
       - huginn/huginn
@@ -1559,7 +1559,7 @@ ecosystems:
       - '"command line" "help pages" in:description archived:false'
       - 'topic:tldr archived:false'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - denisidoro/navi
       - tldr-pages/tldr
@@ -1585,7 +1585,7 @@ ecosystems:
       - '\b(?:learn docker|bite[- ]sized exercises)\b'
       - '\b(?:network monitoring tool|network monitor|HTTP API client)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude:
       - domcyrus/rustnet
     expected_repositories:
@@ -1606,7 +1606,7 @@ ecosystems:
     exclude_patterns:
       - '^awesome[-_.]'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - atuinsh/atuin
       - cantino/mcfly
@@ -1626,7 +1626,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:language server protocol (?:client|library)|editor plugin)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude:
       - 'oraios/serena'
       - 'neoclide/coc.nvim'
@@ -1655,7 +1655,7 @@ ecosystems:
     exclude_patterns:
       - '^awesome[-_.]'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - vitejs/vite
       - webpack/webpack
@@ -1676,7 +1676,7 @@ ecosystems:
     repositories:
       - j178/prek
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - astral-sh/ruff
       - koalaman/shellcheck
@@ -1705,7 +1705,7 @@ ecosystems:
       - '\b(?:desktop panel|taskbar|GNOME Shell extension)\b'
       - '^awesome[-_.]'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - Wox-launcher/Wox
       - vicinaehq/vicinae
@@ -1724,7 +1724,7 @@ ecosystems:
     exclude_patterns:
       - '^awesome[-_.]'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - Hammerspoon/hammerspoon
       - autokey/autokey
@@ -1743,7 +1743,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:ssh library|ssh server honeypot)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - MisterTea/EternalTerminal
       - trzsz/trzsz-ssh
@@ -1765,7 +1765,7 @@ ecosystems:
     exclude_patterns:
       - '^awesome[-_.]'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - containerd/containerd
       - opencontainers/runc
@@ -1788,7 +1788,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:dashboard|terminal ui|tutorial|cheat sheet)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - kubernetes/kubernetes
       - hashicorp/nomad
@@ -1806,7 +1806,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:terraform provider|terraform module|tutorial)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - hashicorp/terraform
       - pulumi/pulumi
@@ -1829,7 +1829,7 @@ ecosystems:
       - 1backend/1backend
       - tastyeffectco/sandboxd
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - coollabsio/coolify
       - Dokploy/dokploy
@@ -1853,7 +1853,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:github action for|tutorial|example repository)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - jenkinsci/jenkins
       - argoproj/argo-cd
@@ -1874,7 +1874,7 @@ ecosystems:
       - schollz/croc
       - haiwen/seafile
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - syncthing/syncthing
       - localsend/localsend
@@ -1899,7 +1899,7 @@ ecosystems:
       - amadvance/snapraid
       - jborg/attic
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - restic/restic
       - borgbackup/borg
@@ -1925,7 +1925,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:database client|database driver|database gui|ORM)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - postgres/postgres
       - mysql/mysql-server
@@ -1956,7 +1956,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:search engine optimization|metasearch|web search aggregator|search client)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - elastic/elasticsearch
       - meilisearch/meilisearch
@@ -1977,7 +1977,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:tutorial|client library|instrumentation library)\b'
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     expected_repositories:
       - netdata/netdata
       - SigNoz/signoz
@@ -2013,13 +2013,15 @@ ecosystems:
       - '"theme manager" terminal in:description archived:false'
       - '"color scheme generator" terminal in:description archived:false'
       - 'topic:base16 topic:cli archived:false'
+      - 'topic:base24 topic:cli archived:false'
+      - '"theme manager" base16 in:description archived:false'
     repositories:
       - tinted-theming/tinty
       - dylanaraps/pywal
       - explosion-mental/wallust
     limit: 100
-    min_stars: 1000
-    # Empty output is valid when no active generator/manager meets 1,000 Stars.
+    min_stars: 100
+    # Empty output is valid when no active generator/manager meets 100 Stars.
     allow_empty: true
 
   - id: network-diagnostics
@@ -2042,7 +2044,7 @@ ecosystems:
       - traviscross/mtr
       - fujiapple852/trippy
     limit: 100
-    min_stars: 1000
+    min_stars: 100
     exclude:
       - 'cirosantilli/china-dictatorship'
       - 'gege-circle/.github'
