@@ -295,6 +295,8 @@ ecosystems:
       - GoogleChrome/chrome-extensions-samples
       - GoogleChrome/developer.chrome.com
       - awesome-selfhosted/awesome-selfhosted
+      - jaywcjlove/linux-command
+      - quasarframework/quasar
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:curated list|list of (?:chrome|browser|firefox) extensions)\b'
@@ -303,6 +305,8 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - gorhill/uBlock
+      - refined-github/refined-github
       - philc/vimium
       - darkreader/darkreader
       - gildas-lormeau/SingleFile
@@ -1620,6 +1624,8 @@ ecosystems:
     searches:
       - 'topic:language-server archived:false'
       - '"language server" in:name,description archived:false'
+    repositories:
+      - rust-lang/rust-analyzer # uses lsp-server topic instead of language-server
     exclude_patterns:
       - '\b(?:linter plugin for|extension host for|client/library for|quickstart configs for)\b'
       - '\b(?:LSP client|LSP configuration|language server configurations|language server protocol specification)\b'
@@ -1641,6 +1647,7 @@ ecosystems:
       - astral-sh/ty
       - pyrefly-org/pyrefly
       - LuaLS/lua-language-server
+      - rust-lang/rust-analyzer
 
   - id: build-tools
     group: Software Development
@@ -1744,7 +1751,10 @@ ecosystems:
       - '\b(?:ssh library|ssh server honeypot)\b'
     limit: 100
     min_stars: 100
+    exclude:
+      - filecxx/FileCentipede
     expected_repositories:
+      - Eugeny/tabby
       - MisterTea/EternalTerminal
       - trzsz/trzsz-ssh
 
@@ -1789,6 +1799,8 @@ ecosystems:
       - '\b(?:dashboard|terminal ui|tutorial|cheat sheet)\b'
     limit: 100
     min_stars: 100
+    exclude:
+      - shubheksha/kubernetes-internals
     expected_repositories:
       - kubernetes/kubernetes
       - hashicorp/nomad
@@ -1807,6 +1819,8 @@ ecosystems:
       - '\b(?:terraform provider|terraform module|tutorial)\b'
     limit: 100
     min_stars: 100
+    exclude:
+      - aquasecurity/trivy
     expected_repositories:
       - hashicorp/terraform
       - pulumi/pulumi
@@ -1852,9 +1866,14 @@ ecosystems:
       - '\b(?:DevOps roadmap|learning resources|learning path)\b'
       - '^awesome[-_.]'
       - '\b(?:github action for|tutorial|example repository)\b'
+    exclude:
+      - chinese-poetry/chinese-poetry
+      - goldbergyoni/javascript-testing-best-practices
+      - promptfoo/promptfoo
     limit: 100
     min_stars: 100
     expected_repositories:
+      - nektos/act
       - jenkinsci/jenkins
       - argoproj/argo-cd
 
@@ -1921,6 +1940,7 @@ ecosystems:
       - ClickHouse/ClickHouse
       - duckdb/duckdb
       - sqlite/sqlite
+      - redis/redis # metadata lacks database-engine topic and relational description
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:database client|database driver|database gui|ORM)\b'
@@ -1930,6 +1950,7 @@ ecosystems:
       - postgres/postgres
       - mysql/mysql-server
       - duckdb/duckdb
+      - redis/redis
 
   - id: search-engines
     group: Data
@@ -1996,8 +2017,26 @@ ecosystems:
       - 'WebSSH'
       - 'Secure ShellFish'
       - 'Moshi SSH'
+    app_ids:
+      - '549039908'  # Termius
+      - '497714887'  # WebSSH
+      - '1594898306' # Blink Shell
+      - '1336634154' # Secure ShellFish
     include_patterns:
       - '\b(?:ssh|mosh|secure shell)\b'
+    exclude:
+      - '6446814690' # V2Box: VPN/proxy
+      - '1629465476' # Npv Tunnel: VPN
+      - '525959186'  # FTPManager: file transfer
+      - '6450534064' # Streisand: proxy
+      - '522627917'  # FTPManager Pro: file transfer
+      - '1380911705' # LibTerm: local terminal
+      - '1356504527' # Commands for Linux Terminal: command reference
+      - '1481149807' # OpenTerm: local terminal
+      - '1260223542' # SSH Tunnel: VPN/proxy
+      - '6502910134' # KeyPass: password manager
+      - '6471132702' # SSH VPN: VPN
+      - '585493931' # MySQL QueryDB: database client
     min_ratings: 10
     limit: 100
 
