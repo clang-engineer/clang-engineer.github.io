@@ -2,6 +2,7 @@
 title       : "원격 개발 환경 — 연결과 세션 유지, 환경 이식"
 description : "Tailscale, SSH, Mosh, tmux와 xxh의 책임을 구분하고 모바일에서 하나의 개발 환경을 이어 쓰는 구조를 정리한다."
 date        : 2026-12-12 11:30:00 +0900
+updated     : 2026-12-16 15:41:50 +0900
 categories  : [terminal, ssh]
 tags        : [tailscale, mesh-vpn, ssh, mosh, tmux, herdr, xxh, remote-development]
 pin         : false
@@ -67,7 +68,7 @@ Mosh가 연결을 복구하는 것과 tmux가 작업 프로세스를 유지하�
 2. Tailscale 앱에서 로그인하고 VPN 구성 추가를 허용한다. 관리 정책에 따라 기기 승인이 필요할 수 있다.
 3. 시스템 설정 → 일반 → 공유 → 원격 로그인을 활성화하고 접속을 허용할 사용자를 제한한다.
 4. 필요하면 Fish를 로그인 셸로 선택한다. 기존 셸을 유지해도 SSH와 Mosh를 사용할 수 있다.
-5. 무인 접속이 필요하면 전원과 절전 설정을 확인한다. 호스트가 잠들거나 종료되면 접속이 끊길 수 있다.
+5. Mac mini에 무인 접속하려면 시스템 설정 → 에너지 절약(Energy)에서 **디스플레이가 꺼져 있을 때 자동으로 잠자지 않도록 방지**(Prevent automatic sleeping when the display is off)를 켠다. [Tailscale 공식 문서](https://tailscale.com/docs/features/exit-nodes/troubleshooting)에서도 호스트를 계속 깨워 두려면 이 설정을 권장한다. 잠금 화면의 디스플레이 끄기 시간은 그대로 둬도 된다. **네트워크 접근 시 깨우기**는 자동 잠자기 방지와 별개이며, Apple 메뉴에서 직접 잠자기를 선택하면 이 설정을 켜도 Mac은 잠든다.
 
 ### 접속 기기
 
@@ -84,7 +85,7 @@ ssh user@host
 ssh user@host 'command -v mosh-server'
 ```
 
-위 사용자명과 호스트는 예시다. SSH가 실패하면 원격 로그인, 사용자 권한, Tailnet 접근 정책을 확인한다. SSH만 성공하면 Mosh 서버의 PATH와 UDP 통신을 확인한다. Mosh는 기본적으로 UDP 60000~61000 범위에서 포트를 선택한다. Tailnet 내부 접근을 위해 인터넷에 해당 포트를 공개할 필요는 없다.
+위 사용자명과 호스트는 예시다. 외출 전에는 Mac의 화면이 꺼진 뒤 휴대폰의 Wi-Fi를 끄고 셀룰러로 전환해 SSH에 다시 접속해 본다. SSH가 실패하면 원격 로그인, 사용자 권한, Tailnet 접근 정책을 확인한다. SSH만 성공하면 Mosh 서버의 PATH와 UDP 통신을 확인한다. Mosh는 기본적으로 UDP 60000~61000 범위에서 포트를 선택한다. Tailnet 내부 접근을 위해 인터넷에 해당 포트를 공개할 필요는 없다.
 
 연결 경로는 Tailscale의 status, ping, netcheck로 진단한다. 모바일 스크롤 문제는 아래 호환성 사례를 참고한다. 회사 장비에서는 관리자 승인과 보안 정책을 먼저 확인한다.
 
