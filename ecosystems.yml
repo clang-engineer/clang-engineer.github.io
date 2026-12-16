@@ -858,6 +858,28 @@ ecosystems:
       - achristmascarl/rainfrog
       - Maxteabag/sqlit
 
+  - id: gui-database-clients
+    group: Data
+    name: GUI Database Clients
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - '"database gui" in:description archived:false'
+      - '"database client" desktop in:description archived:false'
+      - '"sql client" desktop in:description archived:false'
+    repositories:
+      - dbeaver/dbeaver
+      - OtterMind/Chat2DB
+      - beekeeper-studio/beekeeper-studio
+      - sqlitebrowser/sqlitebrowser
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - dbeaver/dbeaver
+      - OtterMind/Chat2DB
+      - beekeeper-studio/beekeeper-studio
+
   - id: mesh-vpn
     group: Network & API
     name: Mesh VPN & Overlay Networks
@@ -894,6 +916,28 @@ ecosystems:
     expected_repositories:
       - tailscale/tailscale
       - netbirdio/netbird
+
+  - id: reverse-proxies
+    group: Network & API
+    name: Reverse Proxies
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - '"http reverse proxy" in:description archived:false'
+      - '"reverse proxy" "load balancer" in:description archived:false'
+    repositories:
+      - caddyserver/caddy
+      - traefik/traefik
+      - nginx/nginx
+      - NginxProxyManager/nginx-proxy-manager
+      - haproxy/haproxy
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - caddyserver/caddy
+      - traefik/traefik
+      - nginx/nginx
 
   - id: cli-http-api-clients
     group: Network & API
@@ -1351,6 +1395,32 @@ ecosystems:
       - sissbruecker/linkding
       - floccusaddon/floccus
 
+  - id: notes-knowledge-management
+    group: Desktop & Workspace
+    name: Notes & Knowledge Management
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - '"note-taking app" in:description archived:false'
+      - '"personal knowledge management" in:description archived:false'
+    repositories:
+      - laurent22/joplin
+      - siyuan-note/siyuan
+      - logseq/logseq
+      - TriliumNext/Trilium
+    exclude:
+      - AgriciDaniel/claude-obsidian
+      - ballred/obsidian-claude-pkm
+    exclude_patterns:
+      - '^awesome[-_.]'
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - laurent22/joplin
+      - siyuan-note/siyuan
+      - logseq/logseq
+
   - id: cli-benchmarking
     group: Software Development
     name: Benchmarking
@@ -1414,6 +1484,28 @@ ecosystems:
     expected_repositories:
       - casey/just
       - go-task/task
+
+  - id: workflow-automation
+    group: Developer Environment
+    name: Workflow Automation
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - '"workflow automation" self-hosted in:description archived:false'
+      - '"workflow automation" "business process" in:description archived:false'
+    repositories:
+      - n8n-io/n8n
+      - huginn/huginn
+      - activepieces/activepieces
+      - automatisch/automatisch
+      - windmill-labs/windmill
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - n8n-io/n8n
+      - huginn/huginn
+      - activepieces/activepieces
 
   - id: cli-help
     group: Terminal
@@ -1724,6 +1816,53 @@ ecosystems:
     expected_repositories:
       - jenkinsci/jenkins
       - argoproj/argo-cd
+
+  - id: file-sync-transfer
+    group: Data
+    name: File Sync & Transfer
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - '"file synchronization" in:description archived:false'
+      - '"file transfer" peer-to-peer in:description archived:false'
+    repositories:
+      - syncthing/syncthing
+      - localsend/localsend
+      - rclone/rclone
+      - schollz/croc
+      - haiwen/seafile
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - syncthing/syncthing
+      - localsend/localsend
+      - rclone/rclone
+
+  - id: backup-restore
+    group: Data
+    name: Backup & Restore
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - '"backup program" in:description archived:false'
+      - '"deduplicating backup" in:description archived:false'
+      - '"encrypted backup" in:description archived:false'
+    repositories:
+      - restic/restic
+      - borgbackup/borg
+      - kopia/kopia
+      - duplicati/duplicati
+    exclude:
+      - amadvance/snapraid
+      - jborg/attic
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - restic/restic
+      - borgbackup/borg
+      - kopia/kopia
 
   - id: databases
     group: Data
