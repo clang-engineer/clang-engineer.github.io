@@ -10,8 +10,8 @@
   "categories": [
     {
       "id": "github-top-stars",
-      "name": "Stars 상위 저장소",
-      "group": "GitHub 전체",
+      "name": "Top Starred Repositories",
+      "group": "GitHub Overall",
       "source": "github",
       "topic": null,
       "searches": [
@@ -44723,7 +44723,7 @@
     },
     {
       "id": "coding-fonts",
-      "name": "코딩 폰트",
+      "name": "Coding Fonts",
       "group": "Desktop & Workspace",
       "source": "github",
       "topic": "programming-font",

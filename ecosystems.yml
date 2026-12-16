@@ -8,8 +8,8 @@ quality:
   max_drop_fraction: 0.5
 ecosystems:
   - id: github-top-stars
-    group: GitHub 전체
-    name: Stars 상위 저장소
+    group: GitHub Overall
+    name: Top Starred Repositories
     source: github
     discovery: topic
     searches:
@@ -120,7 +120,7 @@ ecosystems:
 
   - id: coding-fonts
     group: Desktop & Workspace
-    name: 코딩 폰트
+    name: Coding Fonts
     source: github
     discovery: topic
     retain_previous: validated
