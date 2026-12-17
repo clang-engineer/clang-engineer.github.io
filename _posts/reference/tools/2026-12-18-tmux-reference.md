@@ -150,7 +150,7 @@ tmux list-panes -a -F '#{session_name}:#{window_index}.#{pane_index} #{pane_id} 
 **한 Pane만 잠시 분리:** Zoom은 하나만 크게 표시하는 기능이다. 반대로 특정 Pane을 빼 두려면 `break-pane -d -n _stash` 후 `join-pane -s :_stash`로 되돌릴 수 있다. 배치 좌표는 자동 복원되지 않는다. 이름 충돌을 피하고, 토글을 자동화할 때 tmux의 포맷 선행 확장과 셸 문자열을 구분한다. 설정에서 바인딩을 제거한 경우 실행 서버에 기존 바인딩이 남을 수 있다.
 
 
-<a id="floating-pane"></a>
+<span id="floating-pane"></span>
 
 ### Floating Pane — 떠 있는 셸 (tmux 3.7+)
 

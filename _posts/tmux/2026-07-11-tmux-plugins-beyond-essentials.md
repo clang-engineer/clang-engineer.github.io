@@ -17,7 +17,7 @@ tmux 플러그인은 많이 설치하는 것보다 **반복해서 불편한 일�
 > 이 글은 [tmux 로드맵](./2026-06-16-00-tmux-roadmap.md)의 플러그인 선택 구간이다. TPM과 기본 플러그인의 역할부터 대안·중복까지 여기서 함께 다룬다. 설치·옵션·재사용할 `.tmux.conf` 예시의 정본은 [devkit tmux 치트시트](../reference/tools/2026-12-18-tmux-reference.md), 직접 만드는 방법은 [tmux 플러그인은 어떻게 만드나](./2026-07-09-tmux-plugin-authoring.md)에 둔다.
 {: .prompt-tip }
 
-**설치한 뒤에는 작업에서 출발한다.** 출력의 해시를 명령에 넣거나, 서버가 실행 중인 Pane을 찾거나, 선택한 경로를 열고 실패한 출력을 저장하는 순서는 [devkit의 플러그인 사용 흐름](../reference/tools/2026-12-18-tmux-reference.md#plugin-usage)에 모았다. extrakto·tmux-fzf·tmux-vim-copy·tmux-open·tmux-logging의 진입 키와 팝업·Copy Mode 안의 조작을 구분하며, 이 글은 어떤 도구를 남길지에 집중한다.
+**설치한 뒤에는 작업에서 출발한다.** 출력의 해시를 명령에 넣거나, 서버가 실행 중인 Pane을 찾거나, 선택한 경로를 열고 실패한 출력을 저장하는 순서는 [devkit의 플러그인 사용 흐름](../reference/tools/2026-12-18-tmux-reference.md)에 모았다. extrakto·tmux-fzf·tmux-vim-copy·tmux-open·tmux-logging의 진입 키와 팝업·Copy Mode 안의 조작을 구분하며, 이 글은 어떤 도구를 남길지에 집중한다.
 
 ## 한눈에 — 어떤 불편을 줄이나
 
