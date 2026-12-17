@@ -168,28 +168,15 @@ LocalSend 실행                            LocalSend 실행
 
 ## 6. 터미널에서 사용하는 LocalSend CLI
 
-LocalSend는 GUI 앱 외에도 동일한 LocalSend Protocol v2를 사용하는 공식 CLI(`localsend-cli`)를 제공한다. 터미널에서 파일·디렉터리·텍스트를 전송할 수 있어 개발 결과물이나 로그를 모바일 기기로 전달할 때 유용하다. 수신 기기에는 LocalSend 앱 등을 실행해 둔다.
-
-macOS 또는 Linux에서 Homebrew로 설치할 수 있다.
+LocalSend는 GUI 앱 외에도 동일한 LocalSend Protocol v2를 사용하는 공식 CLI(`localsend-cli`)를 제공한다. 터미널에서 작업 결과물과 텍스트를 모바일 기기로 전송할 수 있다. 특히 대상 IP를 직접 지정하면 자동 발견과 실제 연결을 분리해서 확인할 수 있다.
 
 ```bash
-brew install localsend-cli
-```
-
-```bash
-# 기기 자동 발견 후 대상을 선택
-localsend-cli send report.pdf
-
-# 대상 IP 직접 지정 (예: Tailscale IP)
 localsend-cli send --to 100.64.0.10 report.pdf
-
-# 명령의 출력이나 텍스트 전송
-echo "Hello" | localsend-cli send --to "iPhone" --text -
 ```
 
-IP를 직접 지정하면 기본 포트 `53317`에 HTTPS로 접속을 시도한다. 따라서 멀티캐스트 발견과 실제 연결을 분리해서 확인하는 데에도 유용하다. 위 IP와 기기 이름은 예시이며 실제 수신 기기의 주소·이름으로 바꿔야 한다.
+위 IP는 예시다. 기본 포트 `53317`에 HTTPS로 접근을 시도하며 수신 앱과 네트워크 접근 조건은 GUI와 같은 원리로 확인한다.
 
-GUI와 CLI가 서로 다른 파일 전송 방식을 사용하는 것은 아니다. 동일한 프로토콜을 사용하되 사용자가 대상을 선택하고 전송을 요청하는 인터페이스가 다르다. CLI는 공식 문서에서 송신용 터미널 클라이언트로 안내하며, GUI의 수신 기능까지 동일하게 제공한다고 가정하지 않는다. 자세한 옵션은 [공식 CLI 문서](https://github.com/localsend/localsend#command-line-interface) 및 `localsend-cli --help`를 참고한다.
+설치·대상 지정·파일 및 텍스트 전송 문법은 [Devkit LocalSend 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/localsend.md)를 참고한다.
 
 ## 7. 정리
 
