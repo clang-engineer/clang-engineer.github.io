@@ -259,7 +259,7 @@ How-to / Troubleshooting / Tool / Record / 실무 분석
 - Practice / Blog 영역은 Knowledge 영역을 다시 요약해서 중복 보관하는 곳이 아니다. 실제 설정, 문제 해결, 도구 선택, 운영 경험, 비교·분석처럼 독립적인 사용 맥락이 있는 내용을 우선한다.
 - 같은 Topic이 양쪽에 등장할 수 있다. 중복 여부는 Keyword가 아니라 **문서 목적과 설명 역할이 같은지**로 판단한다.
 - Knowledge 영역의 Concept과 실질적으로 같은 설명을 하는 Blog 문서는 별도 가치가 없다면 통합·삭제를 검토한다.
-- Blog의 How-to나 Troubleshooting에서 개념 설명이 필요하면 필요한 만큼만 설명하고, 상세 Concept은 Knowledge 영역을 참조할 수 있다.
+- Blog의 How-to나 Troubleshooting에서 개념 설명이 필요하면 필요한 만큼만 설명하고, 범용 Concept은 Knowledge 영역을, 도구 고유의 원리·구조·사용법은 devkit의 기존 치트시트를 참조한다. 도구 문서 소유권은 [AGENTS.md](../AGENTS.md)를 따른다.
 
 현재 `_archive/정보관리기술사/`는 시험 학습 자료인 동시에 이러한 **정보공학 Knowledge Base로 발전시키는 중심 작업 영역**이다. 장기적으로 공개 위치나 이름이 바뀌더라도, 개념 지식은 체계적인 Knowledge 영역에서 탐색하고 실전 기록은 Blog 영역에서 다룬다는 역할 구분은 유지할 수 있다.
 
