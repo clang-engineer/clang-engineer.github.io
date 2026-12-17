@@ -69,7 +69,7 @@ tmux의 옵션·Key Binding·Hook은 기본 동작을 조정한다. Plugin은 �
 
 | 이해하거나 해결할 문제 | 상세 글 |
 |---|---|
-| 작업공간 구조와 대상 주소, 세션 간 이동 | [Session·Window·Pane과 target](./2026-10-25-tmux-pane-window-cross-session.md) |
+| 작업공간 구조와 대상 주소, 세션 간 이동 | [Session·Window·Pane과 target](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/tmux.md) |
 | 필요한 확장과 중복 기능의 선택 | [플러그인, 무엇을 더하고 무엇을 빼나](./2026-07-11-tmux-plugins-beyond-essentials.md) |
 | 완성형 설정 상속과 커스터마이징·색상 감지 | [Oh My Tmux!](./2026-07-12-oh-my-tmux.md) |
 | 고정 레이아웃을 선언하고 다시 만들기 | [세션 부트스트랩](./2026-02-21-tmux-bootstrap.md) |
