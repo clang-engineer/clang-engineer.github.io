@@ -44,7 +44,7 @@ UI 코드
 그래서 viewer를 npm 패키지로 분리했다.
 
 ```text
-devkit
+Blog
   = data/tool-catalog.json 원본
 
 @clang.engineer/reference-explorer
@@ -132,7 +132,7 @@ browser
   ↓
 npm CDN에서 reference-explorer JS/CSS 로드
   ↓
-devkit raw catalog fetch
+blog raw catalog fetch
   ↓
 화면 렌더링
 ```
@@ -240,7 +240,7 @@ You cannot publish over the previously published versions: 0.1.0.
 그래서 경계를 이렇게 잡았다.
 
 ```text
-devkit
+Blog
   data/tool-catalog.json 관리
 
 @clang.engineer/reference-explorer

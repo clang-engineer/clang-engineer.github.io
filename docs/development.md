@@ -109,7 +109,7 @@ AI, C++, CSS, DB, Design Pattern, Docker, Git, Gradle, Java, JavaScript, LazyVim
 | 저장소 | 설명 |
 |---|---|
 | [dotfiles](https://github.com/clang-engineer/dotfiles) | zsh, tmux, git, nvim, claude 등 개발 환경 설정. `chezmoi init --apply`로 전체 환경 구성 |
-| [devkit](https://github.com/clang-engineer/devkit) | 터미널 도구 탐색기 cmdtreemap |
+| [cmdtreemap](https://github.com/clang-engineer/devkit) | 터미널 도구 탐색기 cmdtreemap |
 
 ## 라이선스
 

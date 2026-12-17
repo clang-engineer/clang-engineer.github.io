@@ -61,7 +61,7 @@ Developer Experience / Productivity
 
 | 프로젝트 | 설명할 역량 | 추가로 확보할 근거 |
 | --- | --- | --- |
-| [Devkit](https://github.com/clang-engineer/devkit) | 터미널 탐색기, 데이터 모델 | 스키마 검증, 사용 사례 |
+| [cmdtreemap](https://github.com/clang-engineer/devkit) | 터미널 탐색기, 데이터 모델 | 스키마 검증, 사용 사례 |
 | [ecosystem-rankings](https://github.com/clang-engineer/ecosystem-rankings) | 수집기와 Viewer 분리, 자동 수집 | 재사용 사례, 데이터 품질 테스트 |
 | [dotfiles](https://github.com/clang-engineer/dotfiles) | 재현 가능한 개발 환경, 설정 자동화 | 신규 환경 설치 검증, 호환성 |
 | [Blog](https://clang-engineer.github.io/) | 기술 구조 설명, 비교와 선택 근거 | 구현·실험을 바탕으로 한 글 |

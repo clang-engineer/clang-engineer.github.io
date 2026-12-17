@@ -81,6 +81,6 @@ bash tools/run.sh
 
 ## 관련 프로젝트
 
-[devkit](https://github.com/clang-engineer/devkit) · [reference-explorer](https://github.com/clang-engineer/reference-explorer) · [ecosystem-rankings](https://github.com/clang-engineer/ecosystem-rankings) · [dotfiles](https://github.com/clang-engineer/dotfiles)
+[cmdtreemap](https://github.com/clang-engineer/devkit) · [reference-explorer](https://github.com/clang-engineer/reference-explorer) · [ecosystem-rankings](https://github.com/clang-engineer/ecosystem-rankings) · [dotfiles](https://github.com/clang-engineer/dotfiles)
 
 [MIT](LICENSE)

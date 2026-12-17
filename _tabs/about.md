@@ -79,7 +79,7 @@ order: 6
 ### 개발 환경과 기술 자료
 
 - [dotfiles](https://github.com/clang-engineer/dotfiles) — Chezmoi, Fish, LazyVim, tmux, mise, Tinty 기반의 재현 가능한 개발 환경
-- [devkit](https://github.com/clang-engineer/devkit) — 터미널용 도구 관계 탐색기 cmdtreemap
+- [cmdtreemap](https://github.com/clang-engineer/devkit) — 터미널용 도구 관계 탐색기 cmdtreemap
 
 ---
 ## 주요 글

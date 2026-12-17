@@ -8,7 +8,7 @@ permalink: "/reference/tools/tool-map/"
 render_with_liquid: false
 ---
 
-`data/tool-catalog.json`의 `tool_map`은 명령어 정의·사용 예시·도구 사이의 관계를 관리하는 원본이다. [cmdtreemap](https://github.com/clang-engineer/devkit/tree/main/cmdtreemap)의 터미널과 블로그 도구 탐색기가 사용한다. 치트시트 목록은 같은 JSON의 `cheatsheets`에 둔다.
+`data/tool-catalog.json`의 `tool_map`은 명령어 정의·사용 예시·도구 사이의 관계를 관리하는 원본이다. [cmdtreemap](https://github.com/clang-engineer/devkit)의 터미널과 블로그 도구 탐색기가 사용한다. 치트시트 목록은 같은 JSON의 `cheatsheets`에 둔다.
 
 ## 지도의 목적
 

@@ -2,6 +2,7 @@
 
 `data/tool-catalog.json`은 도구 분류, 관계, 공식 자료 및 치트시트 링크의 유일한 원본이다. Devkit 탭과 Radar는 블로그에서 같은 JSON을 읽고, cmdtreemap은 빌드용 내장 스냅샷을 생성한다.
 
+## 항목의 역할
 
 도구 소개와 관계 설명은 분리한다. tool_map.categories.commands의 도구 정의는 한 곳에 두고 다른 분류에서는 name으로 참조한다. commands와 relations는 별개여서 관계가 없는 플러그인도 지도에서 선택할 수 있다.
 
