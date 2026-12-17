@@ -76,8 +76,8 @@ GUI 타일링은 **애플리케이션 창의 공간 배치**를 담당한다. tm
 
 **Rectangle**은 단축키로 창을 화면의 절반·사분면 등에 놓는 *window placement utility*다. **Hammerspoon**은 Lua로 창 제어를 포함한 macOS 전반을 자동화하는 *desktop automation runtime*이다. 둘 다 창을 움직일 수 있지만 i3·Sway·AeroSpace·yabai와 같은 타일링 매니저 범주로 묶지는 않는다.
 
-- [Rectangle 기본]({% post_url macos/2026-07-03-rectangle-app-basics %})
-- [Hammerspoon 기본]({% post_url macos/2026-07-03-hammerspoon-basics %})
+- [Rectangle 기본]({% post_url cheatsheets/2026-07-03-rectangle-app-basics %})
+- [Hammerspoon 기본]({% post_url cheatsheets/2026-07-03-hammerspoon-basics %})
 
 ## 선택 기준
 

@@ -3,10 +3,11 @@ title       : Rectangle.app 기본 — 가장 쉬운 macOS 창 분할
 description : "무료·오픈소스 창 분할 앱 Rectangle.app의 기본. 설치와 Accessibility 권한, 반·1/3·꼭짓점 분할 기본 단축키, 드래그 스냅, 설정 커스터마이즈까지. macOS 창 분할을 처음 시작할 때 가장 쉬운 길을 정리한다."
 date        : 2026-07-03 13:50:00 +0900
 updated     : 2026-07-03 13:50:00 +0900
-categories  : [macos, "창 관리"]
+categories  : ["reference", "cheatsheet"]
 tags        : [rectangle, window-manager, macos]
 pin         : false
 hidden      : false
+permalink   : "/posts/macos/2026-07-03-rectangle-app-basics/"
 ---
 
 macOS는 기본적으로 창을 화면 반·1/3로 착착 나누는 기능이 약하다. 이걸 채워 주는 앱 중 사실상 표준이 [Rectangle.app](https://rectangleapp.com/)이다. **무료·오픈소스**이고(단종된 Spectacle의 사실상 후속), 설치 후 단축키 몇 개만 익히면 바로 쓸 수 있어 macOS 창 분할을 **처음 시작할 때 가장 쉬운 길**이다.
@@ -64,4 +65,4 @@ Rectangle은 창을 배치하는 방법을 두 가지 제공한다.
 - **Magnet** — 같은 목적의 유료 앱(App Store). Rectangle이 무료·오픈소스라 대개 Rectangle로 충분하다.
 - **Rectangle Pro** — Rectangle의 유료 버전으로 앱별 레이아웃·더 세밀한 제어를 제공한다. 기본 분할만 필요하면 무료 Rectangle로 족하다.
 
-Rectangle에 익숙해진 뒤, **분할 로직을 코드로 직접 관리하고 다른 자동화와 엮고 싶다면** Hammerspoon으로 같은 기능을 재구현할 수 있다. 앱 하나를 덜고 무한 커스터마이즈를 얻는 대신 코드로 관리해야 한다. 그 과정은 [Rectangle.app을 Hammerspoon으로 대체하기](./2026-07-03-hammerspoon-window-tiling-rectangle.md)에서 이어진다.
+Rectangle에 익숙해진 뒤, **분할 로직을 코드로 직접 관리하고 다른 자동화와 엮고 싶다면** Hammerspoon으로 같은 기능을 재구현할 수 있다. 앱 하나를 덜고 무한 커스터마이즈를 얻는 대신 코드로 관리해야 한다. 그 과정은 [Rectangle.app을 Hammerspoon으로 대체하기](../macos/2026-07-03-hammerspoon-window-tiling-rectangle.md)에서 이어진다.

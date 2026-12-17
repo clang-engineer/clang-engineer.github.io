@@ -119,7 +119,7 @@ last -n 5 -F
 > **`last`가 텅 비어 있다면** wtmp가 아직 회전(rotate)돼서 옛 기록이 `wtmp.1`로 넘어갔거나 — 뒤에서 다룰 — **최신 배포판이라 wtmp를 아예 안 쓰는** 경우입니다. 회전된 백업까지 보려면 `last -f /var/log/wtmp.1`처럼 파일을 직접 지정합니다.
 {: .prompt-tip }
 
-로그가 언제·어떻게 회전·보관되는지는 [logrotate 정리](./2025-02-19-logrotate.md)에서 다뤘습니다. wtmp도 logrotate 대상이라 오래된 기록은 백업본으로 밀려납니다.
+로그가 언제·어떻게 회전·보관되는지는 [logrotate 정리](../cheatsheets/2025-02-19-logrotate.md)에서 다뤘습니다. wtmp도 logrotate 대상이라 오래된 기록은 백업본으로 밀려납니다.
 
 ---
 

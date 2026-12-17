@@ -200,7 +200,7 @@ package.json scripts.prepare
 
 | 글 | 핵심 |
 |---|---|
-| [git-delta 사용법 — Git diff를 읽기 좋게 만드는 pager](./2026-08-12-git-delta-pager.md) | syntax highlight, side-by-side diff, hunk navigation |
+| [git-delta 사용법 — Git diff를 읽기 좋게 만드는 pager](../cheatsheets/2026-08-12-git-delta-pager.md) | syntax highlight, side-by-side diff, hunk navigation |
 
 Git을 잘 쓰려면 변경을 잘 읽어야 한다. `delta`는 Git의 의미를 바꾸는 도구가 아니라 diff를 더 읽기 좋게 보여주는 pager다.
 

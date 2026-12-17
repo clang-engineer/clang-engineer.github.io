@@ -308,7 +308,7 @@ tmux-fzf가 세션·윈도우·pane·버퍼를 두루 다루는 **tmux 객체 �
 
 공개 사용기도 보조 근거로만 본다. [Tomasz Wostal의 sesh 사용기](https://wostal.eu/blog/tools-02-sesh-and-tmux/)는 프로젝트별 이름·시작 명령·윈도우를 고정해 작업 환경을 반복 구성하는 수고를 줄였다고 설명한다. 이는 sesh의 활용 사례이지 **sessionx보다 낫다는 커뮤니티 합의**는 아니다. 직접 비교 후기만으로 우열을 단정하기보다 내 작업에서 중복되는 경로를 확인한다.
 
-sesh는 `sesh connect ~/projects/api`처럼 목적지를 지정하거나, `sesh picker`에서 목록을 고른다. 현재 tmux 세션·zoxide 디렉터리 이력·등록한 설정 세션이 후보이며, 내장 picker에는 fzf가 필수가 아니다. `prefix + T`도 자동 등록되는 키가 아니라 사용자가 연결하는 바인딩이다. **목록의 출처, 새 세션 생성과 기존 세션 전환의 차이, 설정 없이 시작하는 방법**은 기존 [sesh — 즉석 tmux 세션 전환](./2026-07-12-sesh-tmux-session-picker.md)에서 이어간다.
+sesh는 `sesh connect ~/projects/api`처럼 목적지를 지정하거나, `sesh picker`에서 목록을 고른다. 현재 tmux 세션·zoxide 디렉터리 이력·등록한 설정 세션이 후보이며, 내장 picker에는 fzf가 필수가 아니다. `prefix + T`도 자동 등록되는 키가 아니라 사용자가 연결하는 바인딩이다. **목록의 출처, 새 세션 생성과 기존 세션 전환의 차이, 설정 없이 시작하는 방법**은 기존 [sesh — 즉석 tmux 세션 전환](../cheatsheets/2026-07-12-sesh-tmux-session-picker.md)에서 이어간다.
 
 고정 레이아웃의 재현이 목적이면 [세션 부트스트랩](./2026-02-21-tmux-bootstrap.md)의 smug·tmuxp·tmuxinator와 비교한다. `tmux-resurrect`/`continuum`의 저장·복원과도 다른 문제다.
 
@@ -343,4 +343,4 @@ sesh의 [v2.34.0 릴리스](https://github.com/joshmedeski/sesh/releases/tag/v2.
 
 **범용 최종 `.tmux.conf`와 옵션 표는 [devkit tmux 치트시트](../cheatsheets/2026-12-18-tmux-reference.md)를 정본으로 둔다.** 이 글의 예제를 모두 합치는 것이 권장 설정은 아니다. 테마와 continuum의 로드 순서, 기존 키와의 충돌, OMT의 TPM 연동처럼 실제로 선택한 조합에 필요한 조건만 적용한다.
 
-더 찾고 싶다면 [awesome-tmux](https://github.com/rothgar/awesome-tmux)에서 플러그인·설정·아티클을 탐색할 수 있다. 기본 플러그인 여럿은 [`tmux-plugins`](https://github.com/tmux-plugins) 조직에 모여 있지만 tmux 본체와 동일한 지원 범위를 뜻하지는 않는다. 프로젝트별 생성·전환은 [sesh 글](./2026-07-12-sesh-tmux-session-picker.md), 고정 레이아웃 재현은 [부트스트랩 글](./2026-02-21-tmux-bootstrap.md)로 이어진다.
+더 찾고 싶다면 [awesome-tmux](https://github.com/rothgar/awesome-tmux)에서 플러그인·설정·아티클을 탐색할 수 있다. 기본 플러그인 여럿은 [`tmux-plugins`](https://github.com/tmux-plugins) 조직에 모여 있지만 tmux 본체와 동일한 지원 범위를 뜻하지는 않는다. 프로젝트별 생성·전환은 [sesh 글](../cheatsheets/2026-07-12-sesh-tmux-session-picker.md), 고정 레이아웃 재현은 [부트스트랩 글](./2026-02-21-tmux-bootstrap.md)로 이어진다.

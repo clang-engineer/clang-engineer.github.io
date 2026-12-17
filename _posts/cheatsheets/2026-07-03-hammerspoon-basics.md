@@ -3,13 +3,14 @@ title       : Hammerspoon 기본 — init.lua·hs API·ipc CLI·모듈 구조
 description : "Lua로 macOS를 자동화하는 Hammerspoon의 기본기. 설치와 Accessibility 권한, init.lua와 hs.hotkey.bind, 리로드, hs API 맛보기, 외부에서 리로드하는 ipc CLI, 설정을 모듈로 쪼개는 구조까지 정리한다."
 date        : 2026-07-03 14:10:00 +0900
 updated     : 2026-07-03 14:10:00 +0900
-categories  : [macos, "창 관리"]
+categories  : ["reference", "cheatsheet"]
 tags        : [hammerspoon, lua, automation]
 pin         : false
 hidden      : false
+permalink   : "/posts/macos/2026-07-03-hammerspoon-basics/"
 ---
 
-[Hammerspoon](https://www.hammerspoon.org/)은 **Lua 스크립트로 macOS를 제어**하는 자동화 도구다. 창 배치, 단축키, 알림, 외부 명령 실행 등을 코드로 정의한다. 이 글은 설치부터 설정을 모듈로 나누기까지 **기본기**를 다룬다. 창 분할·AeroSpace 연동 같은 실전 활용은 [macOS 로드맵](./2026-07-03-00-macos-roadmap.md)의 창 관리 갈래에서 이어진다.
+[Hammerspoon](https://www.hammerspoon.org/)은 **Lua 스크립트로 macOS를 제어**하는 자동화 도구다. 창 배치, 단축키, 알림, 외부 명령 실행 등을 코드로 정의한다. 이 글은 설치부터 설정을 모듈로 나누기까지 **기본기**를 다룬다. 창 분할·AeroSpace 연동 같은 실전 활용은 [macOS 로드맵](../macos/2026-07-03-00-macos-roadmap.md)의 창 관리 갈래에서 이어진다.
 
 ## 설치와 권한
 
@@ -105,5 +106,5 @@ require('modules.aerospace-windows') -- AeroSpace 연동
 
 ## 다음 단계
 
-- 화면을 반·1/3로 나누는 [Rectangle.app을 Hammerspoon으로 대체하기](./2026-07-03-hammerspoon-window-tiling-rectangle.md)
-- AeroSpace와 잇는 [창 재정렬](./2026-07-03-aerospace-hammerspoon-window-reflow.md)과 [워크스페이스 오버레이](./2026-07-03-aerospace-workspace-overlay.md)
+- 화면을 반·1/3로 나누는 [Rectangle.app을 Hammerspoon으로 대체하기](../macos/2026-07-03-hammerspoon-window-tiling-rectangle.md)
+- AeroSpace와 잇는 [창 재정렬](../macos/2026-07-03-aerospace-hammerspoon-window-reflow.md)과 [워크스페이스 오버레이](../macos/2026-07-03-aerospace-workspace-overlay.md)

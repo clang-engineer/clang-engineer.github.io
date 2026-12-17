@@ -3,10 +3,11 @@ title       : PostgreSQL pg_dump, pg_restore 사용법
 description : "pg_dump의 plain/custom/directory/tar 포맷 선택 기준, psql로는 plain만 복원되는 이유, pg_restore의 병렬 처리(-j)와 선택적 복원(-n/-t)이 빛나는 지점."
 date        : 2025-01-14 13:45:54 +0900
 updated     : 2026-07-03 12:00:00 +0900
-categories  : [db, "PostgreSQL·운영"]
+categories  : ["reference", "cheatsheet"]
 tags        : [postgresql, pgdump, backup]
 pin         : false
 hidden      : false
+permalink   : "/posts/db/2025-01-14-postgresql-pgdump/"
 ---
 
 데이터베이스 백업이라고 하면 방법이 하나뿐일 것 같지만, PostgreSQL은 크게 두 갈래다. 하나는 `pg_dump`로 스키마와 데이터를 SQL이나 아카이브 형태로 추출하는 **논리 백업**, 다른 하나는 데이터 디렉토리 자체를 복사하는 **물리 백업**이다.
@@ -85,5 +86,5 @@ plain 포맷은 `pg_restore`가 아니라 `psql`로 복원한다는 점이 핵�
 
 | 글 | 관계 |
 | --- | --- |
-| [PostgreSQL PITR와 백업 전략](./2026-07-03-postgresql-pitr-backup.md) | 시점 복구가 필요하면 — WAL 아카이빙·pg_basebackup |
-| [PostgreSQL 복제와 고가용성](./2026-07-03-postgresql-replication-ha.md) | 같은 데이터를 실시간 이중화 |
+| [PostgreSQL PITR와 백업 전략](../db/2026-07-03-postgresql-pitr-backup.md) | 시점 복구가 필요하면 — WAL 아카이빙·pg_basebackup |
+| [PostgreSQL 복제와 고가용성](../db/2026-07-03-postgresql-replication-ha.md) | 같은 데이터를 실시간 이중화 |

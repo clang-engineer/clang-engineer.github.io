@@ -40,6 +40,10 @@
 | [tmux.md](../_posts/cheatsheets/2026-12-18-tmux-reference.md) | tmux 대상 계층·명령 문법·세션 유지 |
 | [ghostty.md](../_posts/cheatsheets/2026-12-18-ghostty-reference.md) | Ghostty 창·탭·분할의 관계 |
 | [yazi.md](../_posts/cheatsheets/2026-12-18-yazi-reference.md) | Yazi — Rust TUI 파일 매니저 |
+| [lazy.nvim](../_posts/cheatsheets/2026-06-19-lazy-nvim-plugin-spec-fields.md) | 플러그인 spec의 로드 조건·라이프사이클·의존성 필드. |
+| [sesh](../_posts/cheatsheets/2026-07-12-sesh-tmux-session-picker.md) | tmux 세션 탐색·생성·전환과 picker 구성. |
+| [Neovim](../_posts/cheatsheets/2026-12-18-neovim-reference.md) | 내장 API·Lua Runtime·RPC·LSP와 확장 구조 |
+| [Windows Terminal](../_posts/cheatsheets/2026-12-18-windows-terminal-reference.md) | 창·탭·분할·프로필과 키 바인딩 |
 
 ## 테마 & 외형
 
@@ -54,6 +58,7 @@
 | [rg.md](../_posts/cheatsheets/2026-12-18-rg-reference.md) | ripgrep 검색 범위·패턴·출력의 조합 |
 | [httpie.md](../_posts/cheatsheets/2026-12-18-httpie-reference.md) | HTTPie 요청 구분자·헤더·JSON 필드 |
 | [just.md](../_posts/cheatsheets/2026-12-18-just-reference.md) | just Recipe·인자·의존성 |
+| [fd](../_posts/cheatsheets/2026-12-18-fd-reference.md) | 파일·디렉터리 탐색과 조건 조합 |
 
 ## 셸
 
@@ -68,6 +73,7 @@
 | [navi.md](../_posts/cheatsheets/2026-12-18-navi-reference.md) | navi 작업 템플릿·동적 인자·명령 완성 |
 | [zoxide.md](../_posts/cheatsheets/2026-12-18-zoxide-reference.md) | zoxide 방문 기반 디렉터리 점프 |
 | [powershell.md](../_posts/cheatsheets/2026-12-18-powershell-reference.md) | PowerShell 객체 파이프라인·Verb-Noun 문법 |
+| [direnv](../_posts/cheatsheets/2026-02-21-direnv.md) | 디렉터리별 환경변수 로드·해제와 .envrc 관리. |
 
 ## 시스템 & 서버
 
@@ -78,6 +84,8 @@
 | [xxh.md](../_posts/cheatsheets/2026-12-18-xxh-reference.md) | xxh — SSH 위의 셸·플러그인 배포·HOME 격리·로컬/원격 상태 관리 |
 | [systemd.md](../_posts/cheatsheets/2026-12-18-systemd-reference.md) | systemd 서비스/타이머 관리 + journalctl 로그 |
 | [mole.md](../_posts/cheatsheets/2026-12-18-mole-reference.md) | Mole — macOS 디스크 분석·정리·앱 제거와 삭제 전 검토 |
+| [logrotate](../_posts/cheatsheets/2025-02-19-logrotate.md) | 로그 파일 회전·압축·보관과 설정 검증. |
+| [sc / nssm](../_posts/cheatsheets/2021-10-14-service-manage.md) | Windows 서비스 등록·시작·중지·삭제·조회. |
 
 ## 브라우저
 
@@ -85,11 +93,14 @@
 |------|------|
 | [chrome.md](../_posts/cheatsheets/2026-12-18-chrome-reference.md) | Chrome macOS 단축키 — 창·탭·북마크·개발 도구 |
 
-## macOS
+## macOS 창 관리·자동화
 
 | 파일 | 설명 |
 |------|------|
 | [aerospace.md](../_posts/cheatsheets/2026-12-18-aerospace-reference.md) | macOS 타일링 WM |
+| [Hammerspoon](../_posts/cheatsheets/2026-07-03-hammerspoon-basics.md) | Lua 기반 자동화, init.lua·hs API·IPC. |
+| [Rectangle](../_posts/cheatsheets/2026-07-03-rectangle-app-basics.md) | 창 분할·스냅·단축키와 설정. |
+| [Karabiner-Elements](../_posts/cheatsheets/2026-07-03-karabiner-elements-macos-keymap.md) | macOS 키 입력 리맵과 Simple·Complex Modifications. |
 
 ## 웹 UI
 
@@ -106,6 +117,7 @@
 | [kibana.md](../_posts/cheatsheets/2026-12-18-kibana-reference.md) | Kibana 데이터 탐색·KQL·시각화·대시보드 |
 | [harlequin.md](../_posts/cheatsheets/2026-12-18-harlequin-reference.md) | Harlequin 기본 조작·SQL 실행·결과 내보내기·PostgreSQL DB 선택·Adapter 진단 |
 | [vertica.md](../_posts/cheatsheets/2026-12-18-vertica-reference.md) | Vertica 세션·스키마·유효 권한·작업용/임시 테이블·분석과 진단 |
+| [pg_dump / pg_restore](../_posts/cheatsheets/2025-01-14-postgresql-pgdump.md) | PostgreSQL 논리 백업·복원과 아카이브 형식. |
 
 ## Git & 버전 관리
 
@@ -115,6 +127,7 @@
 | [gh.md](../_posts/cheatsheets/2026-12-18-gh-reference.md) | GitHub CLI — 저장소 브라우저 열기·PR·이슈·Actions·릴리스 |
 | [jj.md](../_posts/cheatsheets/2026-12-18-jj-reference.md) | Jujutsu(jj) — change, revision, operation log 및 Git 원격 연동 |
 | [chezmoi.md](../_posts/cheatsheets/2026-12-18-chezmoi-reference.md) | chezmoi — dotfiles 관리 |
+| [git-delta](../_posts/cheatsheets/2026-08-12-git-delta-pager.md) | Git diff의 렌더링·pager·옵션 조합. |
 
 ## 보안 & 비밀정보
 
@@ -133,13 +146,13 @@
 | [claude-code.md](../_posts/cheatsheets/2026-12-18-claude-code-reference.md) | Claude Code CLI |
 | [opencode.md](../_posts/cheatsheets/2026-12-18-opencode-reference.md) | opencode — 터미널 AI 코딩 에이전트 |
 | [omp.md](../_posts/cheatsheets/2026-12-18-omp-reference.md) | OMP — 모델·계획·도구 승인·세션 운영 |
-
+| [Homebrew Bundle](../_posts/cheatsheets/2026-07-03-homebrew-brewfile-bundle.md) | Brewfile 선언·덤프·설치·검증·정리. |
+| [코딩 에이전트 보조 도구](../_posts/cheatsheets/2026-12-18-coding-agent-tools-reference.md) | Context7·Graphify·RTK·Ponytail의 역할과 사용 흐름 |
 
 ## 블로그로 이동한 주제
 
-- [hyperfine 반복 벤치마크](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/_posts/reference/2026-10-31-hyperfine-benchmark-methodology.md)
-- [Hammerspoon 이벤트 자동화](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/_posts/reference/2026-10-31-hammerspoon-event-automation.md)
-- [delta 공식 문서](https://github.com/dandavison/delta) — Git 출력 표시 도구
+- [hyperfine 반복 벤치마크](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/_posts/reference/tools/2026-10-31-hyperfine-benchmark-methodology.md)
+- [Hammerspoon 이벤트 자동화](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/_posts/reference/tools/2026-10-31-hammerspoon-event-automation.md)
 
 ## 문서 경계
 

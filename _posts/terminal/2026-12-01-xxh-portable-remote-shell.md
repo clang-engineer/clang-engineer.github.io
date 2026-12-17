@@ -1,5 +1,5 @@
 ---
-title       : "xxh — SSH로 나만의 셸 환경을 가져가는 방법"
+title       : "xxh와 chezmoi — 원격 셸 환경 이식과 설정 재현의 역할 분담"
 description : "SSH와 원격 셸 환경의 역할을 구분하고, xxh의 패키지 배포·HOME 격리·플러그인 구조와 chezmoi를 함께 사용하는 이유를 정리한다."
 date        : 2026-12-01 18:56:00 +0900
 categories  : [terminal, ssh]
@@ -14,66 +14,15 @@ hidden      : false
 
 ## SSH가 연결을 제공한다면 xxh는 작업 환경을 준비한다
 
-일반 SSH 접속과 xxh 접속의 차이는 네트워크 전송 방식보다 원격에서 어떤 환경을 실행하느냐에 있다.
-
-```text
-일반 SSH
-로컬 터미널 ── SSH 접속 ──→ 원격 계정의 로그인 셸
-                              └─ 서버에 설치된 도구와 설정
-
-xxh
-로컬 패키지 ── SSH 전송 ──→ 원격 계정의 ~/.xxh
-                              ├─ 셸 실행 환경
-                              ├─ 선택한 플러그인
-                              └─ 개인 설정·동봉한 도구
-```
-
-xxh는 새로운 원격 접속 프로토콜이 아니다. SSH 인증과 원격 계정의 권한을 그대로 사용하면서, 접속할 때 별도의 셸 실행 환경을 준비한다.
-
-터미널 에뮬레이터와 tmux, SSH가 각각 담당하는 역할은 [터미널 전체 스택](2026-09-05-tmux-ssh-terminal-stack.md)에서 확인할 수 있다. xxh는 그중 SSH를 통해 들어가는 원격 작업 환경을 구성하는 도구다. 하나의 호스트에서 작업 상태를 유지하는 방식과의 차이는 [원격 개발 환경](2026-12-12-remote-development.md)에서 비교한다.
+SSH·xxh의 원격 환경 배포 구조는 [xxh 치트시트](../cheatsheets/2026-12-18-xxh-reference.md)로 통합했다. 연결 계층의 관계는 [터미널 전체 스택](2026-09-05-tmux-ssh-terminal-stack.md), 작업 상태 유지와 환경 이식의 차이는 [원격 개발 환경](2026-12-12-remote-development.md)에서 설명한다.
 
 ## 왜 dotfiles만 복사하지 않는가
 
-Fish 설정을 서버에 복사한다고 해서 Fish 실행 파일이나 fzf가 함께 설치되는 것은 아니다.
-
-```text
-개인 작업 환경
-├─ 실행 파일       fish, fzf, rg, fd, bat
-├─ 설정 파일       config.fish, vimrc
-├─ 확장 기능       셸 플러그인, 함수, completion
-└─ 실행 조건       PATH, OS·CPU, 라이브러리
-```
-
-설정과 실행 파일은 서로 다른 배포 대상이다. xxh의 셸 패키지는 원격 실행에 필요한 entrypoint를 제공하며, 플러그인은 추가 설정이나 도구를 준비한다. 대상 환경에 맞게 패키징된 경우 서버에 해당 셸을 시스템 패키지로 설치하지 않고도 사용할 수 있다.
-
-다만 모든 셸 패키지가 실행 파일을 번들하는 것은 아니다. 예를 들어 Bash 패키지는 원격 Bash에 의존한다. Fish 패키지 역시 로컬 Fish의 버전을 그대로 복제하는 방식이 아니다.
+설정 파일을 복사하는 것과 실행 파일을 배포하는 것은 다르다. 따라서 지속적으로 관리하는 머신의 설정은 chezmoi로 재현하고, 접속할 때 필요한 별도 실행 환경은 xxh로 준비한다.
 
 ## 셸과 플러그인의 역할
 
-xxh의 확장 구조는 셸 종류와 셸 시작 전후의 역할을 기준으로 이해하면 된다.
-
-```text
-xxh
-├─ Shell package
-│  ├─ xxh-shell-fish
-│  ├─ xxh-shell-zsh
-│  └─ xxh-shell-bash
-│
-├─ Shell plugin
-│  ├─ fish-userconfig
-│  ├─ fish-fisher
-│  └─ zsh-ohmyzsh
-│
-└─ Prerun plugin
-   ├─ core
-   ├─ dotfiles
-   ├─ starship
-   └─ zoxide
-```
-
-Shell plugin은 특정 셸의 초기화와 확장을 담당한다. Prerun plugin은 셸을 실행하기 전에 공통 도구나 설정을 준비하는 확장이다. 예를 들어 Fish 설정을 가져오는 userconfig와 프롬프트 프로그램을 준비하는 Starship 패키지는 담당하는 역할이 다르다.
-
-공식 패키지 외에 직접 만든 패키지나 fork도 활용할 수 있다. 다만 플러그인마다 지원하는 OS, CPU, 빌드 방식과 초기화 조건을 확인해야 한다.
+Shell·Shell plugin·Prerun의 구조와 패키지 문법은 [xxh 치트시트](../cheatsheets/2026-12-18-xxh-reference.md)에 모았다. 공통 도구와 셸별 설정을 나누는 실제 구현은 아래와 후속 글에서 다룬다.
 
 ## 로컬 패키지와 원격 배포 경로
 
@@ -89,20 +38,7 @@ Shell plugin은 특정 셸의 초기화와 확장을 담당한다. Prerun plugin
 
 ## HOME 격리는 무엇을 보호하는가
 
-기본 xxh 세션에서는 원격 계정의 기존 HOME과 별도의 설정 경로를 사용한다.
-
-```text
-/home/user/
-├─ .bashrc
-├─ .config/                 기존 설정
-└─ .xxh/
-   ├─ .config/              xxh 세션 설정
-   └─ ...                   배포된 환경
-```
-
-일반 SSH와 xxh 세션에서 서로 다른 개인 설정을 읽을 수 있다는 의미다. 로그인 셸을 바꾸거나 서버 전체의 설정을 수정할 필요가 없다.
-
-그러나 HOME 격리는 보안 샌드박스가 아니다. xxh에서 실행한 프로그램은 원격 계정이 접근할 수 있는 파일과 시스템 자원에 접근할 수 있다. 파일이 원격에 남을 수 있으며, 플러그인 코드 역시 원격 계정 권한으로 실행된다. 회사나 고객 서버에서는 배포 허용 여부와 외부 바이너리 반입 정책을 먼저 확인해야 한다.
+HOME·XDG 분리, 원격 파일 보존과 삭제 범위는 [xxh 치트시트](../cheatsheets/2026-12-18-xxh-reference.md)의 원격 상태 절을 기준으로 한다.
 
 ## chezmoi와 xxh를 함께 사용하는 이유
 

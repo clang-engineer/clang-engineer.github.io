@@ -40,7 +40,7 @@ macOS 개발환경 — 주요 영역
 |---|---|---|
 | 시스템 셋업 | 새 Mac을 어떻게 재현 가능한 개발환경으로 만들까 | [새 맥 초기 설정](./2022-02-05-new-mac-initial-setup.md) |
 | 런처·생산성 | Spotlight·Alfred·Raycast 중 무엇을 어디까지 맡길까 | [생산성 런처 비교](./2025-10-31-productivity-launchers.md) |
-| 창 관리·자동화 | Workspace·Window 배치·자동화를 어떤 도구에 맡길까 | [Rectangle 기본](./2026-07-03-rectangle-app-basics.md) · [AeroSpace 기본](./2026-07-03-aerospace-basics.md) |
+| 창 관리·자동화 | Workspace·Window 배치·자동화를 어떤 도구에 맡길까 | [Rectangle 기본](../cheatsheets/2026-07-03-rectangle-app-basics.md) · [AeroSpace 기본](./2026-07-03-aerospace-basics.md) |
 
 새 Mac에서의 **추천 작업 순서**와 세 갈래의 **개념적 관계**는 구분한다.
 
@@ -146,7 +146,7 @@ Raycast의 Window Management 기능을 쓸 수도 있지만, 여러 도구를 �
 
 | 글 | 핵심 |
 |---|---|
-| [Rectangle.app 기본](./2026-07-03-rectangle-app-basics.md) | GUI와 Shortcut으로 Window Split을 먼저 익힘 |
+| [Rectangle.app 기본](../cheatsheets/2026-07-03-rectangle-app-basics.md) | GUI와 Shortcut으로 Window Split을 먼저 익힘 |
 
 Rectangle은 필수 선행지식이 아니라 **창 배치 요구를 가장 낮은 진입 비용으로 경험하는 선택지**다.
 
@@ -156,7 +156,7 @@ Rectangle은 필수 선행지식이 아니라 **창 배치 요구를 가장 낮�
 |---|---|
 | [AeroSpace 기본](./2026-07-03-aerospace-basics.md) | Workspace·Focus·Move·`on-window-detected` 등 공간 관리 |
 | [AeroSpace 서비스 모드](./2026-07-14-aerospace-service-mode.md) | 기본 사용 위에 서비스 모드의 역할과 설계 철학을 Zoom-in |
-| [Hammerspoon 기본](./2026-07-03-hammerspoon-basics.md) | `init.lua`, `hs.*` API, Hotkey, IPC, Module 구조로 macOS Automation |
+| [Hammerspoon 기본](../cheatsheets/2026-07-03-hammerspoon-basics.md) | `init.lua`, `hs.*` API, Hotkey, IPC, Module 구조로 macOS Automation |
 
 AeroSpace와 Hammerspoon은 경쟁 도구로만 보지 않는다.
 

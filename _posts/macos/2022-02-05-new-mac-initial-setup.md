@@ -112,7 +112,7 @@ brew bundle
 
 을 실행한다.
 
-Brewfile 생성·검증·정리 흐름은 [Homebrew Brewfile로 패키지 선언적으로 관리하기](../shell/2026-07-03-homebrew-brewfile-bundle.md)에서 다룬다.
+Brewfile 생성·검증·정리 흐름은 [Homebrew Brewfile로 패키지 선언적으로 관리하기](../cheatsheets/2026-07-03-homebrew-brewfile-bundle.md)에서 다룬다.
 
 실제 CLI 도구 선택은 [macOS CLI 개발 도구 모음](./2026-07-03-macos-cli-toolkit-brewfile.md)을 참고한다.
 

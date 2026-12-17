@@ -3,10 +3,11 @@ title       : "git-delta 사용법 — Git diff를 읽기 좋게 만드는 pager
 description : "delta가 Git과 pager 사이에서 하는 일, core.pager와 interactive.diffFilter의 차이, line-numbers·navigate·side-by-side·syntax-theme 선택 기준과 문제 해결법을 정리한다."
 date        : 2026-08-12 18:00:00 +0900
 updated     : 2026-08-12 18:00:00 +0900
-categories  : [git, "도구·워크플로"]
+categories  : ["reference", "cheatsheet"]
 tags        : [git, delta, diff, pager, cli]
 pin         : false
 hidden      : false
+permalink   : "/posts/git/2026-08-12-git-delta-pager/"
 ---
 
 `git diff`는 정확하지만 큰 변경을 읽기에는 거칠다. 파일 경계와 hunk를 눈으로 찾아야 하고, 추가·삭제된 코드도 언어 문법과 무관한 한 가지 색으로 보인다. **git-delta**는 이 출력을 구문 강조, 행 번호, 파일·hunk 장식으로 다시 그려 주는 도구다.
@@ -96,7 +97,7 @@ git --no-pager diff
     diffFilter = delta --color-only
 ```
 
-대화형 filter의 출력은 원본 diff와 행이 일대일로 대응해야 한다. `--color-only`는 행을 추가하거나 레이아웃을 바꾸지 않고 색과 문법 강조만 입혀 이 조건을 지킨다. `git add -p`의 hunk 선택 동작은 그대로 유지된다. hunk와 부분 스테이징 자체는 [Git hunk와 `git add -p`](./2026-07-12-git-hunk-and-interactive-staging.md)에서 따로 정리했다.
+대화형 filter의 출력은 원본 diff와 행이 일대일로 대응해야 한다. `--color-only`는 행을 추가하거나 레이아웃을 바꾸지 않고 색과 문법 강조만 입혀 이 조건을 지킨다. `git add -p`의 hunk 선택 동작은 그대로 유지된다. hunk와 부분 스테이징 자체는 [Git hunk와 `git add -p`](../git/2026-07-12-git-hunk-and-interactive-staging.md)에서 따로 정리했다.
 
 ## 자주 쓰는 옵션의 선택 기준
 

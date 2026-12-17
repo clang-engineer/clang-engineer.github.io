@@ -3,15 +3,16 @@ title       : "🔀 sesh — fzf·zoxide로 즉석 tmux 세션 전환 (부트스
 description : "sesh의 내장 picker와 connect, tmux·zoxide 목록 출처를 설명한다. 프로젝트별 세션 구성과 설정 없이 시작하는 기본 동작도 구분한다."
 date        : 2026-07-12 12:00:00 +0900
 updated     : 2026-11-17 16:00:00 +0900
-categories  : [tmux, "스크립트·플러그인"]
+categories  : ["reference", "cheatsheet"]
 tags        : [terminal, guide, sesh]
 pin         : false
 hidden      : false
+permalink   : "/posts/tmux/2026-07-12-sesh-tmux-session-picker/"
 ---
 
-[`sesh`](https://github.com/joshmedeski/sesh)는 tmux 세션 매니저지만, [smug](./2026-02-21-tmux-bootstrap.md)·tmuxp 같은 **선언형 부트스트래퍼와는 출발점이 다르다.** 저들이 "이런 레이아웃의 세션을 *만들어라*"라면, sesh는 "지금 있는(또는 필요한) 세션으로 *빠르게 넘어가라*"에 가깝다. 기존 tmux 세션과 [zoxide](https://github.com/ajeetdsouza/zoxide)의 디렉터리 이력을 목록으로 모아, 프로젝트별 세션을 만들고 오가도록 돕는다. 내장 picker로 시작할 수 있고, 필요하면 fzf 같은 외부 선택기를 붙인다.
+[`sesh`](https://github.com/joshmedeski/sesh)는 tmux 세션 매니저지만, [smug](../tmux/2026-02-21-tmux-bootstrap.md)·tmuxp 같은 **선언형 부트스트래퍼와는 출발점이 다르다.** 저들이 "이런 레이아웃의 세션을 *만들어라*"라면, sesh는 "지금 있는(또는 필요한) 세션으로 *빠르게 넘어가라*"에 가깝다. 기존 tmux 세션과 [zoxide](https://github.com/ajeetdsouza/zoxide)의 디렉터리 이력을 목록으로 모아, 프로젝트별 세션을 만들고 오가도록 돕는다. 내장 picker로 시작할 수 있고, 필요하면 fzf 같은 외부 선택기를 붙인다.
 
-> 이 글은 [tmux 세션 부트스트랩](./2026-02-21-tmux-bootstrap.md) 글이 "스코프 밖이지만 방향은 알아둘 것"이라며 예고했던 **온디맨드 세션 스위처**의 본편이다. 고정 레이아웃을 *선언*하는 그 글과 목적이 다르다. 전체 학습 순서는 [tmux 로드맵](./2026-06-16-00-tmux-roadmap.md).
+> 이 글은 [tmux 세션 부트스트랩](../tmux/2026-02-21-tmux-bootstrap.md) 글이 "스코프 밖이지만 방향은 알아둘 것"이라며 예고했던 **온디맨드 세션 스위처**의 본편이다. 고정 레이아웃을 *선언*하는 그 글과 목적이 다르다. 전체 학습 순서는 [tmux 로드맵](../tmux/2026-06-16-00-tmux-roadmap.md).
 {: .prompt-tip }
 
 > **2026-11-17 보강 · sesh 2.26.2 확인 기준.** 내장 picker를 기본 예제로 추가하고, 목록의 출처와 세션 생성·전환의 차이를 구분했다. 아래 fzf 구성은 별도의 확장 대안으로 남긴다.
@@ -172,11 +173,11 @@ windows:
 
 ## 정리
 
-- sesh는 **tmux 전용 외부 CLI**다. tmux 객체 전반을 관리하는 [tmux-fzf나 TPM 세션 플러그인과의 역할 차이](./2026-07-11-tmux-plugins-beyond-essentials.md)를 먼저 구분한다.
+- sesh는 **tmux 전용 외부 CLI**다. tmux 객체 전반을 관리하는 [tmux-fzf나 TPM 세션 플러그인과의 역할 차이](../tmux/2026-07-11-tmux-plugins-beyond-essentials.md)를 먼저 구분한다.
 - `connect`는 목적지 지정, `picker`는 목록 선택이다. 내장 picker로 시작하고 fzf 통합은 필요할 때 추가한다.
 - 후보는 tmux 세션·zoxide 이력·설정 세션을 합친다. `prefix + Shift+t`는 직접 등록한 바인딩이다.
 - config는 **선택**이다. 기본은 셸 하나로 시작하고, 프로젝트별 이름·시작 명령이 필요해질 때만 설정을 붙인다.
 - "세션 매니저 뭐 쓰지"보다 **"부트스트랩이 필요한가, 점프가 필요한가"**를 먼저 물어라. 범주가 맞아야 도구 비교가 의미 있다.
 
-> 반대 범주 — 복잡한 다중 패널 **레이아웃을 선언해 재현**하는 쪽은 [smug 심화 글](./2026-02-21-tmux-bootstrap.md)과 [세션 부트스트랩](./2026-02-21-tmux-bootstrap.md)에서. 세 도구(smug·tmuxp·tmuxinator) 비교와 조건부 순위도 그 글에 있다.
+> 반대 범주 — 복잡한 다중 패널 **레이아웃을 선언해 재현**하는 쪽은 [smug 심화 글](../tmux/2026-02-21-tmux-bootstrap.md)과 [세션 부트스트랩](../tmux/2026-02-21-tmux-bootstrap.md)에서. 세 도구(smug·tmuxp·tmuxinator) 비교와 조건부 순위도 그 글에 있다.
 {: .prompt-tip }

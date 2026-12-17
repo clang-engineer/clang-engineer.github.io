@@ -17,26 +17,7 @@ chezmoi를 처음 쓰면 `~/.zshrc`를 고쳤는데 왜 원본이 바뀌지 않�
 
 ## 소스 표현 — 파일이 어디에, 어떤 이름으로 사는가
 
-chezmoi를 이해할 때는 파일 하나를 세 상태로 나눠 보면 된다.
-
-```text
-source state                  target state                 destination state
-git으로 추적하는 원본   →    이 머신용으로 계산한 결과   →    홈에 실제로 존재하는 파일
-dot_gitconfig.tmpl            렌더된 .gitconfig            ~/.gitconfig
-                              chezmoi diff로 비교           chezmoi apply로 반영
-```
-
-**source state**는 사람이 관리하고 git으로 공유하는 원본이다. 기본 소스 디렉토리는 `~/.local/share/chezmoi`이며, 실제 위치가 설정에 따라 달라질 수 있어도 역할은 같다. `dot_gitconfig.tmpl`에서 `dot_`은 destination 이름의 선행 `.`을, `.tmpl`은 렌더가 필요한 템플릿임을 나타낸다.
-
-**target state**는 source에 현재 머신의 데이터를 넣어 계산한 결과다. 별도로 손으로 관리할 두 번째 원본이 아니라, "이 머신의 홈은 이렇게 되어야 한다"는 chezmoi의 계산 결과다.
-
-**destination state**는 `~/.gitconfig`처럼 프로그램이 실제로 읽는 홈의 파일이다. `chezmoi apply`는 target을 destination에 쓰는 단방향 작업이다. 따라서 destination을 직접 고친 내용은 source로 자동 역전파되지 않는다.
-
-이 구분만 잡으면 편집 원칙도 자연스럽다.
-
-```text
-source를 편집한다 → target 결과를 확인한다 → destination에 apply한다
-```
+[chezmoi 치트시트](../cheatsheets/2026-12-18-chezmoi-reference.md)의 Source → Target → Destination 모델을 전제로 한다. 예시에서는 원본 `dot_gitconfig.tmpl`을 머신별로 렌더링하여 실제 `~/.gitconfig`에 반영한다.
 
 ## 템플릿 — 실제로 분기하기
 
@@ -113,39 +94,7 @@ destination: 방금 손으로 바꾼 email
 
 ## 변경을 어떻게 구분하는가 — 마지막 적용 기록과 status
 
-앞의 세 상태만으로는 지금 target과 destination이 다른 이유를 구분하기 어렵다. source가 변경된 것인지, 프로그램이 destination을 직접 수정한 것인지 판단하려면 비교 기준이 하나 더 필요하다.
-
-chezmoi는 마지막으로 자신이 기록한 상태(Last Written State)를 로컬의 영속 상태에 보관한다. 별도의 설정 원본이나 Git 커밋을 의미하지 않으며, 외부에서 destination이 변경되었는지 판단할 때 사용하는 기준이다.
-
-```text
-Source State + 머신별 데이터
-      │
-      └─ 계산 ────────────────────────────────┐
-                                               ↓
-Last Written State     Destination State     Target State
-마지막 기록             현재 홈 파일          원하는 상태
-       │                       │                  │
-       └──── 첫째 칸 비교 ──────┘                  │
-                               └── 둘째 칸 비교 ──┘
-
-                               ←── apply ─────────┘
-```
-
-`chezmoi status`의 두 칸은 서로 다른 질문에 답한다.
-
-- 첫째 칸: 마지막 기록과 비교해 현재 홈 파일이 달라졌는가?
-- 둘째 칸: 현재 홈 파일을 원하는 상태로 맞추려면 어떤 변경이 필요한가?
-
-이미 관리하는 일반 파일의 수정 사례를 기준으로 비교하면 다음과 같다. `·`은 실제 출력에서의 공백을 표현한다.
-
-| 상태 | 마지막 기록 / 현재 홈 / 목표 | 해석 |
-|---|---|---|
-| `··` | A / A / A | 변경 없음(보통 출력되지 않음) |
-| `·M` | A / A / B | 홈은 그대로이고 적용할 변경이 있음 |
-| `M·` | A / B / B | 홈은 변경됐지만 이미 목표와 일치 |
-| `MM` | A / B / A 또는 C | 홈도 변경됐고 적용할 내용도 다름 |
-
-`MM`이라고 해서 source가 변경되지 않았다고 단정할 수는 없다. target이 A일 수도 있고 C일 수도 있다. `status`는 두 비교의 결과를 압축해서 보여주는 것이지 변경 원인이나 사용자의 의도까지 판단하지 않는다. 파일의 추가·삭제 및 스크립트 실행 상태는 [공식 status 명세](https://www.chezmoi.io/reference/commands/status/)를 참고한다.
+상태 두 칸의 의미와 조합표는 [chezmoi 치트시트](../cheatsheets/2026-12-18-chezmoi-reference.md)의 Destination 적용 절에 통합했다. 여기에서는 실제 외부 변경 사례에 적용한다.
 
 ### Neovim lockfile — apply와 re-add의 방향
 
