@@ -511,7 +511,7 @@
         "Shatur/neovim-ayu"
       ],
       "representative": "ayu-theme/ayu-colors",
-      "stars": 864
+      "stars": 865
     },
     "blackmetal": {
       "repositories": [
@@ -550,7 +550,7 @@
         "Mofiqul/dracula.nvim"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23636
+      "stars": 23633
     },
     "edge": {
       "repositories": [
@@ -572,14 +572,14 @@
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3941
+      "stars": 3947
     },
     "github": {
       "repositories": [
         "projekt0n/github-nvim-theme"
       ],
       "representative": "projekt0n/github-nvim-theme",
-      "stars": 2477
+      "stars": 2478
     },
     "gotham": {
       "repositories": [
@@ -615,7 +615,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6477
+      "stars": 6478
     },
     "material": {
       "repositories": [
@@ -656,7 +656,7 @@
         "gbprod/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6929
+      "stars": 6927
     },
     "oceanicmaterial": {
       "repositories": [
@@ -685,7 +685,7 @@
         "nyoom-engineering/oxocarbon.nvim"
       ],
       "representative": "nyoom-engineering/oxocarbon.nvim",
-      "stars": 1653
+      "stars": 1654
     },
     "papercolor": {
       "repositories": [
@@ -699,7 +699,7 @@
         "rose-pine/rose-pine-theme"
       ],
       "representative": "rose-pine/rose-pine-theme",
-      "stars": 1644
+      "stars": 1643
     },
     "shadesofpurple": {
       "repositories": [
@@ -724,7 +724,7 @@
         "braver/Solarized"
       ],
       "representative": "altercation/solarized",
-      "stars": 16019
+      "stars": 16021
     },
     "spaceduck": {
       "repositories": [
@@ -759,14 +759,14 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8356
+      "stars": 8359
     },
     "tomorrow": {
       "repositories": [
         "chriskempson/tomorrow-theme"
       ],
       "representative": "chriskempson/tomorrow-theme",
-      "stars": 13978
+      "stars": 13977
     },
     "vesper": {
       "repositories": [
