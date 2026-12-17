@@ -139,6 +139,6 @@ tmux new-session -A -s default
 - 고정 세션 하나만 원하면 `tmux new-session -A -s <이름>` 한 줄이 더 명확하다.
 
 > **관련 글**
-> - 세션·윈도우·Pane의 관계와 attach/detach: [tmux 작업공간과 대상 지정](../../tmux/2026-10-25-tmux-pane-window-cross-session.md)
+> - 세션·윈도우·Pane의 관계와 attach/detach: [tmux 작업공간과 대상 지정](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/tmux.md)
 > - 여러 세션을 한 번에 세팅하기: [tmux 세션 부트스트랩 — 세션 매니저와 그 속살(셸)](../../tmux/2026-02-21-tmux-bootstrap.md)
 {: .prompt-info }
