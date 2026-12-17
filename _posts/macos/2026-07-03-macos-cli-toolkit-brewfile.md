@@ -28,7 +28,7 @@ hidden      : false
 
 이 중 몇 개는 다른 도구의 부품으로도 쓰인다. 예를 들어 `bat`은 fzf 미리보기에, `fd`·`ripgrep`은 neovim의 파일·텍스트 검색 백엔드로 물려 있다. 그래서 하나만 깔아도 다른 도구 경험까지 같이 좋아진다.
 
-> zoxide는 손버릇을 바꾸는 폭이 커서 [Devkit zoxide 치트시트](../reference/tools/2026-12-18-zoxide-reference.md)에 정리했다. `z 키워드` 한 번이면 자주 가는 디렉터리로 점프한다.
+> zoxide는 손버릇을 바꾸는 폭이 커서 [Devkit zoxide 치트시트](../cheatsheets/2026-12-18-zoxide-reference.md)에 정리했다. `z 키워드` 한 번이면 자주 가는 디렉터리로 점프한다.
 {: .prompt-tip }
 
 ## 검색·탐색을 잇는 글루 도구
@@ -67,7 +67,7 @@ mise가 관리하는 실제 런타임
 현재 명령의 PATH
 ```
 
-이주했다고 Homebrew의 JDK를 무조건 지우지는 않았다. **개발 셸이 선택하는 JDK**와 **다른 Homebrew 패키지가 의존하는 JDK**는 역할이 다르기 때문이다. Brewfile이 설치된 전체 패키지의 완전한 목록이 아니라면 `brew bundle cleanup`으로 예전 매니저를 정리하는 것도 위험하다. 의존성을 확인한 뒤 제거 대상을 명시적으로 골라야 한다. 버전 파일 호환성·설치·진단 명령은 [devkit mise cheatsheet](../reference/tools/2026-12-18-mise-reference.md)와 [mise 셸 활성화 문서](https://mise.jdx.dev/shell-setup.html)를 참고한다.
+이주했다고 Homebrew의 JDK를 무조건 지우지는 않았다. **개발 셸이 선택하는 JDK**와 **다른 Homebrew 패키지가 의존하는 JDK**는 역할이 다르기 때문이다. Brewfile이 설치된 전체 패키지의 완전한 목록이 아니라면 `brew bundle cleanup`으로 예전 매니저를 정리하는 것도 위험하다. 의존성을 확인한 뒤 제거 대상을 명시적으로 골라야 한다. 버전 파일 호환성·설치·진단 명령은 [devkit mise cheatsheet](../cheatsheets/2026-12-18-mise-reference.md)와 [mise 셸 활성화 문서](https://mise.jdx.dev/shell-setup.html)를 참고한다.
 
 설정 파일을 dotfiles 도구(예: chezmoi)로 복원하고 설치 작업을 별도 스크립트로 실행하면 새 머신에서 선언과 실제 설치를 구분해 재현할 수 있다. 이전 매니저 홈을 치울 때도 모든 파일이 현재 사용자 소유라고 가정해서는 안 된다. 당시 오래된 Ruby gem의 일부가 root 소유여서 보통 권한으로 제거되지 않았다. 이런 경우 먼저 소유자와 내용을 확인하고, 자신의 홈 안에서 **삭제할 범위만 특정**해야 한다. 이주는 “새 명령이 잡힌다”로 끝나지 않고 옛 초기화 블록·중복 shim·잔여 설치본까지 확인하는 과정이다.
 

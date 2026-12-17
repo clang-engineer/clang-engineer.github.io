@@ -177,7 +177,7 @@ AI Agent Ecosystem
 
 이 문서는 공통 개념 분류의 참조점이다. 각 저장소는 목적에 맞는 세부 분류를 유지하되, 동일한 프로젝트의 주목적과 인터페이스를 혼동하지 않는다.
 
-하나의 프로젝트가 여러 역할을 제공할 수 있다. 주목적과 제공 인터페이스를 분리한다. 예를 들어 Context7은 문서 조회 기능을 MCP 또는 네이티브 확장으로 제공하고, RTK는 출력 압축 도구를 런타임 확장으로 연결할 수 있다. 여러 인터페이스를 제공한다는 이유만으로 Bundle로 분류하지 않는다. DuckDB, rg, jq 같은 범용 처리 도구는 에이전트가 호출하더라도 기존 기능 분야에 유지한다. 실제 인기 순위는 [Rankings](https://clang-engineer.github.io/radar/)에서 확인하고, 사용법은 [코딩 에이전트 보조 도구](2026-12-18-coding-agent-tools-reference.md)를 참고한다.
+하나의 프로젝트가 여러 역할을 제공할 수 있다. 주목적과 제공 인터페이스를 분리한다. 예를 들어 Context7은 문서 조회 기능을 MCP 또는 네이티브 확장으로 제공하고, RTK는 출력 압축 도구를 런타임 확장으로 연결할 수 있다. 여러 인터페이스를 제공한다는 이유만으로 Bundle로 분류하지 않는다. DuckDB, rg, jq 같은 범용 처리 도구는 에이전트가 호출하더라도 기존 기능 분야에 유지한다. 실제 인기 순위는 [Rankings](https://clang-engineer.github.io/radar/)에서 확인하고, 사용법은 [코딩 에이전트 보조 도구](../../cheatsheets/2026-12-18-coding-agent-tools-reference.md)를 참고한다.
 
 ## 6. 새 도구를 살펴볼 때
 
@@ -196,4 +196,4 @@ AI Agent Ecosystem
 
 - [도구 관계 지도](2026-12-18-tool-map-reference.md) — 서로 대체·보완하는 도구의 역할
 - [치트시트 작성 원칙](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/docs/CHEATSHEET_GUIDELINES.md) — 한 도구의 기능과 확장 생태계를 압축해 설명하는 방법
-- [Yazi 치트시트](2026-12-18-yazi-reference.md) · [Zsh 치트시트](2026-12-18-zsh-reference.md) — 개별 도구 사례
+- [Yazi 치트시트](../../cheatsheets/2026-12-18-yazi-reference.md) · [Zsh 치트시트](../../cheatsheets/2026-12-18-zsh-reference.md) — 개별 도구 사례

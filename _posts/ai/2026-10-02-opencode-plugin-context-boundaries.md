@@ -11,7 +11,7 @@ pin         : false
 hidden      : false
 ---
 
-> 관련: 제품 선택은 [AI 코딩 도구 지형도](./2026-07-03-ai-coding-tools-landscape.md) · 이동 경험은 [얇은 하네스로 이동한 기록](./2026-09-21-ai-coding-harness-migration.md) · 실행·설정 참조는 [devkit OpenCode 치트시트](../reference/tools/2026-12-18-opencode-reference.md)
+> 관련: 제품 선택은 [AI 코딩 도구 지형도](./2026-07-03-ai-coding-tools-landscape.md) · 이동 경험은 [얇은 하네스로 이동한 기록](./2026-09-21-ai-coding-harness-migration.md) · 실행·설정 참조는 [devkit OpenCode 치트시트](../cheatsheets/2026-12-18-opencode-reference.md)
 
 OpenCode는 기본적인 코딩 에이전트 UX를 제공하면서 Plugin으로 동작을 확장할 수 있는 도구다. 처음에는 이 확장성이 “원하는 화면이나 자동화를 쉽게 붙인다”는 뜻으로 보인다. 그러나 실제로 UI를 조금 바꾸려다 보면 **모델에 보낸 것, 저장한 것, 화면에 그린 것이 같은 데이터는 아니다**라는 경계를 만나게 된다.
 
@@ -104,4 +104,4 @@ OpenCode의 확장성은 완제품 UX를 버리고 전부 직접 만들라는 �
 
 - [OpenCode Plugins](https://opencode.ai/docs/plugins/)
 - [OpenCode Commands](https://opencode.ai/docs/commands/)
-- [devkit OpenCode 치트시트](../reference/tools/2026-12-18-opencode-reference.md)
+- [devkit OpenCode 치트시트](../cheatsheets/2026-12-18-opencode-reference.md)

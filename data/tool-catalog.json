@@ -5813,7 +5813,7 @@
   },
   "cheatsheets": {
     "intro": "도구 자체의 소개를 먼저 읽고, 사용 예시·공식 문서·상세 치트시트로 이어진다. 주제별 문서는 개별 도구와 구분한다.",
-    "source_repo": "https://github.com/clang-engineer/clang-engineer.github.io/tree/main/_posts/reference/tools",
+    "source_repo": "https://github.com/clang-engineer/clang-engineer.github.io/tree/main/_posts/cheatsheets",
     "groups": [
       {
         "title": "에디터 & TUI",
@@ -5833,7 +5833,7 @@
               "label": "Vim — 모드와 편집 문법",
               "url": "https://clang-engineer.github.io/reference/tools/vim/"
             },
-            "file": "_posts/reference/tools/2026-12-18-vim-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-vim-reference.md"
           },
           {
             "slug": "lazyvim",
@@ -5849,7 +5849,7 @@
               "label": "LazyVim — 기능 구성과 확장",
               "url": "https://clang-engineer.github.io/reference/tools/lazyvim/"
             },
-            "file": "_posts/reference/tools/2026-12-18-lazyvim-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-lazyvim-reference.md"
           },
           {
             "slug": "lazygit",
@@ -5866,7 +5866,7 @@
               "label": "LazyGit — Git 상태와 패널 조작",
               "url": "https://clang-engineer.github.io/reference/tools/lazygit/"
             },
-            "file": "_posts/reference/tools/2026-12-18-lazygit-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-lazygit-reference.md"
           },
           {
             "slug": "tmux",
@@ -5887,7 +5887,7 @@
               "label": "tmux — 세션 유지와 화면 분할",
               "url": "https://clang-engineer.github.io/reference/tools/tmux/"
             },
-            "file": "_posts/reference/tools/2026-12-18-tmux-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-tmux-reference.md"
           },
           {
             "slug": "ghostty",
@@ -5903,7 +5903,7 @@
               "label": "Ghostty — 창·탭·분할 구조",
               "url": "https://clang-engineer.github.io/reference/tools/ghostty/"
             },
-            "file": "_posts/reference/tools/2026-12-18-ghostty-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-ghostty-reference.md"
           },
           {
             "slug": "windows-terminal",
@@ -5919,7 +5919,7 @@
               "label": "Windows Terminal — 탭·Pane·Profile",
               "url": "https://clang-engineer.github.io/reference/tools/windows-terminal/"
             },
-            "file": "_posts/reference/tools/2026-12-18-windows-terminal-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-windows-terminal-reference.md"
           },
           {
             "slug": "yazi",
@@ -5936,7 +5936,7 @@
               "label": "Yazi — 파일 탐색과 작업",
               "url": "https://clang-engineer.github.io/reference/tools/yazi/"
             },
-            "file": "_posts/reference/tools/2026-12-18-yazi-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-yazi-reference.md"
           }
         ]
       },
@@ -5961,7 +5961,7 @@
               "label": "Tinty — Scheme·Template·Item·Hook 구조",
               "url": "https://clang-engineer.github.io/reference/tools/tinty/"
             },
-            "file": "_posts/reference/tools/2026-12-18-tinty-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-tinty-reference.md"
           }
         ]
       },
@@ -5983,7 +5983,7 @@
               "label": "Zsh — 입력 편집과 셸 확장",
               "url": "https://clang-engineer.github.io/reference/tools/zsh/"
             },
-            "file": "_posts/reference/tools/2026-12-18-zsh-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-zsh-reference.md"
           },
           {
             "slug": "fish",
@@ -6000,7 +6000,7 @@
               "label": "Fish — 입력 편집과 완성 목록 검색",
               "url": "https://clang-engineer.github.io/reference/tools/fish/"
             },
-            "file": "_posts/reference/tools/2026-12-18-fish-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-fish-reference.md"
           },
           {
             "slug": "nushell",
@@ -6017,7 +6017,7 @@
               "label": "Nushell — 구조화 데이터 파이프라인",
               "url": "https://clang-engineer.github.io/reference/tools/nushell/"
             },
-            "file": "_posts/reference/tools/2026-12-18-nushell-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-nushell-reference.md"
           },
           {
             "slug": "powershell",
@@ -6034,7 +6034,7 @@
               "label": "PowerShell — 객체 파이프라인",
               "url": "https://clang-engineer.github.io/reference/tools/powershell/"
             },
-            "file": "_posts/reference/tools/2026-12-18-powershell-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-powershell-reference.md"
           }
         ]
       },
@@ -6056,7 +6056,7 @@
               "label": "Atuin — 명령 기록과 재사용",
               "url": "https://clang-engineer.github.io/reference/tools/atuin/"
             },
-            "file": "_posts/reference/tools/2026-12-18-atuin-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-atuin-reference.md"
           },
           {
             "slug": "fzf",
@@ -6073,7 +6073,7 @@
               "label": "fzf — 후보 선택 파이프라인",
               "url": "https://clang-engineer.github.io/reference/tools/fzf/"
             },
-            "file": "_posts/reference/tools/2026-12-18-fzf-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-fzf-reference.md"
           },
           {
             "slug": "navi",
@@ -6093,7 +6093,7 @@
               "label": "navi — 인터랙티브 치트시트",
               "url": "https://clang-engineer.github.io/reference/tools/navi/"
             },
-            "file": "_posts/reference/tools/2026-12-18-navi-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-navi-reference.md"
           },
           {
             "slug": "zoxide",
@@ -6110,7 +6110,7 @@
               "label": "zoxide — 방문 기록 기반 이동",
               "url": "https://clang-engineer.github.io/reference/tools/zoxide/"
             },
-            "file": "_posts/reference/tools/2026-12-18-zoxide-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-zoxide-reference.md"
           }
         ]
       },
@@ -6132,7 +6132,7 @@
               "label": "SSH — 인증과 원격 연결",
               "url": "https://clang-engineer.github.io/reference/tools/ssh/"
             },
-            "file": "_posts/reference/tools/2026-12-18-ssh-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-ssh-reference.md"
           },
           {
             "slug": "xxh",
@@ -6152,7 +6152,7 @@
               "label": "xxh — 셸·플러그인 배포와 HOME 격리",
               "url": "https://clang-engineer.github.io/reference/tools/xxh/"
             },
-            "file": "_posts/reference/tools/2026-12-18-xxh-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-xxh-reference.md"
           },
           {
             "slug": "systemd",
@@ -6169,7 +6169,7 @@
               "label": "systemd — 서비스와 타이머",
               "url": "https://clang-engineer.github.io/reference/tools/systemd/"
             },
-            "file": "_posts/reference/tools/2026-12-18-systemd-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-systemd-reference.md"
           },
           {
             "slug": "mole",
@@ -6185,7 +6185,7 @@
               "label": "Mole — 분석·정리와 안전한 미리보기",
               "url": "https://clang-engineer.github.io/reference/tools/mole/"
             },
-            "file": "_posts/reference/tools/2026-12-18-mole-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-mole-reference.md"
           },
           {
             "slug": "localsend",
@@ -6205,7 +6205,7 @@
               "label": "LocalSend — 대상과 전송 문법",
               "url": "https://clang-engineer.github.io/reference/tools/localsend/"
             },
-            "file": "_posts/reference/tools/2026-12-18-localsend-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-localsend-reference.md"
           }
         ]
       },
@@ -6226,7 +6226,7 @@
               "label": "Chrome — macOS 단축키",
               "url": "https://clang-engineer.github.io/reference/tools/chrome/"
             },
-            "file": "_posts/reference/tools/2026-12-18-chrome-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-chrome-reference.md"
           }
         ]
       },
@@ -6247,7 +6247,7 @@
               "label": "AeroSpace — 창 배치와 작업 공간",
               "url": "https://clang-engineer.github.io/reference/tools/aerospace/"
             },
-            "file": "_posts/reference/tools/2026-12-18-aerospace-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-aerospace-reference.md"
           }
         ]
       },
@@ -6268,7 +6268,7 @@
               "label": "Vertica — SQL 세션·스키마·권한·작업 테이블",
               "url": "https://clang-engineer.github.io/reference/tools/vertica/"
             },
-            "file": "_posts/reference/tools/2026-12-18-vertica-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-vertica-reference.md"
           },
           {
             "slug": "elasticsearch",
@@ -6284,13 +6284,13 @@
               "label": "Elasticsearch — 분산 저장과 검색",
               "url": "https://clang-engineer.github.io/reference/tools/elasticsearch/"
             },
-            "file": "_posts/reference/tools/2026-12-18-elasticsearch-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-elasticsearch-reference.md"
           },
           {
             "slug": "logstash",
             "name": "Logstash",
             "desc": "이벤트 입력·필터·출력과 파이프라인 운영",
-            "file": "_posts/reference/tools/2026-12-18-logstash-reference.md",
+            "file": "_posts/cheatsheets/2026-12-18-logstash-reference.md",
             "official": [],
             "custom": {
               "label": "Logstash — 이벤트 수집과 변환",
@@ -6301,7 +6301,7 @@
             "slug": "kibana",
             "name": "Kibana",
             "desc": "Data View·Discover·Lens·Dashboard와 KQL",
-            "file": "_posts/reference/tools/2026-12-18-kibana-reference.md",
+            "file": "_posts/cheatsheets/2026-12-18-kibana-reference.md",
             "official": [],
             "custom": {
               "label": "Kibana — 데이터 탐색과 시각화",
@@ -6322,7 +6322,7 @@
               "label": "Harlequin — 터미널 SQL IDE와 Adapter",
               "url": "https://clang-engineer.github.io/reference/tools/harlequin/"
             },
-            "file": "_posts/reference/tools/2026-12-18-harlequin-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-harlequin-reference.md"
           }
         ]
       },
@@ -6344,7 +6344,7 @@
               "label": "Git — 변경 기록과 이력",
               "url": "https://clang-engineer.github.io/reference/tools/git/"
             },
-            "file": "_posts/reference/tools/2026-12-18-git-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-git-reference.md"
           },
           {
             "slug": "gh",
@@ -6361,7 +6361,7 @@
               "label": "gh — 저장소 브라우저·PR·Actions",
               "url": "https://clang-engineer.github.io/reference/tools/gh/"
             },
-            "file": "_posts/reference/tools/2026-12-18-gh-reference.md",
+            "file": "_posts/cheatsheets/2026-12-18-gh-reference.md",
             "tool_id": "github-cli"
           },
           {
@@ -6379,7 +6379,7 @@
               "label": "Jujutsu — 변경과 리비전",
               "url": "https://clang-engineer.github.io/reference/tools/jj/"
             },
-            "file": "_posts/reference/tools/2026-12-18-jj-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-jj-reference.md"
           },
           {
             "slug": "chezmoi",
@@ -6396,7 +6396,7 @@
               "label": "chezmoi — 설정 파일 상태 관리",
               "url": "https://clang-engineer.github.io/reference/tools/chezmoi/"
             },
-            "file": "_posts/reference/tools/2026-12-18-chezmoi-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-chezmoi-reference.md"
           }
         ]
       },
@@ -6418,7 +6418,7 @@
               "label": "age — 파일 전체 암호화",
               "url": "https://clang-engineer.github.io/reference/tools/age/"
             },
-            "file": "_posts/reference/tools/2026-12-18-age-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-age-reference.md"
           },
           {
             "slug": "sops",
@@ -6435,7 +6435,7 @@
               "label": "SOPS — 암호화와 키 관리",
               "url": "https://clang-engineer.github.io/reference/tools/sops/"
             },
-            "file": "_posts/reference/tools/2026-12-18-sops-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-sops-reference.md"
           }
         ]
       },
@@ -6457,7 +6457,7 @@
               "label": "mise — 런타임 버전과 실행 환경",
               "url": "https://clang-engineer.github.io/reference/tools/mise/"
             },
-            "file": "_posts/reference/tools/2026-12-18-mise-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-mise-reference.md"
           },
           {
             "slug": "uv",
@@ -6474,7 +6474,7 @@
               "label": "uv — Python 의존성과 실행 환경",
               "url": "https://clang-engineer.github.io/reference/tools/uv/"
             },
-            "file": "_posts/reference/tools/2026-12-18-uv-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-uv-reference.md"
           },
           {
             "slug": "taskwarrior",
@@ -6491,7 +6491,7 @@
               "label": "Taskwarrior — 작업 상태와 필터",
               "url": "https://clang-engineer.github.io/reference/tools/taskwarrior/"
             },
-            "file": "_posts/reference/tools/2026-12-18-taskwarrior-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-taskwarrior-reference.md"
           },
           {
             "slug": "claude-code",
@@ -6507,7 +6507,7 @@
               "label": "Claude Code — 에이전트 작업과 도구",
               "url": "https://clang-engineer.github.io/reference/tools/claude-code/"
             },
-            "file": "_posts/reference/tools/2026-12-18-claude-code-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-claude-code-reference.md"
           },
           {
             "slug": "opencode",
@@ -6523,7 +6523,7 @@
               "label": "OpenCode — 에이전트 구성과 실행",
               "url": "https://clang-engineer.github.io/reference/tools/opencode/"
             },
-            "file": "_posts/reference/tools/2026-12-18-opencode-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-opencode-reference.md"
           },
           {
             "slug": "omp",
@@ -6539,7 +6539,7 @@
               "label": "OMP — 실행·계획·승인",
               "url": "https://clang-engineer.github.io/reference/tools/omp/"
             },
-            "file": "_posts/reference/tools/2026-12-18-omp-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-omp-reference.md"
           }
         ]
       },
@@ -6561,7 +6561,7 @@
               "label": "ripgrep — 검색 범위와 패턴",
               "url": "https://clang-engineer.github.io/reference/tools/rg/"
             },
-            "file": "_posts/reference/tools/2026-12-18-rg-reference.md",
+            "file": "_posts/cheatsheets/2026-12-18-rg-reference.md",
             "tool_id": "ripgrep"
           },
           {
@@ -6579,7 +6579,7 @@
               "label": "HTTPie — HTTP 요청 구성",
               "url": "https://clang-engineer.github.io/reference/tools/httpie/"
             },
-            "file": "_posts/reference/tools/2026-12-18-httpie-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-httpie-reference.md"
           },
           {
             "slug": "just",
@@ -6596,7 +6596,7 @@
               "label": "just — 레시피와 실행 흐름",
               "url": "https://clang-engineer.github.io/reference/tools/just/"
             },
-            "file": "_posts/reference/tools/2026-12-18-just-reference.md"
+            "file": "_posts/cheatsheets/2026-12-18-just-reference.md"
           }
         ]
       }
@@ -6611,7 +6611,7 @@
           "label": "코딩 에이전트 보조 도구 — 사용법",
           "url": "https://clang-engineer.github.io/reference/tools/coding-agent-tools/"
         },
-        "file": "_posts/reference/tools/2026-12-18-coding-agent-tools-reference.md",
+        "file": "_posts/cheatsheets/2026-12-18-coding-agent-tools-reference.md",
         "kind": "guide",
         "related_tools": []
       },
@@ -6629,7 +6629,7 @@
           "label": "Shell — 명령 실행과 작업 제어",
           "url": "https://clang-engineer.github.io/reference/tools/shell/"
         },
-        "file": "_posts/reference/tools/2026-12-18-shell-reference.md",
+        "file": "_posts/cheatsheets/2026-12-18-shell-reference.md",
         "kind": "guide",
         "related_tools": [
           "bash",
@@ -6670,7 +6670,7 @@
           "label": "Font Awesome — 아이콘 계층과 선택",
           "url": "https://clang-engineer.github.io/reference/tools/font-awesome/"
         },
-        "file": "_posts/reference/tools/2026-12-18-font-awesome-reference.md",
+        "file": "_posts/cheatsheets/2026-12-18-font-awesome-reference.md",
         "kind": "guide",
         "related_tools": []
       },

@@ -39,7 +39,7 @@ bash -c 'cd /'
 pwd
 ```
 
-앞뒤 `pwd` 결과가 같은 이유는 자식의 작업 디렉터리 변경이 부모로 전파되지 않기 때문이다. 이는 [zoxide가 실행 파일 외에 `z` 함수도 등록하는 이유](../reference/tools/2026-12-18-zoxide-reference.md)와 연결된다.
+앞뒤 `pwd` 결과가 같은 이유는 자식의 작업 디렉터리 변경이 부모로 전파되지 않기 때문이다. 이는 [zoxide가 실행 파일 외에 `z` 함수도 등록하는 이유](../cheatsheets/2026-12-18-zoxide-reference.md)와 연결된다.
 
 ### 셸을 바꿔도 Git은 그대로 쓸 수 있다
 

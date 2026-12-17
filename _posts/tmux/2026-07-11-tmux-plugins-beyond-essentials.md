@@ -14,10 +14,10 @@ redirect_from:
 
 tmux 플러그인은 많이 설치하는 것보다 **반복해서 불편한 일을 하나씩 줄이는 것**이 중요하다. 기본 설정을 묶어 받고 싶은지, 재시작 뒤 작업 배치를 복원하고 싶은지, 화면의 경로를 집어내고 싶은지부터 나눈다. 같은 `fzf`를 쓰더라도 출력 문자열을 고르는 도구와 세션을 관리하는 도구는 해결하는 문제가 다르다.
 
-> 이 글은 [tmux 로드맵](./2026-06-16-00-tmux-roadmap.md)의 플러그인 선택 구간이다. TPM과 기본 플러그인의 역할부터 대안·중복까지 여기서 함께 다룬다. 설치·옵션·재사용할 `.tmux.conf` 예시의 정본은 [devkit tmux 치트시트](../reference/tools/2026-12-18-tmux-reference.md), 직접 만드는 방법은 [tmux 플러그인은 어떻게 만드나](./2026-07-09-tmux-plugin-authoring.md)에 둔다.
+> 이 글은 [tmux 로드맵](./2026-06-16-00-tmux-roadmap.md)의 플러그인 선택 구간이다. TPM과 기본 플러그인의 역할부터 대안·중복까지 여기서 함께 다룬다. 설치·옵션·재사용할 `.tmux.conf` 예시의 정본은 [devkit tmux 치트시트](../cheatsheets/2026-12-18-tmux-reference.md), 직접 만드는 방법은 [tmux 플러그인은 어떻게 만드나](./2026-07-09-tmux-plugin-authoring.md)에 둔다.
 {: .prompt-tip }
 
-**설치한 뒤에는 작업에서 출발한다.** 출력의 해시를 명령에 넣거나, 서버가 실행 중인 Pane을 찾거나, 선택한 경로를 열고 실패한 출력을 저장하는 순서는 [devkit의 플러그인 사용 흐름](../reference/tools/2026-12-18-tmux-reference.md)에 모았다. extrakto·tmux-fzf·tmux-vim-copy·tmux-open·tmux-logging의 진입 키와 팝업·Copy Mode 안의 조작을 구분하며, 이 글은 어떤 도구를 남길지에 집중한다.
+**설치한 뒤에는 작업에서 출발한다.** 출력의 해시를 명령에 넣거나, 서버가 실행 중인 Pane을 찾거나, 선택한 경로를 열고 실패한 출력을 저장하는 순서는 [devkit의 플러그인 사용 흐름](../cheatsheets/2026-12-18-tmux-reference.md)에 모았다. extrakto·tmux-fzf·tmux-vim-copy·tmux-open·tmux-logging의 진입 키와 팝업·Copy Mode 안의 조작을 구분하며, 이 글은 어떤 도구를 남길지에 집중한다.
 
 ## 한눈에 — 어떤 불편을 줄이나
 
@@ -319,7 +319,7 @@ sesh는 `sesh connect ~/projects/api`처럼 목적지를 지정하거나, `sesh 
 - **[tmuxinator](https://github.com/tmuxinator/tmuxinator): 작업 환경의 설계도.** YAML에 프로젝트 경로, 윈도우·pane 배치와 실행 명령을 정의한다. 예를 들어 프로젝트를 시작할 때 편집기·개발 서버·로그용 윈도우를 함께 띄운다. sessionx는 이 프로젝트 정의를 골라 실행하는 진입점이 될 수 있다. 실행 중 상태를 되살리는 resurrect와는 다르고, sesh의 시작 명령·윈도우 구성과는 일부 겹친다.
 - **[fzf-marks](https://github.com/urbainvaes/fzf-marks): 디렉터리 즐겨찾기.** 사용자가 이름과 경로를 직접 등록하고 fzf로 찾아 이동하는 셸 플러그인이다. zoxide가 방문 이력을 바탕으로 경로를 추천한다면, fzf-marks는 명시적으로 저장한 즐겨찾기를 읽는다. sessionx는 이 목록을 세션 생성·접속 대상으로 활용할 수 있다.
 
-고정된 복잡한 작업 배치를 반복해서 띄워야 한다면 tmuxinator를, 방문 이력과 별개로 이름 붙인 디렉터리 목록을 관리해야 한다면 fzf-marks를 검토한다. **sesh와 zoxide만으로 프로젝트 진입이 충분하다면 추가할 필요는 없다.** sessionx의 설치·키·옵션은 [devkit tmux 치트시트](../reference/tools/2026-12-18-tmux-reference.md)에 맡기고, 여기서는 도구를 더할 이유와 중복을 구분한다.
+고정된 복잡한 작업 배치를 반복해서 띄워야 한다면 tmuxinator를, 방문 이력과 별개로 이름 붙인 디렉터리 목록을 관리해야 한다면 fzf-marks를 검토한다. **sesh와 zoxide만으로 프로젝트 진입이 충분하다면 추가할 필요는 없다.** sessionx의 설치·키·옵션은 [devkit tmux 치트시트](../cheatsheets/2026-12-18-tmux-reference.md)에 맡기고, 여기서는 도구를 더할 이유와 중복을 구분한다.
 
 ### 개발 이력도 기능 중복과 별도로 본다
 
@@ -341,6 +341,6 @@ sesh의 [v2.34.0 릴리스](https://github.com/joshmedeski/sesh/releases/tag/v2.
 - 이 글의 구성에서는 **프로젝트 진입은 sesh, tmux 객체 전반의 관리는 tmux-fzf**에 맡기고 sessionx는 제외한다. 이미 익숙한 선택기가 충분하다면 이 조합을 그대로 따라 할 필요도 없다.
 - 고정 작업 배치의 선언형 생성, 실행 중 배치의 저장·복원, 프로젝트 사이의 빠른 전환은 서로 다른 요구다. 이름이 비슷한 도구보다 미해결 작업을 기준으로 선택한다.
 
-**범용 최종 `.tmux.conf`와 옵션 표는 [devkit tmux 치트시트](../reference/tools/2026-12-18-tmux-reference.md)를 정본으로 둔다.** 이 글의 예제를 모두 합치는 것이 권장 설정은 아니다. 테마와 continuum의 로드 순서, 기존 키와의 충돌, OMT의 TPM 연동처럼 실제로 선택한 조합에 필요한 조건만 적용한다.
+**범용 최종 `.tmux.conf`와 옵션 표는 [devkit tmux 치트시트](../cheatsheets/2026-12-18-tmux-reference.md)를 정본으로 둔다.** 이 글의 예제를 모두 합치는 것이 권장 설정은 아니다. 테마와 continuum의 로드 순서, 기존 키와의 충돌, OMT의 TPM 연동처럼 실제로 선택한 조합에 필요한 조건만 적용한다.
 
 더 찾고 싶다면 [awesome-tmux](https://github.com/rothgar/awesome-tmux)에서 플러그인·설정·아티클을 탐색할 수 있다. 기본 플러그인 여럿은 [`tmux-plugins`](https://github.com/tmux-plugins) 조직에 모여 있지만 tmux 본체와 동일한 지원 범위를 뜻하지는 않는다. 프로젝트별 생성·전환은 [sesh 글](./2026-07-12-sesh-tmux-session-picker.md), 고정 레이아웃 재현은 [부트스트랩 글](./2026-02-21-tmux-bootstrap.md)로 이어진다.

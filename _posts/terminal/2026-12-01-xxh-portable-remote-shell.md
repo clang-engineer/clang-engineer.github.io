@@ -147,7 +147,7 @@ dotfiles 저장소
 xxh myhost +s fish
 ```
 
-설치·패키지 관리·설정 파일·원격 재배포 옵션은 [Devkit의 xxh 치트시트](../reference/tools/2026-12-18-xxh-reference.md)에 정리했다. 플러그인 탐색은 [Devkit 자료 카탈로그](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/data/tool-catalog.json)와 [Radar](https://clang-engineer.github.io/radar/)에서 이어갈 수 있다.
+설치·패키지 관리·설정 파일·원격 재배포 옵션은 [Devkit의 xxh 치트시트](../cheatsheets/2026-12-18-xxh-reference.md)에 정리했다. 플러그인 탐색은 [Devkit 자료 카탈로그](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/data/tool-catalog.json)와 [Radar](https://clang-engineer.github.io/radar/)에서 이어갈 수 있다.
 
 직접 작성한 다운로드 스크립트를 xxh 패키지로 등록하고 갱신하는 방법은 [로컬 Prerun 개발과 셸별 설정 책임 분리](2026-12-02-xxh-prerun-shell-plugin-architecture.md)에서 이어서 설명한다.
 

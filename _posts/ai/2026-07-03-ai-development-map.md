@@ -99,7 +99,7 @@ Claude Code 관련 글은 명령을 외우는 순서가 아니라 **어떤 정�
 별도 세션의 협업     → 작업 경계·상태 전달·명시적 통합
 ```
 
-명령·키·설정 파일의 빠른 참조는 [devkit Claude Code 치트시트](../reference/tools/2026-12-18-claude-code-reference.md)에서 관리한다. 블로그에는 선택 이유·작업 경계·적용 경험을 남긴다.
+명령·키·설정 파일의 빠른 참조는 [devkit Claude Code 치트시트](../cheatsheets/2026-12-18-claude-code-reference.md)에서 관리한다. 블로그에는 선택 이유·작업 경계·적용 경험을 남긴다.
 
 ## 4. 외부 연결 — MCP
 
@@ -131,7 +131,7 @@ API를 쓰는 앱에서는 요청·응답 계약, 세션 상태, Tool Loop, 실�
 
 생성 모델도 분류할 수 있다. 판단 모델은 다른 기능을 추가한다기보다, 반복 판단의 출력 계약·확률 품질·비용을 별도로 다루는 선택이다. 높은 confidence나 큰 effort가 실제 검증을 대체하지 않는다.
 
-모델·추론 강도의 공통 선택 기준과 제공사별 차이는 [AI 모델과 추론 레벨](./2026-11-18-ai-models-reasoning-levels.md)에서 다룬다. OMP의 단계·전환·역할별 설정은 [추론 강도 치트시트](../reference/tools/2026-12-18-omp-reference.md#추론-강도)를 참조한다.
+모델·추론 강도의 공통 선택 기준과 제공사별 차이는 [AI 모델과 추론 레벨](./2026-11-18-ai-models-reasoning-levels.md)에서 다룬다. OMP의 단계·전환·역할별 설정은 [추론 강도 치트시트](../cheatsheets/2026-12-18-omp-reference.md#추론-강도)를 참조한다.
 
 ## 6. 제품 표면과 운영 경험
 

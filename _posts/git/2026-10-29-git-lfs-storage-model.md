@@ -152,7 +152,7 @@ Git LFS를 이해할 때 기억할 관계는 하나다.
 ## 관련 글과 공식 자료
 
 - [Git과 GitHub가 알아보는 특별한 파일들](2026-10-01-git-github-special-files.md): `.gitattributes`와 다른 설정 파일의 역할
-- [Git 개념 지도 — devkit](../reference/tools/2026-12-18-git-reference.md): 상태·참조·이력의 전체 좌표
+- [Git 개념 지도 — devkit](../cheatsheets/2026-12-18-git-reference.md): 상태·참조·이력의 전체 좌표
 - [Git LFS Specification](https://github.com/git-lfs/git-lfs/blob/main/docs/spec.md): 포인터 형식과 clean/smudge 동작
 - [About Git Large File Storage](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage): GitHub의 저장 방식과 소스 압축 파일 설정
 - [Git Large File Storage billing](https://docs.github.com/en/billing/concepts/product-billing/git-lfs): 저장 공간·다운로드 전송량 계산

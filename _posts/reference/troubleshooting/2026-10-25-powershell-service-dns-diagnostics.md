@@ -109,4 +109,4 @@ Find-NetRoute -RemoteIPAddress 203.0.113.42                          # 목적지
 
 ## 관련 문서
 
-- [PowerShell 개념·명령 체계](../tools/2026-12-18-powershell-reference.md)
+- [PowerShell 개념·명령 체계](../../cheatsheets/2026-12-18-powershell-reference.md)

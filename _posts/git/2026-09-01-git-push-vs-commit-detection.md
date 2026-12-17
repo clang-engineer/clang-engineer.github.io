@@ -263,4 +263,4 @@ behind
 
 ## 참고
 
-- [cheatsheet — git](../reference/tools/2026-12-18-git-reference.md) — Git 명령어 빠른 참조
+- [cheatsheet — git](../cheatsheets/2026-12-18-git-reference.md) — Git 명령어 빠른 참조

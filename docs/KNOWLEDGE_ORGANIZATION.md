@@ -359,6 +359,10 @@ YYYY-MM-DD-<subject>-<specific-topic>.md
 
 `basics`, `guide`, `tips` 같은 역할어는 보조적으로 사용할 수 있지만, 그것만으로 실제 주제를 대신하지 않는다.
 
+### Cheatsheets는 전용 폴더에 모은다
+
+도구별 압축 레퍼런스는 `_posts/cheatsheets/`에 한 단계로 모은다. 도구 목적별 하위 폴더를 만들지 않으며, 도구 비교·생태계 지도·실전 사용 기록은 해당 글의 기존 영역에 둔다. 작성 기준은 [Cheatsheet 작성 원칙](CHEATSHEET_GUIDELINES.md)을 따른다.
+
 ### Reference는 핵심 개념과 분리된 실용 지식 영역으로 둔다
 
 `_posts/`의 일반 영역은 Roadmap 포함 여부와 무관하게 **핵심 개념·주제 자체를 설명하는 문서 영역**으로 본다.
@@ -371,6 +375,7 @@ _posts/
 ├─ gradle/
 ├─ terminal/
 ├─ program-execution/
+├─ cheatsheets/
 └─ reference/
    ├─ troubleshooting/
    ├─ code-quality/
@@ -397,7 +402,7 @@ _posts/
 - `troubleshooting/` — 증상·진단·원인·해결을 추적한 기록
 - `code-quality/` — 정적 분석, 리팩터링 후보, 품질 관리 관련 기록
 - `open-source/` — Contribution, PR, Adapter 개발 등 오픈소스 활동 기록
-- `tools/` — 독립 Roadmap까지 필요하지 않은 도구 중심 자료
+- `tools/` — 치트시트 이외의 도구 비교·생태계 지도·도구 중심 자료
 - `blog/` — Jekyll/Chirpy 등 블로그 자체의 운영·구성 관련 자료
 
 새 분류는 실제로 여러 문서를 묶는 재사용 가능한 성격이 생겼을 때만 추가한다. `misc/`, `etc/`처럼 기준이 불명확한 임시 분류는 만들지 않는다.

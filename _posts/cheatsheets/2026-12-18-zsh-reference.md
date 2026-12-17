@@ -8,7 +8,7 @@ permalink: "/reference/tools/zsh/"
 render_with_liquid: false
 ---
 
-> Zsh **고유** 기능 중심. 스크립트·job 제어의 Bash 기준 예제는 [shell.md](2026-12-18-shell-reference.md), 프로세스 조회 명령은 [CLI 도구 발견 지도](2026-12-18-tools-dictionary-reference.md) 참고. Bash 예제를 옮길 때는 배열·파라미터 확장 차이를 확인한다.
+> Zsh **고유** 기능 중심. 스크립트·job 제어의 Bash 기준 예제는 [shell.md](2026-12-18-shell-reference.md), 프로세스 조회 명령은 [CLI 도구 발견 지도](../reference/tools/2026-12-18-tools-dictionary-reference.md) 참고. Bash 예제를 옮길 때는 배열·파라미터 확장 차이를 확인한다.
 
 ## 세 가지 역할부터 구분
 
@@ -253,7 +253,7 @@ ZLE·Glob·Completion은 Zsh 내장 기능이고, 아래는 이를 보완하는 
 | Awesome | [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) | 확장·테마 큐레이션 |
 | Integration | [fzf](https://github.com/junegunn/fzf), [zoxide](https://github.com/ajeetdsouza/zoxide) | 검색·디렉터리 이동 연동 |
 
-Plugin Manager와 Framework는 역할이 겹칠 수 있으며, 함께 설치해야 하는 필수 구성은 아니다. Starship은 여러 셸에서 사용할 수 있는 프롬프트다. 실제 로딩·개인 설정은 dotfiles에 맡긴다. [확장 생태계 탐색 지도](2026-12-18-tool-ecosystem-reference.md) 참고.
+Plugin Manager와 Framework는 역할이 겹칠 수 있으며, 함께 설치해야 하는 필수 구성은 아니다. Starship은 여러 셸에서 사용할 수 있는 프롬프트다. 실제 로딩·개인 설정은 dotfiles에 맡긴다. [확장 생태계 탐색 지도](../reference/tools/2026-12-18-tool-ecosystem-reference.md) 참고.
 
 ## 참고
 

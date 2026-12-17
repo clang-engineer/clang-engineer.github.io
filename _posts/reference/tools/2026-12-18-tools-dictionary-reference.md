@@ -116,10 +116,10 @@ Gemini CLI의 공식 안내(2026-11-23 확인)는 기업 Code Assist 워크플�
 
 ## 어디에서 더 배우는가
 
-- [Shell](2026-12-18-shell-reference.md) / [Zsh](2026-12-18-zsh-reference.md) / [Fish](2026-12-18-fish-reference.md) / [Nushell](2026-12-18-nushell-reference.md) / [PowerShell](2026-12-18-powershell-reference.md): 명령 해석·확장·파이프라인
-- [fzf](2026-12-18-fzf-reference.md) / [zoxide](2026-12-18-zoxide-reference.md) / [Atuin](2026-12-18-atuin-reference.md): 탐색·선택·이력
-- [Git](2026-12-18-git-reference.md) / [gh](2026-12-18-gh-reference.md) / [jj](2026-12-18-jj-reference.md) / [git-delta](https://github.com/dandavison/delta): 로컬 변경·GitHub 협업·출력
-- [uv](2026-12-18-uv-reference.md) / [mise](2026-12-18-mise-reference.md) / [chezmoi](2026-12-18-chezmoi-reference.md) / [SOPS](2026-12-18-sops-reference.md): 환경 재현
-- [systemd](2026-12-18-systemd-reference.md) / [SSH](2026-12-18-ssh-reference.md): 운영·접속·도구 선택
+- [Shell](../../cheatsheets/2026-12-18-shell-reference.md) / [Zsh](../../cheatsheets/2026-12-18-zsh-reference.md) / [Fish](../../cheatsheets/2026-12-18-fish-reference.md) / [Nushell](../../cheatsheets/2026-12-18-nushell-reference.md) / [PowerShell](../../cheatsheets/2026-12-18-powershell-reference.md): 명령 해석·확장·파이프라인
+- [fzf](../../cheatsheets/2026-12-18-fzf-reference.md) / [zoxide](../../cheatsheets/2026-12-18-zoxide-reference.md) / [Atuin](../../cheatsheets/2026-12-18-atuin-reference.md): 탐색·선택·이력
+- [Git](../../cheatsheets/2026-12-18-git-reference.md) / [gh](../../cheatsheets/2026-12-18-gh-reference.md) / [jj](../../cheatsheets/2026-12-18-jj-reference.md) / [git-delta](https://github.com/dandavison/delta): 로컬 변경·GitHub 협업·출력
+- [uv](../../cheatsheets/2026-12-18-uv-reference.md) / [mise](../../cheatsheets/2026-12-18-mise-reference.md) / [chezmoi](../../cheatsheets/2026-12-18-chezmoi-reference.md) / [SOPS](../../cheatsheets/2026-12-18-sops-reference.md): 환경 재현
+- [systemd](../../cheatsheets/2026-12-18-systemd-reference.md) / [SSH](../../cheatsheets/2026-12-18-ssh-reference.md): 운영·접속·도구 선택
 
 개별 명령의 빠른 예시는 `tldr <command>`로 찾고, 정확한 인자·옵션은 `<command> --help`, `man <command>` 또는 공식 문서로 확인한다. [tealdeer](https://github.com/tealdeer-rs/tealdeer)는 지도에 등록한 `tldr` 클라이언트이며 [tldr-pages](https://github.com/tldr-pages/tldr)는 예제 자료 원본이다.

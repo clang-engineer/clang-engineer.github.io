@@ -128,4 +128,4 @@ git update-index --chmod=+x gradlew
 
 `chmod`는 현재 환경을 고치고, `git update-index --chmod=+x`는 그 실행 권한을 저장소의 다음 커밋에 남긴다. Git 명령과 Gradle 명령을 따로 외우기보다, **파일 시스템의 권한과 Git이 기록하는 파일 모드는 서로 다른 층**이라는 점을 기억하면 원인을 빠르게 좁힐 수 있다.
 
-반복해서 찾는 Git 명령과 복구 흐름은 [devkit Git Cheatsheet](../tools/2026-12-18-git-reference.md)에서 함께 확인할 수 있다.
+반복해서 찾는 Git 명령과 복구 흐름은 [devkit Git Cheatsheet](../../cheatsheets/2026-12-18-git-reference.md)에서 함께 확인할 수 있다.

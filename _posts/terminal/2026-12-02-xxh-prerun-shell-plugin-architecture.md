@@ -285,4 +285,4 @@ Fish의 Ctrl+T는 파싱한 디렉터리와 FZF_FILE_ROOT 전달에 의존하므
 - [Bash 초기화 코드](https://github.com/xxh/xxh-shell-bash/blob/master/bashrc)
 - [Zsh 실행 코드](https://github.com/xxh/xxh-shell-zsh/blob/master/zsh.sh)
 - [공식 Prerun 제작 템플릿](https://github.com/xxh/cookiecutter-xxh-plugin-prerun)
-- [xxh 치트시트](../reference/tools/2026-12-18-xxh-reference.md)
+- [xxh 치트시트](../cheatsheets/2026-12-18-xxh-reference.md)

@@ -268,4 +268,4 @@ Conventional Commits
 ## 참고
 
 - [Conventional Commits 1.0.0](https://www.conventionalcommits.org/ko/v1.0.0/)
-- [cheatsheet — git](../reference/tools/2026-12-18-git-reference.md) — Git 명령어 빠른 참조
+- [cheatsheet — git](../cheatsheets/2026-12-18-git-reference.md) — Git 명령어 빠른 참조

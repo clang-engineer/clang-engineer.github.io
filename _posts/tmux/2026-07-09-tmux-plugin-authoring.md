@@ -9,7 +9,7 @@ pin         : false
 hidden      : false
 ---
 
-> 이 글은 **플러그인을 직접 만드는 법**이다. 기존 플러그인을 고르는 기준은 [tmux 플러그인, 무엇을 더하고 무엇을 빼나](./2026-07-11-tmux-plugins-beyond-essentials.md), TPM 설치·설정은 [devkit tmux 치트시트](../reference/tools/2026-12-18-tmux-reference.md)에 있다. 입문부터 자동화까지 전체 관계는 [tmux 로드맵](./2026-06-16-00-tmux-roadmap.md)에서 확인한다.
+> 이 글은 **플러그인을 직접 만드는 법**이다. 기존 플러그인을 고르는 기준은 [tmux 플러그인, 무엇을 더하고 무엇을 빼나](./2026-07-11-tmux-plugins-beyond-essentials.md), TPM 설치·설정은 [devkit tmux 치트시트](../cheatsheets/2026-12-18-tmux-reference.md)에 있다. 입문부터 자동화까지 전체 관계는 [tmux 로드맵](./2026-06-16-00-tmux-roadmap.md)에서 확인한다.
 {: .prompt-tip }
 
 ## 핵심 한 줄

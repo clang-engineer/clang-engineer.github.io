@@ -157,7 +157,7 @@ show_hidden = true
 | Awesome | [awesome-yazi](https://github.com/AnirudhG07/awesome-yazi) | 커뮤니티 프로젝트 큐레이션 |
 | Integration | [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) | Neovim 연동 |
 
-대표적인 발견 경로만 기록한다. 전체 플러그인 목록이나 개인 설치 설정은 복제하지 않는다. [확장 생태계 탐색 지도](2026-12-18-tool-ecosystem-reference.md) 참고.
+대표적인 발견 경로만 기록한다. 전체 플러그인 목록이나 개인 설치 설정은 복제하지 않는다. [확장 생태계 탐색 지도](../reference/tools/2026-12-18-tool-ecosystem-reference.md) 참고.
 
 ### 기타
 

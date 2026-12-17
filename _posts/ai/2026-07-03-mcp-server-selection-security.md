@@ -116,4 +116,4 @@ claude mcp add --transport http --scope user example https://mcp.example.com/mcp
 
 ---
 
-정리하면 — 등록 명령보다 먼저 **어떤 기능이 부족하고 누가 무엇에 접근할지**를 결정한다. 스코프·전송·신뢰를 함께 판단하고, 반복 CLI 참조는 [devkit Claude Code 치트시트](../reference/tools/2026-12-18-claude-code-reference.md), 현재 등록·인증 계약은 [Claude Code MCP 문서](https://code.claude.com/docs/en/mcp)에서 확인한다. 개념 복습은 [MCP 개념 정리](./2025-10-23-mcp.md), 의미 기반 코드 검색 서버 하나를 제대로 세팅하는 흐름은 [Serena 연결 경계](./2025-11-07-serena-mcp-client-integration.md). 전체 경로는 [AI 개발 지형](./2026-07-03-ai-development-map.md).
+정리하면 — 등록 명령보다 먼저 **어떤 기능이 부족하고 누가 무엇에 접근할지**를 결정한다. 스코프·전송·신뢰를 함께 판단하고, 반복 CLI 참조는 [devkit Claude Code 치트시트](../cheatsheets/2026-12-18-claude-code-reference.md), 현재 등록·인증 계약은 [Claude Code MCP 문서](https://code.claude.com/docs/en/mcp)에서 확인한다. 개념 복습은 [MCP 개념 정리](./2025-10-23-mcp.md), 의미 기반 코드 검색 서버 하나를 제대로 세팅하는 흐름은 [Serena 연결 경계](./2025-11-07-serena-mcp-client-integration.md). 전체 경로는 [AI 개발 지형](./2026-07-03-ai-development-map.md).

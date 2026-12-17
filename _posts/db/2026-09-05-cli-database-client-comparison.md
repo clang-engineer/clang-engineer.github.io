@@ -218,4 +218,4 @@ Harlequin
 ## 관련 글
 
 - [Harlequin용 Vertica ODBC 어댑터를 만들어 PyPI에 배포하기](../reference/open-source/2026-08-31-harlequin-vertica-odbc-adapter.md) - 범용 ODBC에서 발생한 Vertica Data Catalog 문제와 전용 어댑터 구현 과정
-- [Harlequin Cheatsheet](../reference/tools/2026-12-18-harlequin-reference.md) - profile·keymap·기본 사용법
+- [Harlequin Cheatsheet](../cheatsheets/2026-12-18-harlequin-reference.md) - profile·keymap·기본 사용법
