@@ -85,4 +85,4 @@ git worktree add -b feature/b ../project-b main
 
 핵심은 “다른 작업 내용을 볼 수 있나?”에 대한 답을 둘로 나누는 것이다. **commit은 같은 저장소에서 볼 수 있지만, 미커밋 작업 파일은 각 worktree에 남는다.**
 
-명령·옵션을 다시 찾아볼 때는 [Git 개념 지도](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/git.md)와 [Git worktree 공식 문서](https://git-scm.com/docs/git-worktree)를 참고한다.
+명령·옵션을 다시 찾아볼 때는 [Git 개념 지도](../reference/tools/2026-12-18-git-reference.md)와 [Git worktree 공식 문서](https://git-scm.com/docs/git-worktree)를 참고한다.

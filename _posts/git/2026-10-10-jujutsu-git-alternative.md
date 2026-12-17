@@ -11,7 +11,7 @@ hidden      : false
 
 Git은 파일의 버전을 저장하는 도구만은 아니다. **Working Tree, Index, Commit, Branch, HEAD**를 조합해 어떤 변경을 역사로 남길지 제어하는 인터페이스이기도 하다. Jujutsu(명령어 `jj`)는 같은 문제를 **change와 revision, 자동 스냅샷, 다시 쓸 수 있는 이력**이라는 다른 작업 모델로 다룬다.
 
-이 글은 Git을 버려야 한다는 주장이 아니라, *왜 Git과 다른 모델이 가능한지* 이해하기 위한 비교다. 기본 명령은 [Devkit jj 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/jj.md)에 따로 둔다.
+이 글은 Git을 버려야 한다는 주장이 아니라, *왜 Git과 다른 모델이 가능한지* 이해하기 위한 비교다. 기본 명령은 [Devkit jj 치트시트](../reference/tools/2026-12-18-jj-reference.md)에 따로 둔다.
 
 ## 먼저 구분할 세 레이어
 
@@ -154,5 +154,5 @@ TUI              jjui (선택)
 
 - [Git 로드맵]({% post_url git/2026-10-01-git-roadmap %}) — Git의 기본 상태·이력 모델
 - [VCS Map](../reference/tools/2026-10-05-vcs-map.md) — SVN, Git, Jujutsu 및 TUI의 레이어
-- [Devkit jj 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/jj.md) — 기본 명령과 실험 루틴
+- [Devkit jj 치트시트](../reference/tools/2026-12-18-jj-reference.md) — 기본 명령과 실험 루틴
 - [Jujutsu 공식 문서](https://docs.jj-vcs.dev/latest/) · [jjui](https://github.com/idursun/jjui)

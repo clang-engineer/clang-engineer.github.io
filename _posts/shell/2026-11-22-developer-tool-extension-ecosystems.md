@@ -185,7 +185,7 @@ Yazi는 Plugin·Manager·Flavor·Awesome이 함께 관찰되는 사례다. Harle
 
 ### 왜 Yazi는 단순 파일 매니저 이상인가
 
-파일 탐색은 선택·미리보기·이동·외부 프로그램 실행 등 여러 작업이 만나는 지점이다. 그래서 사용자가 원하는 동작이 달라지기 쉽고, 그 차이를 플러그인과 설정으로 분리할 여지가 있다. [Devkit Yazi의 탐색·작업 구조](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/yazi.md)도 함께 참고할 수 있다.
+파일 탐색은 선택·미리보기·이동·외부 프로그램 실행 등 여러 작업이 만나는 지점이다. 그래서 사용자가 원하는 동작이 달라지기 쉽고, 그 차이를 플러그인과 설정으로 분리할 여지가 있다. [Devkit Yazi의 탐색·작업 구조](../reference/tools/2026-12-18-yazi-reference.md)도 함께 참고할 수 있다.
 
 ### 확장성만으로 우열을 정하지 않는다
 
@@ -253,7 +253,7 @@ fzf는 외부 명령을 조합해 Picker를 구성할 수 있다. 확장 프로�
 
 [사용자들의 fzf 활용 사례](https://www.reddit.com/r/commandline/comments/1s8y2sw/using_fzf_for_everything/)와 [고급 예제 토론](https://www.reddit.com/r/commandline/comments/mnazoi)은 목적별 스크립트를 활용하는 사례를 탐색하는 출발점이다. 개별 사례를 전체 사용자 합의로 해석하지 않는다.
 
-도입 순서는 기본 기능 → 검증된 확장 → 공식 예제 → 개인 설정을 권한다. 기존 편집기·Git·파일 관리자와 기능이 겹치는지 먼저 확인하고, 반복되는 불편에 한해 확장한다. Stars 외에 최근 릴리스·이슈 대응·의존성·호환성·실사용 후기를 확인한다. 기능 지도는 [fzf 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/fzf.md)를 참고한다.
+도입 순서는 기본 기능 → 검증된 확장 → 공식 예제 → 개인 설정을 권한다. 기존 편집기·Git·파일 관리자와 기능이 겹치는지 먼저 확인하고, 반복되는 불편에 한해 확장한다. Stars 외에 최근 릴리스·이슈 대응·의존성·호환성·실사용 후기를 확인한다. 기능 지도는 [fzf 치트시트](../reference/tools/2026-12-18-fzf-reference.md)를 참고한다.
 
 ## 8. 새로운 도구를 발견했을 때
 
@@ -261,10 +261,10 @@ fzf는 외부 명령을 조합해 Picker를 구성할 수 있다. 확장 프로�
 
 **목표는 생태계의 모든 항목을 수집하는 것이 아니다.** 도구를 한참 사용한 뒤에야 중요한 확장 경로를 발견하는 일을 줄이는 것이다.
 
-- [Devkit — 확장 가능한 코어 설계](https://github.com/clang-engineer/devkit/blob/main/reference/extensible-core-design.md): 설계 원칙과 패턴
-- [Devkit — 도구별 플러그인 생태계](https://github.com/clang-engineer/devkit/blob/main/reference/tool-plugin-ecosystems.md): 확장 사례 비교
-- [Devkit — 도구 확장 생태계 탐색 지도](https://github.com/clang-engineer/devkit/blob/main/reference/tool-ecosystem.md): 거시적 개념 지도
-- [Devkit — Cheatsheet 작성 원칙](https://github.com/clang-engineer/devkit/blob/main/reference/CHEATSHEET_GUIDELINES.md): 개별 도구의 생태계 표 기록 방식
+- [Devkit — 확장 가능한 코어 설계](../reference/tools/2026-12-18-extensible-core-design-reference.md): 설계 원칙과 패턴
+- [Devkit — 도구별 플러그인 생태계](../reference/tools/2026-12-18-tool-plugin-ecosystems-reference.md): 확장 사례 비교
+- [Devkit — 도구 확장 생태계 탐색 지도](../reference/tools/2026-12-18-tool-ecosystem-reference.md): 거시적 개념 지도
+- [Devkit — Cheatsheet 작성 원칙](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/docs/CHEATSHEET_GUIDELINES.md): 개별 도구의 생태계 표 기록 방식
 
 
 ## 도구별 확장 개발 가이드

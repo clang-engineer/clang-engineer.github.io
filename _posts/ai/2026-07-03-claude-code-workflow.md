@@ -13,7 +13,7 @@ pin         : false
 hidden      : false
 ---
 
-> 관련: [AI 개발 지형](./2026-07-03-ai-development-map.md) · 도구 비교는 [AI 코딩 도구 지형도](./2026-07-03-ai-coding-tools-landscape.md) · 설치·명령·키맵은 [devkit Claude Code 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/claude-code.md)
+> 관련: [AI 개발 지형](./2026-07-03-ai-development-map.md) · 도구 비교는 [AI 코딩 도구 지형도](./2026-07-03-ai-coding-tools-landscape.md) · 설치·명령·키맵은 [devkit Claude Code 치트시트](../reference/tools/2026-12-18-claude-code-reference.md)
 
 Claude Code는 저장소를 읽고 파일을 수정하며 명령을 실행하는 코딩 에이전트다. 코드 설명만 받는 챗과 달리 **모델의 제안이 실제 파일·프로세스·외부 서비스의 변경으로 이어진다.** 그래서 기능을 많이 켜는 것보다 작업의 방향, 실행 권한, 검증과 공개 시점을 나누는 일이 중요하다.
 
@@ -257,4 +257,4 @@ git diff --cached
 
 Claude Code의 작업 설계는 기능을 전부 켜는 일이 아니다. 지속 지침은 `CLAUDE.md`에, 반복 절차는 Skill에, 이벤트 자동화는 Hook에 둔다. 큰 변경은 계획 검토와 실행 권한을 나누고, 독립 작업만 병렬화하며, 테스트·diff 확인과 외부 공개 승인을 마지막 경계로 남긴다.
 
-설치·키·설정 세부는 [devkit 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/claude-code.md), 전체 위치는 [AI 개발 지형](./2026-07-03-ai-development-map.md), 지속 컨텍스트와 클라우드 배포는 [지침·메모리 글](./2026-03-12-claude-code-instructions-memory.md)에서 이어진다.
+설치·키·설정 세부는 [devkit 치트시트](../reference/tools/2026-12-18-claude-code-reference.md), 전체 위치는 [AI 개발 지형](./2026-07-03-ai-development-map.md), 지속 컨텍스트와 클라우드 배포는 [지침·메모리 글](./2026-03-12-claude-code-instructions-memory.md)에서 이어진다.

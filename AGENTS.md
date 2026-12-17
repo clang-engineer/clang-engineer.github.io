@@ -52,8 +52,7 @@ WRITING_STYLE · DOCUMENT_TYPES · KNOWLEDGE_ORGANIZATION · LINKING_POLICY
 
 ### 도구 문서 소유권
 
-도구의 소개·고유 작동 원리·구조·기능·설치·명령·일반 사용법은 devkit의 해당 cheatsheet에서 관리한다. 기본적으로 도구당 기존 문서 하나에 통합하며 별도 심화 문서를 자동으로 만들지 않는다.
-블로그에는 범용 기술 개념·도구 간 비교 및 선택·독립적인 적용 경험·실전 문제 해결과 그에 필요한 최소 예시만 남긴다. 중복 글은 고유 정보를 devkit으로 먼저 이전하고 확인한 뒤 제거한다. 내부 참조는 새 원본으로 변경하고 공개 URL은 리다이렉트로 보존한다. 개인 환경 설정의 원본은 dotfiles다.
+도구의 소개·고유 작동 원리·구조·기능·설치·명령·일반 사용법은 블로그의 `_posts/reference/tools/` 치트시트에 통합한다. 작성 기준은 [docs/CHEATSHEET_GUIDELINES.md](docs/CHEATSHEET_GUIDELINES.md)다. 범용 기술 개념·도구 간 비교·적용 경험·실전 문제 해결은 목적에 맞는 기존 글에서 관리한다. 공통 도구 분류·관계·링크 원본은 `data/tool-catalog.json`이며 Web과 cmdtreemap이 이를 공유한다. 내부 참조를 새 원본으로 변경하고 공개 URL은 리다이렉트로 보존한다. 개인 환경 설정 원본은 dotfiles다.
 
 ## UI Design
 

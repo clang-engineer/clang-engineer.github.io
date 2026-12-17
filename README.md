@@ -22,7 +22,7 @@
 블로그는 글을 발행하는 Jekyll 사이트이면서, 외부 저장소의 참조 데이터와 랭킹을 연결하는 탐색 공간입니다.
 
 ```text
-devkit                         ecosystem-rankings
+data/tool-catalog.json         ecosystem-rankings
   │ catalog.json                 │ GitHub Actions 수집
   ▼                              ▼
 reference-explorer             rankings.json / history.json
@@ -33,7 +33,7 @@ reference-explorer             rankings.json / history.json
       Jekyll · Chirpy · GitHub Pages
 ```
 
-- **Devkit**: 도구 분류와 관계, 치트시트 원본은 devkit 저장소에서 관리하고 reference-explorer가 렌더링합니다.
+- **Devkit**: 도구 분류와 관계, 치트시트 원본은 블로그에서 관리하고 reference-explorer가 렌더링합니다. cmdtreemap은 동일 카탈로그의 TUI입니다.
 - **Rankings**: 이 블로그의 수집 설정과 GitHub Actions가 데이터를 갱신하며, Viewer는 생성된 JSON을 읽습니다.
 - **Tinty 패밀리**: [수집 워크플로](.github/workflows/ecosystem-rankings.yml)가 `rankings.json`과 Tinted Scheme으로 `data/theme-families.json`을 생성합니다. `schemes`는 Stars 매칭에 성공한 ID만, `groups`는 모든 Base16/Base24 ID를 포함하며 `labels`는 탐색용 이름입니다. `coverage.matched`는 Stars 매칭률로, 미매칭 그룹에는 임의의 Stars를 부여하지 않습니다.
 - **Roadmap / Articles**: 개념의 전체 구조부터 상세 기술 글까지 연결합니다.

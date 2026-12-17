@@ -69,7 +69,7 @@ defaults read com.apple.WindowManager GloballyEnabled  # 0이면 꺼진 설정
 
 설정 위치는 **시스템 설정 → 데스크탑 및 Dock → 스테이지 매니저**에서도 찾을 수 있다. macOS 버전에 따라 메뉴 배치는 다를 수 있다. 기능과 설정 경로는 [Apple의 스테이지 매니저 안내](https://support.apple.com/ko-kr/guide/mac-help/mchl534ba392/mac)를 참고한다.
 
-> 이 사례는 스테이지 매니저를 끄는 것만으로 해결했다. AeroSpace 설정 파일이나 키보드 단축키를 바꿀 필요는 없었다. 일반적인 레이아웃·CLI 명령은 [AeroSpace Cheatsheet](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/aerospace.md)에서 확인한다.
+> 이 사례는 스테이지 매니저를 끄는 것만으로 해결했다. AeroSpace 설정 파일이나 키보드 단축키를 바꿀 필요는 없었다. 일반적인 레이아웃·CLI 명령은 [AeroSpace Cheatsheet](../reference/tools/2026-12-18-aerospace-reference.md)에서 확인한다.
 {: .prompt-tip }
 
 ## 터미널 테마

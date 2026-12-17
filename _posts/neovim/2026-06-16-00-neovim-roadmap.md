@@ -99,10 +99,10 @@ Neovim
 
 | 관심 영역 | 상세 문서 |
 |---|---|
-| 편집 모델·기본 조작 | [Vim 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/vim.md) · [Vim 작동 원리](./2025-10-04-vim-core-engine.md) |
+| 편집 모델·기본 조작 | [Vim 치트시트](../reference/tools/2026-12-18-vim-reference.md) · [Vim 작동 원리](./2025-10-04-vim-core-engine.md) |
 | Lua·API·Event·Job·RPC | [Runtime·API](./2026-06-19-neovim-runtime-api-events-processes.md) |
 | Buffer·Window·Extmark | [편집기 상태와 화면 장식](./2026-06-19-neovim-buffer-window-extmark.md) |
 | LSP·Diagnostics·결과 탐색 | [LSP 구성](./2026-07-08-neovim-lsp-three-layers-mason-lspconfig-vimlsp.md) · [코드 진단과 탐색](./2026-05-04-neovim-code-diagnostics-and-navigation.md) |
-| 플러그인 조합·설정 | [LazyVim 기능 지도](./2026-06-07-lazyvim-feature-plugin-map.md) · [Neovim 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/neovim.md) |
+| 플러그인 조합·설정 | [LazyVim 기능 지도](./2026-06-07-lazyvim-feature-plugin-map.md) · [Neovim 치트시트](../reference/tools/2026-12-18-neovim-reference.md) |
 
 **경계:** Terminal은 PTY·렌더링, tmux는 세션·pane, dotfiles는 설정 재현을 다룬다. 이 문서는 Neovim의 내부 구성과 확장 경계만 다룬다.

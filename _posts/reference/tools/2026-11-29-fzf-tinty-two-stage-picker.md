@@ -10,7 +10,7 @@ hidden      : false
 
 `tinty apply`에 넣을 테마를 고를 때 평면 목록에서는 같은 테마의 변형이 흩어져 보였다. 먼저 테마 계열(family)을 고르고 그 안에서 변형(variant)을 고르면 탐색하기 쉽다. 문제는 두 번째 화면에서 첫 번째 화면으로 돌아가고, 검색 중인 Backspace는 평소처럼 동작하게 만드는 것이었다.
 
-해법은 **fzf에 여러 페이지를 만드는 것이 아니라 Fish가 fzf를 두 번 실행하는 것**이다. fzf는 한 화면의 후보 검색·표시·키 액션을 맡고, Fish는 단계와 선택 결과를 관리한다. [fzf 로드맵](../../shell/2026-11-24-00-fzf-roadmap.md)의 후보 공급자 → 선택 UI → 결과 소비자 구분을 실제 선택기에 적용한 사례다. 일반적인 옵션 목록은 [fzf 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/fzf.md)를 참고하면 된다.
+해법은 **fzf에 여러 페이지를 만드는 것이 아니라 Fish가 fzf를 두 번 실행하는 것**이다. fzf는 한 화면의 후보 검색·표시·키 액션을 맡고, Fish는 단계와 선택 결과를 관리한다. [fzf 로드맵](../../shell/2026-11-24-00-fzf-roadmap.md)의 후보 공급자 → 선택 UI → 결과 소비자 구분을 실제 선택기에 적용한 사례다. 일반적인 옵션 목록은 [fzf 치트시트](2026-12-18-fzf-reference.md)를 참고하면 된다.
 
 ## 먼저 목록 한 개를 고른다
 

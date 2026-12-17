@@ -12,7 +12,7 @@ Harlequin에서 쿼리를 실행할 때 **Ctrl+Shift+J**, 즉 Ctrl과 대문자 
 
 처음에는 `Ctrl+j`를 pane 이동에 쓰는 navigation 설정과의 충돌만 의심했다. 그러나 **실제로 누른 것은 Shift가 포함된 키**였다. 이 관찰을 소문자 키 표기 문제로 치부하면 원인을 놓친다.
 
-최종 선택은 **Harlequin의 기본 실행 키인 Ctrl+Enter를 사용하는 것**이었다. 임시로 추가했던 Herdr의 키 변환 바인딩은 동작을 확인한 뒤 제거했다. 이 글은 그 선택에 이르기까지 구분해야 했던 입력 계층을 기록한다. 일반적인 사용법은 [Harlequin 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/harlequin.md)를 참고한다.
+최종 선택은 **Harlequin의 기본 실행 키인 Ctrl+Enter를 사용하는 것**이었다. 임시로 추가했던 Herdr의 키 변환 바인딩은 동작을 확인한 뒤 제거했다. 이 글은 그 선택에 이르기까지 구분해야 했던 입력 계층을 기록한다. 일반적인 사용법은 [Harlequin 치트시트](../tools/2026-12-18-harlequin-reference.md)를 참고한다.
 
 ## 두 개의 문제를 분리해야 했다
 

@@ -8,7 +8,7 @@ pin         : false
 hidden      : false
 ---
 
-[Yazi의 파일 관리 구조](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/yazi.md)에서 이어지는 개발 관점의 문서다. Yazi의 확장은 파일 유형에 따른 처리 규칙과 사용자 명령을 Lua 코드에 연결하는 방식이다.
+[Yazi의 파일 관리 구조](../reference/tools/2026-12-18-yazi-reference.md)에서 이어지는 개발 관점의 문서다. Yazi의 확장은 파일 유형에 따른 처리 규칙과 사용자 명령을 Lua 코드에 연결하는 방식이다.
 
 ## 확장 구조
 

@@ -33,7 +33,7 @@ redirect_from:
 
 Oh My Zsh는 Zsh 자체가 아니라 설정·플러그인·테마를 관리하는 프레임워크다. 이 글의 완성 구조를 쓰는 데 필수는 아니다. 프레임워크를 쓰면 구성을 모으기 편하고, 직접 구성하면 로드할 요소를 좁힐 수 있다. 어느 쪽이 항상 빠르다는 결론보다는 실제로 로드한 설정과 플러그인을 확인해야 한다.
 
-이하에서는 이 중 **완성 후보가 만들어지고 선택 UI에 전달되는 경로**를 Harlequin 사례로 따라간다. 일반적인 설정·키 목록은 [devkit Zsh Cheatsheet](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/zsh.md)와 [Fish Cheatsheet](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/fish.md#shift-tab-명령-문맥의-후보를-fzf로-선택)를 참고한다.
+이하에서는 이 중 **완성 후보가 만들어지고 선택 UI에 전달되는 경로**를 Harlequin 사례로 따라간다. 일반적인 설정·키 목록은 [devkit Zsh Cheatsheet](../reference/tools/2026-12-18-zsh-reference.md)와 [Fish Cheatsheet](../reference/tools/2026-12-18-fish-reference.md#shift-tab-명령-문맥의-후보를-fzf로-선택)를 참고한다.
 
 `Tab` 완성과 달리 실행했던 명령을 찾는 `Ctrl-R`은 [Atuin과 fzf의 히스토리 검색 비교](../reference/tools/2026-11-23-atuin-vs-fzf-shell-history.md)에서 다룬다. 후보 선택 화면이 비슷해도 저장할 데이터와 담당 키는 별개다.
 
@@ -303,7 +303,7 @@ complete -C 'harlequin -P '
 
 ### reverse 배치는 어디서 오는가
 
-검색 입력줄이 위쪽에 있는 reverse 배치는 Fish가 그리는 UI가 아니다. 확인한 버전의 `fzf_complete`가 fzf 옵션에 **`--reverse`를 포함**하기 때문이다. 따라서 직접 작성한 picker가 없어도 같은 배치가 나온다. 완성 전용 옵션은 `FZF_COMPLETION_OPTS`로 조절할 수 있으며, 자세한 옵션·키 목록은 [devkit fzf Cheatsheet](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/fzf.md)에 둔다.
+검색 입력줄이 위쪽에 있는 reverse 배치는 Fish가 그리는 UI가 아니다. 확인한 버전의 `fzf_complete`가 fzf 옵션에 **`--reverse`를 포함**하기 때문이다. 따라서 직접 작성한 picker가 없어도 같은 배치가 나온다. 완성 전용 옵션은 `FZF_COMPLETION_OPTS`로 조절할 수 있으며, 자세한 옵션·키 목록은 [devkit fzf Cheatsheet](../reference/tools/2026-12-18-fzf-reference.md)에 둔다.
 
 이 사례의 개선점은 “키마다 함수를 실행하지 않도록 최적화했다”가 아니다. Zsh의 fzf-tab도 Fish의 공식 연동도 키에 연결된 함수를 실행한다. **셸이 이미 제공하는 완성 결과를 공통 UI가 소비하게 만들고, 명령별 입력 판별과 선택 동작의 중복 구현을 없앤 것**이다.
 

@@ -263,4 +263,4 @@ behind
 
 ## 참고
 
-- [cheatsheet — git](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/git.md) — Git 명령어 빠른 참조
+- [cheatsheet — git](../reference/tools/2026-12-18-git-reference.md) — Git 명령어 빠른 참조

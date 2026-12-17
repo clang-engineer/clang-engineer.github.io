@@ -60,7 +60,7 @@ Bitwarden 클라우드에서 마스터 비밀번호로 로그인하고 2단계 �
 
 이 방식은 배포 설정, 환경별 설정값처럼 **파일의 형태로 버전을 관리할 대상**에 적합하다. 반면 서버 비밀번호를 급히 찾아 수동 입력하려는 사람에게는 복호화 도구, 개인키, 파일 경로를 모두 챙겨야 해서 번거롭다. SSH 설정 역시 SOPS 파일을 자동으로 읽거나 비밀번호를 채워 주지 않는다.
 
-개인키를 잃었다고 **서버의 실제 비밀번호가 무효가 되는 것은 아니다**. 읽을 방법을 잃은 것과 로그인 자격 증명이 변경된 것은 별개다. SOPS의 구성·명령·키 교체 절차는 [Devkit SOPS 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/sops.md)에 정리했다.
+개인키를 잃었다고 **서버의 실제 비밀번호가 무효가 되는 것은 아니다**. 읽을 방법을 잃은 것과 로그인 자격 증명이 변경된 것은 별개다. SOPS의 구성·명령·키 교체 절차는 [Devkit SOPS 치트시트](../reference/tools/2026-12-18-sops-reference.md)에 정리했다.
 
 ### 개인키 백업과 다중 기기 운영
 
@@ -94,4 +94,4 @@ Bitwarden 클라우드에서 마스터 비밀번호로 로그인하고 2단계 �
 
 - [Bitwarden: 마스터 비밀번호를 잊었을 때](https://bitwarden.com/help/forgot-master-password/), [2단계 인증에 접근할 수 없을 때](https://bitwarden.com/help/lost-two-step-device/)
 - [1Password: Emergency Kit](https://support.1password.com/emergency-kit/), [복구 코드 생성과 사용](https://support.1password.com/recovery-codes/)
-- [SOPS 공식 문서](https://getsops.io/docs/), [Devkit SOPS 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/sops.md)
+- [SOPS 공식 문서](https://getsops.io/docs/), [Devkit SOPS 치트시트](../reference/tools/2026-12-18-sops-reference.md)

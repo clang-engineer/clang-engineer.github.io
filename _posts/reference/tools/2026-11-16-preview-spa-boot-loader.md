@@ -20,7 +20,7 @@ SPA의 첫 화면에는 앱이 준비되기 **전** 잠깐 나타나는 로딩 �
 
 ## 선택: 원본을 읽어서 매번 미리보기를 만든다
 
-[devkit의 `preview-loader.sh`](https://github.com/clang-engineer/devkit/blob/main/templates/preview-loader.sh)는 `index.html` 경로를 받아 세 가지만 한다.
+[devkit의 `preview-loader.sh`](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/assets/templates/preview-loader.sh)는 `index.html` 경로를 받아 세 가지만 한다.
 
 1. HTML에서 stylesheet 링크를 골라 실제 CSS 파일을 가리키도록 경로를 바꾼다.
 2. `#root`의 초기 `<div>` 블록을 추출해 임시 HTML에 넣는다.

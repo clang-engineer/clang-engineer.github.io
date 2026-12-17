@@ -5,7 +5,7 @@ const path = require('node:path');
 const include = fs.readFileSync(path.resolve(__dirname, '../../_includes/devkit-explorer.html'), 'utf8');
 test('blog reads the canonical devkit catalog through the shared component', () => {
   assert.ok(include.includes('<reference-explorer'));
-  assert.ok(include.includes('https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json'));
+  assert.ok(include.includes("{{ '/data/tool-catalog.json' | relative_url }}"));
 });
 test('component JavaScript and style use the same immutable source revision', () => {
   const urls = [...include.matchAll(/https:\/\/cdn\.jsdelivr\.net\/gh\/clang-engineer\/reference-explorer@([a-f0-9]{40})\/src\/(styles\/explorer\.css|element\.js)/g)];

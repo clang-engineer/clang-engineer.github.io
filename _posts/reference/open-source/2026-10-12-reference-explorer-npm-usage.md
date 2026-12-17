@@ -22,7 +22,7 @@ hidden      : false
 Devkit에는 도구 관계와 치트시트 목록을 담은 공개 JSON이 있다.
 
 ```text
-https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json
+https://raw.githubusercontent.com/clang-engineer/clang-engineer.github.io/main/data/tool-catalog.json
 ```
 
 처음에는 블로그가 devkit 저장소의 explorer UI 코드를 빌드 시점에 복사해 `/command-map/` 페이지에서 사용했다. 하지만 이 구조는 경계가 애매했다.
@@ -34,7 +34,7 @@ UI 코드
   blog assets/devkit-runtime
 
 데이터
-  devkit reference/catalog.json
+  Blog data/tool-catalog.json
   ↓ browser runtime fetch
   command-map page
 ```
@@ -45,7 +45,7 @@ UI 코드
 
 ```text
 devkit
-  = reference/catalog.json 원본
+  = data/tool-catalog.json 원본
 
 @clang.engineer/reference-explorer
   = catalog-like 데이터를 화면으로 보여주는 viewer
@@ -84,7 +84,7 @@ Jekyll include는 mount 지점과 데이터 위치만 제공한다.
 <section
   data-reference-explorer
   data-default-view="map"
-  data-catalog="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"
+  data-catalog="https://raw.githubusercontent.com/clang-engineer/clang-engineer.github.io/main/data/tool-catalog.json"
   aria-label="Devkit 도구 탐색">
   <p>Devkit 데이터를 불러오는 중...</p>
 </section>
@@ -115,7 +115,7 @@ blog assets/js/dist/...
   href="https://cdn.jsdelivr.net/npm/@clang.engineer/reference-explorer@0.1.0/src/styles/explorer.css">
 
 <reference-explorer
-  src="https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json"
+  src="https://raw.githubusercontent.com/clang-engineer/clang-engineer.github.io/main/data/tool-catalog.json"
   default-view="map">
 </reference-explorer>
 
@@ -161,14 +161,14 @@ devkit raw catalog fetch
 나쁜 방향은 viewer 내부에 특정 URL을 고정하는 것이다.
 
 ```js
-fetch('https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json');
+fetch('https://raw.githubusercontent.com/clang-engineer/clang-engineer.github.io/main/data/tool-catalog.json');
 ```
 
 이렇게 하면 패키지가 devkit 전용 구현이 된다. 대신 host가 데이터를 어디서 가져올지 정하고, viewer는 입력만 받는 구조가 낫다.
 
 ```js
 mount(root, {
-  catalogUrl: 'https://raw.githubusercontent.com/clang-engineer/devkit/main/reference/catalog.json',
+  catalogUrl: 'https://raw.githubusercontent.com/clang-engineer/clang-engineer.github.io/main/data/tool-catalog.json',
 });
 ```
 
@@ -241,7 +241,7 @@ You cannot publish over the previously published versions: 0.1.0.
 
 ```text
 devkit
-  reference/catalog.json 관리
+  data/tool-catalog.json 관리
 
 @clang.engineer/reference-explorer
   catalog/model을 화면으로 표현

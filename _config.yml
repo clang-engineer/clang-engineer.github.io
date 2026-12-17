@@ -132,8 +132,8 @@ pwa:
   cache:
     enabled: true
     deny_paths:
-      # Always fetch devkit reference data from the source repository.
-      - /clang-engineer/devkit/
+      # Keep the tool catalog fresh.
+      - /data/tool-catalog.json
 
 paginate: 10
 
@@ -198,6 +198,7 @@ compress_html:
     envs: [development]
 
 exclude:
+  - tests
   - "*.gem"
   - "*.gemspec"
   - docs

@@ -104,7 +104,7 @@ Claude의 `effort`는 엄격한 토큰 예산이 아니라 **행동 깊이와 �
 
 `max_tokens`는 effort와 달리 **Thinking을 포함한 총 출력의 상한**이다. 높은 effort를 지정하더라도 이 상한을 넘겨 추론할 수는 없으므로 답변까지 완료할 예산을 확보한다. 답변 길이는 별도 지시로 조절하고, `xhigh`·`max`를 습관적으로 고정하지 않는다.
 
-OMP의 `auto` 같은 하네스 정책은 Claude API의 Adaptive Thinking과 다른 계층이다. 공통 개념은 [범용 글](./2026-11-18-ai-models-reasoning-levels.md), 실제 조작법은 [devkit 추론 강도 표](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/omp.md#추론-강도)로 구분한다.
+OMP의 `auto` 같은 하네스 정책은 Claude API의 Adaptive Thinking과 다른 계층이다. 공통 개념은 [범용 글](./2026-11-18-ai-models-reasoning-levels.md), 실제 조작법은 [devkit 추론 강도 표](../reference/tools/2026-12-18-omp-reference.md#추론-강도)로 구분한다.
 
 ## 스트리밍
 

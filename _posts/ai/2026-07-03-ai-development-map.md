@@ -54,7 +54,7 @@ AI Agent Ecosystem
 
 Runtime과 Harness는 제품에 따라 하나의 프로그램에 통합된다. MCP는 외부 연결 규격이며, 프로젝트의 주목적과 제공 인터페이스를 구분해야 한다. 예를 들어 Context7은 문서 조회 기능을 MCP 또는 네이티브 확장으로 제공할 수 있다. Bundle은 여러 확장 요소를 구성해 배포하고, Orchestration은 작업·세션의 조정을 담당한다. 이 분류는 물리적인 포함 관계나 설치 순서를 뜻하지 않는다.
 
-도구 생태계 전체의 조망과 대표 프로젝트는 [Devkit README](https://github.com/clang-engineer/devkit#developer-ecosystems), 도구 간 관계는 [Devkit]({{ '/devkit/' | relative_url }}), 실제 성장 추세는 [Radar]({{ '/radar/' | relative_url }})에서 확인한다. 이 글은 생태계별 프로젝트 목록을 반복 관리하기보다 각 책임의 차이와 관련 글을 연결하는 진입점으로 유지한다.
+도구 생태계 전체의 조망과 대표 프로젝트는 [Devkit README](https://clang-engineer.github.io/devkit/), 도구 간 관계는 [Devkit]({{ '/devkit/' | relative_url }}), 실제 성장 추세는 [Radar]({{ '/radar/' | relative_url }})에서 확인한다. 이 글은 생태계별 프로젝트 목록을 반복 관리하기보다 각 책임의 차이와 관련 글을 연결하는 진입점으로 유지한다.
 
 ## 1. 무엇을 선택하는지 먼저 나눈다
 
@@ -99,7 +99,7 @@ Claude Code 관련 글은 명령을 외우는 순서가 아니라 **어떤 정�
 별도 세션의 협업     → 작업 경계·상태 전달·명시적 통합
 ```
 
-명령·키·설정 파일의 빠른 참조는 [devkit Claude Code 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/claude-code.md)에서 관리한다. 블로그에는 선택 이유·작업 경계·적용 경험을 남긴다.
+명령·키·설정 파일의 빠른 참조는 [devkit Claude Code 치트시트](../reference/tools/2026-12-18-claude-code-reference.md)에서 관리한다. 블로그에는 선택 이유·작업 경계·적용 경험을 남긴다.
 
 ## 4. 외부 연결 — MCP
 
@@ -131,7 +131,7 @@ API를 쓰는 앱에서는 요청·응답 계약, 세션 상태, Tool Loop, 실�
 
 생성 모델도 분류할 수 있다. 판단 모델은 다른 기능을 추가한다기보다, 반복 판단의 출력 계약·확률 품질·비용을 별도로 다루는 선택이다. 높은 confidence나 큰 effort가 실제 검증을 대체하지 않는다.
 
-모델·추론 강도의 공통 선택 기준과 제공사별 차이는 [AI 모델과 추론 레벨](./2026-11-18-ai-models-reasoning-levels.md)에서 다룬다. OMP의 단계·전환·역할별 설정은 [추론 강도 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/omp.md#추론-강도)를 참조한다.
+모델·추론 강도의 공통 선택 기준과 제공사별 차이는 [AI 모델과 추론 레벨](./2026-11-18-ai-models-reasoning-levels.md)에서 다룬다. OMP의 단계·전환·역할별 설정은 [추론 강도 치트시트](../reference/tools/2026-12-18-omp-reference.md#추론-강도)를 참조한다.
 
 ## 6. 제품 표면과 운영 경험
 
