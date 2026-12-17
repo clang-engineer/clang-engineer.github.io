@@ -28,7 +28,7 @@ hidden      : false
 
 이 중 몇 개는 다른 도구의 부품으로도 쓰인다. 예를 들어 `bat`은 fzf 미리보기에, `fd`·`ripgrep`은 neovim의 파일·텍스트 검색 백엔드로 물려 있다. 그래서 하나만 깔아도 다른 도구 경험까지 같이 좋아진다.
 
-> zoxide는 손버릇을 바꾸는 폭이 커서 [별도 글](../shell/2026-07-03-zoxide-directory-jump.md)로 따로 정리했다. `z 키워드` 한 번이면 자주 가는 디렉터리로 점프한다.
+> zoxide는 손버릇을 바꾸는 폭이 커서 [Devkit zoxide 치트시트](https://github.com/clang-engineer/devkit/blob/main/reference/cheatsheets/zoxide.md)에 정리했다. `z 키워드` 한 번이면 자주 가는 디렉터리로 점프한다.
 {: .prompt-tip }
 
 ## 검색·탐색을 잇는 글루 도구
