@@ -46,6 +46,8 @@ Destination (~) ── add / re-add ──> Source State [1]
 | 새 컴퓨터 초기화 | `chezmoi init <repository-url>` | 원격 저장소를 Source로 가져옴 |
 | 원격 변경 반영 | `chezmoi update` | Source 갱신 후 Destination 적용 |
 
+기본 Source 경로는 `~/.local/share/chezmoi`이며 설정으로 달라질 수 있다.
+
 **대표 흐름:** `chezmoi add ~/.zshrc` → `chezmoi edit ~/.zshrc` → `chezmoi diff` → `chezmoi apply`. 다른 컴퓨터에서는 Source 저장소를 `init`으로 가져와 적용한다. `update`는 로컬 파일을 Git에 자동 업로드하는 명령이 아니다.
 
 ### 파일 이름이 배포 속성을 결정한다
@@ -134,7 +136,7 @@ External 유형은 `file`, `archive`, `archive-file`, `git-repo`이며, 다운�
 
 | 명령 | 역할 |
 |---|---|
-| `chezmoi status` | Destination과 Target의 상태 차이 확인 |
+| `chezmoi status` | 마지막 기록·Destination·Target의 상태 차이 확인 |
 | `chezmoi diff` | 실제 내용 차이 확인 |
 | `chezmoi apply --dry-run` | 적용할 작업 미리보기 |
 | `chezmoi apply` | Target을 Destination에 반영 |
@@ -161,6 +163,44 @@ chezmoi verify               # 적용 후 확인
 
 `before_` / `after_`로 적용 전후 실행을 지정한다. 다른 파일의 변경을 감지하려면 `.tmpl` Script에 `# {{ include "packages.txt" | sha256sum }}`처럼 해시를 포함한다. Script는 반복 실행에도 안전하게 작성하고, 가능한 한 선언적 배치를 우선한다.
 
+### 변경을 어떻게 구분하는가 — 마지막 적용 기록과 status
+
+앞의 세 상태만으로는 지금 target과 destination이 다른 이유를 구분하기 어렵다. source가 변경된 것인지, 프로그램이 destination을 직접 수정한 것인지 판단하려면 비교 기준이 하나 더 필요하다.
+
+chezmoi는 마지막으로 자신이 기록한 상태(Last Written State)를 로컬의 영속 상태에 보관한다. 별도의 설정 원본이나 Git 커밋을 의미하지 않으며, 외부에서 destination이 변경되었는지 판단할 때 사용하는 기준이다.
+
+```text
+Source State + 머신별 데이터
+      │
+      └─ 계산 ────────────────────────────────┐
+                                               ↓
+Last Written State     Destination State     Target State
+마지막 기록             현재 홈 파일          원하는 상태
+       │                       │                  │
+       └──── 첫째 칸 비교 ──────┘                  │
+                               └── 둘째 칸 비교 ──┘
+
+                               ←── apply ─────────┘
+```
+
+`chezmoi status`의 두 칸은 서로 다른 질문에 답한다.
+
+- 첫째 칸: 마지막 기록과 비교해 현재 홈 파일이 달라졌는가?
+- 둘째 칸: 현재 홈 파일을 원하는 상태로 맞추려면 어떤 변경이 필요한가?
+
+이미 관리하는 일반 파일의 수정 사례를 기준으로 비교하면 다음과 같다. `·`은 실제 출력에서의 공백을 표현한다.
+
+| 상태 | 마지막 기록 / 현재 홈 / 목표 | 해석 |
+|---|---|---|
+| `··` | A / A / A | 변경 없음(보통 출력되지 않음) |
+| `·M` | A / A / B | 홈은 그대로이고 적용할 변경이 있음 |
+| `M·` | A / B / B | 홈은 변경됐지만 이미 목표와 일치 |
+| `MM` | A / B / A 또는 C | 홈도 변경됐고 적용할 내용도 다름 |
+
+`MM`이라고 해서 source가 변경되지 않았다고 단정할 수는 없다. target이 A일 수도 있고 C일 수도 있다. `status`는 두 비교의 결과를 압축해서 보여주는 것이지 변경 원인이나 사용자의 의도까지 판단하지 않는다. 파일의 추가·삭제 및 스크립트 실행 상태는 [공식 status 명세](https://www.chezmoi.io/reference/commands/status/)를 참고한다.
+
+`re-add`는 이미 관리 중인 변경된 일반 파일을 Source로 가져온다. 파일에 템플릿 속성이 있다면 렌더 결과를 무작정 재수집하지 말고 Source의 분기 의도를 확인한다. 대상 없는 실행은 여러 변경 파일을 포함할 수 있으므로 필요한 경로를 지정한다.
+
 ## 4. Git·비밀값·안전한 재현
 
 ```text
@@ -176,4 +216,4 @@ Secret Store : 렌더링 시 필요한 비밀값 제공
 
 공식 명세: [chezmoi User Guide](https://www.chezmoi.io/user-guide/) · [Reference](https://www.chezmoi.io/reference/) · [apply](https://www.chezmoi.io/reference/commands/apply/) · [Source 속성](https://www.chezmoi.io/reference/source-state-attributes/) · [External](https://www.chezmoi.io/reference/special-files/chezmoiexternal-format/) · [Scripts](https://www.chezmoi.io/user-guide/use-scripts-to-perform-actions/)
 
-관련 읽을거리: [블로그 — chezmoi 소스 표현과 apply 흐름](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/_posts/shell/2026-07-08-chezmoi-usage-source-apply.md). 이 문서는 명령·범위를, 글은 상태 변환의 이유를 설명한다.
+관련 읽을거리: [블로그 — chezmoi 소스 표현과 apply 흐름](../shell/2026-07-08-chezmoi-usage-source-apply.md). 머신별 Git 설정과 Neovim lockfile의 실제 변경 사례를 다룬다.

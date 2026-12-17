@@ -76,7 +76,7 @@ sudo du -h --max-depth=1 /var | sort -rh | head
 sudo du -sh /var/log/* | sort -rh | head
 ```
 
-`/var/log`가 범인인 경우가 압도적으로 많습니다 — 로그 회전이 안 걸려 있거나 특정 서비스가 폭주해서입니다. 로그가 계속 쌓이는 근본 해결은 [logrotate로 로그 회전 관리하기](./2025-02-19-logrotate.md)에서 다뤘습니다. 지금 급하면 큰 로그부터 비우고, 재발 방지는 그 글로.
+`/var/log`가 범인인 경우가 압도적으로 많습니다 — 로그 회전이 안 걸려 있거나 특정 서비스가 폭주해서입니다. 로그가 계속 쌓이는 근본 해결은 [logrotate로 로그 회전 관리하기](../cheatsheets/2025-02-19-logrotate.md)에서 다뤘습니다. 지금 급하면 큰 로그부터 비우고, 재발 방지는 그 글로.
 
 > **대화형으로 훑고 싶다면 `ncdu`** — `du`를 커서로 탐색하는 TUI입니다. 방향키로 큰 디렉토리를 파고들며 그 자리에서 삭제까지 됩니다. `apt install ncdu` / `dnf install ncdu`. 한 번 크게 훑을 땐 `du | sort`보다 압도적으로 빠릅니다. 다만 서버 자동화·스크립트엔 `du`가 표준.
 {: .prompt-tip }

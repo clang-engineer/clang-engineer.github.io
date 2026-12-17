@@ -58,3 +58,16 @@ test('current plugin and history scopes do not create editor replacement edges',
   assert.ok(plugin.description.includes('플러그인'));
   assert.ok(plugin.links.some(link => link.label === '내 설정'));
 });
+
+test('every cheatsheet source has exactly one catalog record and an index link', () => {
+  const directory = '_posts/cheatsheets';
+  const sourceFiles = fs.readdirSync(path.join(base, directory))
+    .filter(file => file.endsWith('.md')).map(file => directory + '/' + file);
+  const files = [...sheets.groups.flatMap(group => group.items), ...(sheets.guides || [])]
+    .map(item => item.file).filter(Boolean);
+  const index = fs.readFileSync(path.join(base, 'docs/CHEATSHEET_INDEX.md'), 'utf8');
+  for (const file of sourceFiles) {
+    assert.equal(files.filter(candidate => candidate === file).length, 1, file);
+    assert.ok(index.includes('../' + file), file);
+  }
+});

@@ -73,7 +73,7 @@ tmux의 옵션·Key Binding·Hook은 기본 동작을 조정한다. Plugin은 �
 | 필요한 확장과 중복 기능의 선택 | [플러그인, 무엇을 더하고 무엇을 빼나](./2026-07-11-tmux-plugins-beyond-essentials.md) |
 | 완성형 설정 상속과 커스터마이징·색상 감지 | [Oh My Tmux!](./2026-07-12-oh-my-tmux.md) |
 | 고정 레이아웃을 선언하고 다시 만들기 | [세션 부트스트랩](./2026-02-21-tmux-bootstrap.md) |
-| 프로젝트별 세션 생성·접속·전환 | [sesh](./2026-07-12-sesh-tmux-session-picker.md) |
+| 프로젝트별 세션 생성·접속·전환 | [sesh](../cheatsheets/2026-07-12-sesh-tmux-session-picker.md) |
 | 플러그인 실행 구조와 제작 | [플러그인은 어떻게 만드나](./2026-07-09-tmux-plugin-authoring.md) |
 | 에이전트의 실행·대기 상태 관찰 | [AI 에이전트 상태 감지](./2026-07-09-tmux-ai-agent-status-detection.md) |
 | 선택한 셸 출력을 에이전트에 전달 | [copy-mode와 marked pane](./2026-07-11-tmux-send-selection-to-agent-pane.md) |

@@ -1,5 +1,5 @@
 ---
-title       : AeroSpace 기본 — 워크스페이스·단축키·on-window-detected
+title       : "AeroSpace 앱별 워크스페이스 — floating-first 배치 전략"
 description : "SIP 비활성화 없이 쓰는 macOS 타일링 워크스페이스 매니저 AeroSpace. 설치부터 alt-hjkl 포커스·이동, 워크스페이스 전환, .aerospace.toml의 mode.main.binding과 on-window-detected 자동 배치까지 기본기를 정리한다."
 date        : 2026-07-03 14:00:00 +0900
 updated     : 2026-11-16 10:10:00 +0900
@@ -9,29 +9,18 @@ pin         : false
 hidden      : false
 ---
 
-[AeroSpace](https://github.com/nikitabobko/AeroSpace)는 macOS용 타일링 워크스페이스 매니저다. 이 글은 처음 설치해서 손에 익히는 **기본기**를 다룬다. 최신 키맵·CLI 레퍼런스는 [AeroSpace Cheatsheet](../cheatsheets/2026-12-18-aerospace-reference.md)를 기준으로 보고, Hammerspoon과의 연동이나 심화 자동화는 [macOS 로드맵](./2026-07-03-00-macos-roadmap.md)의 창 관리 갈래에서 이어진다.
+[AeroSpace](https://github.com/nikitabobko/AeroSpace)는 macOS용 타일링 워크스페이스 매니저다. 이 글은 **앱별 워크스페이스와 floating-first 배치 전략**을 실제 설정으로 설명한다. 최신 키맵·CLI 레퍼런스는 [AeroSpace Cheatsheet](../cheatsheets/2026-12-18-aerospace-reference.md)를 기준으로 보고, Hammerspoon과의 연동이나 심화 자동화는 [macOS 로드맵](./2026-07-03-00-macos-roadmap.md)의 창 관리 갈래에서 이어진다.
 
 > AeroSpace를 고르는 이유는 **SIP(System Integrity Protection)를 비활성화하지 않는다**는 점이다. 자체 가상 워크스페이스로 macOS 네이티브 Spaces를 우회하므로 OS 업데이트에 강하다. (yabai는 전체 기능에 SIP 비활성화가 필요해 업데이트마다 깨지기 쉽다.)
 {: .prompt-tip }
 
 ## 설치
 
-```sh
-brew install --cask nikitabobko/tap/aerospace
-```
-
-설정 파일은 `~/.aerospace.toml`이다. 로그인 시 자동 실행하려면 맨 위에 다음을 둔다.
-
-```toml
-start-at-login = true
-```
+설치와 시작 설정은 [AeroSpace 치트시트](../cheatsheets/2026-12-18-aerospace-reference.md)에 모았다. 이 글에서는 앱별 워크스페이스 구성에 집중한다.
 
 ## 핵심 개념 — 워크스페이스와 타일링
 
-AeroSpace의 두 축은 **워크스페이스**와 **레이아웃**이다.
-
-- **워크스페이스**: 창을 담는 가상 공간. 숫자·이름으로 구분하고 단축키로 즉시 전환한다. macOS 기본 Spaces와 달리 애니메이션 없이 순간 전환된다.
-- **레이아웃**: 한 워크스페이스 안에서 창을 어떻게 배치하는가. `tiles`(바둑판)·`accordion`(겹침)·`floating`(자유 배치).
+Workspace·Layout Tree·Focus의 관계는 [AeroSpace 치트시트](../cheatsheets/2026-12-18-aerospace-reference.md)의 전체 작동 모델을 기준으로 읽는다. 여기서는 작업 공간별 배치 전략에 적용한다.
 
 ## 기본 단축키
 
@@ -114,6 +103,6 @@ aerospace list-apps
 AeroSpace 기본기가 잡혔다면:
 
 - 서비스 모드의 기능과 설계 철학을 다룬 [AeroSpace 서비스 모드](./2026-07-14-aerospace-service-mode.md)
-- 화면 내 정밀 배치와 자동화를 위한 [Hammerspoon 기본](./2026-07-03-hammerspoon-basics.md)
+- 화면 내 정밀 배치와 자동화를 위한 [Hammerspoon 기본](../cheatsheets/2026-07-03-hammerspoon-basics.md)
 - 두 도구를 잇는 [AeroSpace + Hammerspoon 창 재정렬](./2026-07-03-aerospace-hammerspoon-window-reflow.md)
 - 단축키가 갑자기 안 먹을 때 [macOS Secure Input](../reference/troubleshooting/2026-06-07-aerospace-secure-input.md)

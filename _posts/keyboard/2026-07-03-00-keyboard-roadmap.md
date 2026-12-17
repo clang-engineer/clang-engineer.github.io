@@ -139,7 +139,7 @@ Configurator는 Firmware를 대체하지 않는다. 보드가 해당 기능을 �
 
 | 글 | 역할 |
 |---|---|
-| [Karabiner-Elements — macOS 소프트웨어 Keymap](./2026-07-03-karabiner-elements-macos-keymap.md) | macOS Input Event 계층에서 key remap·dual-role·Hyper key를 구현하는 Tool/How-to |
+| [Karabiner-Elements — macOS 소프트웨어 Keymap](../cheatsheets/2026-07-03-karabiner-elements-macos-keymap.md) | macOS Input Event 계층에서 key remap·dual-role·Hyper key를 구현하는 Tool/How-to |
 
 ```text
 장치 자체 Behavior를 바꾼다

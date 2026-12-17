@@ -121,6 +121,18 @@ esc = 'mode main'
 
 ## 4. 설정·자동화 — CLI · Config · Rules
 
+### 설치와 시작 설정
+
+```sh
+brew install --cask nikitabobko/tap/aerospace
+```
+
+설정 파일은 `~/.aerospace.toml`이다. 로그인 시 자동 실행하려면 맨 위에 다음을 둔다.
+
+```toml
+start-at-login = true
+```
+
 ```text
 CLI     → 현재 상태 조회·명령 실행
 Config  → Mode·Binding·기본 동작 설정
@@ -130,6 +142,7 @@ Rules   → 창 감지 조건 → 자동 배치 명령
 | 목적 | 대표 명령 |
 |---|---|
 | Workspace·창 조회 | `aerospace list-workspaces` · `aerospace list-windows --all` |
+| 앱 식별자 조회 | `aerospace list-apps` |
 | Workspace 전환·창 이동 | `aerospace workspace <name>` · `aerospace move-node-to-workspace <name>` |
 | 설정 다시 읽기 | `aerospace reload-config` |
 | 특정 창 지정·출력 형식 | `--window-id <id>` · `--format '%{window-id}'` |
@@ -142,9 +155,13 @@ if.app-id = 'com.mitchellh.ghostty'
 run = ['move-node-to-workspace 2:Terminal']
 ```
 
+> 이 예시의 `if.app-id`는 현재도 지원되지만 공식 가이드에서 **기존 형식**으로 분류한다. 새 설정은 `if = 'test %{app-bundle-id} = …'`를 권장한다([공식 변경 안내](https://nikitabobko.github.io/AeroSpace/guide#legacy-on-window-detected-syntax)).
+
 규칙은 위에서부터 평가하므로 구체적인 조건을 먼저 둔다. `if`는 테이블이며, 모든 창에 적용하는 규칙은 `if = {}`처럼 빈 조건으로 정의할 수 있다. 상세 옵션·오류 진단은 [공식 설정 문서](https://nikitabobko.github.io/AeroSpace/guide#configuring-aerospace) 참고.
 
 ## 관련 글
+
+- [AeroSpace 앱별 워크스페이스 — floating-first 배치 전략](../macos/2026-07-03-aerospace-basics.md) — 개인 키맵과 Hammerspoon 분업
 
 - [Tiling Window Management — 창 배치와 작업 공간의 구조](https://clang-engineer.github.io/posts/developer-tools/2026-10-05-window-management-map/) — i3·Sway·AeroSpace·yabai의 계층과 관계, tmux와의 경계
 - [AeroSpace 서비스 모드 — 저빈도·위험 동작을 별도 모드로 격리하는 설계](https://clang-engineer.github.io/posts/macos/2026-07-14-aerospace-service-mode/)

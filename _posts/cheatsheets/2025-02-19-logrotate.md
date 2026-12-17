@@ -3,10 +3,11 @@ title       : "logrotate — 로그 파일을 회전·압축·보관하는 시�
 description : "logrotate가 로그를 생성하는 도구가 아니라 이미 존재하는 파일 로그의 회전·압축·보관 정책을 적용하는 도구라는 위치를 잡고, 설정 구조·실행 주기·postrotate와 logback의 경계를 정리한다."
 date        : 2021-01-25 22:50:30 +0900
 updated     : 2026-09-05 20:15:00 +0900
-categories  : [linux, "시스템 관리"]
+categories  : ["reference", "cheatsheet"]
 tags        : [logrotate, systemd, cron, nginx, logback, concept]
 pin         : false
 hidden      : false
+permalink   : "/posts/linux/2025-02-19-logrotate/"
 ---
 
 `logrotate`는 애플리케이션 로그를 직접 생성하는 도구가 아니다. **이미 파일로 쌓이고 있는 로그를 일정 조건에서 이름을 바꾸고, 압축하고, 오래된 파일을 제거해 보관 주기를 관리하는 시스템 도구**다.
