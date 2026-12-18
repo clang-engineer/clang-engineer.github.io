@@ -2,6 +2,7 @@
 title       : "Base16에서 Tinty까지 — 개발 환경 테마 관리의 역사와 아키텍처"
 description : "Base16·Base24·Tinted8의 색상 명세, Tinted Theming의 계승 과정, 빌더와 테마 관리자의 책임을 살펴보고 CLI 테마 관리 방식을 비교한다."
 date        : 2026-11-28 00:00:00 +0900
+updated     : 2026-12-18 00:00:00 +0900
 categories  : [theme, "테마 관리"]
 tags        : [base16, base24, tinted8, tinted-theming, tinty, comparison]
 pin         : false
@@ -308,6 +309,10 @@ tinted-vim의 생성 파일을 이용하는 데 별도의 테마 플러그인 �
 | Tinty | Tinted Theming schemes | 등록된 테마 파일 및 Hook |
 | [recol](https://github.com/nlkli/recol) | 색상 팔레트 | 도구별 변환과 테마 적용 |
 
+**Flavours와 Tinty는 Base16 생태계를 사용하는 별도 관리자**다. Flavours는 Base16 Scheme을 템플릿으로 렌더링해 앱 설정에 적용하고, Tinty는 Base16을 계승한 Tinted Theming 프로젝트군에서 Scheme과 도구별 테마 파일을 동기화·선택·적용한다. Tinty가 Flavours의 포크이거나 Tinted Theming이 두 도구로 분기한 것은 아니다.
+
+둘 다 처음 선택한다면, 기존 Scheme을 여러 도구에 전환하는 용도에는 Tinty가 낫다. 2026-12-18 기준 [Tinty는 2026년에도 수정과 릴리스가 이어졌지만](https://github.com/tinted-theming/tinty/releases), [Flavours의 마지막 릴리스는 2023-05-02](https://github.com/Misterio77/flavours/releases)다. Base16만 사용하며 앱 설정 파일의 특정 구간을 템플릿으로 직접 갱신해야 한다면 [Flavours의 적용 방식](https://github.com/Misterio77/flavours#setup)이 더 맞을 수 있다. 릴리스 이력은 질문에 대한 응답 속도나 향후 지원을 보장하지 않는다.
+
 공식 포트 방식은 에디터의 플러그인별 하이라이트나 tmux 테마의 세부 동작까지 활용할 수 있다. 반면 새로운 조합마다 공식 포트의 존재, 버전, 설정 방법을 관리해야 한다.
 
 팔레트 기반 방식은 색상의 일관성과 확장에 유리하지만 원본 테마의 모든 의미와 스타일을 재현한다고 보장할 수 없다. 어느 방식이 적합한지는 색상 통일과 원본 디자인 보존 중 무엇을 우선하는지에 달려 있다.
@@ -339,4 +344,4 @@ Application
 - [Tinty README](https://github.com/tinted-theming/tinty)
 - [Tinty 변경 이력](https://github.com/tinted-theming/tinty/blob/main/CHANGELOG.md)
 
-자료 확인 기준: 2026-11-28.
+기존 자료 확인 기준: 2026-11-28. 7절 유지보수 현황 확인 기준: 2026-12-18.
