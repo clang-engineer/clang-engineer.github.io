@@ -535,7 +535,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 20033
+      "stars": 20034
     },
     "cobalt2": {
       "repositories": [
@@ -550,7 +550,7 @@
         "Mofiqul/dracula.nvim"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23633
+      "stars": 23635
     },
     "edge": {
       "repositories": [
@@ -565,14 +565,14 @@
         "neanias/everforest-nvim"
       ],
       "representative": "sainnhe/everforest",
-      "stars": 4305
+      "stars": 4306
     },
     "flexoki": {
       "repositories": [
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3948
+      "stars": 3949
     },
     "github": {
       "repositories": [
@@ -594,7 +594,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15875
+      "stars": 15874
     },
     "hybrid": {
       "repositories": [
@@ -678,14 +678,14 @@
         "sonph/onehalf"
       ],
       "representative": "sonph/onehalf",
-      "stars": 1907
+      "stars": 1908
     },
     "oxocarbon": {
       "repositories": [
         "nyoom-engineering/oxocarbon.nvim"
       ],
       "representative": "nyoom-engineering/oxocarbon.nvim",
-      "stars": 1654
+      "stars": 1653
     },
     "papercolor": {
       "repositories": [
@@ -724,7 +724,7 @@
         "braver/Solarized"
       ],
       "representative": "altercation/solarized",
-      "stars": 16022
+      "stars": 16023
     },
     "spaceduck": {
       "repositories": [
@@ -759,14 +759,14 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8359
+      "stars": 8360
     },
     "tomorrow": {
       "repositories": [
         "chriskempson/tomorrow-theme"
       ],
       "representative": "chriskempson/tomorrow-theme",
-      "stars": 13977
+      "stars": 13978
     },
     "vesper": {
       "repositories": [
