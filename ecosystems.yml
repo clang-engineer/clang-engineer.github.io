@@ -223,6 +223,24 @@ ecosystems:
       - swaywm/sway
       - nikitabobko/AeroSpace
 
+  - id: macos-menu-bar-tools
+    group: Desktop & Workspace
+    name: macOS Menu Bar Tools
+    source: github
+    discovery: topic
+    retain_previous: validated
+    topic: menu-bar-manager
+    searches:
+      - '"menu bar manager" in:description'
+      - '"menu bar organizer" macos in:description'
+      - '"hide menu bar icons" macos in:description'
+      - '"menu bar customization" in:description'
+      - '"menu bar replacement" macos in:description'
+      - '"status bar replacement" macos in:description'
+      - '"menu bar" script output in:description'
+    limit: 100
+    min_stars: 100
+
   - id: cli-search-tools
     group: Terminal
     discovery: topic
