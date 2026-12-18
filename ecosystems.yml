@@ -379,7 +379,7 @@ ecosystems:
       - 'tmux "worktree" in:description archived:false'
       - 'tmux "agent" in:description archived:false'
       - 'tmux "session manager" in:description archived:false'
-    name: Tmux Ecosystem
+    name: tmux Ecosystem
     source: github
     topic: tmux-plugin
     # Reviewed TPM plugins from https://github.com/tmux-plugins/list
@@ -643,7 +643,7 @@ ecosystems:
 
   - id: shell-plugins
     group: Extension Ecosystems
-    name: Other Shell Plugins
+    name: Shell Extensions & Tooling
     source: github
     discovery: topic
     retain_previous: validated
@@ -1779,13 +1779,14 @@ ecosystems:
     group: Desktop & Workspace
     name: macOS Hotkey Tools
     source: github
-    # GitHub hotkey searches mostly find SDKs and single-purpose apps, not hotkey managers.
-    discovery: curated
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - '"hotkey daemon" macos in:name,description archived:false'
+      - '"keyboard shortcut utility" macos in:description archived:false'
+    # Their descriptions omit the hotkey terms used for automatic discovery.
     repositories:
       - Hammerspoon/hammerspoon
-      - asmvik/skhd
-      - zenangst/KeyboardCowboy
-      - jackielii/skhd.zig
       - Hammerspoon/Hammerspoon2
     limit: 100
     min_stars: 100
