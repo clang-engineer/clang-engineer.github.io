@@ -4811,6 +4811,90 @@
         "relations": []
       },
       {
+        "id": "hammerspoon-spoons",
+        "name": "Hammerspoon Spoons",
+        "domain": "domain:desktop",
+        "aliases": [],
+        "why": "Hammerspoon의 내장 hs API·개인 Lua 모듈과 설치 가능한 Spoon 플러그인을 구분한다",
+        "commands": [
+          {
+            "name": "Hammerspoon",
+            "tool_id": "hammerspoon"
+          },
+          {
+            "name": "SpoonInstall",
+            "kind": "plugin",
+            "hosts": [
+              "hammerspoon"
+            ],
+            "platforms": [
+              "macos"
+            ],
+            "description": "공식 저장소 등에서 Spoon을 찾아 설치·업데이트하고 설정에 로드하는 Spoon이다.",
+            "url": "https://www.hammerspoon.org/Spoons/SpoonInstall.html"
+          },
+          {
+            "name": "WindowHalfsAndThirds",
+            "kind": "plugin",
+            "hosts": [
+              "hammerspoon"
+            ],
+            "platforms": [
+              "macos"
+            ],
+            "description": "창을 화면의 절반·3분의 1 등으로 이동하고 크기를 조절하는 Spoon이다.",
+            "url": "https://www.hammerspoon.org/Spoons/WindowHalfsAndThirds.html"
+          },
+          {
+            "name": "PaperWM",
+            "kind": "plugin",
+            "hosts": [
+              "hammerspoon"
+            ],
+            "platforms": [
+              "macos"
+            ],
+            "description": "창을 가로로 스크롤하는 타일링 방식으로 배치하는 Spoon이다.",
+            "url": "https://www.hammerspoon.org/Spoons/PaperWM.html"
+          },
+          {
+            "name": "InputSourceSwitch",
+            "kind": "plugin",
+            "hosts": [
+              "hammerspoon"
+            ],
+            "platforms": [
+              "macos"
+            ],
+            "description": "앱 전환에 맞춰 지정한 키보드 입력 소스로 자동 전환하는 Spoon이다.",
+            "url": "https://www.hammerspoon.org/Spoons/InputSourceSwitch.html"
+          },
+          {
+            "name": "ClipboardTool",
+            "kind": "plugin",
+            "hosts": [
+              "hammerspoon"
+            ],
+            "platforms": [
+              "macos"
+            ],
+            "description": "텍스트 클립보드 기록을 보관하고 메뉴에서 관리하는 Spoon이다. 민감한 복사 내용도 기록될 수 있다.",
+            "url": "https://www.hammerspoon.org/Spoons/ClipboardTool.html"
+          }
+        ],
+        "relations": [],
+        "discovery_links": [
+          {
+            "label": "Hammerspoon · 공식 Spoon 목록",
+            "url": "https://www.hammerspoon.org/Spoons/"
+          },
+          {
+            "label": "Hammerspoon · Spoon 사용·설치 가이드",
+            "url": "https://github.com/Hammerspoon/hammerspoon/blob/master/SPOONS.md"
+          }
+        ]
+      },
+      {
         "id": "configuration-management",
         "name": "Configuration Management",
         "domain": "domain:environment",

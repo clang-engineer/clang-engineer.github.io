@@ -42,6 +42,19 @@ test('purpose categories separate task runners, build tools, runtime tooling and
   for (const command of categories.find(category => category.id === 'programming-languages').commands) assert.equal(command.kind, 'language');
 });
 
+test('Hammerspoon Spoons remain a separate desktop category under their host', () => {
+  const category = categories.find(category => category.id === 'hammerspoon-spoons');
+  assert.equal(category.domain, 'domain:desktop');
+  assert.ok(category.commands.some(command => command.tool_id === 'hammerspoon'));
+  const spoons = category.commands.filter(command => command.kind === 'plugin');
+  assert.ok(spoons.length > 0);
+  for (const spoon of spoons) {
+    assert.deepEqual(spoon.hosts, ['hammerspoon']);
+    assert.match(spoon.url, /^https:\/\/www\.hammerspoon\.org\/Spoons\//);
+  }
+  assert.ok(category.discovery_links.some(link => link.url === 'https://www.hammerspoon.org/Spoons/'));
+});
+
 test('host, tag and guide references are explicit and resolve to catalog records', () => {
   for (const category of categories) {
     const tags = new Set((category.tags || []).map(tag => tag.id));
