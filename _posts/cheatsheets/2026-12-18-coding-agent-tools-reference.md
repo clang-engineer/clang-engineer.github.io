@@ -23,15 +23,7 @@ render_with_liquid: false
 
 ## Graphify — 코드 관계를 따라갈 때
 
-에이전트에는 `이 저장소에서 인증 흐름을 /skill:graphify로 찾아줘`처럼 요청한다. 이미 `graphify-out/graph.json`이 있다면 재구축 대신 기존 그래프를 질의한다.
-
-```sh
-graphify query "인증 흐름은 어떤 파일을 거치나?"  # 넓은 관계 탐색
-graphify callers validateToken               # 함수 호출자 탐색
-graphify explain "AuthModule"                 # 개념·이웃 설명
-```
-
-그래프가 없는 작은 저장소에서 한 함수만 찾는다면 먼저 일반 파일 검색·LSP를 쓴다. 전체 그래프 생성은 파일 수와 문서량에 따라 시간·모델 사용량이 늘 수 있다. **비공개 저장소**에서는 전체 스킬 실행 대신 로컬 코드만 추출하는 `graphify extract . --code-only`와 `graphify cluster-only . --no-label`을 검토한다. 문서·이미지 의미 분석은 구성된 모델로 내용을 보낼 수 있고 `graphify-out/`에는 소스 정보가 남을 수 있으므로 저장·공유 정책을 먼저 확인한다.
+에이전트에는 `이 저장소에서 인증 흐름을 /skill:graphify로 찾아줘`처럼 요청한다. 이미 그래프가 있다면 재구축하기보다 기존 그래프부터 질의하고, 한 함수만 찾는다면 일반 파일 검색이나 LSP부터 쓴다. 셸에서 직접 탐색하거나 그래프를 생성·갱신할 때는 [Graphify 치트시트](2026-12-18-graphify-reference.md)를 참고한다.
 
 ## RTK — 압축된 명령 출력
 

@@ -146,6 +146,7 @@
 | [claude-code.md](../_posts/cheatsheets/2026-12-18-claude-code-reference.md) | Claude Code CLI |
 | [opencode.md](../_posts/cheatsheets/2026-12-18-opencode-reference.md) | opencode — 터미널 AI 코딩 에이전트 |
 | [omp.md](../_posts/cheatsheets/2026-12-18-omp-reference.md) | OMP — 모델·계획·도구 승인·세션 운영 |
+| [graphify.md](../_posts/cheatsheets/2026-12-18-graphify-reference.md) | Graphify — 코드 관계 탐색과 그래프 갱신 |
 | [Homebrew Bundle](../_posts/cheatsheets/2026-07-03-homebrew-brewfile-bundle.md) | Brewfile 선언·덤프·설치·검증·정리. |
 | [코딩 에이전트 보조 도구](../_posts/cheatsheets/2026-12-18-coding-agent-tools-reference.md) | Context7·Graphify·RTK·Ponytail의 역할과 사용 흐름 |
 

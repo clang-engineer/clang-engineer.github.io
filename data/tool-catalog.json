@@ -278,7 +278,7 @@
         "aliases": [
           "map-1"
         ],
-        "why": "텍스트 패턴을 찾는 검색 도구의 범위와 기본 동작을 비교한다.",
+        "why": "텍스트 패턴 검색과 인덱스를 통한 코드 관계 탐색을 구분한다.",
         "commands": [
           {
             "name": "grep",
@@ -290,6 +290,12 @@
             "description": "코드베이스 검색에 최적화된 빠른 grep 계열 도구",
             "tldr": "rg",
             "tool_id": "ripgrep"
+          },
+          {
+            "name": "graphify",
+            "kind": "cli",
+            "description": "코드의 심볼·호출·의존 관계를 그래프로 저장하고 탐색한다.",
+            "url": "https://github.com/Graphify-Labs/graphify"
           }
         ],
         "relations": [
@@ -6680,6 +6686,22 @@
             "file": "_posts/cheatsheets/2026-12-18-omp-reference.md"
           },
           {
+            "slug": "graphify",
+            "name": "Graphify",
+            "desc": "코드 관계 그래프 생성·탐색·갱신.",
+            "official": [
+              {
+                "label": "Graphify documentation",
+                "url": "https://github.com/Graphify-Labs/graphify"
+              }
+            ],
+            "custom": {
+              "label": "Graphify — 코드 관계 탐색과 그래프 갱신",
+              "url": "https://clang-engineer.github.io/reference/tools/graphify/"
+            },
+            "file": "_posts/cheatsheets/2026-12-18-graphify-reference.md"
+          },
+          {
             "slug": "homebrew-bundle",
             "name": "Homebrew Bundle",
             "desc": "Brewfile 선언·덤프·설치·검증·정리.",
@@ -6779,7 +6801,7 @@
         },
         "file": "_posts/cheatsheets/2026-12-18-coding-agent-tools-reference.md",
         "kind": "guide",
-        "related_tools": []
+        "related_tools": ["graphify"]
       },
       {
         "slug": "shell",
