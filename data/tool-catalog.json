@@ -3439,16 +3439,17 @@
             "name": "localsend-cli",
             "tool_id": "localsend",
             "kind": "cli",
-            "role": "주변 기기 파일·텍스트 전송",
+            "role": "주변 기기 파일·텍스트 송수신",
             "platforms": [
               "macos",
               "linux"
             ],
-            "description": "LocalSend Protocol v2 기반 송신용 CLI. 주변 기기를 발견하거나 개별 IP를 지정해 파일·디렉터리·텍스트를 전송한다.",
+            "description": "LocalSend Protocol v2 기반 CLI. 주변 기기를 발견하거나 IP를 지정해 파일·텍스트를 보내고, 대화형 모드에서 받을 수 있다.",
             "usage": "localsend-cli send [--to <기기 이름|IP>] <파일·디렉터리...> 또는 --text <텍스트|->",
             "examples": [
               "localsend-cli send report.pdf — 수신 기기 선택",
-              "localsend-cli send --to 192.168.1.20 report.pdf — IP 직접 지정"
+              "localsend-cli send --to 192.168.1.20 report.pdf — IP 직접 지정",
+              "localsend-cli — 대화형 수신 대기"
             ],
             "install": "brew install localsend-cli",
             "url": "https://github.com/localsend/localsend",

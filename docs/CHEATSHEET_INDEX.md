@@ -79,7 +79,7 @@
 
 | 파일 | 설명 |
 |------|------|
-| [localsend.md](../_posts/cheatsheets/2026-12-18-localsend-reference.md) | LocalSend — 기기 선택·IP 직접 지정·파일 및 텍스트 전송 |
+| [localsend.md](../_posts/cheatsheets/2026-12-18-localsend-reference.md) | LocalSend — 기기 선택·IP 직접 지정·파일 및 텍스트 송수신 |
 | [ssh.md](../_posts/cheatsheets/2026-12-18-ssh-reference.md) | 인증·설정 선택, 옵션 구분, 포트 포워딩·백그라운드, scp/rsync |
 | [xxh.md](../_posts/cheatsheets/2026-12-18-xxh-reference.md) | xxh — SSH 위의 셸·플러그인 배포·HOME 격리·로컬/원격 상태 관리 |
 | [systemd.md](../_posts/cheatsheets/2026-12-18-systemd-reference.md) | systemd 서비스/타이머 관리 + journalctl 로그 |

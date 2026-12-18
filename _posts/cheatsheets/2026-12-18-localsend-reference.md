@@ -1,14 +1,15 @@
 ---
 title: "LocalSend — 기기 발견·전송 원리와 CLI 치트시트"
-description: "GUI·CLI 파일 전송, 발견 기기 선택 및 이름·IP 지정, 텍스트 파이프라인."
+description: "GUI·CLI 파일 송수신, 별칭·IP로 대상 지정, 텍스트 전송, 기기 페어링과 브라우저 링크 수신을 정리한다."
 date: "2026-12-18 00:00:00 +0900"
+updated: "2026-12-18 00:00:00 +0900"
 categories: ["reference", "cheatsheet"]
 tags: ["localsend"]
 permalink: "/reference/tools/localsend/"
 render_with_liquid: false
 ---
 
-> LocalSend는 같은 네트워크에서 기기 간 파일·텍스트를 직접 전달하는 도구다. GUI는 송수신을 제공하고, 공식 `localsend-cli`는 터미널에서 보내는 작업을 담당한다.
+> LocalSend는 같은 네트워크에서 기기 간 파일·텍스트를 직접 전달하는 도구다. 공식 앱과 `localsend-cli`는 서로 파일·텍스트를 주고받을 수 있다.
 
 ## 파일 공유 방식에서 LocalSend의 위치
 
@@ -176,7 +177,7 @@ brew install localsend-cli       # CLI (macOS/Linux)
 localsend-cli --help
 ```
 
-GUI는 iOS·Android·Windows·macOS·Linux에서 사용할 수 있다. 모바일 기기에는 공식 앱을 설치한다. GUI 수신 탭에서 요청을 수락하는 것이 기본 흐름이다. CLI의 수신 기능은 공식 문서에서 확인되지 않았으므로 송신용으로 구분한다.
+GUI는 iOS·Android·Windows·macOS·Linux에서 사용할 수 있다. 모바일 기기에는 공식 앱을 설치한다. GUI 수신 탭에서 요청을 수락하는 것이 기본 흐름이다. 아래 CLI 사용법은 `localsend-cli` 1.19.1 기준이다.
 
 ### 2. send 명령 읽기
 
@@ -218,7 +219,27 @@ localsend-cli send --to 192.168.1.20 report.pdf
 
 - 목록에 기기가 없으면 수신 앱 실행 여부와 같은 LAN에서의 기기 간 연결, OS 로컬 네트워크 권한, AP Isolation 및 방화벽을 확인한다.
 - 멀티캐스트 발견만 실패했다면 IP 직접 지정으로 연결을 확인한다. Tailscale에서는 상대의 Tailnet IP로 접근을 시도할 수 있으나 수신 앱의 접근 가능 포트와 Tailnet 정책에 따라 달라진다.
-- 수신 확인·PIN·저장 위치는 수신 GUI의 설정을 확인한다. 신뢰되지 않은 네트워크에서는 자동 수락을 피한다.
+- macOS에서 CLI로 보내기는 되는데 받기만 실패하면 방화벽에서 `localsend-cli`의 들어오는 연결을 확인한다. [수신 TLS 오류 진단 사례](../reference/troubleshooting/2026-12-18-localsend-cli-macos-firewall.md)를 참고한다.
+
+### 5. 수신 대기와 기기 목록
+
+```sh
+localsend-cli                              # 수신 대기 (기본 저장 위치: Downloads)
+localsend-cli --destination ~/Downloads/inbox  # 저장 위치 지정
+```
+
+| 누르는 화면 | 키 | 동작 |
+|---|---|---|
+| 대기 화면 | `d` | 발견된 기기의 별칭·주소와 페어링된 기기를 표시 |
+| 기기 목록 | `p` | 선택한 기기의 페어링을 설정하거나 해제 |
+| 수신 요청 | `y` / `n` | 이번 요청을 수락 / 거절 |
+| 수신 요청 | `p` | 이번 요청을 수락하고 기기를 페어링 |
+
+페어링하면 **이 CLI가 해당 기기에서 오는 요청을 자동 수락**한다. 연결을 유지하거나 상대 기기의 수락 설정을 바꾸지는 않는다. 신뢰하는 기기에만 사용한다. GUI에서 받을 때의 수신 확인·PIN·저장 위치는 수신 GUI에서 설정한다.
+
+### 6. 브라우저 링크로 받기
+
+대기 화면에서 `w` → `r`을 순서대로 눌러 링크 수신을 켠다. 상대 기기의 브라우저에서 접근 가능한 Mac 주소를 `http://`로 열거나 QR 코드를 스캔해 파일을 업로드한다. 이 주소는 인터넷 공유 링크가 아니며, 상대 기기에서 해당 주소로 직접 접속할 수 있어야 한다. 링크 수신 중에는 암호화가 꺼지므로 신뢰하는 네트워크에서만 사용하고, 완료 후 `w` → `r`로 끈다.
 
 ## 생태계 (Ecosystem)
 
