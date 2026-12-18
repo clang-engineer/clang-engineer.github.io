@@ -1754,6 +1754,25 @@ ecosystems:
       - Hammerspoon/hammerspoon
       - autokey/autokey
 
+  - id: macos-hotkey-tools
+    group: Desktop & Workspace
+    name: macOS Hotkey Tools
+    source: github
+    # GitHub hotkey searches mostly find SDKs and single-purpose apps, not hotkey managers.
+    discovery: curated
+    repositories:
+      - Hammerspoon/hammerspoon
+      - asmvik/skhd
+      - zenangst/KeyboardCowboy
+      - jackielii/skhd.zig
+      - Hammerspoon/Hammerspoon2
+    limit: 100
+    min_stars: 100
+    expected_repositories:
+      - Hammerspoon/hammerspoon
+      - zenangst/KeyboardCowboy
+      - jackielii/skhd.zig
+
   - id: remote-access
     group: Network & API
     name: Remote Access
