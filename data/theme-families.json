@@ -572,7 +572,7 @@
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3947
+      "stars": 3948
     },
     "github": {
       "repositories": [
@@ -594,7 +594,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15874
+      "stars": 15875
     },
     "hybrid": {
       "repositories": [
@@ -724,7 +724,7 @@
         "braver/Solarized"
       ],
       "representative": "altercation/solarized",
-      "stars": 16021
+      "stars": 16022
     },
     "spaceduck": {
       "repositories": [
