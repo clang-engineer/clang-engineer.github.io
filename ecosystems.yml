@@ -419,6 +419,27 @@ ecosystems:
       - hiroppy/tmux-agent-sidebar
       - raine/workmux
 
+  - id: hammerspoon-spoons
+    group: Extension Ecosystems
+    name: Hammerspoon Spoons
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - 'topic:hammerspoon spoon in:name archived:false'
+      - 'hammerspoon spoon in:name,description archived:false'
+    exclude:
+      - Hammerspoon/hammerspoon
+      - S1ngS1ng/HammerSpoon
+    exclude_patterns:
+      - '\bdotfiles?\b|^awesome[-_.]'
+    limit: 100
+    min_stars: 10
+    expected_repositories:
+      - Hammerspoon/Spoons
+      - mogenson/PaperWM.spoon
+      - dbalatero/VimMode.spoon
+
   - id: herdr-plugins
     group: Extension Ecosystems
     name: Herdr Plugins
