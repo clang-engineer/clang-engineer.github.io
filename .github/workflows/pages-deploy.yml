@@ -77,11 +77,14 @@ jobs:
 
       - name: Split ranking data for lazy loading
         run: |
+          python3 scripts/test-merge-chrome-rankings.py
           python3 - <<'PY'
           import json
+          import runpy
           from pathlib import Path
           root = Path('data')
           data = json.loads((root / 'rankings.json').read_text())
+          data = runpy.run_path('scripts/merge-chrome-rankings.py')['merge'](data, root / 'chrome-rankings.json')
           target = root / 'ranking-categories'
           target.mkdir(exist_ok=True)
           def write(path, value):

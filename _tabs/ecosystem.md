@@ -11,13 +11,13 @@ redirect_from:
   - /ecosystem/
 ---
 
-GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 및 성장 추이를 살펴봅니다.
+GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 및 성장 추이를 살펴봅니다. Chrome 확장 프로그램은 웹 스토어의 표시 사용자 수를 기준으로 비교합니다.
 
 코딩 폰트는 GitHub 검색으로 발견한 저장소의 인기도 순위이며 가독성 점수가 아닙니다. 여러 서체를 담은 저장소는 전체 Stars로 집계되고, 검색에 잡히지 않는 폰트는 누락될 수 있습니다. 실제 글자 모양은 [폰트 견본]({{ '/fonts/' | relative_url }})에서 별도로 비교하세요.
 
 <ecosystem-rankings community-src="{{ '/data/community.json' | relative_url }}?v={{ site.time | date: '%s' }}" default-period="0" owners-src="{{ '/data/ranking-owners.json' | relative_url }}?v={{ site.time | date: '%s' }}" src="{{ '/data/ranking-index.json' | relative_url }}?v={{ site.time | date: '%s' }}" tldr-catalog="{{ '/data/tool-catalog.json' | relative_url }}"></ecosystem-rankings>
 
-<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@03a7ccc36d07ddd6de90f31e1cda5db452033f6f/viewer/element.js?v=20261216-sort"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/clang-engineer/ecosystem-rankings@ac9f91ff6f5861d5edb9773ac883ba4cbb01a287/viewer/element.js?v=20261219-chrome"></script>
 
 <dialog id="ranking-category-dialog" aria-labelledby="ranking-category-heading">
   <form method="dialog" class="ranking-picker-header">
