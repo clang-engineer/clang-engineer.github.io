@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:31:26.299Z",
+  "updatedAt": "2026-12-19T01:34:52.417Z",
   "periods": [
     0
   ],
@@ -3886,6 +3886,481 @@
           "displayUsers": null,
           "rank": null,
           "error": "fetch failed"
+        }
+      ]
+    },
+    {
+      "id": "chrome-user-scripts-styles",
+      "name": "Chrome User Scripts and Styles",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/user%20scripts",
+        "https://chromewebstore.google.com/search/userscript%20manager",
+        "https://chromewebstore.google.com/search/custom%20javascript",
+        "https://chromewebstore.google.com/search/user%20style%20manager"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 33,
+        "attempted": 33,
+        "ranked": 32,
+        "partial": true
+      },
+      "policyHash": "f06aea7651ccb3aa13f13ecd84b67fde051785933f76adcde11bf65174003bbc",
+      "items": [
+        {
+          "id": "chrome-web-store:dhdgffkkebhmkfjojejmpbldmpobfkfo",
+          "name": "Tampermonkey",
+          "url": "https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo",
+          "displayUsers": "12M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:ekmeppjgajofkpiofbebgcbohbmfldaf",
+          "name": "OrangeMonkey",
+          "url": "https://chromewebstore.google.com/detail/orangemonkey/ekmeppjgajofkpiofbebgcbohbmfldaf",
+          "displayUsers": "2M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:clngdbkpkpeebahjckkjfobafhncgmne",
+          "name": "Stylus",
+          "url": "https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne",
+          "displayUsers": "1M",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:nbhcbdghjpllgmfilhnhkllmkecfmpld",
+          "name": "User JavaScript and CSS",
+          "url": "https://chromewebstore.google.com/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld",
+          "displayUsers": "200K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:apmmpaebfobifelkijhaljbmpcgbjbdo",
+          "name": "Stylus (beta)",
+          "url": "https://chromewebstore.google.com/detail/stylus-beta/apmmpaebfobifelkijhaljbmpcgbjbdo",
+          "displayUsers": "30K",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:lmilalhkkdhfieeienjbiicclobibjao",
+          "name": "Run Javascript",
+          "url": "https://chromewebstore.google.com/detail/run-javascript/lmilalhkkdhfieeienjbiicclobibjao",
+          "displayUsers": "20K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:milkbiaeapddfnpenedfgbfdacpbcbam",
+          "name": "Scripty - Javascript Injector",
+          "url": "https://chromewebstore.google.com/detail/scripty-javascript-inject/milkbiaeapddfnpenedfgbfdacpbcbam",
+          "displayUsers": "20K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:adfkglhpnanapnffijljaahecgkpmbid",
+          "name": "Let's Script - User Script & Style Manager",
+          "url": "https://chromewebstore.google.com/detail/lets-script-user-script-s/adfkglhpnanapnffijljaahecgkpmbid",
+          "displayUsers": "10K",
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:cgeoigcimmclmhiamjicgccmojfdgkkd",
+          "name": "SourceMonkey",
+          "url": "https://chromewebstore.google.com/detail/sourcemonkey/cgeoigcimmclmhiamjicgccmojfdgkkd",
+          "displayUsers": "10K",
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:dldbddoigoflmfbcflmhkohffcdkigpm",
+          "name": "MonkeyScript",
+          "url": "https://chromewebstore.google.com/detail/monkeyscript/dldbddoigoflmfbcflmhkohffcdkigpm",
+          "displayUsers": "10K",
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:ecafmjfobbehafkbjphaemmpldlhhaff",
+          "name": "DashMacro – UserScript Manager",
+          "url": "https://chromewebstore.google.com/detail/dashmacro-%E2%80%93-userscript-ma/ecafmjfobbehafkbjphaemmpldlhhaff",
+          "displayUsers": "10K",
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:ecjfaoeopefafjpdgnfcjnhinpbldjij",
+          "name": "Custom Style Script",
+          "url": "https://chromewebstore.google.com/detail/custom-style-script/ecjfaoeopefafjpdgnfcjnhinpbldjij",
+          "displayUsers": "10K",
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:hbdppbdknffkjgghoifppecijjcobkef",
+          "name": "Script Monkey — Userscript Manager for Chrome",
+          "url": "https://chromewebstore.google.com/detail/script-monkey-%E2%80%94-userscrip/hbdppbdknffkjgghoifppecijjcobkef",
+          "displayUsers": "10K",
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:bjahcmkogbjbpfmjchhkdhchhccbalkg",
+          "name": "Gameograf Styles",
+          "url": "https://chromewebstore.google.com/detail/gameograf-styles/bjahcmkogbjbpfmjchhkdhchhccbalkg",
+          "displayUsers": "3K",
+          "rank": 14
+        },
+        {
+          "id": "chrome-web-store:kbelpalpbddhjhoakbjkfookjeiennbo",
+          "name": "Magic Userscript+",
+          "url": "https://chromewebstore.google.com/detail/magic-userscript+/kbelpalpbddhjhoakbjkfookjeiennbo",
+          "displayUsers": "2K",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:cdmjkaknohhcfhhebhekanmhjhkjamfp",
+          "name": "Custom JavaScript for Websites",
+          "url": "https://chromewebstore.google.com/detail/custom-javascript-for-web/cdmjkaknohhcfhhebhekanmhjhkjamfp",
+          "displayUsers": "1K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:fdidkffdehkbdhelhlankfaofaadiopn",
+          "name": "InjectJS – JavaScript Injector & Custom Script Manager",
+          "url": "https://chromewebstore.google.com/detail/injectjs-%E2%80%93-javascript-inj/fdidkffdehkbdhelhlankfaofaadiopn",
+          "displayUsers": "1K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:hlhcmjfdkncjabnlgmiianfgmjdfokhd",
+          "name": "User Scripts Manager",
+          "url": "https://chromewebstore.google.com/detail/user-scripts-manager/hlhcmjfdkncjabnlgmiianfgmjdfokhd",
+          "displayUsers": "1K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:ljajhcdgkhcdfcpkcmppdjanbdegggbp",
+          "name": "ScriptRunner - v3 userScript manager",
+          "url": "https://chromewebstore.google.com/detail/scriptrunner-v3-userscrip/ljajhcdgkhcdfcpkcmppdjanbdegggbp",
+          "displayUsers": "1K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:cceholfnmlnolphmanhbnmnjikblgnnm",
+          "name": "Treedent - Tab Manager",
+          "url": "https://chromewebstore.google.com/detail/treedent-tab-manager/cceholfnmlnolphmanhbnmnjikblgnnm",
+          "displayUsers": "510",
+          "rank": 20
+        },
+        {
+          "id": "chrome-web-store:hoaompfiokdedaleilfcmmincofjopgf",
+          "name": "Simple User Scripts",
+          "url": "https://chromewebstore.google.com/detail/simple-user-scripts/hoaompfiokdedaleilfcmmincofjopgf",
+          "displayUsers": "178",
+          "rank": 21
+        },
+        {
+          "id": "chrome-web-store:eihpjofacbfcfadaeblhcocbekfiiojk",
+          "name": "Taska — Task Manager & To-Do List",
+          "url": "https://chromewebstore.google.com/detail/taska-%E2%80%94-task-manager-to-d/eihpjofacbfcfadaeblhcocbekfiiojk",
+          "displayUsers": "136",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:eapjloogpkcdhpangehknokaljebcfgc",
+          "name": "Njectify - Customize any website with CSS and JavaScript",
+          "url": "https://chromewebstore.google.com/detail/njectify-customize-any-we/eapjloogpkcdhpangehknokaljebcfgc",
+          "displayUsers": "81",
+          "rank": 23
+        },
+        {
+          "id": "chrome-web-store:clnecnpdchmmepeoeadffoflcnhealoa",
+          "name": "CSS Editor",
+          "url": "https://chromewebstore.google.com/detail/css-editor/clnecnpdchmmepeoeadffoflcnhealoa",
+          "displayUsers": "69",
+          "rank": 24
+        },
+        {
+          "id": "chrome-web-store:kfacdjcdpebacpgnmliahimceoifecha",
+          "name": "Style Engine – Custom CSS & JavaScript",
+          "url": "https://chromewebstore.google.com/detail/style-engine-%E2%80%93-custom-css/kfacdjcdpebacpgnmliahimceoifecha",
+          "displayUsers": "51",
+          "rank": 25
+        },
+        {
+          "id": "chrome-web-store:akifebeplpcnoaonkiigecppndpejeja",
+          "name": "Add Javascript",
+          "url": "https://chromewebstore.google.com/detail/add-javascript/akifebeplpcnoaonkiigecppndpejeja",
+          "displayUsers": "38",
+          "rank": 26
+        },
+        {
+          "id": "chrome-web-store:bienkndnblgbmgbidiijmkchhmcnabfm",
+          "name": "JS Mage > Inject Custom JavaScript Into Any Website, iFrames, Import/Export",
+          "url": "https://chromewebstore.google.com/detail/js-mage-%3E-inject-custom-j/bienkndnblgbmgbidiijmkchhmcnabfm",
+          "displayUsers": "30",
+          "rank": 27
+        },
+        {
+          "id": "chrome-web-store:ijmpiblpilikpkflfjlkkgoppnahklmb",
+          "name": "CSS Injection",
+          "url": "https://chromewebstore.google.com/detail/css-injection/ijmpiblpilikpkflfjlkkgoppnahklmb",
+          "displayUsers": "29",
+          "rank": 28
+        },
+        {
+          "id": "chrome-web-store:cifapeigdoopgjmliljlbboidgncpdeg",
+          "name": "Lumo Userscripts",
+          "url": "https://chromewebstore.google.com/detail/lumo-userscripts/cifapeigdoopgjmliljlbboidgncpdeg",
+          "displayUsers": "24",
+          "rank": 29
+        },
+        {
+          "id": "chrome-web-store:oaafbclcggfignmmckloebkkhbhbhjco",
+          "name": "uStyle: CSS the Web, Your Way",
+          "url": "https://chromewebstore.google.com/detail/ustyle-css-the-web-your-w/oaafbclcggfignmmckloebkkhbhbhjco",
+          "displayUsers": "15",
+          "rank": 30
+        },
+        {
+          "id": "chrome-web-store:ofbkbkeoflelofiadmdgjljiakohfklj",
+          "name": "User Script Command Palette",
+          "url": "https://chromewebstore.google.com/detail/user-script-command-palet/ofbkbkeoflelofiadmdgjljiakohfklj",
+          "displayUsers": "10",
+          "rank": 31
+        },
+        {
+          "id": "chrome-web-store:hbbdhbifbggjakgbdmjdahdgiglnpbfb",
+          "name": "ScriptDock – Userscript Manager",
+          "url": "https://chromewebstore.google.com/detail/scriptdock-%E2%80%93-userscript-m/hbbdhbifbggjakgbdmjdahdgiglnpbfb",
+          "displayUsers": "3",
+          "rank": 32
+        },
+        {
+          "id": "chrome-web-store:commgfmoiefilkkignkihgdfmjgkelfe",
+          "name": "SD Stylizr",
+          "url": "https://chromewebstore.google.com/detail/sd-stylizr/commgfmoiefilkkignkihgdfmjgkelfe",
+          "displayUsers": null,
+          "rank": null,
+          "error": "The store does not display a users badge"
+        }
+      ]
+    },
+    {
+      "id": "chrome-download-management",
+      "name": "Chrome Download Management",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/download%20manager",
+        "https://chromewebstore.google.com/search/download%20files",
+        "https://chromewebstore.google.com/search/image%20downloader"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 28,
+        "attempted": 28,
+        "ranked": 28,
+        "partial": false
+      },
+      "policyHash": "9cef312633f68573967754ae34b7969d72f268d2636abab8f88641ce28243fad",
+      "items": [
+        {
+          "id": "chrome-web-store:ahmpjcflkgiildlgicmcieglgoilbfdp",
+          "name": "Free Download Manager",
+          "url": "https://chromewebstore.google.com/detail/free-download-manager/ahmpjcflkgiildlgicmcieglgoilbfdp",
+          "displayUsers": "3M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:agionbommeaifngbhincahgmoflcikhm",
+          "name": "Image downloader - Imageye",
+          "url": "https://chromewebstore.google.com/detail/image-downloader-imageye/agionbommeaifngbhincahgmoflcikhm",
+          "displayUsers": "2M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:cnpniohnfphhjihaiiggeabnkjhpaldj",
+          "name": "Image Downloader",
+          "url": "https://chromewebstore.google.com/detail/image-downloader/cnpniohnfphhjihaiiggeabnkjhpaldj",
+          "displayUsers": "2M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:mciiogijehkdemklbdcbfkefimifhecn",
+          "name": "Chrono Download Manager",
+          "url": "https://chromewebstore.google.com/detail/chrono-download-manager/mciiogijehkdemklbdcbfkefimifhecn",
+          "displayUsers": "800K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:dbjbempljhcmhlfpfacalomonjpalpko",
+          "name": "ImageAssistant Batch Image Downloader",
+          "url": "https://chromewebstore.google.com/detail/imageassistant-batch-imag/dbjbempljhcmhlfpfacalomonjpalpko",
+          "displayUsers": "600K",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:daeljdgmllhgmbdkpgnaojldjkdgkbjg",
+          "name": "Image Downloader - Save pictures",
+          "url": "https://chromewebstore.google.com/detail/image-downloader-save-pic/daeljdgmllhgmbdkpgnaojldjkdgkbjg",
+          "displayUsers": "300K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:cbnhnlbagkabdnaoedjdfpbfmkcofbcl",
+          "name": "Image Downloader - picture and photos saver",
+          "url": "https://chromewebstore.google.com/detail/image-downloader-picture/cbnhnlbagkabdnaoedjdfpbfmkcofbcl",
+          "displayUsers": "200K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:ienfdfooajmkbebiaplehejbamefbboi",
+          "name": "My Downloads",
+          "url": "https://chromewebstore.google.com/detail/my-downloads/ienfdfooajmkbebiaplehejbamefbboi",
+          "displayUsers": "200K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:mojcdcedhidldcgaokbelcmffoaengkj",
+          "name": "Image Downloader - Fiktu AI Batch Save (Fatkun)",
+          "url": "https://chromewebstore.google.com/detail/image-downloader-fiktu-ai/mojcdcedhidldcgaokbelcmffoaengkj",
+          "displayUsers": "200K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:dalgiebmfcjackkbjfbfmlnflbdfbekj",
+          "name": "Download with Ant Download Manager",
+          "url": "https://chromewebstore.google.com/detail/download-with-ant-downloa/dalgiebmfcjackkbjfbfmlnflbdfbekj",
+          "displayUsers": "100K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:kemfccojgjoilhfmcblgimbggikekjip",
+          "name": "Turbo Download Manager (Classic)",
+          "url": "https://chromewebstore.google.com/detail/turbo-download-manager-cl/kemfccojgjoilhfmcblgimbggikekjip",
+          "displayUsers": "100K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:lamfengpphafgjdgacmmnpakdphmjlji",
+          "name": "Bulk Image Downloader",
+          "url": "https://chromewebstore.google.com/detail/bulk-image-downloader/lamfengpphafgjdgacmmnpakdphmjlji",
+          "displayUsers": "100K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:pabnknalmhfecdheflmcaehlepmhjlaa",
+          "name": "Turbo Download Manager (3rd edition)",
+          "url": "https://chromewebstore.google.com/detail/turbo-download-manager-3r/pabnknalmhfecdheflmcaehlepmhjlaa",
+          "displayUsers": "100K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:jlodlegnpjplclncjkgolcmdhjmlokna",
+          "name": "Download with Free Download Manager (FDM)",
+          "url": "https://chromewebstore.google.com/detail/download-with-free-downlo/jlodlegnpjplclncjkgolcmdhjmlokna",
+          "displayUsers": "80K",
+          "rank": 14
+        },
+        {
+          "id": "chrome-web-store:laepcndcehndnjndpfjdcdgbneoimdgg",
+          "name": "Download Master - Free Download Manager",
+          "url": "https://chromewebstore.google.com/detail/download-master-free-down/laepcndcehndnjndpfjdcdgbneoimdgg",
+          "displayUsers": "50K",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:foghpgkpmafaojbgpdnaelhaidlpmigi",
+          "name": "Free Download Manager for Google Chrome™",
+          "url": "https://chromewebstore.google.com/detail/free-download-manager-for/foghpgkpmafaojbgpdnaelhaidlpmigi",
+          "displayUsers": "40K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:mdiefgdehmicoelmfmohemofdkaeolhc",
+          "name": "IDM - Download Manager Extension",
+          "url": "https://chromewebstore.google.com/detail/idm-download-manager-exte/mdiefgdehmicoelmfmohemofdkaeolhc",
+          "displayUsers": "40K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:djcobamaplcmhmaocomnkfdbcoiggepo",
+          "name": "One-click image downloader - Grabit",
+          "url": "https://chromewebstore.google.com/detail/one-click-image-downloade/djcobamaplcmhmaocomnkfdbcoiggepo",
+          "displayUsers": "30K",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:lddjgfpjnifpeondafidennlcfagekbp",
+          "name": "Downloads Overwrite Already Existing Files",
+          "url": "https://chromewebstore.google.com/detail/downloads-overwrite-alrea/lddjgfpjnifpeondafidennlcfagekbp",
+          "displayUsers": "30K",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:kilhigaineblocfbpikplhgaacgigfnb",
+          "name": "Online Download Manager",
+          "url": "https://chromewebstore.google.com/detail/online-download-manager/kilhigaineblocfbpikplhgaacgigfnb",
+          "displayUsers": "20K",
+          "rank": 20
+        },
+        {
+          "id": "chrome-web-store:oehppfijdgkgmfjnecnliihfdepegejk",
+          "name": "Bulk File Downloader",
+          "url": "https://chromewebstore.google.com/detail/bulk-file-downloader/oehppfijdgkgmfjnecnliihfdepegejk",
+          "displayUsers": "20K",
+          "rank": 20
+        },
+        {
+          "id": "chrome-web-store:ekbfkelgbjbnakaeenhcfjkchimkledc",
+          "name": "Downloads",
+          "url": "https://chromewebstore.google.com/detail/downloads/ekbfkelgbjbnakaeenhcfjkchimkledc",
+          "displayUsers": "10K",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:fhbangijpbodiabepaedlofigolecong",
+          "name": "Image Downloader Pro - Bulk Download Images from Websites",
+          "url": "https://chromewebstore.google.com/detail/image-downloader-pro-bulk/fhbangijpbodiabepaedlofigolecong",
+          "displayUsers": "8K",
+          "rank": 23
+        },
+        {
+          "id": "chrome-web-store:penlilcpcjeoagahhcapkeahnoafmefp",
+          "name": "Download All Files",
+          "url": "https://chromewebstore.google.com/detail/download-all-files/penlilcpcjeoagahhcapkeahnoafmefp",
+          "displayUsers": "7K",
+          "rank": 24
+        },
+        {
+          "id": "chrome-web-store:obfhlkjmacpckmfpckkphgbdffajefjc",
+          "name": "Full Image Downloader - Download all images",
+          "url": "https://chromewebstore.google.com/detail/full-image-downloader-dow/obfhlkjmacpckmfpckkphgbdffajefjc",
+          "displayUsers": "5K",
+          "rank": 25
+        },
+        {
+          "id": "chrome-web-store:agokeleincpgkfodginnangajeejbgjd",
+          "name": "Simple Download Manager",
+          "url": "https://chromewebstore.google.com/detail/simple-download-manager/agokeleincpgkfodginnangajeejbgjd",
+          "displayUsers": "3K",
+          "rank": 26
+        },
+        {
+          "id": "chrome-web-store:mjbbenoabdiepddbaldkpeenbjdfmjog",
+          "name": "Download Files as PDF by cloudHQ",
+          "url": "https://chromewebstore.google.com/detail/download-files-as-pdf-by/mjbbenoabdiepddbaldkpeenbjdfmjog",
+          "displayUsers": "1K",
+          "rank": 27
+        },
+        {
+          "id": "chrome-web-store:hmgdpdkbogmjhompkkeafjjpndfnghei",
+          "name": "Group download files by hostname",
+          "url": "https://chromewebstore.google.com/detail/group-download-files-by-h/hmgdpdkbogmjhompkkeafjjpndfnghei",
+          "displayUsers": "73",
+          "rank": 28
         }
       ]
     }
