@@ -58,6 +58,8 @@ render_with_liquid: false
 
 `⌘⇧R`는 현재 페이지의 새로고침 방식만 바꾼다. 브라우저 전체의 캐시나 방문 기록을 지우는 명령은 아니다.
 
+DevTools의 내부 작동 모델, DOM·네트워크·JavaScript 디버깅 및 세부 기능은 [Chrome DevTools 치트시트](2026-12-19-chrome-devtools-reference.md)를 참고한다.
+
 ## 확장 프로그램 단축키
 
 1. 주소창에 `chrome://extensions/shortcuts`를 입력한다.
