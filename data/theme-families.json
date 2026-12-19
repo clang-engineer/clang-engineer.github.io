@@ -518,7 +518,7 @@
         "metalelf0/black-metal-theme-neovim"
       ],
       "representative": "metalelf0/black-metal-theme-neovim",
-      "stars": 395
+      "stars": 396
     },
     "bluloco": {
       "repositories": [
@@ -535,7 +535,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 20034
+      "stars": 20037
     },
     "cobalt2": {
       "repositories": [
@@ -550,14 +550,14 @@
         "Mofiqul/dracula.nvim"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23635
+      "stars": 23633
     },
     "edge": {
       "repositories": [
         "sainnhe/edge"
       ],
       "representative": "sainnhe/edge",
-      "stars": 1046
+      "stars": 1047
     },
     "everforest": {
       "repositories": [
@@ -572,7 +572,7 @@
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3949
+      "stars": 3952
     },
     "github": {
       "repositories": [
@@ -594,7 +594,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15874
+      "stars": 15875
     },
     "hybrid": {
       "repositories": [
@@ -615,7 +615,7 @@
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6478
+      "stars": 6479
     },
     "material": {
       "repositories": [
@@ -623,7 +623,7 @@
         "kaicataldo/material.vim"
       ],
       "representative": "marko-cerovac/material.nvim",
-      "stars": 1092
+      "stars": 1093
     },
     "molokai": {
       "repositories": [
@@ -678,7 +678,7 @@
         "sonph/onehalf"
       ],
       "representative": "sonph/onehalf",
-      "stars": 1908
+      "stars": 1907
     },
     "oxocarbon": {
       "repositories": [
@@ -759,7 +759,7 @@
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8360
+      "stars": 8358
     },
     "tomorrow": {
       "repositories": [
