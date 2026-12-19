@@ -10,7 +10,7 @@ on:
       - LICENSE
 
   workflow_run:
-    workflows: ["Update Ecosystem Rankings"]
+    workflows: ["Update Ecosystem Rankings", "Update Chrome Rankings"]
     types: [completed]
     branches: [main]
 

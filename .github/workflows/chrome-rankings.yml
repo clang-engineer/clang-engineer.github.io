@@ -1,0 +1,61 @@
+name: Update Chrome Rankings
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'chrome-extensions.yml'
+      - '.github/workflows/chrome-rankings.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '47 1 * * 1'
+concurrency:
+  group: chrome-rankings-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Record collection revision
+        id: revision
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Collect Chrome Web Store snapshots
+        uses: clang-engineer/ecosystem-rankings@ac9f91ff6f5861d5edb9773ac883ba4cbb01a287
+        with:
+          token: ${{ github.token }}
+          config: chrome-extensions.yml
+          output: data/chrome-rankings.json
+          history: ${{ runner.temp }}/chrome-history.json
+      - name: Validate Chrome snapshot
+        run: |
+          node --input-type=module -e '
+            import { readFileSync } from "node:fs";
+            const data = JSON.parse(readFileSync("data/chrome-rankings.json", "utf8"));
+            if (!Array.isArray(data.categories) || !data.categories.length) throw Error("No Chrome categories");
+            if (!data.categories.some(c => Array.isArray(c.items) && c.items.length)) throw Error("No Chrome extensions");
+          '
+      - name: Commit updated Chrome data
+        env:
+          RANKINGS_BASE_SHA: ${{ steps.revision.outputs.sha }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin "${GITHUB_REF_NAME}"
+          if ! git diff --quiet "$RANKINGS_BASE_SHA" "origin/${GITHUB_REF_NAME}" -- chrome-extensions.yml .github/workflows/chrome-rankings.yml data/chrome-rankings.json; then
+            echo "::notice::Chrome collection inputs or data changed during this run; keeping the newer branch state."
+            exit 0
+          fi
+          git add data/chrome-rankings.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: update Chrome rankings'
+            git rebase "origin/${GITHUB_REF_NAME}"
+            git push
+          fi

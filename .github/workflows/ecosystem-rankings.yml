@@ -3,7 +3,6 @@ on:
   push:
     paths:
       - 'ecosystems.yml'
-      - 'chrome-extensions.yml'
       - 'scripts/build-theme-families.py'
       - 'scripts/test-theme-families.py'
       - 'scripts/audit-tool-coverage.py'
@@ -77,14 +76,6 @@ jobs:
           name: tool-coverage
           path: ${{ runner.temp }}/tool-coverage.json
           if-no-files-found: ignore
-      - name: Collect Chrome Web Store snapshots
-        continue-on-error: true
-        uses: clang-engineer/ecosystem-rankings@ac9f91ff6f5861d5edb9773ac883ba4cbb01a287
-        with:
-          token: ${{ github.token }}
-          config: chrome-extensions.yml
-          output: data/chrome-rankings.json
-          history: ${{ runner.temp }}/chrome-history.json
       - name: Commit updated data
         env:
           RANKINGS_BASE_SHA: ${{ steps.revision.outputs.sha }}
@@ -92,12 +83,11 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git fetch origin "${GITHUB_REF_NAME}"
-          if ! git diff --quiet "$RANKINGS_BASE_SHA" "origin/${GITHUB_REF_NAME}" -- ecosystems.yml chrome-extensions.yml data/chrome-rankings.json .github/workflows/ecosystem-rankings.yml scripts/build-theme-families.py scripts/test-theme-families.py scripts/audit-tool-coverage.py scripts/test-tool-coverage.py data/rankings.json data/history.json data/theme-families.json; then
+          if ! git diff --quiet "$RANKINGS_BASE_SHA" "origin/${GITHUB_REF_NAME}" -- ecosystems.yml .github/workflows/ecosystem-rankings.yml scripts/build-theme-families.py scripts/test-theme-families.py scripts/audit-tool-coverage.py scripts/test-tool-coverage.py data/rankings.json data/history.json data/theme-families.json; then
             echo "::notice::Collection inputs or generated data changed during this run; keeping the newer branch state."
             exit 0
           fi
           git add data/rankings.json data/history.json data/theme-families.json
-          if [ -f data/chrome-rankings.json ]; then git add data/chrome-rankings.json; fi
           if ! git diff --cached --quiet; then
             git commit -m 'chore: update ecosystem rankings'
             git rebase "origin/${GITHUB_REF_NAME}"
