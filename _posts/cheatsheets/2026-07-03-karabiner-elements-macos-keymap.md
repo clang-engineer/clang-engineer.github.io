@@ -14,6 +14,20 @@ permalink   : "/posts/keyboard/2026-07-03-karabiner-elements-macos-keymap/"
 
 QMK·ZMK는 **키맵을 보드 펌웨어에 굽는다**. 강력하지만 두 가지 한계가 있다 — 맥북 **내장 키보드**엔 못 올리고, 리플래시할 수 없는 **기성 키보드**도 손댈 수 없다. 이 빈틈을 macOS 쪽에서 메우는 게 [Karabiner-Elements](https://karabiner-elements.pqrs.org/)다. 어떤 키보드가 물려 있든 **OS 레벨에서 키 입력을 가로채 재매핑**한다. 펌웨어가 "판때기의 키맵"이라면 Karabiner는 "맥의 키맵"이다.
 
+## 전체 작동 모델 — 입력 이벤트 리매핑
+
+```text
+물리 키보드 → 입력 이벤트 → Karabiner-Elements
+                               │ 기기·프로필·조건 확인
+                               ├─ Simple Modifications: 1:1 치환
+                               └─ Complex Modifications: 조건·타이밍·복수 동작
+                                        │
+                                        ▼
+                              가상 HID 키보드 → macOS / 앱
+```
+
+핵심은 앱마다 명령을 호출하는 것이 아니라 macOS에 전달되는 키 이벤트를 바꾸는 것이다. Complex Modifications에서는 `from`으로 입력을, `to` 계열로 결과를, `conditions`로 적용 범위를 표현한다. [공식 문서](https://karabiner-elements.pqrs.org/docs/)의 JSON 규칙을 참고한다.
+
 ## 언제 Karabiner를 쓰나
 
 - **맥북 내장 키보드**나 리플래시 불가한 키보드를 리맵하고 싶을 때.
