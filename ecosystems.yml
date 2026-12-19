@@ -31,6 +31,7 @@ ecosystems:
     source: github
     topic: terminal-file-manager
     repositories:
+      - MidnightCommander/mc
       - sayanarijit/xplr
       - ranger/ranger
       - Canop/broot
@@ -57,6 +58,7 @@ ecosystems:
     source: github
     topic: terminal-emulator
     repositories:
+      - Eugeny/tabby
       - microsoft/terminal
       - kovidgoyal/kitty
       - warpdotdev/warp
@@ -88,6 +90,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:TUI|terminal user interface) (?:framework|library)\b'
     expected_repositories:
+      - Eugeny/tabby
       - microsoft/terminal
       - ghostty-org/ghostty
 
@@ -131,6 +134,9 @@ ecosystems:
       - "topic:coding-font archived:false"
       - '"programming font" in:name,description archived:false'
       - '"monospace font" in:name,description archived:false'
+    repositories:
+      - source-foundry/Hack
+      - IBM/plex
     exclude_patterns:
       - '\b(?:awesome|dotfiles|aggregator|font[- ]patcher|font[- ]manager)\b'
       - '\b(?:list|collection) of\b'
@@ -139,6 +145,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - source-foundry/Hack
       - tonsky/FiraCode
 
   - id: developer-color-themes
@@ -258,6 +265,8 @@ ecosystems:
     name: CLI Search & Interaction
     source: github
     repositories:
+      - ggreer/the_silver_searcher
+      - phiresky/ripgrep-all
       - sharkdp/fd
       - ajeetdsouza/zoxide
     exclude:
@@ -280,6 +289,7 @@ ecosystems:
       - '\b(?:ACME|certificate automation|shell script analysis|static analysis|RetroPie)\b'
       - '\b(?:job search|career management|AI chat|chatbot|Vim plugin|ACME client|static analysis tool|source code search|AI search engine|code search for agents|codebase|mass refactoring|Z-Library|RetroArch|managing your todo|set up a macOS laptop|search across your workspace)\b'
     expected_repositories:
+      - ggreer/the_silver_searcher
       - junegunn/fzf
       - BurntSushi/ripgrep
       - sharkdp/fd
@@ -345,6 +355,9 @@ ecosystems:
     # Managers and plugins with Vim/nvim metadata can miss Neovim-specific searches.
     # https://github.com/junegunn/vim-plug and https://github.com/wbthomason/packer.nvim
     repositories:
+      - neovim/nvim-lspconfig
+      - nvim-tree/nvim-tree.lua
+      - zbirenbaum/copilot.lua
       - folke/lazy.nvim
       - junegunn/vim-plug
       - nvim-treesitter/nvim-treesitter
@@ -362,6 +375,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - neovim/nvim-lspconfig
       - folke/lazy.nvim
       - LazyVim/LazyVim
 
@@ -384,6 +398,8 @@ ecosystems:
     topic: tmux-plugin
     # Reviewed TPM plugins from https://github.com/tmux-plugins/list
     repositories:
+      - catppuccin/tmux
+      - christoomey/vim-tmux-navigator
       - tmux-plugins/tpm
       - tmux-plugins/tmux-resurrect
       - tmux-plugins/tmux-continuum
@@ -415,6 +431,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - christoomey/vim-tmux-navigator
       - tmux-plugins/tpm
       - hiroppy/tmux-agent-sidebar
       - raine/workmux
@@ -782,6 +799,8 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - 'topic:git-lfs archived:false'
+      - '"git history" "rewrite" in:description archived:false'
       - 'git "terminal UI" in:description archived:false'
       - '"git tui" in:name,description'
       - '"git terminal" in:description'
@@ -789,6 +808,10 @@ ecosystems:
       - 'topic:git-cli'
       - 'topic:git-tui'
     repositories:
+      - git-lfs/git-lfs
+      - newren/git-filter-repo
+      - git-town/git-town
+      - so-fancy/diff-so-fancy
       - jj-vcs/jj
       - idursun/jjui
       - cli/cli
@@ -813,6 +836,7 @@ ecosystems:
     exclude_patterns:
       - '\b(?:REST API client|API client|HTTP client)\b'
     expected_repositories:
+      - so-fancy/diff-so-fancy
       - jesseduffield/lazygit
       - gitui-org/gitui
       - jj-vcs/jj
@@ -909,12 +933,14 @@ ecosystems:
       - Ash793318/windows-hardware-monitor
       - kennss/SiliconScope
     repositories:
+      - nicolargo/glances
       - dalance/procs
     limit: 100
     min_stars: 100
     exclude_patterns:
       - '\b(?:desktop widget|menu bar|menubar|system tray|taskbar|phone simulator|smart screen)\b'
     expected_repositories:
+      - nicolargo/glances
       - aristocratos/btop
       - htop-dev/htop
       - ClementTsang/bottom
@@ -932,6 +958,8 @@ ecosystems:
     name: Terminal Editors
     source: github
     topic: terminal-editor
+    repositories:
+      - mawww/kakoune
     exclude_patterns:
       - '\b(?:graphical text editor|GUI text editor|Markdown note-taking|curated list)\b'
     limit: 100
@@ -939,6 +967,7 @@ ecosystems:
     exclude:
       - 'lite-xl/lite-xl'
     expected_repositories:
+      - mawww/kakoune
       - neovim/neovim
       - vim/vim
       - helix-editor/helix
@@ -948,6 +977,8 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - '"database client" "command line" in:description archived:false'
+      - '"SQL" "command-line client" in:description archived:false'
       - '"SQL IDE" terminal in:description archived:false'
       - '"database tool" terminal in:description archived:false'
       - 'database tui in:description archived:false'
@@ -960,6 +991,11 @@ ecosystems:
       - 'topic:database-cli'
     name: CLI Database Clients
     source: github
+    repositories:
+      - dbcli/pgcli
+      - dbcli/mycli
+      - dbcli/mssql-cli
+      - xo/usql
     exclude:
       - beekeeper-studio/beekeeper-studio
       - TableProApp/TablePro
@@ -977,6 +1013,7 @@ ecosystems:
       - '\b(?:database driver|SQL client library|data provider for)\b'
       - '\b(?:GUI|desktop|web-based) (?:SQL|database) (?:client|manager|tool)\b'
     expected_repositories:
+      - dbcli/pgcli
       - tconbeer/harlequin
       - achristmascarl/rainfrog
       - Maxteabag/sqlit
@@ -988,10 +1025,16 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - '"database management" macOS in:description archived:false'
+      - '"database administration" GUI in:description archived:false'
       - '"database gui" in:description archived:false'
       - '"database client" desktop in:description archived:false'
       - '"sql client" desktop in:description archived:false'
     repositories:
+      - Sequel-Ace/Sequel-Ace
+      - pgadmin-org/pgadmin4
+      - mongodb-js/compass
+      - redis/RedisInsight
       - dbeaver/dbeaver
       - OtterMind/Chat2DB
       - beekeeper-studio/beekeeper-studio
@@ -999,6 +1042,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - redis/RedisInsight
       - dbeaver/dbeaver
       - OtterMind/Chat2DB
       - beekeeper-studio/beekeeper-studio
@@ -1050,6 +1094,7 @@ ecosystems:
       - '"http reverse proxy" in:description archived:false'
       - '"reverse proxy" "load balancer" in:description archived:false'
     repositories:
+      - envoyproxy/envoy
       - caddyserver/caddy
       - traefik/traefik
       - nginx/nginx
@@ -1058,6 +1103,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - envoyproxy/envoy
       - caddyserver/caddy
       - traefik/traefik
       - nginx/nginx
@@ -1075,6 +1121,8 @@ ecosystems:
       - '"api client" terminal in:description archived:false'
       - '"http requests" command-line in:description archived:false'
     repositories:
+      - rest-sh/restish
+      - Orange-OpenSource/hurl
       - curl/curl
       - httpie/cli
       - ducaale/xh
@@ -1085,6 +1133,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - Orange-OpenSource/hurl
       - curl/curl
       - httpie/cli
       - darrenburns/posting
@@ -1118,9 +1167,14 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - '"LLM inference" in:description archived:false'
+      - '"large language models" "inference" in:description archived:false'
       - '"llm inference server" in:description archived:false'
       - '"inference and serving engine" in:description archived:false'
     repositories:
+      - ml-explore/mlx-lm
+      - kvcache-ai/ktransformers
+      - NVIDIA/TensorRT-LLM
       - ollama/ollama
       - ggml-org/llama.cpp
       - vllm-project/vllm
@@ -1129,6 +1183,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - kvcache-ai/ktransformers
       - ollama/ollama
       - ggml-org/llama.cpp
       - vllm-project/vllm
@@ -1147,6 +1202,8 @@ ecosystems:
     source: github
     topic: coding-agent
     repositories:
+      - OpenHands/OpenHands
+      - aaif-goose/goose
       - Aider-AI/aider
     exclude:
       - 'bojieli/ai-agent-book'
@@ -1172,6 +1229,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - OpenHands/OpenHands
       - openai/codex
       - anthropics/claude-code
       - anomalyco/opencode
@@ -1322,6 +1380,9 @@ ecosystems:
       - '"system package manager" in:name,description archived:false'
       - '"cross-platform package manager" in:name,description archived:false'
     repositories:
+      - chocolatey/choco
+      - macports/macports-base
+      - conda/conda
       - Homebrew/brew
       - NixOS/nix
       - ScoopInstaller/Scoop
@@ -1348,6 +1409,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - chocolatey/choco
       - Homebrew/brew
       - NixOS/nix
       - ScoopInstaller/Scoop
@@ -1364,6 +1426,8 @@ ecosystems:
       - '"node version manager" in:description archived:false'
       - '"Python version management" in:description archived:false'
     repositories:
+      - jenv/jenv
+      - rust-lang/rustup
       - jdx/mise
       - asdf-vm/asdf
       - cachix/devenv
@@ -1379,6 +1443,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - rust-lang/rustup
       - jdx/mise
       - asdf-vm/asdf
       - direnv/direnv
@@ -1394,6 +1459,8 @@ ecosystems:
       - '"dotfiles manager" in:name,description archived:false'
       - '"dotfile manager" in:name,description archived:false'
     repositories:
+      - anishathalye/dotbot
+      - thoughtbot/rcm
       - twpayne/chezmoi
       - nix-community/home-manager
       - yadm-dev/yadm
@@ -1401,6 +1468,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - anishathalye/dotbot
       - twpayne/chezmoi
       - yadm-dev/yadm
 
@@ -1418,6 +1486,7 @@ ecosystems:
       - '"CSV" "command-line" in:description archived:false'
       - '"data processing" cli in:description archived:false'
     repositories:
+      - wader/fq
       - jqlang/jq
       - mikefarah/yq
       - tomnomnom/gron
@@ -1431,6 +1500,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - wader/fq
       - jqlang/jq
       - mikefarah/yq
 
@@ -1452,6 +1522,8 @@ ecosystems:
       - '"file utilities" cli in:description archived:false'
       - '"system cleanup" in:description archived:false'
     repositories:
+      - sharkdp/hexyl
+      - uutils/coreutils
       - tw93/Mole
       - sharkdp/bat
       - eza-community/eza
@@ -1463,6 +1535,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - uutils/coreutils
       - sharkdp/bat
       - eza-community/eza
       - tw93/Mole
@@ -1479,12 +1552,14 @@ ecosystems:
       - '"browser automation" agent in:description archived:false'
       - 'topic:headless-browser archived:false'
     repositories:
+      - go-rod/rod
       - microsoft/playwright
       - puppeteer/puppeteer
       - vercel-labs/agent-browser
     limit: 100
     min_stars: 100
     expected_repositories:
+      - go-rod/rod
       - microsoft/playwright
       - puppeteer/puppeteer
 
@@ -1528,6 +1603,8 @@ ecosystems:
       - '"note-taking app" in:description archived:false'
       - '"personal knowledge management" in:description archived:false'
     repositories:
+      - AppFlowy-IO/AppFlowy
+      - silverbulletmd/silverbullet
       - laurent22/joplin
       - siyuan-note/siyuan
       - logseq/logseq
@@ -1540,6 +1617,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - AppFlowy-IO/AppFlowy
       - laurent22/joplin
       - siyuan-note/siyuan
       - logseq/logseq
@@ -1558,9 +1636,12 @@ ecosystems:
       - '"command-line benchmarking" in:description archived:false'
       - '"http benchmarking" in:description archived:false'
       - '"benchmarking tool" cli in:description archived:false'
+    repositories:
+      - grafana/k6
     limit: 100
     min_stars: 100
     expected_repositories:
+      - grafana/k6
       - sharkdp/hyperfine
       - wg/wrk
 
@@ -1575,6 +1656,8 @@ ecosystems:
       - '"file encryption" cli in:description archived:false'
       - '"secrets manager" in:description archived:false'
     repositories:
+      - gopasspw/gopass
+      - dotenvx/dotenvx
       - hashicorp/vault
       - getsops/sops
     exclude:
@@ -1584,6 +1667,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - gopasspw/gopass
       - hashicorp/vault
       - getsops/sops
       - Infisical/infisical
@@ -1598,6 +1682,8 @@ ecosystems:
       - 'topic:task-runner archived:false'
       - '"command runner" in:description archived:false'
       - '"task runner" command-line in:description archived:false'
+    repositories:
+      - jakejs/jake
     exclude:
       - celery/celery
       - Bogdanp/dramatiq
@@ -1618,6 +1704,8 @@ ecosystems:
       - '"workflow automation" self-hosted in:description archived:false'
       - '"workflow automation" "business process" in:description archived:false'
     repositories:
+      - kestra-io/kestra
+      - node-red/node-red
       - n8n-io/n8n
       - huginn/huginn
       - activepieces/activepieces
@@ -1626,6 +1714,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - kestra-io/kestra
       - n8n-io/n8n
       - huginn/huginn
       - activepieces/activepieces
@@ -1703,6 +1792,7 @@ ecosystems:
       - 'topic:language-server archived:false'
       - '"language server" in:name,description archived:false'
     repositories:
+      - microsoft/pyright
       - rust-lang/rust-analyzer # uses lsp-server topic instead of language-server
     exclude_patterns:
       - '\b(?:linter plugin for|extension host for|client/library for|quickstart configs for)\b'
@@ -1722,6 +1812,7 @@ ecosystems:
       - 'prabirshrestha/vim-lsp'
       - 'mfussenegger/nvim-lint'
     expected_repositories:
+      - microsoft/pyright
       - astral-sh/ty
       - pyrefly-org/pyrefly
       - LuaLS/lua-language-server
@@ -1734,14 +1825,24 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - 'topic:bundler topic:javascript archived:false'
+      - 'topic:build-automation archived:false'
       - 'topic:build-system archived:false'
       - 'topic:build-tool archived:false'
       - '"build system" in:description archived:false'
+    repositories:
+      - apache/maven
+      - Kitware/CMake
+      - evanw/esbuild
+      - rollup/rollup
+      - swc-project/swc
+      - moby/buildkit
     exclude_patterns:
       - '^awesome[-_.]'
     limit: 100
     min_stars: 100
     expected_repositories:
+      - evanw/esbuild
       - vitejs/vite
       - webpack/webpack
 
@@ -1752,6 +1853,7 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - '"code formatter" in:description archived:false'
       - 'topic:static-analysis archived:false'
       - 'topic:linter archived:false'
       - 'topic:code-formatter archived:false'
@@ -1759,10 +1861,13 @@ ecosystems:
       - '\bhex editor\b'
       - '^awesome[-_.]'
     repositories:
+      - prettier/prettier
+      - psf/black
       - j178/prek
     limit: 100
     min_stars: 100
     expected_repositories:
+      - prettier/prettier
       - astral-sh/ruff
       - koalaman/shellcheck
 
@@ -1806,11 +1911,14 @@ ecosystems:
       - 'topic:desktop-automation archived:false'
       - '"desktop automation" in:name,description archived:false'
       - '"keyboard automation" in:description archived:false'
+    repositories:
+      - AutoHotkey/AutoHotkey
     exclude_patterns:
       - '^awesome[-_.]'
     limit: 100
     min_stars: 100
     expected_repositories:
+      - AutoHotkey/AutoHotkey
       - Hammerspoon/hammerspoon
       - autokey/autokey
 
@@ -1825,11 +1933,13 @@ ecosystems:
       - '"keyboard shortcut utility" macos in:description archived:false'
     # Their descriptions omit the hotkey terms used for automatic discovery.
     repositories:
+      - pqrs-org/Karabiner-Elements
       - Hammerspoon/hammerspoon
       - Hammerspoon/Hammerspoon2
     limit: 100
     min_stars: 100
     expected_repositories:
+      - pqrs-org/Karabiner-Elements
       - Hammerspoon/hammerspoon
       - zenangst/KeyboardCowboy
       - jackielii/skhd.zig
@@ -1841,9 +1951,19 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - '"remote desktop" in:description archived:false'
+      - '"SSH client" "server" in:description archived:false'
       - 'topic:ssh-client archived:false'
       - '"ssh client" in:name,description archived:false'
       - '"remote shell" in:description archived:false'
+    repositories:
+      - openssh/openssh-portable
+      - mobile-shell/mosh
+      - gravitational/teleport
+      - rustdesk/rustdesk
+      - apache/guacamole-client
+      - FreeRDP/FreeRDP
+      - TigerVNC/tigervnc
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:ssh library|ssh server honeypot)\b'
@@ -1852,6 +1972,7 @@ ecosystems:
     exclude:
       - filecxx/FileCentipede
     expected_repositories:
+      - rustdesk/rustdesk
       - Eugeny/tabby
       - MisterTea/EternalTerminal
       - trzsz/trzsz-ssh
@@ -1867,6 +1988,11 @@ ecosystems:
       - '"container runtime" in:name,description archived:false'
       - '"container engine" in:description archived:false'
     repositories:
+      - canonical/lxd
+      - lxc/lxc
+      - lxc/incus
+      - kata-containers/kata-containers
+      - gvisor/gvisor
       - podman-container-tools/podman
       - moby/moby
       - opencontainers/runc
@@ -1875,6 +2001,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - gvisor/gvisor
       - containerd/containerd
       - opencontainers/runc
       - podman-container-tools/podman
@@ -1886,9 +2013,19 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - 'topic:kubernetes-distribution archived:false'
+      - '"lightweight Kubernetes" in:description archived:false'
+      - '"multi-container applications" in:description archived:false'
       - 'topic:container-orchestration archived:false'
       - '"container orchestration" in:description archived:false'
     repositories:
+      - k3s-io/k3s
+      - rancher/rancher
+      - k0sproject/k0s
+      - docker/compose
+      - kubernetes/minikube
+      - kubernetes-sigs/kind
+      - canonical/microk8s
       - kubernetes/kubernetes
       - hashicorp/nomad
     exclude_patterns:
@@ -1900,6 +2037,7 @@ ecosystems:
     exclude:
       - shubheksha/kubernetes-internals
     expected_repositories:
+      - docker/compose
       - kubernetes/kubernetes
       - hashicorp/nomad
 
@@ -1910,8 +2048,14 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - '"configuration management" "automation" in:description archived:false'
       - 'topic:infrastructure-as-code archived:false'
       - '"infrastructure as code" in:description archived:false'
+    repositories:
+      - opentofu/opentofu
+      - ansible/ansible
+      - puppetlabs/puppet
+      - chef/chef
     exclude_patterns:
       - '^awesome[-_.]'
       - '\b(?:terraform provider|terraform module|tutorial)\b'
@@ -1920,6 +2064,7 @@ ecosystems:
     exclude:
       - aquasecurity/trivy
     expected_repositories:
+      - ansible/ansible
       - hashicorp/terraform
       - pulumi/pulumi
 
@@ -1933,6 +2078,7 @@ ecosystems:
       - 'topic:paas topic:self-hosted archived:false'
       - '"self-hosted paas" in:description archived:false'
     repositories:
+      - basecamp/kamal
       - coollabsio/coolify
       - Dokploy/dokploy
       - dokku/dokku
@@ -1943,6 +2089,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - basecamp/kamal
       - coollabsio/coolify
       - Dokploy/dokploy
       - dokku/dokku
@@ -2044,6 +2191,8 @@ ecosystems:
       - 'topic:ci archived:false'
       - '"GitHub Actions" "locally" in:description archived:false'
       - '"GitHub Actions" "runner" in:description archived:false'
+    repositories:
+      - tektoncd/pipeline
     exclude_patterns:
       - '\b(?:DevOps roadmap|learning resources|learning path)\b'
       - '^awesome[-_.]'
@@ -2055,6 +2204,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - tektoncd/pipeline
       - nektos/act
       - jenkinsci/jenkins
       - argoproj/argo-cd
@@ -2069,6 +2219,11 @@ ecosystems:
       - '"file synchronization" in:description archived:false'
       - '"file transfer" peer-to-peer in:description archived:false'
     repositories:
+      - nextcloud/server
+      - RsyncProject/rsync
+      - magic-wormhole/magic-wormhole
+      - trzsz/trzsz-go
+      - spieglt/FlyingCarpet
       - syncthing/syncthing
       - localsend/localsend
       - rclone/rclone
@@ -2077,6 +2232,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - nextcloud/server
       - syncthing/syncthing
       - localsend/localsend
       - rclone/rclone
@@ -2092,6 +2248,7 @@ ecosystems:
       - '"deduplicating backup" in:description archived:false'
       - '"encrypted backup" in:description archived:false'
     repositories:
+      - rsnapshot/rsnapshot
       - restic/restic
       - borgbackup/borg
       - kopia/kopia
@@ -2113,10 +2270,30 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - 'topic:distributed-database archived:false'
+      - 'topic:graph-database archived:false'
+      - 'topic:nosql-database archived:false'
+      - 'topic:time-series-database archived:false'
+      - '"key-value database" in:description archived:false'
       - 'topic:database-engine archived:false'
       - 'topic:embedded-database archived:false'
       - '"relational database" in:description archived:false'
     repositories:
+      - mongodb/mongo
+      - apache/cassandra
+      - MariaDB/server
+      - cockroachdb/cockroach
+      - pingcap/tidb
+      - yugabyte/yugabyte-db
+      - surrealdb/surrealdb
+      - scylladb/scylladb
+      - neo4j/neo4j
+      - influxdata/influxdb
+      - etcd-io/etcd
+      - valkey-io/valkey
+      - dgraph-io/dgraph
+      - apache/hbase
+      - apache/doris
       - postgres/postgres
       - mysql/mysql-server
       - ClickHouse/ClickHouse
@@ -2129,6 +2306,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - etcd-io/etcd
       - postgres/postgres
       - mysql/mysql-server
       - duckdb/duckdb
@@ -2141,11 +2319,16 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - 'topic:vector-database archived:false'
+      - '"vector database" in:description archived:false'
       - 'topic:search-engine archived:false'
       - '"full-text search engine" in:description archived:false'
       - '"search server" in:description archived:false'
       - '"AI search engine" in:description archived:false'
       - '"source code search" in:description archived:false'
+    repositories:
+      - milvus-io/milvus
+      - chroma-core/chroma
     exclude:
       - arpit-omprakash/100ProjectsOfCode
       - unsplash/datasets
@@ -2161,6 +2344,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - milvus-io/milvus
       - elastic/elasticsearch
       - meilisearch/meilisearch
 
@@ -2171,6 +2355,9 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - '"logs, metrics" in:description archived:false'
+      - '"log collector" in:description archived:false'
+      - '"log shipper" in:description archived:false'
       - 'topic:observability archived:false'
       - 'topic:opentelemetry-collector archived:false'
       - '"metrics collection" in:description archived:false'
@@ -2180,6 +2367,12 @@ ecosystems:
       - '"observability platform" in:description archived:false'
       - 'topic:prometheus-exporter archived:false'
     repositories:
+      - zabbix/zabbix
+      - NagiosEnterprises/nagioscore
+      - elastic/logstash
+      - elastic/beats
+      - fluent/fluent-bit
+      - fluent/fluentd
       - prometheus/prometheus
       - grafana/grafana
       - grafana/loki
@@ -2192,6 +2385,7 @@ ecosystems:
     limit: 100
     min_stars: 100
     expected_repositories:
+      - elastic/logstash
       - netdata/netdata
       - SigNoz/signoz
       - prometheus/prometheus
@@ -2267,6 +2461,8 @@ ecosystems:
     discovery: topic
     retain_previous: validated
     searches:
+      - '"network scanner" in:description archived:false'
+      - '"network protocol analyzer" in:description archived:false'
       - 'topic:network-monitoring topic:tui archived:false'
       - '"network diagnostic tool" in:description archived:false'
       - 'topic:dns-client archived:false'
@@ -2275,6 +2471,8 @@ ecosystems:
       - '"DNS client" command-line in:description archived:false'
       - '"ping" terminal in:description archived:false'
     repositories:
+      - nmap/nmap
+      - wireshark/wireshark
       - orf/gping
       - ogham/dog
       - traviscross/mtr
@@ -2290,6 +2488,7 @@ ecosystems:
       - '^awesome[-_.]'
       - '\b(?:curated list|tutorial|learning resources|client library|network simulator)\b'
     expected_repositories:
+      - nmap/nmap
       - traviscross/mtr
       - fujiapple852/trippy
       - orf/gping
