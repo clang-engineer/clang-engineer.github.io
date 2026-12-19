@@ -1947,6 +1947,90 @@ ecosystems:
       - Dokploy/dokploy
       - dokku/dokku
 
+  - id: artifact-package-registries
+    group: Infrastructure & Delivery
+    name: Artifact & Package Registries
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - 'topic:artifact-repository archived:false'
+      - '"artifact repository manager" in:description archived:false'
+      - '"artifact registry" in:description archived:false'
+      - '"self-hosted" "package registry" in:description archived:false'
+      - '"private" "registry" topic:npm in:description archived:false'
+      - '"repository server" in:description archived:false'
+      - 'topic:container-registry archived:false'
+      - '"OCI" "registry" in:description archived:false'
+    repositories:
+      # Universal binary and package repositories
+      - artifact-keeper/artifact-keeper
+      - sonatype/nexus-public # GitHub codebase mirror, not Nexus installation count
+      - artipie/artipie
+      - pulp/pulpcore
+      - strongbox/strongbox
+      - getnora-io/nora
+      - openartifact/openartifact
+      - GlobalArtInc/astrum-repository
+      # Language and distribution-specific repositories
+      - verdaccio/verdaccio
+      - dzikoysk/reposilite
+      - cnpm/cnpmcore
+      - devpi/devpi
+      - pypiserver/pypiserver
+      - gomods/athens
+      - kellnr/kellnr
+      - loic-sharma/BaGet
+      - aptly-dev/aptly
+      - helm/chartmuseum
+      - composer/satis
+      - vltpkg/vsr
+      - git-pkgs/proxy
+      # OCI/container registries
+      - goharbor/harbor
+      - distribution/distribution
+      - project-zot/zot
+      - quay/quay
+      - Trow-Registry/trow
+      - cloudflare/serverless-registry
+      - sapcc/keppel
+    exclude:
+      # Public package indexes, Git forges, tooling and distribution wrappers
+      - pypi/warehouse
+      - rust-lang/crates.io
+      - NuGet/NuGetGallery
+      - mason-org/mason-registry
+      - jsr-io/jsr
+      - go-gitea/gitea
+      - google/go-containerregistry
+      - estesp/manifest-tool
+      - Quiq/registry-ui
+      - goharbor/terraform-provider-harbor
+      - lukaszlach/commando
+      - klo2k/nexus3-docker
+      - ForensicArtifacts/artifacts
+      - codertocat/hello-world-npm
+      - bufferoverflow/verdaccio-gitlab
+      - craftship/codebox-npm
+      - deckhouse/k8s-image-availability-exporter
+      - jonashackt/gitlab-ci-stack
+      - google/k8s-digester
+      - christian-korneck/docker-pushrm
+      - Ravinou/borgwarehouse
+      - GrapheneOS/releases.grapheneos.org
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:curated list|tutorial|example repository|Terraform provider|GitHub action|API client|client library|registry UI|registry credentials|image availability exporter)\b'
+    limit: 100
+    min_stars: 100
+    expected_repositories:
+      - goharbor/harbor
+      - verdaccio/verdaccio
+      - dzikoysk/reposilite
+      - sonatype/nexus-public
+      - artifact-keeper/artifact-keeper
+      - distribution/distribution
+
   - id: ci-cd
     group: Infrastructure & Delivery
     name: CI/CD & GitOps

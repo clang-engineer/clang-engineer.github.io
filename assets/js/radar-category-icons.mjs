@@ -67,6 +67,7 @@ const categoryIcons = {
   "container-orchestration": "cubes",
   "infrastructure-as-code": "code",
   "self-hosted-deployment-platforms": "server",
+  "artifact-package-registries": "box-archive",
   "ci-cd": "arrows-rotate",
   "file-sync-transfer": "arrows-left-right",
   "backup-restore": "hard-drive",
