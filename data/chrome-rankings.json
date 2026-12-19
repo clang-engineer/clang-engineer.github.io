@@ -1,0 +1,2010 @@
+{
+  "updatedAt": "2026-12-19T00:57:04.117Z",
+  "periods": [
+    0
+  ],
+  "defaultPeriod": 0,
+  "categories": [
+    {
+      "id": "chrome-bookmarks",
+      "name": "Chrome Bookmark Management and Sync",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/bookmarks",
+        "https://chromewebstore.google.com/search/bookmark%20manager",
+        "https://chromewebstore.google.com/search/bookmark%20sync"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 29,
+        "attempted": 29,
+        "ranked": 29,
+        "partial": false
+      },
+      "policyHash": "5abfdad4e4a9245d0a235ba90add315a09d7e09f5e8ceef3e278f9a4ed9d36af",
+      "items": [
+        {
+          "id": "chrome-web-store:fkepacicchenbjecpbpbclokcabebhah",
+          "name": "iCloud Bookmarks",
+          "url": "https://chromewebstore.google.com/detail/icloud-bookmarks/fkepacicchenbjecpbpbclokcabebhah",
+          "displayUsers": "7M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:jdbnofccmhefkmjbkkdkfiicjkgofkdh",
+          "name": "Bookmark Sidebar",
+          "url": "https://chromewebstore.google.com/detail/bookmark-sidebar/jdbnofccmhefkmjbkkdkfiicjkgofkdh",
+          "displayUsers": "300K",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:iohcojnlgnfbmjfjfkbhahhmppcggdog",
+          "name": "EverSync - Sync bookmarks, backup favorites",
+          "url": "https://chromewebstore.google.com/detail/eversync-sync-bookmarks-b/iohcojnlgnfbmjfjfkbhahhmppcggdog",
+          "displayUsers": "200K",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:oncbjlgldmiagjophlhobkogeladjijl",
+          "name": "Bookmarks clean up",
+          "url": "https://chromewebstore.google.com/detail/bookmarks-clean-up/oncbjlgldmiagjophlhobkogeladjijl",
+          "displayUsers": "200K",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:fnaicdffflnofjppbagibeoednhnbjhg",
+          "name": "floccus bookmarks sync",
+          "url": "https://chromewebstore.google.com/detail/floccus-bookmarks-sync/fnaicdffflnofjppbagibeoednhnbjhg",
+          "displayUsers": "80K",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:idakfiahffeejfhghndaboolmmhbnepn",
+          "name": "Bookmark Manager",
+          "url": "https://chromewebstore.google.com/detail/bookmark-manager/idakfiahffeejfhghndaboolmmhbnepn",
+          "displayUsers": "60K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:lniofgaicnjjdfinpnkhmlpmnhacnkca",
+          "name": "Bookmarks Quick Search",
+          "url": "https://chromewebstore.google.com/detail/bookmarks-quick-search/lniofgaicnjjdfinpnkhmlpmnhacnkca",
+          "displayUsers": "30K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:jdbgjlehkajddoapdgpdjmlpdalfnenf",
+          "name": "Visual bookmarks",
+          "url": "https://chromewebstore.google.com/detail/visual-bookmarks/jdbgjlehkajddoapdgpdjmlpdalfnenf",
+          "displayUsers": "20K",
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:pcekakljniocipfpmjmpmgaleigcbhlh",
+          "name": "LumiList - Smart Bookmark Manager",
+          "url": "https://chromewebstore.google.com/detail/lumilist-smart-bookmark-m/pcekakljniocipfpmjmpmgaleigcbhlh",
+          "displayUsers": "20K",
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:enhidlmpbhmnkmjjhjahjohpganiegmg",
+          "name": "Bookmarks",
+          "url": "https://chromewebstore.google.com/detail/bookmarks/enhidlmpbhmnkmjjhjahjohpganiegmg",
+          "displayUsers": "10K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:fohimdklhhcpcnpmmichieidclgfdmol",
+          "name": "BookmarkHub - sync bookmarks",
+          "url": "https://chromewebstore.google.com/detail/bookmarkhub-sync-bookmark/fohimdklhhcpcnpmmichieidclgfdmol",
+          "displayUsers": "10K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:mnhojcjhcilkgkmijhphlbmghmmdhlfg",
+          "name": "Bookmark Manager and Viewer",
+          "url": "https://chromewebstore.google.com/detail/bookmark-manager-and-view/mnhojcjhcilkgkmijhphlbmghmmdhlfg",
+          "displayUsers": "10K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:mohenkbngkbmdlkiemonbgdfgdjacaeb",
+          "name": "Minimal Bookmarks Tree",
+          "url": "https://chromewebstore.google.com/detail/minimal-bookmarks-tree/mohenkbngkbmdlkiemonbgdfgdjacaeb",
+          "displayUsers": "10K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:jnhiookaaldadiimlgncedhkpmhlmmip",
+          "name": "Tabme — Tab & Bookmark Manager | Save, Organize & Sync Tabs",
+          "url": "https://chromewebstore.google.com/detail/tabme-%E2%80%94-tab-bookmark-mana/jnhiookaaldadiimlgncedhkpmhlmmip",
+          "displayUsers": "9K",
+          "rank": 14
+        },
+        {
+          "id": "chrome-web-store:odhjcodnoebmndcihdedenkmdmklpihb",
+          "name": "vBookmarks",
+          "url": "https://chromewebstore.google.com/detail/vbookmarks/odhjcodnoebmndcihdedenkmdmklpihb",
+          "displayUsers": "8K",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:ancooclifmcdfafbgjmgpmcembfaknka",
+          "name": "Elink - Bookmark Manager",
+          "url": "https://chromewebstore.google.com/detail/elink-bookmark-manager/ancooclifmcdfafbgjmgpmcembfaknka",
+          "displayUsers": "5K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:mimpfplfhbocogjgjoiklgefbfkcflph",
+          "name": "Bookmark Llama - Shared Bookmarks",
+          "url": "https://chromewebstore.google.com/detail/bookmark-llama-shared-boo/mimpfplfhbocogjgjoiklgefbfkcflph",
+          "displayUsers": "4K",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:fagjclghcmnfinjdkdnkejodfjgkpljd",
+          "name": "Locker: Bookmark Manager & Sidebar with Incognito Support",
+          "url": "https://chromewebstore.google.com/detail/locker-bookmark-manager-s/fagjclghcmnfinjdkdnkejodfjgkpljd",
+          "displayUsers": "2K",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:aknjjonnnlalpeldjndjlijlenncdhmg",
+          "name": "Bookmarks Sync - Sync & Backup bookmarks",
+          "url": "https://chromewebstore.google.com/detail/bookmarks-sync-sync-backu/aknjjonnnlalpeldjndjlijlenncdhmg",
+          "displayUsers": "1K",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:dbccejmmnkoaaffbliocemfkhabmemhe",
+          "name": "XBrowser Bookmark Sync",
+          "url": "https://chromewebstore.google.com/detail/xbrowser-bookmark-sync/dbccejmmnkoaaffbliocemfkhabmemhe",
+          "displayUsers": "1K",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:ehpdoeepbmijafimdjcippbkpffhfmif",
+          "name": "Bookmark Manager per Domain and Page",
+          "url": "https://chromewebstore.google.com/detail/bookmark-manager-per-doma/ehpdoeepbmijafimdjcippbkpffhfmif",
+          "displayUsers": "1K",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:hjknhomjjhmjokbdkhmbgppgjjljjddn",
+          "name": "Raindrop Bookmark Sync",
+          "url": "https://chromewebstore.google.com/detail/raindrop-bookmark-sync/hjknhomjjhmjokbdkhmbgppgjjljjddn",
+          "displayUsers": "1K",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:nliaigkehjhaknndckoccknabgeedeco",
+          "name": "UniSync — Sync Bookmarks: Safari, Chrome, Edge, Brave",
+          "url": "https://chromewebstore.google.com/detail/unisync-%E2%80%94-sync-bookmarks/nliaigkehjhaknndckoccknabgeedeco",
+          "displayUsers": "1K",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:hchdpgfmbeicaohbjehfjebkihcmpcap",
+          "name": "Bookmark Manager",
+          "url": "https://chromewebstore.google.com/detail/bookmark-manager/hchdpgfmbeicaohbjehfjebkihcmpcap",
+          "displayUsers": "354",
+          "rank": 24
+        },
+        {
+          "id": "chrome-web-store:jhcoclfodfnchlddakkeegkogajdpgce",
+          "name": "Zero Bookmark Manager",
+          "url": "https://chromewebstore.google.com/detail/zero-bookmark-manager/jhcoclfodfnchlddakkeegkogajdpgce",
+          "displayUsers": "344",
+          "rank": 25
+        },
+        {
+          "id": "chrome-web-store:eandejdimaomjfhmobeofcgljmmbgkde",
+          "name": "Bookmark Sync",
+          "url": "https://chromewebstore.google.com/detail/bookmark-sync/eandejdimaomjfhmobeofcgljmmbgkde",
+          "displayUsers": "195",
+          "rank": 26
+        },
+        {
+          "id": "chrome-web-store:mbbanbadibnhgmigjbloikhofchjgohe",
+          "name": "Tag Bookmark Manager",
+          "url": "https://chromewebstore.google.com/detail/tag-bookmark-manager/mbbanbadibnhgmigjbloikhofchjgohe",
+          "displayUsers": "105",
+          "rank": 27
+        },
+        {
+          "id": "chrome-web-store:lgipeegdmmacbnojdhooeficfnfmkpof",
+          "name": "Smarter Bookmarks - Browser Sync",
+          "url": "https://chromewebstore.google.com/detail/smarter-bookmarks-browser/lgipeegdmmacbnojdhooeficfnfmkpof",
+          "displayUsers": "51",
+          "rank": 28
+        },
+        {
+          "id": "chrome-web-store:emmjhpmhfepapemiflddnbmikicklfml",
+          "name": "Bookmark Sync",
+          "url": "https://chromewebstore.google.com/detail/bookmark-sync/emmjhpmhfepapemiflddnbmikicklfml",
+          "displayUsers": "11",
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "id": "chrome-tab-sessions",
+      "name": "Chrome Tab and Session Management",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/tab%20manager",
+        "https://chromewebstore.google.com/search/tab%20session%20manager",
+        "https://chromewebstore.google.com/search/session%20restore"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 26,
+        "attempted": 26,
+        "ranked": 25,
+        "partial": true
+      },
+      "policyHash": "098f4e59944f346fc6ab1967d08932216b63b650f5f21cc466566df750d387e5",
+      "items": [
+        {
+          "id": "chrome-web-store:edacconmaakjimmfgnblocblbcdcpbko",
+          "name": "Session Buddy - Tab & Bookmark Manager",
+          "url": "https://chromewebstore.google.com/detail/session-buddy-tab-bookmar/edacconmaakjimmfgnblocblbcdcpbko",
+          "displayUsers": "1M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:hddnkoipeenegfoeaoibdmnaalmgkpip",
+          "name": "Toby: Tab Manager & Session Saver",
+          "url": "https://chromewebstore.google.com/detail/toby-tab-manager-session/hddnkoipeenegfoeaoibdmnaalmgkpip",
+          "displayUsers": "300K",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:cnkdjjdmfiffagllbiiilooaoofcoeff",
+          "name": "Tab Manager Plus for Chrome",
+          "url": "https://chromewebstore.google.com/detail/tab-manager-plus-for-chro/cnkdjjdmfiffagllbiiilooaoofcoeff",
+          "displayUsers": "200K",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:ailcmbgekjpnablpdkmaaccecekgdhlh",
+          "name": "Tab Manager by Workona",
+          "url": "https://chromewebstore.google.com/detail/tab-manager-by-workona/ailcmbgekjpnablpdkmaaccecekgdhlh",
+          "displayUsers": "100K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:iaiomicjabeggjcfkbimgmglanimpnae",
+          "name": "Tab Session Manager",
+          "url": "https://chromewebstore.google.com/detail/tab-session-manager/iaiomicjabeggjcfkbimgmglanimpnae",
+          "displayUsers": "100K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:aghdiknflpelpkepifoplhodcnfildao",
+          "name": "Save Tab Groups for Tab Session Manager",
+          "url": "https://chromewebstore.google.com/detail/save-tab-groups-for-tab-s/aghdiknflpelpkepifoplhodcnfildao",
+          "displayUsers": "20K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:andpjllgocabfacjlelkfpdemfklpfpo",
+          "name": "TABLERONE tab manager",
+          "url": "https://chromewebstore.google.com/detail/tablerone-tab-manager/andpjllgocabfacjlelkfpdemfklpfpo",
+          "displayUsers": "20K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:ffikidnnejmibopbgbelephlpigeniph",
+          "name": "TabExtend - Easy Tab manager",
+          "url": "https://chromewebstore.google.com/detail/tabextend-easy-tab-manage/ffikidnnejmibopbgbelephlpigeniph",
+          "displayUsers": "20K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:dbndgjfafojhfndfgpcibceghelbbnep",
+          "name": "Tab Restore",
+          "url": "https://chromewebstore.google.com/detail/tab-restore/dbndgjfafojhfndfgpcibceghelbbnep",
+          "displayUsers": "10K",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:maomempcdmkfcjgeabecfpkebghcigac",
+          "name": "Tab manager & session manager TabXpert",
+          "url": "https://chromewebstore.google.com/detail/tab-manager-session-manag/maomempcdmkfcjgeabecfpkebghcigac",
+          "displayUsers": "10K",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:filgplhfalgafolkffphilkgckdgnona",
+          "name": "Mark tab manager",
+          "url": "https://chromewebstore.google.com/detail/mark-tab-manager/filgplhfalgafolkffphilkgckdgnona",
+          "displayUsers": "8K",
+          "rank": 11
+        },
+        {
+          "id": "chrome-web-store:hjicnemefbakbanoigbaonlpgflhggdf",
+          "name": "Tabmanager.io - Tab Session Manager",
+          "url": "https://chromewebstore.google.com/detail/tabmanagerio-tab-session/hjicnemefbakbanoigbaonlpgflhggdf",
+          "displayUsers": "8K",
+          "rank": 11
+        },
+        {
+          "id": "chrome-web-store:bmpgbfhajjdffipnaonemjdeifamndod",
+          "name": "Save Tabs - Browser Session Manager",
+          "url": "https://chromewebstore.google.com/detail/save-tabs-browser-session/bmpgbfhajjdffipnaonemjdeifamndod",
+          "displayUsers": "3K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:mplpoddifhoaicmpbjgpfnbljcabibak",
+          "name": "Tab Manager Auto",
+          "url": "https://chromewebstore.google.com/detail/tab-manager-auto/mplpoddifhoaicmpbjgpfnbljcabibak",
+          "displayUsers": "3K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:nimllkpgmmbdglnjneeakdgcpkbgbfbp",
+          "name": "Tab Manager v2",
+          "url": "https://chromewebstore.google.com/detail/tab-manager-v2/nimllkpgmmbdglnjneeakdgcpkbgbfbp",
+          "displayUsers": "3K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:apkaoclnnejpmhhbgmehcaekkfnomedd",
+          "name": "Super Session Manager - Tab Manager & Bookmark Manager",
+          "url": "https://chromewebstore.google.com/detail/super-session-manager-tab/apkaoclnnejpmhhbgmehcaekkfnomedd",
+          "displayUsers": "1K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:dklidlbmompnpdclmhaaemodlkpddaga",
+          "name": "Tab Manager",
+          "url": "https://chromewebstore.google.com/detail/tab-manager/dklidlbmompnpdclmhaaemodlkpddaga",
+          "displayUsers": "1K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:dmoljfchnfkphkmoipdfkgfhlchcoebo",
+          "name": "Sessionat - Tab & Session Manager with Cloud Sync",
+          "url": "https://chromewebstore.google.com/detail/sessionat-tab-session-man/dmoljfchnfkphkmoipdfkgfhlchcoebo",
+          "displayUsers": "1K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:mhbfbnmokccombamjdflafbakdlnehlh",
+          "name": "Session Manager Pro - Save & Restore Tabs, Windows and Browsing Sessions",
+          "url": "https://chromewebstore.google.com/detail/session-manager-pro-save/mhbfbnmokccombamjdflafbakdlnehlh",
+          "displayUsers": "621",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:fkeneadipllmjopmmdlcpcmfphkabgmo",
+          "name": "Tab Session Manager - Save & Restore Tabs",
+          "url": "https://chromewebstore.google.com/detail/tab-session-manager-save/fkeneadipllmjopmmdlcpcmfphkabgmo",
+          "displayUsers": "297",
+          "rank": 20
+        },
+        {
+          "id": "chrome-web-store:lpngimibaepeigcmgelahglanhdihgji",
+          "name": "Session Manager Pro - Tabs, Sessions, Tab Groups",
+          "url": "https://chromewebstore.google.com/detail/session-manager-pro-tabs/lpngimibaepeigcmgelahglanhdihgji",
+          "displayUsers": "187",
+          "rank": 21
+        },
+        {
+          "id": "chrome-web-store:pkeoiigojhibcfkohodedkaanlcdhhoj",
+          "name": "Session Saver",
+          "url": "https://chromewebstore.google.com/detail/session-saver/pkeoiigojhibcfkohodedkaanlcdhhoj",
+          "displayUsers": "175",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:omglbedkenmcapgconpdcifjckpclfjp",
+          "name": "Tab Session Manager",
+          "url": "https://chromewebstore.google.com/detail/tab-session-manager/omglbedkenmcapgconpdcifjckpclfjp",
+          "displayUsers": "168",
+          "rank": 23
+        },
+        {
+          "id": "chrome-web-store:mjmhmabkeafdiahhadmbpclncljpipii",
+          "name": "Session Saver",
+          "url": "https://chromewebstore.google.com/detail/session-saver/mjmhmabkeafdiahhadmbpclncljpipii",
+          "displayUsers": "83",
+          "rank": 24
+        },
+        {
+          "id": "chrome-web-store:idiehlihknaiacpbhhdbibjgbjmlcdfj",
+          "name": "BelayTab: Tab Session Manager – Save & Restore Tabs",
+          "url": "https://chromewebstore.google.com/detail/belaytab-tab-session-mana/idiehlihknaiacpbhhdbibjgbjmlcdfj",
+          "displayUsers": "9",
+          "rank": 25
+        },
+        {
+          "id": "chrome-web-store:nkkkmamgjfkhdbhgiflmankhgkjdgalm",
+          "name": "Stash: Session Manager, Save & Restore Tabs",
+          "url": "https://chromewebstore.google.com/detail/stash-session-manager-sav/nkkkmamgjfkhdbhgiflmankhgkjdgalm",
+          "displayUsers": null,
+          "rank": null,
+          "error": "The store does not display a users badge"
+        }
+      ]
+    },
+    {
+      "id": "chrome-keyboard-navigation",
+      "name": "Chrome Keyboard Navigation",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/keyboard%20navigation",
+        "https://chromewebstore.google.com/search/vim%20keyboard%20shortcuts"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 19,
+        "attempted": 19,
+        "ranked": 19,
+        "partial": false
+      },
+      "policyHash": "70b403fdeda21204dcf959ae66bbf234b498e9ada0831c1cd067ae59109c06d4",
+      "items": [
+        {
+          "id": "chrome-web-store:hfjbmagddngcpeloejdejnfgbamkjaeg",
+          "name": "Vimium C - All by Keyboard",
+          "url": "https://chromewebstore.google.com/detail/vimium-c-all-by-keyboard/hfjbmagddngcpeloejdejnfgbamkjaeg",
+          "displayUsers": "60K",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:ddpokpbjopmeeiiolheejjpkonlkklgp",
+          "name": "Landmark Navigation via Keyboard or Pop-up",
+          "url": "https://chromewebstore.google.com/detail/landmark-navigation-via-k/ddpokpbjopmeeiiolheejjpkonlkklgp",
+          "displayUsers": "10K",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:iobmefdldoplhmonnnkchglfdeepnfhd",
+          "name": "Google Search Keyboard Shortcuts",
+          "url": "https://chromewebstore.google.com/detail/google-search-keyboard-sh/iobmefdldoplhmonnnkchglfdeepnfhd",
+          "displayUsers": "9K",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:aphmodfjbhofkpibocbggkdfnpbpjmpp",
+          "name": "Vim for Google Docs™",
+          "url": "https://chromewebstore.google.com/detail/vim-for-google-docs/aphmodfjbhofkpibocbggkdfnpbpjmpp",
+          "displayUsers": "1K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:dehmghpdcahlffompjagejmgbcfahndp",
+          "name": "Todoist Shortcuts (GMail / vim inspired)",
+          "url": "https://chromewebstore.google.com/detail/todoist-shortcuts-gmail-v/dehmghpdcahlffompjagejmgbcfahndp",
+          "displayUsers": "1K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:fpinaaaiplppifhmkjdfkimodkkdnoha",
+          "name": "Search Navigator – Keyboard shortcuts for Google & YouTube",
+          "url": "https://chromewebstore.google.com/detail/search-navigator-%E2%80%93-keyboa/fpinaaaiplppifhmkjdfkimodkkdnoha",
+          "displayUsers": "1K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:hlpldbkfkpipgjjhalagekfkmgfdaeif",
+          "name": "BrowseCut | Navigate with Keyboard Hotkeys, Vim Motions, Vimium Shortcuts",
+          "url": "https://chromewebstore.google.com/detail/browsecut-navigate-with-k/hlpldbkfkpipgjjhalagekfkmgfdaeif",
+          "displayUsers": "1K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:ngbehgnlcdjkbnihgpkgdangbhemidge",
+          "name": "Vim What?",
+          "url": "https://chromewebstore.google.com/detail/vim-what/ngbehgnlcdjkbnihgpkgdangbhemidge",
+          "displayUsers": "1K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:mmmomengbindngnkjblabjebdfmaiccj",
+          "name": "DocsKeys",
+          "url": "https://chromewebstore.google.com/detail/docskeys/mmmomengbindngnkjblabjebdfmaiccj",
+          "displayUsers": "390",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:enecincgphkhjiodachfbgjdblcmlenl",
+          "name": "Keyboard Navigation",
+          "url": "https://chromewebstore.google.com/detail/keyboard-navigation/enecincgphkhjiodachfbgjdblcmlenl",
+          "displayUsers": "154",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:jhoonlfajlaihdlcocigbpeacapaepng",
+          "name": "Vimflowy",
+          "url": "https://chromewebstore.google.com/detail/vimflowy/jhoonlfajlaihdlcocigbpeacapaepng",
+          "displayUsers": "104",
+          "rank": 11
+        },
+        {
+          "id": "chrome-web-store:aclfbmpmklcmecgmcgoghblmkmecbfde",
+          "name": "Previous / Next page keyboard navigation",
+          "url": "https://chromewebstore.google.com/detail/previous-next-page-keyboa/aclfbmpmklcmecgmcgoghblmkmecbfde",
+          "displayUsers": "78",
+          "rank": 12
+        },
+        {
+          "id": "chrome-web-store:ofncobnikhkdaodjckpehpicnjomjjgm",
+          "name": "Keyboard Navigator",
+          "url": "https://chromewebstore.google.com/detail/keyboard-navigator/ofncobnikhkdaodjckpehpicnjomjjgm",
+          "displayUsers": "60",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:nacdipalipdfmfclogpdjpfieijajeek",
+          "name": "Keyboard Navigation Shortcuts",
+          "url": "https://chromewebstore.google.com/detail/keyboard-navigation-short/nacdipalipdfmfclogpdjpfieijajeek",
+          "displayUsers": "50",
+          "rank": 14
+        },
+        {
+          "id": "chrome-web-store:nimobaeobkjhpblhaalflejcbdeonnfm",
+          "name": "Vim-like Google Search Navigator",
+          "url": "https://chromewebstore.google.com/detail/vim-like-google-search-na/nimobaeobkjhpblhaalflejcbdeonnfm",
+          "displayUsers": "42",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:ljnjnclndmhikejfmallojnhdkdmdmke",
+          "name": "Keyboard Link Navigation",
+          "url": "https://chromewebstore.google.com/detail/keyboard-link-navigation/ljnjnclndmhikejfmallojnhdkdmdmke",
+          "displayUsers": "22",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:mphihpehekbhnflapmlbllojhhiegfjd",
+          "name": "Keyboard Navigation Fix for Google Search",
+          "url": "https://chromewebstore.google.com/detail/keyboard-navigation-fix-f/mphihpehekbhnflapmlbllojhhiegfjd",
+          "displayUsers": "16",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:jaffeipdpljhnfonacndcpjdkclgjiln",
+          "name": "Easy Web Navigation - Keyboard Access Check",
+          "url": "https://chromewebstore.google.com/detail/easy-web-navigation-keybo/jaffeipdpljhnfonacndcpjdkclgjiln",
+          "displayUsers": "7",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:kafhcfcndlhjdaeocapdfhgacenhigab",
+          "name": "Vim for YouTube",
+          "url": "https://chromewebstore.google.com/detail/vim-for-youtube/kafhcfcndlhjdaeocapdfhgacenhigab",
+          "displayUsers": "4",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "id": "chrome-ad-blocking-privacy",
+      "name": "Chrome Ad Blocking and Privacy",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/ad%20blocker",
+        "https://chromewebstore.google.com/search/tracker%20blocker"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 19,
+        "attempted": 19,
+        "ranked": 19,
+        "partial": false
+      },
+      "policyHash": "8a33222b0baaeecb7f296bcb95a9c9eaa162fba317159541574d51e19ae57b0f",
+      "items": [
+        {
+          "id": "chrome-web-store:gighmmpiobklfepjocnamgkkbiglidom",
+          "name": "AdBlock — block ads across the web",
+          "url": "https://chromewebstore.google.com/detail/adblock-%E2%80%94-block-ads-acros/gighmmpiobklfepjocnamgkkbiglidom",
+          "displayUsers": "64M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:cfhdojbkjhnklbpkdaibdccddilifddb",
+          "name": "Adblock Plus - free ad blocker",
+          "url": "https://chromewebstore.google.com/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb",
+          "displayUsers": "40M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:bgnkhhnnamicmpeenaelnjfhikgbkllg",
+          "name": "AdGuard AdBlocker",
+          "url": "https://chromewebstore.google.com/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg",
+          "displayUsers": "17M",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:cmedhionkhpnakcndndgjdbohmhepckk",
+          "name": "Adblock for Youtube™",
+          "url": "https://chromewebstore.google.com/detail/adblock-for-youtube/cmedhionkhpnakcndndgjdbohmhepckk",
+          "displayUsers": "11M",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:lgblnfidahcdcjddiepkckcfdhpknnjh",
+          "name": "Ad Blocker: Stands AdBlocker",
+          "url": "https://chromewebstore.google.com/detail/ad-blocker-stands-adblock/lgblnfidahcdcjddiepkckcfdhpknnjh",
+          "displayUsers": "4M",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:jpkfgepcmmchgfbjblnodjhldacghenp",
+          "name": "Pie Adblock - A Powerful Free Ad Blocker",
+          "url": "https://chromewebstore.google.com/detail/pie-adblock-a-powerful-fr/jpkfgepcmmchgfbjblnodjhldacghenp",
+          "displayUsers": "2M",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:mlomiejdfkolichcflejclcbmpeaniij",
+          "name": "Ghostery AdBlocker for Privacy",
+          "url": "https://chromewebstore.google.com/detail/ghostery-adblocker-for-pr/mlomiejdfkolichcflejclcbmpeaniij",
+          "displayUsers": "2M",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:ohahllgiabjaoigichmmfljhkcfikeof",
+          "name": "AdBlocker Ultimate",
+          "url": "https://chromewebstore.google.com/detail/adblocker-ultimate/ohahllgiabjaoigichmmfljhkcfikeof",
+          "displayUsers": "2M",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:pkehgijcmpdhfbdbbnkijodmdjhbjlgp",
+          "name": "Privacy Badger",
+          "url": "https://chromewebstore.google.com/detail/privacy-badger/pkehgijcmpdhfbdbbnkijodmdjhbjlgp",
+          "displayUsers": "1M",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:gekdekpbfehejjiecgonmgmepbdnaggp",
+          "name": "Total Adblock - Ad Blocker",
+          "url": "https://chromewebstore.google.com/detail/total-adblock-ad-blocker/gekdekpbfehejjiecgonmgmepbdnaggp",
+          "displayUsers": "800K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:jeoacafpbcihiomhlakheieifhpjdfeo",
+          "name": "Disconnect — Tracker Protection",
+          "url": "https://chromewebstore.google.com/detail/disconnect-%E2%80%94-tracker-prot/jeoacafpbcihiomhlakheieifhpjdfeo",
+          "displayUsers": "400K",
+          "rank": 11
+        },
+        {
+          "id": "chrome-web-store:bnompdfnhdbgdaoanapncknhmckenfog",
+          "name": "Email Tracker + Email Tracking Detector & Blocker",
+          "url": "https://chromewebstore.google.com/detail/email-tracker-+-email-tra/bnompdfnhdbgdaoanapncknhmckenfog",
+          "displayUsers": "300K",
+          "rank": 12
+        },
+        {
+          "id": "chrome-web-store:odjhnkahfagmgepoigjbindpjnmgainl",
+          "name": "Add Pro Ad Blocker",
+          "url": "https://chromewebstore.google.com/detail/add-pro-ad-blocker/odjhnkahfagmgepoigjbindpjnmgainl",
+          "displayUsers": "100K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:mmfgafbkmdfipjldopmmbjkggebhmhij",
+          "name": "Ad Blocker for Chrome – Tracker Blocker & Privacy",
+          "url": "https://chromewebstore.google.com/detail/ad-blocker-for-chrome-%E2%80%93-t/mmfgafbkmdfipjldopmmbjkggebhmhij",
+          "displayUsers": "10K",
+          "rank": 14
+        },
+        {
+          "id": "chrome-web-store:okacfeiojkgmcaonaikblpicellplcdn",
+          "name": "Tracker Blocker: Stop trackers in emails",
+          "url": "https://chromewebstore.google.com/detail/tracker-blocker-stop-trac/okacfeiojkgmcaonaikblpicellplcdn",
+          "displayUsers": "7K",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:kfpjimcgffpfjkdpclfciknibimaodmj",
+          "name": "StealthHound – Tracker Blocker, Browser Fingerprinting & Privacy Engine",
+          "url": "https://chromewebstore.google.com/detail/stealthhound-%E2%80%93-tracker-bl/kfpjimcgffpfjkdpclfciknibimaodmj",
+          "displayUsers": "989",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:pkonihncnkmbejhhjadaognganhinnhc",
+          "name": "Digital Shield: Tab Suspender, Memory Saver & Tracker Blocker",
+          "url": "https://chromewebstore.google.com/detail/digital-shield-tab-suspen/pkonihncnkmbejhhjadaognganhinnhc",
+          "displayUsers": "743",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:bccjlmgkpmfhgkkhaanhhnbmpjjfbajk",
+          "name": "Stealth Ad & Tracker Blocker",
+          "url": "https://chromewebstore.google.com/detail/stealth-ad-tracker-blocke/bccjlmgkpmfhgkkhaanhhnbmpjjfbajk",
+          "displayUsers": "143",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:jdjkgekghfapimeippmbmbphkhojmnja",
+          "name": "BP Tracker Blocker",
+          "url": "https://chromewebstore.google.com/detail/bp-tracker-blocker/jdjkgekghfapimeippmbmbphkhojmnja",
+          "displayUsers": "91",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "id": "chrome-password-management",
+      "name": "Chrome Password Management",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/password%20manager",
+        "https://chromewebstore.google.com/search/password%20autofill"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 20,
+        "attempted": 20,
+        "ranked": 20,
+        "partial": false
+      },
+      "policyHash": "54e80deb50e8b6af31d1682600c6193d8a62cc858ba3128d304a5184bca79a6a",
+      "items": [
+        {
+          "id": "chrome-web-store:caljgklbbfbcjjanaijlacgncafpegll",
+          "name": "Avira Password Manager",
+          "url": "https://chromewebstore.google.com/detail/avira-password-manager/caljgklbbfbcjjanaijlacgncafpegll",
+          "displayUsers": "9M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:hdokiejnpimakedhajhdlcegeplioahd",
+          "name": "LastPass: Free Password Manager",
+          "url": "https://chromewebstore.google.com/detail/lastpass-free-password-ma/hdokiejnpimakedhajhdlcegeplioahd",
+          "displayUsers": "8M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:nngceckbapebfimnlniiiahkandclblb",
+          "name": "Bitwarden Password Manager",
+          "url": "https://chromewebstore.google.com/detail/bitwarden-password-manage/nngceckbapebfimnlniiiahkandclblb",
+          "displayUsers": "7M",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:admmjipmmciaobhojoghlmleefbicajg",
+          "name": "Norton Password Manager",
+          "url": "https://chromewebstore.google.com/detail/norton-password-manager/admmjipmmciaobhojoghlmleefbicajg",
+          "displayUsers": "5M",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:bfogiafebfohielmmehodmfbbebbbpei",
+          "name": "Keeper® Password Manager & Digital Vault",
+          "url": "https://chromewebstore.google.com/detail/keeper%C2%AE-password-manager/bfogiafebfohielmmehodmfbbebbbpei",
+          "displayUsers": "2M",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:fdjamakpfbbddfjaooikfcpapjohcfmg",
+          "name": "Dashlane — Password Manager",
+          "url": "https://chromewebstore.google.com/detail/dashlane-%E2%80%94-password-manag/fdjamakpfbbddfjaooikfcpapjohcfmg",
+          "displayUsers": "1M",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:bnfdmghkeppfadphbnkjcicejfepnbfe",
+          "name": "Sticky Password manager & safe",
+          "url": "https://chromewebstore.google.com/detail/sticky-password-manager-s/bnfdmghkeppfadphbnkjcicejfepnbfe",
+          "displayUsers": "90K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:hfdkpbblioghdghhkdppipefbchgpohn",
+          "name": "Password Manager Pro",
+          "url": "https://chromewebstore.google.com/detail/password-manager-pro/hfdkpbblioghdghhkdppipefbchgpohn",
+          "displayUsers": "90K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:lchdigjbcmdgcfeijpfkpadacbijihjl",
+          "name": "Password Manager: Safe",
+          "url": "https://chromewebstore.google.com/detail/password-manager-safe/lchdigjbcmdgcfeijpfkpadacbijihjl",
+          "displayUsers": "90K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:eaedglemlchhplocegehpjfeganapaij",
+          "name": "Pleasant Password Server Auto-Filler",
+          "url": "https://chromewebstore.google.com/detail/pleasant-password-server/eaedglemlchhplocegehpjfeganapaij",
+          "displayUsers": "10K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:eepddifjfnckmfkheigcdfdeofjmahco",
+          "name": "Quackr Vault — Password Manager & Autofill",
+          "url": "https://chromewebstore.google.com/detail/quackr-vault-%E2%80%94-password-m/eepddifjfnckmfkheigcdfdeofjmahco",
+          "displayUsers": "10K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:gplomcegacfeolmacnhpopbindboipfl",
+          "name": "Team Password Manager",
+          "url": "https://chromewebstore.google.com/detail/team-password-manager/gplomcegacfeolmacnhpopbindboipfl",
+          "displayUsers": "10K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:nhhldecdfagpbfggphklkaeiocfnaafm",
+          "name": "Free Password Manager & Authenticator & SSO",
+          "url": "https://chromewebstore.google.com/detail/free-password-manager-aut/nhhldecdfagpbfggphklkaeiocfnaafm",
+          "displayUsers": "10K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:kmbjcfefmceiibhnddbeenklcmpehmdd",
+          "name": "TweakPass: Free Password Manager",
+          "url": "https://chromewebstore.google.com/detail/tweakpass-free-password-m/kmbjcfefmceiibhnddbeenklcmpehmdd",
+          "displayUsers": "862",
+          "rank": 14
+        },
+        {
+          "id": "chrome-web-store:pfelidpoafnfffgcbgplfbmgjkiipgem",
+          "name": "Autofill Vault - Password Manager",
+          "url": "https://chromewebstore.google.com/detail/autofill-vault-password-m/pfelidpoafnfffgcbgplfbmgjkiipgem",
+          "displayUsers": "87",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:ghhpkkkdmbpmlhappmmbeddkfjcpkpco",
+          "name": "Password Autofill Assistant - Local Rules",
+          "url": "https://chromewebstore.google.com/detail/password-autofill-assista/ghhpkkkdmbpmlhappmmbeddkfjcpkpco",
+          "displayUsers": "83",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:plefehkfcicmgdiagammcnifdejcjgfo",
+          "name": "Password Autofill for Intranet",
+          "url": "https://chromewebstore.google.com/detail/password-autofill-for-int/plefehkfcicmgdiagammcnifdejcjgfo",
+          "displayUsers": "28",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:cnodfkkiiemfekfcidmcbghpfpgpillk",
+          "name": "Secure Password Autofill",
+          "url": "https://chromewebstore.google.com/detail/secure-password-autofill/cnodfkkiiemfekfcidmcbghpfpgpillk",
+          "displayUsers": "13",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:gnbeplmicigfmccojggeoabglglpopji",
+          "name": "Remembrly — Password Autofill",
+          "url": "https://chromewebstore.google.com/detail/remembrly-%E2%80%94-password-auto/gnbeplmicigfmccojggeoabglglpopji",
+          "displayUsers": "4",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:abipmeplagliicgjabgogjppfjklbedj",
+          "name": "PassQGuard password autofill extension",
+          "url": "https://chromewebstore.google.com/detail/passqguard-password-autof/abipmeplagliicgjabgogjppfjklbedj",
+          "displayUsers": "3",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "id": "chrome-web-development",
+      "name": "Chrome Web Development",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/web%20developer%20tools",
+        "https://chromewebstore.google.com/search/react%20developer%20tools",
+        "https://chromewebstore.google.com/search/json%20viewer",
+        "https://chromewebstore.google.com/search/css%20inspector",
+        "https://chromewebstore.google.com/search/color%20picker",
+        "https://chromewebstore.google.com/search/font%20identifier",
+        "https://chromewebstore.google.com/search/svg%20extractor"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 69,
+        "attempted": 50,
+        "ranked": 50,
+        "partial": true
+      },
+      "policyHash": "1d9f7152d46f4fbf1b107029df2adaeea9243f3c44b1481574123cfff1350312",
+      "items": [
+        {
+          "id": "chrome-web-store:fmkadmapgofadopljbjfkapdkoienihi",
+          "name": "React Developer Tools",
+          "url": "https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi",
+          "displayUsers": "5M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:bhlhnicpbhignbdhedgjhgdocnmhomnp",
+          "name": "ColorZilla",
+          "url": "https://chromewebstore.google.com/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp",
+          "displayUsers": "4M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:bfbameneiokkgbdmiekhjnmfkcnldhhm",
+          "name": "Web Developer",
+          "url": "https://chromewebstore.google.com/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm",
+          "displayUsers": "1M",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:hmdcmlfkchdmnmnmheododdhjedfccka",
+          "name": "Eye Dropper",
+          "url": "https://chromewebstore.google.com/detail/eye-dropper/hmdcmlfkchdmnmnmheododdhjedfccka",
+          "displayUsers": "1M",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:lmhkpmbekcpmknklioeibfkpmmfibljd",
+          "name": "Redux DevTools",
+          "url": "https://chromewebstore.google.com/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd",
+          "displayUsers": "1M",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:clldacgmdnnanihiibdgemajcfkmfhia",
+          "name": "Color Picker for Chrome™",
+          "url": "https://chromewebstore.google.com/detail/color-picker-for-chrome/clldacgmdnnanihiibdgemajcfkmfhia",
+          "displayUsers": "800K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:bhiichidigehdgphoambhjbekalahgha",
+          "name": "Font Finder",
+          "url": "https://chromewebstore.google.com/detail/font-finder/bhiichidigehdgphoambhjbekalahgha",
+          "displayUsers": "400K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:mbnbehikldjhnfehhnaidhjhoofhpehk",
+          "name": "CSS Peeper",
+          "url": "https://chromewebstore.google.com/detail/css-peeper/mbnbehikldjhnfehhnaidhjhoofhpehk",
+          "displayUsers": "400K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:eifflpmocdbdmepbjaopkkhbfmdgijcc",
+          "name": "JSON Viewer Pro",
+          "url": "https://chromewebstore.google.com/detail/json-viewer-pro/eifflpmocdbdmepbjaopkkhbfmdgijcc",
+          "displayUsers": "300K",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:hagjjmpgfabjpcoklghamlpdamjljoeh",
+          "name": "Color Picker - HEX & RGB Eyedropper",
+          "url": "https://chromewebstore.google.com/detail/color-picker-hex-rgb-eyed/hagjjmpgfabjpcoklghamlpdamjljoeh",
+          "displayUsers": "200K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:aimiinbnnkboelefkjlenlgimcabobli",
+          "name": "JSON Viewer",
+          "url": "https://chromewebstore.google.com/detail/json-viewer/aimiinbnnkboelefkjlenlgimcabobli",
+          "displayUsers": "100K",
+          "rank": 11
+        },
+        {
+          "id": "chrome-web-store:apldhonppojnaadpeoghllcjealkkmem",
+          "name": "Color Picker & Eyedropper – GoPickColors",
+          "url": "https://chromewebstore.google.com/detail/color-picker-eyedropper-%E2%80%93/apldhonppojnaadpeoghllcjealkkmem",
+          "displayUsers": "90K",
+          "rank": 12
+        },
+        {
+          "id": "chrome-web-store:eamkimleiebmdpifljjfilhbaehclahg",
+          "name": "Hex Color Picker",
+          "url": "https://chromewebstore.google.com/detail/hex-color-picker/eamkimleiebmdpifljjfilhbaehclahg",
+          "displayUsers": "80K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:efknglbfhoddmmfabeihlemgekhhnabb",
+          "name": "JSON Viewer",
+          "url": "https://chromewebstore.google.com/detail/json-viewer/efknglbfhoddmmfabeihlemgekhhnabb",
+          "displayUsers": "30K",
+          "rank": 14
+        },
+        {
+          "id": "chrome-web-store:ainnemkhpnjgkhcdkfbhmlenkhehmfhi",
+          "name": "Make DevTool",
+          "url": "https://chromewebstore.google.com/detail/make-devtool/ainnemkhpnjgkhcdkfbhmlenkhehmfhi",
+          "displayUsers": "20K",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:kcebljecdacbgcoiajdooincchocggha",
+          "name": "TabColor color picker",
+          "url": "https://chromewebstore.google.com/detail/tabcolor-color-picker/kcebljecdacbgcoiajdooincchocggha",
+          "displayUsers": "20K",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:pfgnfdagidkfgccljigdamigbcnndkod",
+          "name": "MobX Developer Tools",
+          "url": "https://chromewebstore.google.com/detail/mobx-developer-tools/pfgnfdagidkfgccljigdamigbcnndkod",
+          "displayUsers": "20K",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:annajfchloimdhceglpgglpeepfghfai",
+          "name": "TanStack Query DevTools",
+          "url": "https://chromewebstore.google.com/detail/tanstack-query-devtools/annajfchloimdhceglpgglpeepfghfai",
+          "displayUsers": "10K",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:bijgpkifioecdiebmfdlecnbgiommlmf",
+          "name": "Color Picker by AdCreative.ai",
+          "url": "https://chromewebstore.google.com/detail/color-picker-by-adcreativ/bijgpkifioecdiebmfdlecnbgiommlmf",
+          "displayUsers": "10K",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:gbdbademeighmnbliehmnoifmabbedbp",
+          "name": "JSONVue",
+          "url": "https://chromewebstore.google.com/detail/jsonvue/gbdbademeighmnbliehmnoifmabbedbp",
+          "displayUsers": "10K",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:bgahcehknhgmjoggmkibghafppcfoaci",
+          "name": "Easy Color Picker",
+          "url": "https://chromewebstore.google.com/detail/easy-color-picker/bgahcehknhgmjoggmkibghafppcfoaci",
+          "displayUsers": "9K",
+          "rank": 21
+        },
+        {
+          "id": "chrome-web-store:cfahdpkjihoomfomffdbmamapgdpohoe",
+          "name": "Seven JSON Viewer",
+          "url": "https://chromewebstore.google.com/detail/seven-json-viewer/cfahdpkjihoomfomffdbmamapgdpohoe",
+          "displayUsers": "7K",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:gkkcgbepkkhfnnjolcaggogkjodmlpkh",
+          "name": "React Inspector",
+          "url": "https://chromewebstore.google.com/detail/react-inspector/gkkcgbepkkhfnnjolcaggogkjodmlpkh",
+          "displayUsers": "6K",
+          "rank": 23
+        },
+        {
+          "id": "chrome-web-store:dadpnbadaicglhbgoboopllcbemfipoo",
+          "name": "UI Inspector - Visual CSS Editor",
+          "url": "https://chromewebstore.google.com/detail/ui-inspector-visual-css-e/dadpnbadaicglhbgoboopllcbemfipoo",
+          "displayUsers": "5K",
+          "rank": 24
+        },
+        {
+          "id": "chrome-web-store:cacoibopgjlodngfokahhkphgcohakai",
+          "name": "gRPC-Web Developer Tools",
+          "url": "https://chromewebstore.google.com/detail/grpc-web-developer-tools/cacoibopgjlodngfokahhkphgcohakai",
+          "displayUsers": "3K",
+          "rank": 25
+        },
+        {
+          "id": "chrome-web-store:cangfmbpembbepmmechnanpmddndpaji",
+          "name": "React Hook Form Developer Tools",
+          "url": "https://chromewebstore.google.com/detail/react-hook-form-developer/cangfmbpembbepmmechnanpmddndpaji",
+          "displayUsers": "3K",
+          "rank": 25
+        },
+        {
+          "id": "chrome-web-store:cipnpfcceoapeahdgomheoecidglopld",
+          "name": "Virtual Json Viewer",
+          "url": "https://chromewebstore.google.com/detail/virtual-json-viewer/cipnpfcceoapeahdgomheoecidglopld",
+          "displayUsers": "2K",
+          "rank": 27
+        },
+        {
+          "id": "chrome-web-store:icnfpbdafmbbclahfldcjhceajlnipga",
+          "name": "DevTools Suite",
+          "url": "https://chromewebstore.google.com/detail/devtools-suite/icnfpbdafmbbclahfldcjhceajlnipga",
+          "displayUsers": "2K",
+          "rank": 27
+        },
+        {
+          "id": "chrome-web-store:ngpkljbmmnnimbfhnbphkkbjgmplmnam",
+          "name": "JSON Viewer",
+          "url": "https://chromewebstore.google.com/detail/json-viewer/ngpkljbmmnnimbfhnbphkkbjgmplmnam",
+          "displayUsers": "1K",
+          "rank": 29
+        },
+        {
+          "id": "chrome-web-store:pgnebnklebakipgkbckfbennpcjepdkh",
+          "name": "Web Developer, Visual CSS Editor, Utility Tools, Responsive Viewer",
+          "url": "https://chromewebstore.google.com/detail/web-developer-visual-css/pgnebnklebakipgkbckfbennpcjepdkh",
+          "displayUsers": "1K",
+          "rank": 29
+        },
+        {
+          "id": "chrome-web-store:pijbckgdmjhgniofdfgeajghedglddgm",
+          "name": "CSS Inspector",
+          "url": "https://chromewebstore.google.com/detail/css-inspector/pijbckgdmjhgniofdfgeajghedglddgm",
+          "displayUsers": "1K",
+          "rank": 29
+        },
+        {
+          "id": "chrome-web-store:dgebicghfheoimcdobjbegjggijogfbd",
+          "name": "Quick Color Picker",
+          "url": "https://chromewebstore.google.com/detail/quick-color-picker/dgebicghfheoimcdobjbegjggijogfbd",
+          "displayUsers": "935",
+          "rank": 32
+        },
+        {
+          "id": "chrome-web-store:ilklniobjoigkehieijcncgnoemlljmk",
+          "name": "CSS Scanly - CSS Inspector & Web Design Tools",
+          "url": "https://chromewebstore.google.com/detail/css-scanly-css-inspector/ilklniobjoigkehieijcncgnoemlljmk",
+          "displayUsers": "889",
+          "rank": 33
+        },
+        {
+          "id": "chrome-web-store:iodobhopfbkgnjhebmfheobkikecmhde",
+          "name": "DevTools",
+          "url": "https://chromewebstore.google.com/detail/devtools/iodobhopfbkgnjhebmfheobkikecmhde",
+          "displayUsers": "757",
+          "rank": 34
+        },
+        {
+          "id": "chrome-web-store:bfjmbnhmjhangkldpjdoafhdeemjdomk",
+          "name": "JSON Response Viewer",
+          "url": "https://chromewebstore.google.com/detail/json-response-viewer/bfjmbnhmjhangkldpjdoafhdeemjdomk",
+          "displayUsers": "668",
+          "rank": 35
+        },
+        {
+          "id": "chrome-web-store:hpmmjcpbalflfgmgloddnkeibocfdjcn",
+          "name": "Just JSON Viewer",
+          "url": "https://chromewebstore.google.com/detail/just-json-viewer/hpmmjcpbalflfgmgloddnkeibocfdjcn",
+          "displayUsers": "595",
+          "rank": 36
+        },
+        {
+          "id": "chrome-web-store:hipipalomafpfjofeboocnchdnffjoeh",
+          "name": "Expo React Native DevTools",
+          "url": "https://chromewebstore.google.com/detail/expo-react-native-devtool/hipipalomafpfjofeboocnchdnffjoeh",
+          "displayUsers": "556",
+          "rank": 37
+        },
+        {
+          "id": "chrome-web-store:fgnmljinfladobclgacflibolhgpcdpc",
+          "name": "JSON Viewer Plus - 20+ Themes & Auto Formatter",
+          "url": "https://chromewebstore.google.com/detail/json-viewer-plus-20+-them/fgnmljinfladobclgacflibolhgpcdpc",
+          "displayUsers": "472",
+          "rank": 38
+        },
+        {
+          "id": "chrome-web-store:kfmdddceeniapmonignkaflhpidamhig",
+          "name": "CSS Peek: Element Inspector",
+          "url": "https://chromewebstore.google.com/detail/css-peek-element-inspecto/kfmdddceeniapmonignkaflhpidamhig",
+          "displayUsers": "444",
+          "rank": 39
+        },
+        {
+          "id": "chrome-web-store:jdbbmgmaapmgnljbnahcmggkfoaijojg",
+          "name": "dtools - Web Developer Tools",
+          "url": "https://chromewebstore.google.com/detail/dtools-web-developer-tool/jdbbmgmaapmgnljbnahcmggkfoaijojg",
+          "displayUsers": "240",
+          "rank": 40
+        },
+        {
+          "id": "chrome-web-store:nmpamldojlkpmljbmglfocllflolginl",
+          "name": "DevToolkit - All your developer tools, one click away",
+          "url": "https://chromewebstore.google.com/detail/devtoolkit-all-your-devel/nmpamldojlkpmljbmglfocllflolginl",
+          "displayUsers": "176",
+          "rank": 41
+        },
+        {
+          "id": "chrome-web-store:aidnmkaegllaelmceolfojhkfkpbpnhh",
+          "name": "Web Developer Tools",
+          "url": "https://chromewebstore.google.com/detail/web-developer-tools/aidnmkaegllaelmceolfojhkfkpbpnhh",
+          "displayUsers": "145",
+          "rank": 42
+        },
+        {
+          "id": "chrome-web-store:lbkchokjjlobhgplflifppneonadpejl",
+          "name": "C-React",
+          "url": "https://chromewebstore.google.com/detail/c-react/lbkchokjjlobhgplflifppneonadpejl",
+          "displayUsers": "110",
+          "rank": 43
+        },
+        {
+          "id": "chrome-web-store:achlflelpafnlpepfpfhildkahbfhgjc",
+          "name": "React Executor Devtools",
+          "url": "https://chromewebstore.google.com/detail/react-executor-devtools/achlflelpafnlpepfpfhildkahbfhgjc",
+          "displayUsers": "101",
+          "rank": 44
+        },
+        {
+          "id": "chrome-web-store:lffkkgmfmnjkbahghmlnakiohidcedai",
+          "name": "CSS Inspector Pro",
+          "url": "https://chromewebstore.google.com/detail/css-inspector-pro/lffkkgmfmnjkbahghmlnakiohidcedai",
+          "displayUsers": "78",
+          "rank": 45
+        },
+        {
+          "id": "chrome-web-store:ihadgmliliipmlmffednicabkkfdpfli",
+          "name": "CSS Inspector",
+          "url": "https://chromewebstore.google.com/detail/css-inspector/ihadgmliliipmlmffednicabkkfdpfli",
+          "displayUsers": "66",
+          "rank": 46
+        },
+        {
+          "id": "chrome-web-store:geppdhinkdhghpljgghlghlnemheooob",
+          "name": "CSS Inspector",
+          "url": "https://chromewebstore.google.com/detail/css-inspector/geppdhinkdhghpljgghlghlnemheooob",
+          "displayUsers": "56",
+          "rank": 47
+        },
+        {
+          "id": "chrome-web-store:hhecapolhhcjhlmidindibengbhbabfg",
+          "name": "CSS Inspector for Chrome",
+          "url": "https://chromewebstore.google.com/detail/css-inspector-for-chrome/hhecapolhhcjhlmidindibengbhbabfg",
+          "displayUsers": "56",
+          "rank": 47
+        },
+        {
+          "id": "chrome-web-store:pjknmkdlmmknhihnkdjijnceokddanem",
+          "name": "CSS Inspector",
+          "url": "https://chromewebstore.google.com/detail/css-inspector/pjknmkdlmmknhihnkdjijnceokddanem",
+          "displayUsers": "35",
+          "rank": 49
+        },
+        {
+          "id": "chrome-web-store:oeainfdgfdepkmpelemllinkpfiohglo",
+          "name": "React-Map",
+          "url": "https://chromewebstore.google.com/detail/react-map/oeainfdgfdepkmpelemllinkpfiohglo",
+          "displayUsers": "27",
+          "rank": 50
+        }
+      ]
+    },
+    {
+      "id": "chrome-translation",
+      "name": "Chrome Translation and Dictionaries",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/web%20page%20translator",
+        "https://chromewebstore.google.com/search/dictionary%20translator"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 20,
+        "attempted": 20,
+        "ranked": 20,
+        "partial": false
+      },
+      "policyHash": "bd738aa7de192da93fcec7638834f8dbec6cdab3e1d4c8c03c154021bef343fb",
+      "items": [
+        {
+          "id": "chrome-web-store:aapbdbdomjkkjkaonfhkkikfgjllcleb",
+          "name": "Google Translate",
+          "url": "https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb",
+          "displayUsers": "39M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:bpoadfkcbjbfhfodiogcnhhhpibjhbnh",
+          "name": "Immersive Translate: AI Web, PDF & Video Translator",
+          "url": "https://chromewebstore.google.com/detail/immersive-translate-ai-we/bpoadfkcbjbfhfodiogcnhhhpibjhbnh",
+          "displayUsers": "3M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:noaijdpnepcgjemiklgfkcfbkokogabh",
+          "name": "ImTranslator: Translator, Dictionary, TTS",
+          "url": "https://chromewebstore.google.com/detail/imtranslator-translator-d/noaijdpnepcgjemiklgfkcfbkokogabh",
+          "displayUsers": "900K",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:elpmkbbdldhoiggkjfpgibmjioncklbn",
+          "name": "Translate for Chrome -Translator, Dictionary",
+          "url": "https://chromewebstore.google.com/detail/translate-for-chrome-tran/elpmkbbdldhoiggkjfpgibmjioncklbn",
+          "displayUsers": "500K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:ihmgiclibbndffejedjimfjmfoabpcke",
+          "name": "Mate Translate – translator, dictionary",
+          "url": "https://chromewebstore.google.com/detail/mate-translate-%E2%80%93-translat/ihmgiclibbndffejedjimfjmfoabpcke",
+          "displayUsers": "400K",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:gbefmodhlophhakmoecijeppjblibmie",
+          "name": "Linguist - web page translator",
+          "url": "https://chromewebstore.google.com/detail/linguist-web-page-transla/gbefmodhlophhakmoecijeppjblibmie",
+          "displayUsers": "200K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:bebmphofpgkhclocdbgomhnjcpelbenh",
+          "name": "Translator, Dictionary - Accurate Translate",
+          "url": "https://chromewebstore.google.com/detail/translator-dictionary-acc/bebmphofpgkhclocdbgomhnjcpelbenh",
+          "displayUsers": "100K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:mnlohknjofogcljbcknkakphddjpijak",
+          "name": "Translate - Translator, Dictionary, TTS",
+          "url": "https://chromewebstore.google.com/detail/translate-translator-dict/mnlohknjofogcljbcknkakphddjpijak",
+          "displayUsers": "100K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:nglbhlefjhcjockellmeclkcijildjhi",
+          "name": "Lingualeo Language Translator",
+          "url": "https://chromewebstore.google.com/detail/lingualeo-language-transl/nglbhlefjhcjockellmeclkcijildjhi",
+          "displayUsers": "100K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:gkkkcomfmldkigajkmljnbpiajbpbgdg",
+          "name": "TWP - Translate Web Pages",
+          "url": "https://chromewebstore.google.com/detail/twp-translate-web-pages/gkkkcomfmldkigajkmljnbpiajbpbgdg",
+          "displayUsers": "50K",
+          "rank": 10
+        },
+        {
+          "id": "chrome-web-store:noagjioaihamoljcbelhdlldnmlgnkon",
+          "name": "Definer – Word Meanings in Context: AI Dictionary and Translator",
+          "url": "https://chromewebstore.google.com/detail/definer-%E2%80%93-word-meanings-i/noagjioaihamoljcbelhdlldnmlgnkon",
+          "displayUsers": "40K",
+          "rank": 11
+        },
+        {
+          "id": "chrome-web-store:hnfabcchmopgohnhkcojhocneefbnffg",
+          "name": "Web Translate: AI & Google Translator",
+          "url": "https://chromewebstore.google.com/detail/web-translate-ai-google-t/hnfabcchmopgohnhkcojhocneefbnffg",
+          "displayUsers": "30K",
+          "rank": 12
+        },
+        {
+          "id": "chrome-web-store:gjfljooinclelkhmgegielehekdbmigm",
+          "name": "Web Translate",
+          "url": "https://chromewebstore.google.com/detail/web-translate/gjfljooinclelkhmgegielehekdbmigm",
+          "displayUsers": "20K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:jdanedhdmcbkheljojpdcnonnbdbohng",
+          "name": "autoTranslate - Translate web & PDF, Dictionary",
+          "url": "https://chromewebstore.google.com/detail/autotranslate-translate-w/jdanedhdmcbkheljojpdcnonnbdbohng",
+          "displayUsers": "20K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:gngbpbolfnmlgjjonmfokgbfhebcbodn",
+          "name": "Language IO Secure Page Translator",
+          "url": "https://chromewebstore.google.com/detail/language-io-secure-page-t/gngbpbolfnmlgjjonmfokgbfhebcbodn",
+          "displayUsers": "10K",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:lbkdhahlblnfljniopojjappcnbnpdok",
+          "name": "Website Translator by ConveyThis",
+          "url": "https://chromewebstore.google.com/detail/website-translator-by-con/lbkdhahlblnfljniopojjappcnbnpdok",
+          "displayUsers": "9K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:jfkpmcnebiamnbbkpmmldomjijiahmbd",
+          "name": "Translate It",
+          "url": "https://chromewebstore.google.com/detail/translate-it/jfkpmcnebiamnbbkpmmldomjijiahmbd",
+          "displayUsers": "6K",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:ldepicakgepmolpdilpgjfaebppoiodi",
+          "name": "WordTap — English & German to Bangla Dictionary, Translator & Vocabulary",
+          "url": "https://chromewebstore.google.com/detail/wordtap-%E2%80%94-english-german/ldepicakgepmolpdilpgjfaebppoiodi",
+          "displayUsers": "978",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:ckkplhbpghodjanicaeffbllainkoaph",
+          "name": "Vocab: Dictionary, Translator & Vocabulary Builder for Web & PDF",
+          "url": "https://chromewebstore.google.com/detail/vocab-dictionary-translat/ckkplhbpghodjanicaeffbllainkoaph",
+          "displayUsers": "50",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:fjdealkjiffeglicaifcnnpcmmmflhlk",
+          "name": "Quick Dictionary & Translator",
+          "url": "https://chromewebstore.google.com/detail/quick-dictionary-translat/fjdealkjiffeglicaifcnnpcmmmflhlk",
+          "displayUsers": "11",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "id": "chrome-reading-display",
+      "name": "Chrome Reading and Display",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/reader%20mode",
+        "https://chromewebstore.google.com/search/dark%20mode"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 20,
+        "attempted": 20,
+        "ranked": 20,
+        "partial": false
+      },
+      "policyHash": "503f5044be394b0cb08d3f2041aad0e5cb65dfff608031d805e820e803306002",
+      "items": [
+        {
+          "id": "chrome-web-store:eimadpbcbfnmbkopoojfekhnkhdbieeh",
+          "name": "Dark Reader",
+          "url": "https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh",
+          "displayUsers": "7M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:dmghijelimhndkbmpgbldicpogfkceaj",
+          "name": "Dark Mode",
+          "url": "https://chromewebstore.google.com/detail/dark-mode/dmghijelimhndkbmpgbldicpogfkceaj",
+          "displayUsers": "2M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:lgjhepbpjcmfmjlpkkdjlbgomamkgonb",
+          "name": "Google Docs Dark Mode",
+          "url": "https://chromewebstore.google.com/detail/google-docs-dark-mode/lgjhepbpjcmfmjlpkkdjlbgomamkgonb",
+          "displayUsers": "900K",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:gjjbmfigjpgnehjioicaalopaikcnheo",
+          "name": "Dark Theme - Dark mode for Chrome",
+          "url": "https://chromewebstore.google.com/detail/dark-theme-dark-mode-for/gjjbmfigjpgnehjioicaalopaikcnheo",
+          "displayUsers": "500K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:alncdjedloppbablonallfbkeiknmkdi",
+          "name": "Dark Mode - Night Eye",
+          "url": "https://chromewebstore.google.com/detail/dark-mode-night-eye/alncdjedloppbablonallfbkeiknmkdi",
+          "displayUsers": "300K",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:ecabifbgmdmgdllomnfinbmaellmclnh",
+          "name": "Reader View",
+          "url": "https://chromewebstore.google.com/detail/reader-view/ecabifbgmdmgdllomnfinbmaellmclnh",
+          "displayUsers": "300K",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:pjbgfifennfhnbkhoidkdchbflppjncb",
+          "name": "Dark Mode - Dark Reader for Сhrome",
+          "url": "https://chromewebstore.google.com/detail/dark-mode-dark-reader-for/pjbgfifennfhnbkhoidkdchbflppjncb",
+          "displayUsers": "200K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:llimhhconnjiflfimocjggfjdlmlhblm",
+          "name": "Reader Mode",
+          "url": "https://chromewebstore.google.com/detail/reader-mode/llimhhconnjiflfimocjggfjdlmlhblm",
+          "displayUsers": "100K",
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:bhbekkddpbpbibiknkcjamlkhoghieie",
+          "name": "Dark Night Mode",
+          "url": "https://chromewebstore.google.com/detail/dark-night-mode/bhbekkddpbpbibiknkcjamlkhoghieie",
+          "displayUsers": "60K",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:epbpdmalnhhoggbcckpffgacohbmpapb",
+          "name": "Dark Mode for Chrome",
+          "url": "https://chromewebstore.google.com/detail/dark-mode-for-chrome/epbpdmalnhhoggbcckpffgacohbmpapb",
+          "displayUsers": "60K",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:fachffmaagpajehggpkaigkacdjhkkdn",
+          "name": "Reader View",
+          "url": "https://chromewebstore.google.com/detail/reader-view/fachffmaagpajehggpkaigkacdjhkkdn",
+          "displayUsers": "60K",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:ipjogfeblagoilekmobpdocdbfdedgdp",
+          "name": "Reader Mode for Google Chrome™",
+          "url": "https://chromewebstore.google.com/detail/reader-mode-for-google-ch/ipjogfeblagoilekmobpdocdbfdedgdp",
+          "displayUsers": "20K",
+          "rank": 12
+        },
+        {
+          "id": "chrome-web-store:adiiaeaejlpneikcmkihnimenppopden",
+          "name": "Quiet Reader — Reader Mode",
+          "url": "https://chromewebstore.google.com/detail/quiet-reader-%E2%80%94-reader-mod/adiiaeaejlpneikcmkihnimenppopden",
+          "displayUsers": "10K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:dpjfjjogncmalibegalebgbnfigonomb",
+          "name": "Dark Mode",
+          "url": "https://chromewebstore.google.com/detail/dark-mode/dpjfjjogncmalibegalebgbnfigonomb",
+          "displayUsers": "10K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:fbmlcbhdmilaggedifpihjgkkmdgeljh",
+          "name": "Reader Mode - Natural Reader and dark mode",
+          "url": "https://chromewebstore.google.com/detail/reader-mode-natural-reade/fbmlcbhdmilaggedifpihjgkkmdgeljh",
+          "displayUsers": "10K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:njobcapbbjdidmjdodjeipekdbknacin",
+          "name": "Chrome Reader Mode",
+          "url": "https://chromewebstore.google.com/detail/chrome-reader-mode/njobcapbbjdidmjdodjeipekdbknacin",
+          "displayUsers": "5K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:bocmmeghmdkmbdlcagdfpnedcbekjpcn",
+          "name": "Custom Dark Mode",
+          "url": "https://chromewebstore.google.com/detail/custom-dark-mode/bocmmeghmdkmbdlcagdfpnedcbekjpcn",
+          "displayUsers": "2K",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:cbjbjjgipedbjgbamfodgihnfdlghcaf",
+          "name": "Reader Mode + AI Summary, Notes & Annotations",
+          "url": "https://chromewebstore.google.com/detail/reader-mode-+-ai-summary/cbjbjjgipedbjgbamfodgihnfdlghcaf",
+          "displayUsers": "2K",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:koddbhkhginnhnfnhgldkampappgmmje",
+          "name": "Reader Mode Pro",
+          "url": "https://chromewebstore.google.com/detail/reader-mode-pro/koddbhkhginnhnfnhgldkampappgmmje",
+          "displayUsers": "2K",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:nnkponjgpbnlhcfcapfncfkkcmlceblj",
+          "name": "FocusRead Reader Mode",
+          "url": "https://chromewebstore.google.com/detail/focusread-reader-mode/nnkponjgpbnlhcfcapfncfkkcmlceblj",
+          "displayUsers": "212",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "id": "chrome-page-capture",
+      "name": "Chrome Page Capture and Clipping",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/page%20screenshot",
+        "https://chromewebstore.google.com/search/web%20clipper",
+        "https://chromewebstore.google.com/search/screen%20recorder"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 30,
+        "attempted": 30,
+        "ranked": 30,
+        "partial": false
+      },
+      "policyHash": "20da9430763a81a3055e48937e4b2b7ecc69747dd4015936ed0ad6918cc25f5b",
+      "items": [
+        {
+          "id": "chrome-web-store:fdpohaocaechififmbbbbbknoalclacl",
+          "name": "GoFullPage - Full Page Screen Capture",
+          "url": "https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl",
+          "displayUsers": "11M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:mmeijimgabbpbgpdklnllpncmdofkcpn",
+          "name": "Screencastify - Screen Video Recorder",
+          "url": "https://chromewebstore.google.com/detail/screencastify-screen-vide/mmeijimgabbpbgpdklnllpncmdofkcpn",
+          "displayUsers": "9M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:nlipoenfbbikpbjkfpfillcgkoblgpmj",
+          "name": "Awesome Screen Recorder & Screenshot",
+          "url": "https://chromewebstore.google.com/detail/awesome-screen-recorder-s/nlipoenfbbikpbjkfpfillcgkoblgpmj",
+          "displayUsers": "4M",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:mcbpblocgmgfnpjjppndjkmgjaogfceg",
+          "name": "Full Page Screenshot & PDF - Screen Capture by FireShot",
+          "url": "https://chromewebstore.google.com/detail/full-page-screenshot-pdf/mcbpblocgmgfnpjjppndjkmgjaogfceg",
+          "displayUsers": "3M",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:hniebljpgcogalllopnjokppmgbhaden",
+          "name": "Screen Recorder",
+          "url": "https://chromewebstore.google.com/detail/screen-recorder/hniebljpgcogalllopnjokppmgbhaden",
+          "displayUsers": "2M",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:pioclpoplcdbaefihamjohnefbikjilc",
+          "name": "Evernote Web Clipper",
+          "url": "https://chromewebstore.google.com/detail/evernote-web-clipper/pioclpoplcdbaefihamjohnefbikjilc",
+          "displayUsers": "2M",
+          "rank": 5
+        },
+        {
+          "id": "chrome-web-store:cnjifjpddelmedmihgijeibhnjfabmlf",
+          "name": "Obsidian Web Clipper",
+          "url": "https://chromewebstore.google.com/detail/obsidian-web-clipper/cnjifjpddelmedmihgijeibhnjfabmlf",
+          "displayUsers": "1M",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:gojbdfnpnhogfdgjbigejoaolejmgdhk",
+          "name": "OneNote Web Clipper",
+          "url": "https://chromewebstore.google.com/detail/onenote-web-clipper/gojbdfnpnhogfdgjbigejoaolejmgdhk",
+          "displayUsers": "1M",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:ijejnggjjphlenbhmjhhgcdpehhacaal",
+          "name": "Screen Recorder",
+          "url": "https://chromewebstore.google.com/detail/screen-recorder/ijejnggjjphlenbhmjhhgcdpehhacaal",
+          "displayUsers": "1M",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:knheggckgoiihginacbkhaalnibhilkk",
+          "name": "Notion Web Clipper",
+          "url": "https://chromewebstore.google.com/detail/notion-web-clipper/knheggckgoiihginacbkhaalnibhilkk",
+          "displayUsers": "1M",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:eclbecdgdoahkliaijlpkigldlkojjdn",
+          "name": "Screen Recorder for Google Chrome™",
+          "url": "https://chromewebstore.google.com/detail/screen-recorder-for-googl/eclbecdgdoahkliaijlpkigldlkojjdn",
+          "displayUsers": "700K",
+          "rank": 11
+        },
+        {
+          "id": "chrome-web-store:jdopnakmnlnccgpfpmjmdjjohmcdgabp",
+          "name": "Screen Recorder",
+          "url": "https://chromewebstore.google.com/detail/screen-recorder/jdopnakmnlnccgpfpmjmdjjohmcdgabp",
+          "displayUsers": "400K",
+          "rank": 12
+        },
+        {
+          "id": "chrome-web-store:dhopldobnfjeckokfjimfcdagmlhjdce",
+          "name": "Screen Recorder",
+          "url": "https://chromewebstore.google.com/detail/screen-recorder/dhopldobnfjeckokfjimfcdagmlhjdce",
+          "displayUsers": "300K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:iklnnbgdcppplombffihcijanngoeifm",
+          "name": "Google Vids Screen Recorder",
+          "url": "https://chromewebstore.google.com/detail/google-vids-screen-record/iklnnbgdcppplombffihcijanngoeifm",
+          "displayUsers": "300K",
+          "rank": 13
+        },
+        {
+          "id": "chrome-web-store:ggacghlcchiiejclfdajbpkbjfgjhfol",
+          "name": "Full Page Screenshot - FullPage Capture",
+          "url": "https://chromewebstore.google.com/detail/full-page-screenshot-full/ggacghlcchiiejclfdajbpkbjfgjhfol",
+          "displayUsers": "200K",
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:ijidfpoenjmfdabnmchmdoopghmjnjij",
+          "name": "Full Page Screenshot - Screen Capture & Editor",
+          "url": "https://chromewebstore.google.com/detail/full-page-screenshot-scre/ijidfpoenjmfdabnmchmdoopghmjnjij",
+          "displayUsers": "100K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:alofnhikmmkdbbbgpnglcpdollgjjfek",
+          "name": "Joplin Web Clipper",
+          "url": "https://chromewebstore.google.com/detail/joplin-web-clipper/alofnhikmmkdbbbgpnglcpdollgjjfek",
+          "displayUsers": "90K",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:imopknpgdihifjkjpmjaagcagkefddnb",
+          "name": "Screen Recorder for Tabs, Desktop, and Apps",
+          "url": "https://chromewebstore.google.com/detail/screen-recorder-for-tabs/imopknpgdihifjkjpmjaagcagkefddnb",
+          "displayUsers": "60K",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:kiokdhlcmjagacmcgoikapbjmmhfchbi",
+          "name": "Web Clipper (Nimbus)",
+          "url": "https://chromewebstore.google.com/detail/web-clipper-nimbus/kiokdhlcmjagacmcgoikapbjmmhfchbi",
+          "displayUsers": "50K",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:cidcfbmohhngolnpefkjooolbpigjcee",
+          "name": "Capture Full Page Screenshot",
+          "url": "https://chromewebstore.google.com/detail/capture-full-page-screens/cidcfbmohhngolnpefkjooolbpigjcee",
+          "displayUsers": "40K",
+          "rank": 20
+        },
+        {
+          "id": "chrome-web-store:mhfbofiokmppgdliakminbgdgcmbhbac",
+          "name": "Web Clipper",
+          "url": "https://chromewebstore.google.com/detail/web-clipper/mhfbofiokmppgdliakminbgdgcmbhbac",
+          "displayUsers": "30K",
+          "rank": 21
+        },
+        {
+          "id": "chrome-web-store:aoifpkjpdcfpdphnncjhgljdhpolajii",
+          "name": "Page Screenshot",
+          "url": "https://chromewebstore.google.com/detail/page-screenshot/aoifpkjpdcfpdphnncjhgljdhpolajii",
+          "displayUsers": "10K",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:chjblpopkoelbkolfboniibdhjmlkphf",
+          "name": "Desktop Screen Recorder",
+          "url": "https://chromewebstore.google.com/detail/desktop-screen-recorder/chjblpopkoelbkolfboniibdhjmlkphf",
+          "displayUsers": "10K",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:ekobnhinclimmneheimhlokgmafjndog",
+          "name": "Screenshot with URL - Full Page Screenshot",
+          "url": "https://chromewebstore.google.com/detail/screenshot-with-url-full/ekobnhinclimmneheimhlokgmafjndog",
+          "displayUsers": "10K",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:fehcbmngdgagfalpnfphdhojfdcoblgc",
+          "name": "Airtable web clipper",
+          "url": "https://chromewebstore.google.com/detail/airtable-web-clipper/fehcbmngdgagfalpnfphdhojfdcoblgc",
+          "displayUsers": "10K",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:keecmedifkhfpedeadeoogcnibmhjfih",
+          "name": "Capture Full Page - Full Page Screenshot, Editor & PDF",
+          "url": "https://chromewebstore.google.com/detail/capture-full-page-full-pa/keecmedifkhfpedeadeoogcnibmhjfih",
+          "displayUsers": "10K",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:kkofobmbmgcdiepkdjgnffdlecjpekaj",
+          "name": "xTiles Web Clipper",
+          "url": "https://chromewebstore.google.com/detail/xtiles-web-clipper/kkofobmbmgcdiepkdjgnffdlecjpekaj",
+          "displayUsers": "10K",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:lbeieofginbjinflccjechojbmlbcdjj",
+          "name": "Programa Web Clipper",
+          "url": "https://chromewebstore.google.com/detail/programa-web-clipper/lbeieofginbjinflccjechojbmlbcdjj",
+          "displayUsers": "10K",
+          "rank": 22
+        },
+        {
+          "id": "chrome-web-store:leeampediajiofkmbbodpogaaimcncne",
+          "name": "Full-Page Screenshot 2.0",
+          "url": "https://chromewebstore.google.com/detail/full-page-screenshot-20/leeampediajiofkmbbodpogaaimcncne",
+          "displayUsers": "9K",
+          "rank": 29
+        },
+        {
+          "id": "chrome-web-store:nmbngkjfkglbmmnlicoejhgaklphedcg",
+          "name": "Full Page Screenshot - Screen Capture",
+          "url": "https://chromewebstore.google.com/detail/full-page-screenshot-scre/nmbngkjfkglbmmnlicoejhgaklphedcg",
+          "displayUsers": "3K",
+          "rank": 30
+        }
+      ]
+    },
+    {
+      "id": "chrome-media-playback",
+      "name": "Chrome Media Playback",
+      "group": "Browser Extensions",
+      "source": "chrome-web-store",
+      "metric": "displayUsers",
+      "snapshotOnly": true,
+      "sourceUrls": [
+        "https://chromewebstore.google.com/search/video%20speed%20controller",
+        "https://chromewebstore.google.com/search/picture%20in%20picture"
+      ],
+      "coverage": {
+        "scope": "initial-search-pages",
+        "discovered": 20,
+        "attempted": 20,
+        "ranked": 20,
+        "partial": false
+      },
+      "policyHash": "e33574c27bae3a1bc3e53850337fabe74aa6aae224286379438b4289790a0b11",
+      "items": [
+        {
+          "id": "chrome-web-store:hkgfoiooedgoejojocmhlaklaeopbecg",
+          "name": "Picture-in-Picture Extension (by Google)",
+          "url": "https://chromewebstore.google.com/detail/picture-in-picture-extens/hkgfoiooedgoejojocmhlaklaeopbecg",
+          "displayUsers": "4M",
+          "rank": 1
+        },
+        {
+          "id": "chrome-web-store:nffaoalbilbmmfgbnbgppjihopabppdk",
+          "name": "Video Speed Controller",
+          "url": "https://chromewebstore.google.com/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk",
+          "displayUsers": "3M",
+          "rank": 2
+        },
+        {
+          "id": "chrome-web-store:jpbjcnkcffbooppibceonlgknpkniiff",
+          "name": "Global Speed - Video Speed Control",
+          "url": "https://chromewebstore.google.com/detail/global-speed-video-speed/jpbjcnkcffbooppibceonlgknpkniiff",
+          "displayUsers": "900K",
+          "rank": 3
+        },
+        {
+          "id": "chrome-web-store:gmehookibnphigonphocphhcepbijeen",
+          "name": "Picture in Picture - floating video player",
+          "url": "https://chromewebstore.google.com/detail/picture-in-picture-floati/gmehookibnphigonphocphhcepbijeen",
+          "displayUsers": "400K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:nkkhljadiejecbgelalchmjncoilpnlk",
+          "name": "Video Speed Controller - video manager",
+          "url": "https://chromewebstore.google.com/detail/video-speed-controller-vi/nkkhljadiejecbgelalchmjncoilpnlk",
+          "displayUsers": "400K",
+          "rank": 4
+        },
+        {
+          "id": "chrome-web-store:chnccghejnflbccphgkncbmllhfljdfa",
+          "name": "Super Video Speed Controller",
+          "url": "https://chromewebstore.google.com/detail/super-video-speed-control/chnccghejnflbccphgkncbmllhfljdfa",
+          "displayUsers": "300K",
+          "rank": 6
+        },
+        {
+          "id": "chrome-web-store:adnielbhikcbmegcfampbclagcacboff",
+          "name": "Picture in Picture - Floating player",
+          "url": "https://chromewebstore.google.com/detail/picture-in-picture-floati/adnielbhikcbmegcfampbclagcacboff",
+          "displayUsers": "200K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:nalkmonnmldhpfcpdlbdpljlaajlaphh",
+          "name": "Picture in Picture - PiP Floating Video",
+          "url": "https://chromewebstore.google.com/detail/picture-in-picture-pip-fl/nalkmonnmldhpfcpdlbdpljlaajlaphh",
+          "displayUsers": "200K",
+          "rank": 7
+        },
+        {
+          "id": "chrome-web-store:ekoomohieogfomodjdjjfdammloodeih",
+          "name": "Picture in Picture Player - Floating Video",
+          "url": "https://chromewebstore.google.com/detail/picture-in-picture-player/ekoomohieogfomodjdjjfdammloodeih",
+          "displayUsers": "100K",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:ladkmpkpnkooecmndbadcdkpjkmbkdpa",
+          "name": "Picture in Picture | PiP | Floating Player for Youtube",
+          "url": "https://chromewebstore.google.com/detail/picture-in-picture-pip-fl/ladkmpkpnkooecmndbadcdkpjkmbkdpa",
+          "displayUsers": "100K",
+          "rank": 9
+        },
+        {
+          "id": "chrome-web-store:eaeedemddlledlghhjebjgdmhjekgegd",
+          "name": "Picture in Picture - PiP View",
+          "url": "https://chromewebstore.google.com/detail/picture-in-picture-pip-vi/eaeedemddlledlghhjebjgdmhjekgegd",
+          "displayUsers": "70K",
+          "rank": 11
+        },
+        {
+          "id": "chrome-web-store:aejbmaihhlajphnlcdbojkjbdckkfdki",
+          "name": "Video Speed Control",
+          "url": "https://chromewebstore.google.com/detail/video-speed-control/aejbmaihhlajphnlcdbojkjbdckkfdki",
+          "displayUsers": "40K",
+          "rank": 12
+        },
+        {
+          "id": "chrome-web-store:lcbghbgklnidcfieiicfkjgfokbaeefo",
+          "name": "HTML5 Video Speed Control",
+          "url": "https://chromewebstore.google.com/detail/html5-video-speed-control/lcbghbgklnidcfieiicfkjgfokbaeefo",
+          "displayUsers": "40K",
+          "rank": 12
+        },
+        {
+          "id": "chrome-web-store:fgopnhbjlphjjcfbapfcbakjekpffkff",
+          "name": "Picture-in-Picture any site",
+          "url": "https://chromewebstore.google.com/detail/picture-in-picture-any-si/fgopnhbjlphjjcfbapfcbakjekpffkff",
+          "displayUsers": "30K",
+          "rank": 14
+        },
+        {
+          "id": "chrome-web-store:menlneemlhgkljniomiifhhniennibpc",
+          "name": "Force Picture-in-Picture Extension",
+          "url": "https://chromewebstore.google.com/detail/force-picture-in-picture/menlneemlhgkljniomiifhhniennibpc",
+          "displayUsers": "30K",
+          "rank": 14
+        },
+        {
+          "id": "chrome-web-store:oedcflfijnmdnkllbeoacabinnlgplmb",
+          "name": "Video Speed Controller",
+          "url": "https://chromewebstore.google.com/detail/video-speed-controller/oedcflfijnmdnkllbeoacabinnlgplmb",
+          "displayUsers": "20K",
+          "rank": 16
+        },
+        {
+          "id": "chrome-web-store:cejddnmmppcemhgenpcacdipichjjeme",
+          "name": "PiP - Picture in Picture Plus",
+          "url": "https://chromewebstore.google.com/detail/pip-picture-in-picture-pl/cejddnmmppcemhgenpcacdipichjjeme",
+          "displayUsers": "10K",
+          "rank": 17
+        },
+        {
+          "id": "chrome-web-store:ljmlmgonneaikpnogmaomgopogpofmjl",
+          "name": "Prime Video Speed Controller",
+          "url": "https://chromewebstore.google.com/detail/prime-video-speed-control/ljmlmgonneaikpnogmaomgopogpofmjl",
+          "displayUsers": "1K",
+          "rank": 18
+        },
+        {
+          "id": "chrome-web-store:aehooioefgnglgpgneckhcbhefkmhlpn",
+          "name": "Web Video Speed Controller",
+          "url": "https://chromewebstore.google.com/detail/web-video-speed-controlle/aehooioefgnglgpgneckhcbhefkmhlpn",
+          "displayUsers": "796",
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:ihbgnglipmmkohabmoekcmphcccfplln",
+          "name": "Video Speed Controller - Up to 100x",
+          "url": "https://chromewebstore.google.com/detail/video-speed-controller-up/ihbgnglipmmkohabmoekcmphcccfplln",
+          "displayUsers": "796",
+          "rank": 19
+        }
+      ]
+    }
+  ],
+  "owners": {}
+}
