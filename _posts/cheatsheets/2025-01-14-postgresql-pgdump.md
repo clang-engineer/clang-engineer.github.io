@@ -14,6 +14,20 @@ permalink   : "/posts/db/2025-01-14-postgresql-pgdump/"
 
 논리 백업은 특정 데이터베이스나 테이블만 골라 뽑을 수 있고 버전·플랫폼을 넘나드는 이식성이 좋다. 개발 DB를 스테이징으로 옮기거나, 실수로 지운 테이블 하나를 되살리거나, 메이저 업그레이드 전에 논리적 스냅샷을 남길 때 제격이다. 반면 "장애 발생 5분 전 시점으로 정확히 되돌린다"거나 수백 GB를 초 단위 손실 없이 복구해야 한다면 물리 백업과 PITR의 영역이다. 이 글은 전자, 즉 `pg_dump`/`pg_restore`를 다룬다. 시점 복구가 필요하다면 아래 [관련 글](#관련-글)의 PITR 편으로 넘어가면 된다.
 
+## 전체 작동 모델 — 논리 백업과 복원
+
+```text
+원본 PostgreSQL DB
+          │ pg_dump: 일관된 논리적 추출 (DB 단위)
+          ├─ plain SQL ─────────────────→ psql
+          └─ custom / directory / tar ──→ pg_restore
+                                             │ 객체·순서·대상 선택
+                                             ▼
+                                      복원 대상 PostgreSQL DB
+```
+
+SQL 스크립트와 아카이브는 복원 도구가 다르다. 역할·테이블스페이스처럼 클러스터 수준의 객체는 `pg_dump` 하나로 모두 백업되지 않으며 `pg_dumpall` 등 별도 전략이 필요하다. 실제 복구 가능성은 테스트 DB에 복원해 검증한다. [pg_dump](https://www.postgresql.org/docs/current/app-pgdump.html) · [pg_restore](https://www.postgresql.org/docs/current/app-pgrestore.html) 공식 문서를 참고한다.
+
 ## pg_dump를 사용한 백업
 
 `pg_dump`는 지정한 데이터베이스를 백업 파일로 추출한다.
