@@ -92,6 +92,7 @@
 | 파일 | 설명 |
 |------|------|
 | [chrome.md](../_posts/cheatsheets/2026-12-18-chrome-reference.md) | Chrome macOS 단축키 — 창·탭·북마크·개발 도구 |
+| [Chrome DevTools](../_posts/cheatsheets/2026-12-19-chrome-devtools-reference.md) | 브라우저 관찰·제어 모델, DOM·Network·JS 디버깅·성능·재현 |
 
 ## macOS 창 관리·자동화
 
