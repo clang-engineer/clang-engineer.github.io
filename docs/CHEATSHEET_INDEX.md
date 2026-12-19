@@ -44,6 +44,8 @@
 | [sesh](../_posts/cheatsheets/2026-07-12-sesh-tmux-session-picker.md) | tmux 세션 탐색·생성·전환과 picker 구성. |
 | [Neovim](../_posts/cheatsheets/2026-12-18-neovim-reference.md) | 내장 API·Lua Runtime·RPC·LSP와 확장 구조 |
 | [Windows Terminal](../_posts/cheatsheets/2026-12-18-windows-terminal-reference.md) | 창·탭·분할·프로필과 키 바인딩 |
+| [Herdr](../_posts/cheatsheets/2026-12-19-herdr-reference.md) | 에이전트 상태·워크스페이스와 세션 지속 |
+| [Zellij](../_posts/cheatsheets/2026-12-19-zellij-reference.md) | 세션·레이아웃·모드와 터미널 작업 관리 |
 
 ## 테마 & 외형
 
@@ -59,6 +61,9 @@
 | [httpie.md](../_posts/cheatsheets/2026-12-18-httpie-reference.md) | HTTPie 요청 구분자·헤더·JSON 필드 |
 | [just.md](../_posts/cheatsheets/2026-12-18-just-reference.md) | just Recipe·인자·의존성 |
 | [fd](../_posts/cheatsheets/2026-12-18-fd-reference.md) | 파일·디렉터리 탐색과 조건 조합 |
+| [curl](../_posts/cheatsheets/2026-12-19-curl-reference.md) | HTTP 요청 조립과 응답·연결 진단 |
+| [jq](../_posts/cheatsheets/2026-12-19-jq-reference.md) | JSON 입력을 필터로 조합하는 구조화 데이터 처리 |
+| [ast-grep](../_posts/cheatsheets/2026-12-19-ast-grep-reference.md) | 구문 트리 기반 코드 검색·규칙 적용·치환 |
 
 ## 셸
 
@@ -86,6 +91,10 @@
 | [mole.md](../_posts/cheatsheets/2026-12-18-mole-reference.md) | Mole — macOS 디스크 분석·정리·앱 제거와 삭제 전 검토 |
 | [logrotate](../_posts/cheatsheets/2025-02-19-logrotate.md) | 로그 파일 회전·압축·보관과 설정 검증. |
 | [sc / nssm](../_posts/cheatsheets/2021-10-14-service-manage.md) | Windows 서비스 등록·시작·중지·삭제·조회. |
+| [WireGuard](../_posts/cheatsheets/2026-12-19-wireguard-reference.md) | 피어·키·가상 인터페이스와 터널 연결 |
+| [Tailscale](../_posts/cheatsheets/2026-12-19-tailscale-reference.md) | 기기 등록·직접 연결·라우팅과 진단 |
+| [Docker](../_posts/cheatsheets/2026-12-19-docker-reference.md) | 이미지·컨테이너·볼륨과 Compose 상태 관리 |
+| [Mosh](../_posts/cheatsheets/2026-12-19-mosh-reference.md) | SSH 부트스트랩과 UDP 기반 원격 터미널 |
 
 ## 브라우저
 
@@ -93,6 +102,7 @@
 |------|------|
 | [chrome.md](../_posts/cheatsheets/2026-12-18-chrome-reference.md) | Chrome macOS 단축키 — 창·탭·북마크·개발 도구 |
 | [Chrome DevTools](../_posts/cheatsheets/2026-12-19-chrome-devtools-reference.md) | 브라우저 관찰·제어 모델, DOM·Network·JS 디버깅·성능·재현 |
+| [Playwright](../_posts/cheatsheets/2026-12-19-playwright-reference.md) | 브라우저 자동화·테스트·실행 추적 |
 
 ## macOS 창 관리·자동화
 
@@ -150,6 +160,8 @@
 | [graphify.md](../_posts/cheatsheets/2026-12-18-graphify-reference.md) | Graphify — 코드 관계 탐색과 그래프 갱신 |
 | [Homebrew Bundle](../_posts/cheatsheets/2026-07-03-homebrew-brewfile-bundle.md) | Brewfile 선언·덤프·설치·검증·정리. |
 | [코딩 에이전트 보조 도구](../_posts/cheatsheets/2026-12-18-coding-agent-tools-reference.md) | Context7·Graphify·RTK·Ponytail의 역할과 사용 흐름 |
+| [Codex CLI](../_posts/cheatsheets/2026-12-19-codex-cli-reference.md) | 세션·도구 호출·권한과 작업 재개 |
+| [act](../_posts/cheatsheets/2026-12-19-act-reference.md) | GitHub Actions 워크플로의 로컬 실행·검증 |
 
 ## 블로그로 이동한 주제
 
