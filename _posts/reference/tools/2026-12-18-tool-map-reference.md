@@ -152,6 +152,10 @@ cat alias는 [bat 공식 문서의 예](https://github.com/sharkdp/bat#automatic
 - Kubernetes: kubectl의 명시적 리소스 작업과 k9s의 대화형 탐색·운영. 로컬 컨테이너·이미지 작업과 구분한다.
 - 개발 도구: Task Runners, Build & Compile, Debugging, Code Quality, Runtime & Package Management 등 작업 목적별로 나눈다. Python은 Programming Languages에도 속한다.
 - AI Coding Assistants: 독립 코딩 에이전트와 에디터의 AI 코딩 확장. 실행 환경과 호스트는 별도 메타데이터다.
+- Agent Tools & Integrations: 에이전트 본체와 별도로 문서 조회·관계 분석·출력 압축·외부 실행 도구를 구분한다. 개별 기능은 [코딩 에이전트 보조 도구](../../cheatsheets/2026-12-18-coding-agent-tools-reference.md)에서 확인한다.
+- Browser Extensions / Browser Automation: 브라우저의 조작 UI를 확장하는 플러그인과 브라우저 조작을 코드로 재현하는 도구를 분리한다. [Chrome DevTools](../../cheatsheets/2026-12-19-chrome-devtools-reference.md)는 수동 디버깅의 관찰 지점이다.
+- CI/CD / Infrastructure as Code: 변경 검증·배포 Workflow 실행과 인프라 자원·서버 설정의 선언을 구분한다.
+- Observability & Telemetry: OpenTelemetry의 계측·전달, Prometheus의 메트릭 처리, Grafana의 질의·가시화는 보완 관계다.
 - 주제별 자료: 개별 도구가 아닌 비교·작업 절차 문서. `cheatsheets.guides`에서 관리하며 `related_tools`로 관련 도구에 연결한다.
 
 상위 그룹·분류 ID·호스트·태그의 원본 필드는 [Reference 분류 원본](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/docs/TOOL_CATALOG.md)에 정리한다. 웹과 Go TUI는 같은 목적별 분류를 사용하며, 치트시트 문서 묶음을 도구 분류로 사용하지 않는다.
