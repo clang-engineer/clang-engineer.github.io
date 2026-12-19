@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:21:42.567Z",
+  "updatedAt": "2026-12-19T01:23:20.916Z",
   "periods": [
     0
   ],
@@ -244,387 +244,451 @@
         "https://chromewebstore.google.com/search/session%20restore",
         "https://chromewebstore.google.com/search/save%20tabs",
         "https://chromewebstore.google.com/search/tab%20organizer",
-        "https://chromewebstore.google.com/search/tab%20suspension"
+        "https://chromewebstore.google.com/search/tab%20suspension",
+        "https://chromewebstore.google.com/search/tab%20list"
       ],
       "coverage": {
         "scope": "initial-search-pages",
-        "discovered": 54,
-        "attempted": 54,
-        "ranked": 53,
+        "discovered": 63,
+        "attempted": 63,
+        "ranked": 62,
         "partial": true
       },
-      "policyHash": "c22b206083871a327a372053466ba34676f3c63a7b0da8440a63dc3f0982a62b",
+      "policyHash": "6d66771ee4e20e291e51d5a4fb6ae040efc3ccbc79f5ac43fbda2528da8fbcb4",
       "items": [
+        {
+          "id": "chrome-web-store:chphlpgkkbolifaimnlloiipkdnihall",
+          "name": "OneTab",
+          "url": "https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall",
+          "displayUsers": "2M",
+          "rank": 1
+        },
         {
           "id": "chrome-web-store:edacconmaakjimmfgnblocblbcdcpbko",
           "name": "Session Buddy - Tab & Bookmark Manager",
           "url": "https://chromewebstore.google.com/detail/session-buddy-tab-bookmar/edacconmaakjimmfgnblocblbcdcpbko",
           "displayUsers": "1M",
-          "rank": 1
+          "rank": 2
         },
         {
           "id": "chrome-web-store:hddnkoipeenegfoeaoibdmnaalmgkpip",
           "name": "Toby: Tab Manager & Session Saver",
           "url": "https://chromewebstore.google.com/detail/toby-tab-manager-session/hddnkoipeenegfoeaoibdmnaalmgkpip",
           "displayUsers": "300K",
-          "rank": 2
+          "rank": 3
         },
         {
           "id": "chrome-web-store:cnkdjjdmfiffagllbiiilooaoofcoeff",
           "name": "Tab Manager Plus for Chrome",
           "url": "https://chromewebstore.google.com/detail/tab-manager-plus-for-chro/cnkdjjdmfiffagllbiiilooaoofcoeff",
           "displayUsers": "200K",
-          "rank": 3
+          "rank": 4
         },
         {
           "id": "chrome-web-store:ailcmbgekjpnablpdkmaaccecekgdhlh",
           "name": "Tab Manager by Workona",
           "url": "https://chromewebstore.google.com/detail/tab-manager-by-workona/ailcmbgekjpnablpdkmaaccecekgdhlh",
           "displayUsers": "100K",
-          "rank": 4
+          "rank": 5
         },
         {
           "id": "chrome-web-store:fiabciakcmgepblmdkmemdbbkilneeeh",
           "name": "Tab Suspender",
           "url": "https://chromewebstore.google.com/detail/tab-suspender/fiabciakcmgepblmdkmemdbbkilneeeh",
           "displayUsers": "100K",
-          "rank": 4
+          "rank": 5
         },
         {
           "id": "chrome-web-store:iaiomicjabeggjcfkbimgmglanimpnae",
           "name": "Tab Session Manager",
           "url": "https://chromewebstore.google.com/detail/tab-session-manager/iaiomicjabeggjcfkbimgmglanimpnae",
           "displayUsers": "100K",
-          "rank": 4
+          "rank": 5
         },
         {
           "id": "chrome-web-store:hlofigcdgjlnalbkeeinfcjceabpamci",
           "name": "The Great Suspender Reloaded - Tab Suspender 2026",
           "url": "https://chromewebstore.google.com/detail/the-great-suspender-reloa/hlofigcdgjlnalbkeeinfcjceabpamci",
           "displayUsers": "40K",
-          "rank": 7
+          "rank": 8
+        },
+        {
+          "id": "chrome-web-store:hdkbnhcgfcokjhlfiicbphafdnipnhjf",
+          "name": "New Tab Todo List: Checklist, Notes, Outliner",
+          "url": "https://chromewebstore.google.com/detail/new-tab-todo-list-checkli/hdkbnhcgfcokjhlfiicbphafdnipnhjf",
+          "displayUsers": "30K",
+          "rank": 9
         },
         {
           "id": "chrome-web-store:kkahjkjjcepelnnikconblkonolboiok",
           "name": "Tab Suspender by Workona",
           "url": "https://chromewebstore.google.com/detail/tab-suspender-by-workona/kkahjkjjcepelnnikconblkonolboiok",
           "displayUsers": "30K",
-          "rank": 8
+          "rank": 9
         },
         {
           "id": "chrome-web-store:aghdiknflpelpkepifoplhodcnfildao",
           "name": "Save Tab Groups for Tab Session Manager",
           "url": "https://chromewebstore.google.com/detail/save-tab-groups-for-tab-s/aghdiknflpelpkepifoplhodcnfildao",
           "displayUsers": "20K",
-          "rank": 9
+          "rank": 11
         },
         {
           "id": "chrome-web-store:andpjllgocabfacjlelkfpdemfklpfpo",
           "name": "TABLERONE tab manager",
           "url": "https://chromewebstore.google.com/detail/tablerone-tab-manager/andpjllgocabfacjlelkfpdemfklpfpo",
           "displayUsers": "20K",
-          "rank": 9
+          "rank": 11
         },
         {
           "id": "chrome-web-store:djadfifncobffjpicnkiegahdiobpaap",
           "name": "Save my Tabs",
           "url": "https://chromewebstore.google.com/detail/save-my-tabs/djadfifncobffjpicnkiegahdiobpaap",
           "displayUsers": "20K",
-          "rank": 9
+          "rank": 11
         },
         {
           "id": "chrome-web-store:ffikidnnejmibopbgbelephlpigeniph",
           "name": "TabExtend - Easy Tab manager",
           "url": "https://chromewebstore.google.com/detail/tabextend-easy-tab-manage/ffikidnnejmibopbgbelephlpigeniph",
           "displayUsers": "20K",
-          "rank": 9
+          "rank": 11
         },
         {
           "id": "chrome-web-store:dbndgjfafojhfndfgpcibceghelbbnep",
           "name": "Tab Restore",
           "url": "https://chromewebstore.google.com/detail/tab-restore/dbndgjfafojhfndfgpcibceghelbbnep",
           "displayUsers": "10K",
-          "rank": 13
+          "rank": 15
         },
         {
           "id": "chrome-web-store:gjgjkhbmehogehkdnoooeihkipifimme",
           "name": "Tab Group – Save, Organize & Restore Your Tabs",
           "url": "https://chromewebstore.google.com/detail/tab-group-%E2%80%93-save-organize/gjgjkhbmehogehkdnoooeihkipifimme",
           "displayUsers": "10K",
-          "rank": 13
+          "rank": 15
         },
         {
           "id": "chrome-web-store:hppbldbofhjnhlpcnkdipgjkcefkgkpm",
           "name": "Save Chrome Tabs For Later",
           "url": "https://chromewebstore.google.com/detail/save-chrome-tabs-for-late/hppbldbofhjnhlpcnkdipgjkcefkgkpm",
           "displayUsers": "10K",
-          "rank": 13
+          "rank": 15
         },
         {
           "id": "chrome-web-store:maomempcdmkfcjgeabecfpkebghcigac",
           "name": "Tab manager & session manager TabXpert",
           "url": "https://chromewebstore.google.com/detail/tab-manager-session-manag/maomempcdmkfcjgeabecfpkebghcigac",
           "displayUsers": "10K",
-          "rank": 13
+          "rank": 15
+        },
+        {
+          "id": "chrome-web-store:mcfncmgpoefggbpeloigfonenlmamgjf",
+          "name": "Tab Manager for Chrome™",
+          "url": "https://chromewebstore.google.com/detail/tab-manager-for-chrome/mcfncmgpoefggbpeloigfonenlmamgjf",
+          "displayUsers": "10K",
+          "rank": 15
         },
         {
           "id": "chrome-web-store:odafagokkafdbbeojliiojjmimakacil",
           "name": "Export Tabs",
           "url": "https://chromewebstore.google.com/detail/export-tabs/odafagokkafdbbeojliiojjmimakacil",
           "displayUsers": "10K",
-          "rank": 13
+          "rank": 15
         },
         {
           "id": "chrome-web-store:filgplhfalgafolkffphilkgckdgnona",
           "name": "Mark tab manager",
           "url": "https://chromewebstore.google.com/detail/mark-tab-manager/filgplhfalgafolkffphilkgckdgnona",
           "displayUsers": "8K",
-          "rank": 18
+          "rank": 21
         },
         {
           "id": "chrome-web-store:goflchmdpidhhepjfpdmjoklebbjggje",
           "name": "Tab Suspender – Free Up RAM & Boost Browser Speed",
           "url": "https://chromewebstore.google.com/detail/tab-suspender-%E2%80%93-free-up-r/goflchmdpidhhepjfpdmjoklebbjggje",
           "displayUsers": "8K",
-          "rank": 18
+          "rank": 21
         },
         {
           "id": "chrome-web-store:hjicnemefbakbanoigbaonlpgflhggdf",
           "name": "Tabmanager.io - Tab Session Manager",
           "url": "https://chromewebstore.google.com/detail/tabmanagerio-tab-session/hjicnemefbakbanoigbaonlpgflhggdf",
           "displayUsers": "8K",
-          "rank": 18
+          "rank": 21
         },
         {
           "id": "chrome-web-store:efgdadcghookjdehffdbmoofpfcmgoaa",
           "name": "Save Tabs",
           "url": "https://chromewebstore.google.com/detail/save-tabs/efgdadcghookjdehffdbmoofpfcmgoaa",
           "displayUsers": "7K",
-          "rank": 21
+          "rank": 24
+        },
+        {
+          "id": "chrome-web-store:gkiobnohamhihbaipacecjfljepjjlmg",
+          "name": "Tab Shelf - Side panel vertical tabs",
+          "url": "https://chromewebstore.google.com/detail/tab-shelf-side-panel-vert/gkiobnohamhihbaipacecjfljepjjlmg",
+          "displayUsers": "7K",
+          "rank": 24
         },
         {
           "id": "chrome-web-store:pafkkbjmpnfkdkkhldbbnggnmpbbhkmf",
           "name": "Tab Suspender, Memory Saver & Ad Blocker — Web Boost by SuperchargeBrowser",
           "url": "https://chromewebstore.google.com/detail/tab-suspender-memory-save/pafkkbjmpnfkdkkhldbbnggnmpbbhkmf",
           "displayUsers": "7K",
-          "rank": 21
+          "rank": 24
+        },
+        {
+          "id": "chrome-web-store:nkaliaagdnbgadcpnkdbmnigkalbihlb",
+          "name": "List Opened Tabs",
+          "url": "https://chromewebstore.google.com/detail/list-opened-tabs/nkaliaagdnbgadcpnkdbmnigkalbihlb",
+          "displayUsers": "5K",
+          "rank": 27
         },
         {
           "id": "chrome-web-store:ofgncemnlblfnocjbojdhamacfffcpnm",
           "name": "Tab Suspender Pro - Auto-Suspend Inactive Tabs",
           "url": "https://chromewebstore.google.com/detail/tab-suspender-pro-auto-su/ofgncemnlblfnocjbojdhamacfffcpnm",
           "displayUsers": "4K",
-          "rank": 23
+          "rank": 28
         },
         {
           "id": "chrome-web-store:bmpgbfhajjdffipnaonemjdeifamndod",
           "name": "Save Tabs - Browser Session Manager",
           "url": "https://chromewebstore.google.com/detail/save-tabs-browser-session/bmpgbfhajjdffipnaonemjdeifamndod",
           "displayUsers": "3K",
-          "rank": 24
+          "rank": 29
         },
         {
           "id": "chrome-web-store:mmhfonkfehekiofpkjiofjeoofloidog",
           "name": "Smart Tab Suspender – Save RAM & Speed Up Chrome",
           "url": "https://chromewebstore.google.com/detail/smart-tab-suspender-%E2%80%93-sav/mmhfonkfehekiofpkjiofjeoofloidog",
           "displayUsers": "3K",
-          "rank": 24
+          "rank": 29
         },
         {
           "id": "chrome-web-store:mplpoddifhoaicmpbjgpfnbljcabibak",
           "name": "Tab Manager Auto",
           "url": "https://chromewebstore.google.com/detail/tab-manager-auto/mplpoddifhoaicmpbjgpfnbljcabibak",
           "displayUsers": "3K",
-          "rank": 24
+          "rank": 29
         },
         {
           "id": "chrome-web-store:nimllkpgmmbdglnjneeakdgcpkbgbfbp",
           "name": "Tab Manager v2",
           "url": "https://chromewebstore.google.com/detail/tab-manager-v2/nimllkpgmmbdglnjneeakdgcpkbgbfbp",
           "displayUsers": "3K",
-          "rank": 24
+          "rank": 29
+        },
+        {
+          "id": "chrome-web-store:eagbohciligljbgpbdbflaloangiodhe",
+          "name": "Tablist",
+          "url": "https://chromewebstore.google.com/detail/tablist/eagbohciligljbgpbdbflaloangiodhe",
+          "displayUsers": "2K",
+          "rank": 33
         },
         {
           "id": "chrome-web-store:hjdhimdmbhgadalmpkkfnpjeppnkfabd",
           "name": "Tab Organizer: Productivity Tool",
           "url": "https://chromewebstore.google.com/detail/tab-organizer-productivit/hjdhimdmbhgadalmpkkfnpjeppnkfabd",
           "displayUsers": "2K",
-          "rank": 28
+          "rank": 33
         },
         {
           "id": "chrome-web-store:hoipoijgggmhbbkcpcadokopelmemmnc",
           "name": "Tabber - Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/tabber-tab-organizer/hoipoijgggmhbbkcpcadokopelmemmnc",
           "displayUsers": "2K",
-          "rank": 28
+          "rank": 33
+        },
+        {
+          "id": "chrome-web-store:iklkoalaepbjckknpnklbipmplnipcid",
+          "name": "List All Tabs",
+          "url": "https://chromewebstore.google.com/detail/list-all-tabs/iklkoalaepbjckknpnklbipmplnipcid",
+          "displayUsers": "2K",
+          "rank": 33
         },
         {
           "id": "chrome-web-store:apkaoclnnejpmhhbgmehcaekkfnomedd",
           "name": "Super Session Manager - Tab Manager & Bookmark Manager",
           "url": "https://chromewebstore.google.com/detail/super-session-manager-tab/apkaoclnnejpmhhbgmehcaekkfnomedd",
           "displayUsers": "1K",
-          "rank": 30
+          "rank": 37
+        },
+        {
+          "id": "chrome-web-store:ccbillglagbffammojaidpaailialkje",
+          "name": "Tab List",
+          "url": "https://chromewebstore.google.com/detail/tab-list/ccbillglagbffammojaidpaailialkje",
+          "displayUsers": "1K",
+          "rank": 37
         },
         {
           "id": "chrome-web-store:dhljacmljbbiihhjfjcjaebajabeedfg",
           "name": "ATO - AI Tab Organizer | Smart Tab Manager",
           "url": "https://chromewebstore.google.com/detail/ato-ai-tab-organizer-smar/dhljacmljbbiihhjfjcjaebajabeedfg",
           "displayUsers": "1K",
-          "rank": 30
+          "rank": 37
         },
         {
           "id": "chrome-web-store:dklidlbmompnpdclmhaaemodlkpddaga",
           "name": "Tab Manager",
           "url": "https://chromewebstore.google.com/detail/tab-manager/dklidlbmompnpdclmhaaemodlkpddaga",
           "displayUsers": "1K",
-          "rank": 30
+          "rank": 37
         },
         {
           "id": "chrome-web-store:dmoljfchnfkphkmoipdfkgfhlchcoebo",
           "name": "Sessionat - Tab & Session Manager with Cloud Sync",
           "url": "https://chromewebstore.google.com/detail/sessionat-tab-session-man/dmoljfchnfkphkmoipdfkgfhlchcoebo",
           "displayUsers": "1K",
-          "rank": 30
+          "rank": 37
         },
         {
           "id": "chrome-web-store:jkainmmmikpplcgoldknljjekkickecl",
           "name": "AI Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/ai-tab-organizer/jkainmmmikpplcgoldknljjekkickecl",
           "displayUsers": "1K",
-          "rank": 30
+          "rank": 37
+        },
+        {
+          "id": "chrome-web-store:poijigbgelgofcabnmlmaiclcmgfmabk",
+          "name": "Tab Groups List",
+          "url": "https://chromewebstore.google.com/detail/tab-groups-list/poijigbgelgofcabnmlmaiclcmgfmabk",
+          "displayUsers": "1K",
+          "rank": 37
         },
         {
           "id": "chrome-web-store:mhbfbnmokccombamjdflafbakdlnehlh",
           "name": "Session Manager Pro - Save & Restore Tabs, Windows and Browsing Sessions",
           "url": "https://chromewebstore.google.com/detail/session-manager-pro-save/mhbfbnmokccombamjdflafbakdlnehlh",
           "displayUsers": "621",
-          "rank": 35
+          "rank": 44
         },
         {
           "id": "chrome-web-store:kadhpbmnaecekipppdhoopnejekgkgci",
           "name": "Tab Organizer - Workspaces",
           "url": "https://chromewebstore.google.com/detail/tab-organizer-workspaces/kadhpbmnaecekipppdhoopnejekgkgci",
           "displayUsers": "378",
-          "rank": 36
+          "rank": 45
         },
         {
           "id": "chrome-web-store:mlgdgflookmmhlddkokaheadldccngja",
           "name": "Tab Organizer App",
           "url": "https://chromewebstore.google.com/detail/tab-organizer-app/mlgdgflookmmhlddkokaheadldccngja",
           "displayUsers": "344",
-          "rank": 37
+          "rank": 46
         },
         {
           "id": "chrome-web-store:akgcioajnakmemmkmgmgkkbcmdoiakbp",
           "name": "Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/tab-organizer/akgcioajnakmemmkmgmgkkbcmdoiakbp",
           "displayUsers": "322",
-          "rank": 38
+          "rank": 47
         },
         {
           "id": "chrome-web-store:cceejimigkbhdiceoihjpafooiajppbo",
           "name": "Save Tabs Extension",
           "url": "https://chromewebstore.google.com/detail/save-tabs-extension/cceejimigkbhdiceoihjpafooiajppbo",
           "displayUsers": "313",
-          "rank": 39
+          "rank": 48
         },
         {
           "id": "chrome-web-store:fkeneadipllmjopmmdlcpcmfphkabgmo",
           "name": "Tab Session Manager - Save & Restore Tabs",
           "url": "https://chromewebstore.google.com/detail/tab-session-manager-save/fkeneadipllmjopmmdlcpcmfphkabgmo",
           "displayUsers": "297",
-          "rank": 40
+          "rank": 49
         },
         {
           "id": "chrome-web-store:nkhgajohinombcanphnhlfjlangpfahp",
           "name": "Save Tabs to HTML",
           "url": "https://chromewebstore.google.com/detail/save-tabs-to-html/nkhgajohinombcanphnhlfjlangpfahp",
           "displayUsers": "296",
-          "rank": 41
+          "rank": 50
         },
         {
           "id": "chrome-web-store:cbjkoajhakpklccpfdgpmcjjmaaacdpd",
           "name": "Save All Tabs",
           "url": "https://chromewebstore.google.com/detail/save-all-tabs/cbjkoajhakpklccpfdgpmcjjmaaacdpd",
           "displayUsers": "228",
-          "rank": 42
+          "rank": 51
         },
         {
           "id": "chrome-web-store:blppipbokojojjkpkccbgcilkolfpalm",
           "name": "The Tab Suspender",
           "url": "https://chromewebstore.google.com/detail/the-tab-suspender/blppipbokojojjkpkccbgcilkolfpalm",
           "displayUsers": "217",
-          "rank": 43
+          "rank": 52
         },
         {
           "id": "chrome-web-store:lpngimibaepeigcmgelahglanhdihgji",
           "name": "Session Manager Pro - Tabs, Sessions, Tab Groups",
           "url": "https://chromewebstore.google.com/detail/session-manager-pro-tabs/lpngimibaepeigcmgelahglanhdihgji",
           "displayUsers": "187",
-          "rank": 44
+          "rank": 53
         },
         {
           "id": "chrome-web-store:pkeoiigojhibcfkohodedkaanlcdhhoj",
           "name": "Session Saver",
           "url": "https://chromewebstore.google.com/detail/session-saver/pkeoiigojhibcfkohodedkaanlcdhhoj",
           "displayUsers": "175",
-          "rank": 45
+          "rank": 54
         },
         {
           "id": "chrome-web-store:omglbedkenmcapgconpdcifjckpclfjp",
           "name": "Tab Session Manager",
           "url": "https://chromewebstore.google.com/detail/tab-session-manager/omglbedkenmcapgconpdcifjckpclfjp",
           "displayUsers": "168",
-          "rank": 46
+          "rank": 55
         },
         {
           "id": "chrome-web-store:dbhghhngiiepodiakklabnjggcbkdeml",
           "name": "Smart Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/smart-tab-organizer/dbhghhngiiepodiakklabnjggcbkdeml",
           "displayUsers": "137",
-          "rank": 47
+          "rank": 56
         },
         {
           "id": "chrome-web-store:mjmhmabkeafdiahhadmbpclncljpipii",
           "name": "Session Saver",
           "url": "https://chromewebstore.google.com/detail/session-saver/mjmhmabkeafdiahhadmbpclncljpipii",
           "displayUsers": "83",
-          "rank": 48
+          "rank": 57
         },
         {
           "id": "chrome-web-store:ogpjhmbjhohgccgngedgihnhifnedbog",
           "name": "Single Tab Organizer - Tab Manager",
           "url": "https://chromewebstore.google.com/detail/single-tab-organizer-tab/ogpjhmbjhohgccgngedgihnhifnedbog",
           "displayUsers": "78",
-          "rank": 49
+          "rank": 58
         },
         {
           "id": "chrome-web-store:klgmlkfbiciglkdbnohjkgdiffmbncbf",
           "name": "Smart Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/smart-tab-organizer/klgmlkfbiciglkdbnohjkgdiffmbncbf",
           "displayUsers": "65",
-          "rank": 50
+          "rank": 59
         },
         {
           "id": "chrome-web-store:gkmgfloahebcnfiepanjedmpjnnceggn",
           "name": "Súper Tab Suspender Premium11: Free RAM, Auto Suspend Idle Tabs",
           "url": "https://chromewebstore.google.com/detail/s%C3%BAper-tab-suspender-premi/gkmgfloahebcnfiepanjedmpjnnceggn",
           "displayUsers": "47",
-          "rank": 51
+          "rank": 60
         },
         {
           "id": "chrome-web-store:okkkpaofnjoaabgjdllhcjaaknddaeok",
           "name": "Disable Tab Suspension for Chrome™",
           "url": "https://chromewebstore.google.com/detail/disable-tab-suspension-fo/okkkpaofnjoaabgjdllhcjaaknddaeok",
           "displayUsers": "37",
-          "rank": 52
+          "rank": 61
         },
         {
           "id": "chrome-web-store:idiehlihknaiacpbhhdbibjgbjmlcdfj",
           "name": "BelayTab: Tab Session Manager – Save & Restore Tabs",
           "url": "https://chromewebstore.google.com/detail/belaytab-tab-session-mana/idiehlihknaiacpbhhdbibjgbjmlcdfj",
           "displayUsers": "9",
-          "rank": 53
+          "rank": 62
         },
         {
           "id": "chrome-web-store:nkkkmamgjfkhdbhgiflmankhgkjdgalm",
@@ -648,268 +712,311 @@
         "https://chromewebstore.google.com/search/vim%20keyboard%20shortcuts",
         "https://chromewebstore.google.com/search/vim%20browser%20navigation",
         "https://chromewebstore.google.com/search/mouseless%20browsing",
-        "https://chromewebstore.google.com/search/keyboard%20shortcuts"
+        "https://chromewebstore.google.com/search/keyboard%20shortcuts",
+        "https://chromewebstore.google.com/search/vim%20keybindings"
       ],
       "coverage": {
         "scope": "initial-search-pages",
-        "discovered": 37,
-        "attempted": 37,
-        "ranked": 36,
+        "discovered": 43,
+        "attempted": 43,
+        "ranked": 42,
         "partial": true
       },
-      "policyHash": "ecd2b944111cb6c1d38554c18c58188aeb31fce1d5465a77fbdc13bfe9572612",
+      "policyHash": "604f98060872cc056364ddc441cb104f860201a5af7473f3931232d7c5ce349e",
       "items": [
+        {
+          "id": "chrome-web-store:dbepggeogbaibhgnhhndojpepiihcmeb",
+          "name": "Vimium",
+          "url": "https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb",
+          "displayUsers": "500K",
+          "rank": 1
+        },
         {
           "id": "chrome-web-store:logpjaacgmcbpdkdchjiaagddngobkck",
           "name": "Shortkeys (Custom Keyboard Shortcuts)",
           "url": "https://chromewebstore.google.com/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck",
           "displayUsers": "100K",
-          "rank": 1
+          "rank": 2
         },
         {
           "id": "chrome-web-store:hfjbmagddngcpeloejdejnfgbamkjaeg",
           "name": "Vimium C - All by Keyboard",
           "url": "https://chromewebstore.google.com/detail/vimium-c-all-by-keyboard/hfjbmagddngcpeloejdejnfgbamkjaeg",
           "displayUsers": "60K",
-          "rank": 2
+          "rank": 3
         },
         {
           "id": "chrome-web-store:aidbmcboeighgdnilpdljbedbbiocphj",
           "name": "Disable keyboard shortcuts",
           "url": "https://chromewebstore.google.com/detail/disable-keyboard-shortcut/aidbmcboeighgdnilpdljbedbbiocphj",
           "displayUsers": "50K",
-          "rank": 3
+          "rank": 4
         },
         {
           "id": "chrome-web-store:lplcmnhgijkkmflbmhabnccgelffpnog",
           "name": "Keyboard Shortcuts",
           "url": "https://chromewebstore.google.com/detail/keyboard-shortcuts/lplcmnhgijkkmflbmhabnccgelffpnog",
           "displayUsers": "30K",
-          "rank": 4
+          "rank": 5
         },
         {
           "id": "chrome-web-store:ddpokpbjopmeeiiolheejjpkonlkklgp",
           "name": "Landmark Navigation via Keyboard or Pop-up",
           "url": "https://chromewebstore.google.com/detail/landmark-navigation-via-k/ddpokpbjopmeeiiolheejjpkonlkklgp",
           "displayUsers": "10K",
-          "rank": 5
+          "rank": 6
         },
         {
           "id": "chrome-web-store:dkoadhojigekhckndaehenfbhcgfeepl",
           "name": "Keyboard Shortcuts to Close Other/Right Tabs",
           "url": "https://chromewebstore.google.com/detail/keyboard-shortcuts-to-clo/dkoadhojigekhckndaehenfbhcgfeepl",
           "displayUsers": "10K",
-          "rank": 5
+          "rank": 6
         },
         {
           "id": "chrome-web-store:mbcjcnomlakhkechnbhmfjhnnllpbmlh",
           "name": "Tab Pinner (Keyboard Shortcuts)",
           "url": "https://chromewebstore.google.com/detail/tab-pinner-keyboard-short/mbcjcnomlakhkechnbhmfjhnnllpbmlh",
           "displayUsers": "10K",
-          "rank": 5
+          "rank": 6
         },
         {
           "id": "chrome-web-store:iobmefdldoplhmonnnkchglfdeepnfhd",
           "name": "Google Search Keyboard Shortcuts",
           "url": "https://chromewebstore.google.com/detail/google-search-keyboard-sh/iobmefdldoplhmonnnkchglfdeepnfhd",
           "displayUsers": "9K",
-          "rank": 8
+          "rank": 9
         },
         {
           "id": "chrome-web-store:eddfopoaiahkdjlledkdmmdmcjgecdeb",
           "name": "Keyboard Shortcuts for Google Chrome™",
           "url": "https://chromewebstore.google.com/detail/keyboard-shortcuts-for-go/eddfopoaiahkdjlledkdmmdmcjgecdeb",
           "displayUsers": "6K",
-          "rank": 9
+          "rank": 10
         },
         {
           "id": "chrome-web-store:llhmaciggnibnbdokidmbilklceaobae",
           "name": "HTML5 Video Keyboard Shortcuts",
           "url": "https://chromewebstore.google.com/detail/html5-video-keyboard-shor/llhmaciggnibnbdokidmbilklceaobae",
           "displayUsers": "6K",
-          "rank": 9
+          "rank": 10
         },
         {
           "id": "chrome-web-store:moigagbiaanpboaflikhdhgdfiifdodd",
           "name": "Keyboard Shortcuts to Reorder Tabs",
           "url": "https://chromewebstore.google.com/detail/keyboard-shortcuts-to-reo/moigagbiaanpboaflikhdhgdfiifdodd",
           "displayUsers": "3K",
-          "rank": 11
+          "rank": 12
         },
         {
           "id": "chrome-web-store:aphmodfjbhofkpibocbggkdfnpbpjmpp",
           "name": "Vim for Google Docs™",
           "url": "https://chromewebstore.google.com/detail/vim-for-google-docs/aphmodfjbhofkpibocbggkdfnpbpjmpp",
           "displayUsers": "1K",
-          "rank": 12
+          "rank": 13
         },
         {
           "id": "chrome-web-store:dehmghpdcahlffompjagejmgbcfahndp",
           "name": "Todoist Shortcuts (GMail / vim inspired)",
           "url": "https://chromewebstore.google.com/detail/todoist-shortcuts-gmail-v/dehmghpdcahlffompjagejmgbcfahndp",
           "displayUsers": "1K",
-          "rank": 12
+          "rank": 13
         },
         {
           "id": "chrome-web-store:dgfhjidfjpggcejapjbpadkngnbefdla",
           "name": "NetSuite Keyboard Shortcuts",
           "url": "https://chromewebstore.google.com/detail/netsuite-keyboard-shortcu/dgfhjidfjpggcejapjbpadkngnbefdla",
           "displayUsers": "1K",
-          "rank": 12
+          "rank": 13
         },
         {
           "id": "chrome-web-store:fpinaaaiplppifhmkjdfkimodkkdnoha",
           "name": "Search Navigator – Keyboard shortcuts for Google & YouTube",
           "url": "https://chromewebstore.google.com/detail/search-navigator-%E2%80%93-keyboa/fpinaaaiplppifhmkjdfkimodkkdnoha",
           "displayUsers": "1K",
-          "rank": 12
+          "rank": 13
         },
         {
           "id": "chrome-web-store:hlpldbkfkpipgjjhalagekfkmgfdaeif",
           "name": "BrowseCut | Navigate with Keyboard Hotkeys, Vim Motions, Vimium Shortcuts",
           "url": "https://chromewebstore.google.com/detail/browsecut-navigate-with-k/hlpldbkfkpipgjjhalagekfkmgfdaeif",
           "displayUsers": "1K",
-          "rank": 12
+          "rank": 13
         },
         {
           "id": "chrome-web-store:ngbehgnlcdjkbnihgpkgdangbhemidge",
           "name": "Vim What?",
           "url": "https://chromewebstore.google.com/detail/vim-what/ngbehgnlcdjkbnihgpkgdangbhemidge",
           "displayUsers": "1K",
-          "rank": 12
+          "rank": 13
         },
         {
           "id": "chrome-web-store:dleiijbbjajmfcaiiiadgjpgfjmfdfen",
           "name": "Click by Voice",
           "url": "https://chromewebstore.google.com/detail/click-by-voice/dleiijbbjajmfcaiiiadgjpgfjmfdfen",
           "displayUsers": "837",
-          "rank": 18
+          "rank": 19
+        },
+        {
+          "id": "chrome-web-store:cdfcbpndhmollmcmlehepbodcleebfen",
+          "name": "vim-scroll",
+          "url": "https://chromewebstore.google.com/detail/vim-scroll/cdfcbpndhmollmcmlehepbodcleebfen",
+          "displayUsers": "700",
+          "rank": 20
         },
         {
           "id": "chrome-web-store:ocohbenbjomofbknmcmaedadcmonedee",
           "name": "Vind: Keyboard Shortcuts for Every Website",
           "url": "https://chromewebstore.google.com/detail/vind-keyboard-shortcuts-f/ocohbenbjomofbknmcmaedadcmonedee",
           "displayUsers": "641",
-          "rank": 19
+          "rank": 21
+        },
+        {
+          "id": "chrome-web-store:kablhddalgenjgmoaignkfcphgmjnkno",
+          "name": "Vim-For-Docs",
+          "url": "https://chromewebstore.google.com/detail/vim-for-docs/kablhddalgenjgmoaignkfcphgmjnkno",
+          "displayUsers": "429",
+          "rank": 22
         },
         {
           "id": "chrome-web-store:mmmomengbindngnkjblabjebdfmaiccj",
           "name": "DocsKeys",
           "url": "https://chromewebstore.google.com/detail/docskeys/mmmomengbindngnkjblabjebdfmaiccj",
           "displayUsers": "390",
-          "rank": 20
+          "rank": 23
+        },
+        {
+          "id": "chrome-web-store:omcehhihhemhincacmandepjhhnjfeoo",
+          "name": "Vimtion: Vim for Notion",
+          "url": "https://chromewebstore.google.com/detail/vimtion-vim-for-notion/omcehhihhemhincacmandepjhhnjfeoo",
+          "displayUsers": "170",
+          "rank": 24
         },
         {
           "id": "chrome-web-store:enecincgphkhjiodachfbgjdblcmlenl",
           "name": "Keyboard Navigation",
           "url": "https://chromewebstore.google.com/detail/keyboard-navigation/enecincgphkhjiodachfbgjdblcmlenl",
           "displayUsers": "154",
-          "rank": 21
+          "rank": 25
+        },
+        {
+          "id": "chrome-web-store:ejggdgkfjmoggjddkbbmgpkhakgbghmg",
+          "name": "Vim Motions for Chrome",
+          "url": "https://chromewebstore.google.com/detail/vim-motions-for-chrome/ejggdgkfjmoggjddkbbmgpkhakgbghmg",
+          "displayUsers": "144",
+          "rank": 26
+        },
+        {
+          "id": "chrome-web-store:ijnjccfjbjpnhbinnalgaijocmogcepa",
+          "name": "Input Vim",
+          "url": "https://chromewebstore.google.com/detail/input-vim/ijnjccfjbjpnhbinnalgaijocmogcepa",
+          "displayUsers": "121",
+          "rank": 27
         },
         {
           "id": "chrome-web-store:jhoonlfajlaihdlcocigbpeacapaepng",
           "name": "Vimflowy",
           "url": "https://chromewebstore.google.com/detail/vimflowy/jhoonlfajlaihdlcocigbpeacapaepng",
           "displayUsers": "104",
-          "rank": 22
+          "rank": 28
         },
         {
           "id": "chrome-web-store:aclfbmpmklcmecgmcgoghblmkmecbfde",
           "name": "Previous / Next page keyboard navigation",
           "url": "https://chromewebstore.google.com/detail/previous-next-page-keyboa/aclfbmpmklcmecgmcgoghblmkmecbfde",
           "displayUsers": "78",
-          "rank": 23
+          "rank": 29
         },
         {
           "id": "chrome-web-store:fjencagempclanimjkpljinmknpabbbp",
           "name": "Vi Editing Mode",
           "url": "https://chromewebstore.google.com/detail/vi-editing-mode/fjencagempclanimjkpljinmknpabbbp",
           "displayUsers": "72",
-          "rank": 24
+          "rank": 30
         },
         {
           "id": "chrome-web-store:ofncobnikhkdaodjckpehpicnjomjjgm",
           "name": "Keyboard Navigator",
           "url": "https://chromewebstore.google.com/detail/keyboard-navigator/ofncobnikhkdaodjckpehpicnjomjjgm",
           "displayUsers": "60",
-          "rank": 25
+          "rank": 31
         },
         {
           "id": "chrome-web-store:adjlcmbpnabdmopiiaanbcomhbfioaim",
           "name": "Mouseless",
           "url": "https://chromewebstore.google.com/detail/mouseless/adjlcmbpnabdmopiiaanbcomhbfioaim",
           "displayUsers": "59",
-          "rank": 26
+          "rank": 32
         },
         {
           "id": "chrome-web-store:nacdipalipdfmfclogpdjpfieijajeek",
           "name": "Keyboard Navigation Shortcuts",
           "url": "https://chromewebstore.google.com/detail/keyboard-navigation-short/nacdipalipdfmfclogpdjpfieijajeek",
           "displayUsers": "50",
-          "rank": 27
+          "rank": 33
         },
         {
           "id": "chrome-web-store:nimobaeobkjhpblhaalflejcbdeonnfm",
           "name": "Vim-like Google Search Navigator",
           "url": "https://chromewebstore.google.com/detail/vim-like-google-search-na/nimobaeobkjhpblhaalflejcbdeonnfm",
           "displayUsers": "42",
-          "rank": 28
+          "rank": 34
         },
         {
           "id": "chrome-web-store:dlcpodncoklccfalllombmocfaonlhhg",
           "name": "nav",
           "url": "https://chromewebstore.google.com/detail/nav/dlcpodncoklccfalllombmocfaonlhhg",
           "displayUsers": "25",
-          "rank": 29
+          "rank": 35
         },
         {
           "id": "chrome-web-store:ljnjnclndmhikejfmallojnhdkdmdmke",
           "name": "Keyboard Link Navigation",
           "url": "https://chromewebstore.google.com/detail/keyboard-link-navigation/ljnjnclndmhikejfmallojnhdkdmdmke",
           "displayUsers": "22",
-          "rank": 30
+          "rank": 36
         },
         {
           "id": "chrome-web-store:mfklgpeodeghnifnnfelemdfbcbafpho",
           "name": "VimNav",
           "url": "https://chromewebstore.google.com/detail/vimnav/mfklgpeodeghnifnnfelemdfbcbafpho",
           "displayUsers": "20",
-          "rank": 31
+          "rank": 37
         },
         {
           "id": "chrome-web-store:mphihpehekbhnflapmlbllojhhiegfjd",
           "name": "Keyboard Navigation Fix for Google Search",
           "url": "https://chromewebstore.google.com/detail/keyboard-navigation-fix-f/mphihpehekbhnflapmlbllojhhiegfjd",
           "displayUsers": "16",
-          "rank": 32
+          "rank": 38
         },
         {
           "id": "chrome-web-store:lenfpkajhaehefibhgmofejbjdjjodkk",
           "name": "vimek",
           "url": "https://chromewebstore.google.com/detail/vimek/lenfpkajhaehefibhgmofejbjdjjodkk",
           "displayUsers": "13",
-          "rank": 33
+          "rank": 39
         },
         {
           "id": "chrome-web-store:jaffeipdpljhnfonacndcpjdkclgjiln",
           "name": "Easy Web Navigation - Keyboard Access Check",
           "url": "https://chromewebstore.google.com/detail/easy-web-navigation-keybo/jaffeipdpljhnfonacndcpjdkclgjiln",
           "displayUsers": "7",
-          "rank": 34
+          "rank": 40
         },
         {
           "id": "chrome-web-store:kafhcfcndlhjdaeocapdfhgacenhigab",
           "name": "Vim for YouTube",
           "url": "https://chromewebstore.google.com/detail/vim-for-youtube/kafhcfcndlhjdaeocapdfhgacenhigab",
           "displayUsers": "4",
-          "rank": 35
+          "rank": 41
         },
         {
           "id": "chrome-web-store:bceclnmjinfeoafkifaalopkhepjobgb",
           "name": "JK Vim-Style Page/Tab Navigation",
           "url": "https://chromewebstore.google.com/detail/jk-vim-style-pagetab-navi/bceclnmjinfeoafkifaalopkhepjobgb",
           "displayUsers": "3",
-          "rank": 36
+          "rank": 42
         },
         {
           "id": "chrome-web-store:bcnlnbhkckefkagldpeiejlkdlhbliih",
