@@ -17,6 +17,10 @@ ecosystems:
       - tab manager
       - tab session manager
       - session restore
+      - save tabs
+      - tab organizer
+      - tab suspension
+    limit: 100
 
   - id: chrome-keyboard-navigation
     name: Chrome Keyboard Navigation
@@ -25,6 +29,10 @@ ecosystems:
     searches:
       - keyboard navigation
       - vim keyboard shortcuts
+      - vim browser navigation
+      - mouseless browsing
+      - keyboard shortcuts
+    limit: 100
 
   - id: chrome-ad-blocking-privacy
     name: Chrome Ad Blocking and Privacy
@@ -54,6 +62,7 @@ ecosystems:
       - color picker
       - font identifier
       - svg extractor
+    limit: 100
 
   - id: chrome-translation
     name: Chrome Translation and Dictionaries
@@ -79,6 +88,10 @@ ecosystems:
       - page screenshot
       - web clipper
       - screen recorder
+      - screen recording
+      - screen and camera recorder
+      - screen annotation
+    limit: 100
 
   - id: chrome-media-playback
     name: Chrome Media Playback
