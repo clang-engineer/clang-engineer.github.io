@@ -2,6 +2,7 @@ import importlib.util
 import json
 from pathlib import Path
 import tempfile
+import subprocess
 import unittest
 spec = importlib.util.spec_from_file_location('merge_chrome', Path(__file__).with_name('merge-chrome-rankings.py'))
 mod = importlib.util.module_from_spec(spec)
@@ -42,5 +43,34 @@ class MergeTest(unittest.TestCase):
             result=mod.merge(data,Path(tmp)/'missing.json')
             self.assertEqual(result['categories'][0]['id'],'browser-extensions')
             self.assertIn('대기',result['categories'][0]['name'])
+    def test_growth_exact_dates_and_missing(self):
+        def snapshot(day, users, ratings, identifier='a'*32):
+            return {'updatedAt':day,'categories':[{'id':'chrome-test','source':'chrome-web-store','snapshotOnly':True,'items':[{'id':identifier,'url':'https://chromewebstore.google.com/detail/'+identifier,'displayUsers':users,'displayRatings':ratings}]}]}
+        latest = snapshot('2026-12-19T10:00:00Z','100K','1.2K')
+        history = [snapshot('2026-12-12T09:00:00Z','90K','1K'),snapshot('2026-12-12T10:00:00Z','100K','1.1K'),snapshot('2026-11-19','110K','1.3K'),snapshot('2026-09-20',None,'900')]
+        mod.add_growth(latest,history)
+        self.assertEqual(latest['categories'][0]['items'][0]['growth'], {'7':{'users':0,'ratings':100},'30':{'users':-10000,'ratings':-100},'90':{'ratings':300}})
+        self.assertTrue(latest['categories'][0]['chromeGrowth'])
+        self.assertTrue(mod.all_extensions(latest['categories'],'2026-12-19')['chromeGrowth'])
+        absent = snapshot('2026-12-19','100K','1K','b'*32)
+        mod.add_growth(absent,history)
+        self.assertEqual(absent['categories'][0]['items'][0]['growth'], {})
+    def test_git_history_reads_committed_observations(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            def git(*args):
+                subprocess.run(['git','-C',tmp,*args],check=True,capture_output=True)
+            git('init')
+            git('config','user.name','Test')
+            git('config','user.email','test@example.invalid')
+            path = root/'chrome-rankings.json'
+            prior = {'updatedAt':'2026-12-12','categories':[]}
+            path.write_text(json.dumps(prior))
+            git('add',path.name)
+            git('commit','-m','older observation')
+            path.write_text(json.dumps({'updatedAt':'2026-12-19','categories':[]}))
+            git('add',path.name)
+            git('commit','-m','new observation')
+            self.assertEqual(mod.git_snapshots(path,mod.date(2026,12,19)),[prior])
 if __name__ == '__main__':
     unittest.main()
