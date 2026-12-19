@@ -8,6 +8,9 @@ ecosystems:
       - bookmarks
       - bookmark manager
       - bookmark sync
+      - social bookmarking
+      - bookmarking tool
+    limit: 100
 
   - id: chrome-tab-sessions
     name: Chrome Tab and Session Management
@@ -21,6 +24,8 @@ ecosystems:
       - tab organizer
       - tab suspension
       - tab list
+      - vertical tabs
+      - tab groups
     limit: 100
 
   - id: chrome-keyboard-navigation
@@ -43,6 +48,9 @@ ecosystems:
     searches:
       - ad blocker
       - tracker blocker
+      - lightweight ad blocker
+      - tracking protection
+    limit: 100
 
   - id: chrome-password-management
     name: Chrome Password Management
@@ -51,6 +59,9 @@ ecosystems:
     searches:
       - password manager
       - password autofill
+      - secure password manager
+      - password manager for browser
+    limit: 100
 
   - id: chrome-web-development
     name: Chrome Web Development
@@ -64,6 +75,9 @@ ecosystems:
       - color picker
       - font identifier
       - svg extractor
+      - vue developer tools
+      - angular developer tools
+      - website technology detector
     limit: 100
 
   - id: chrome-translation
@@ -73,6 +87,10 @@ ecosystems:
     searches:
       - web page translator
       - dictionary translator
+      - website translator
+      - translate selected text
+      - language translation
+    limit: 100
 
   - id: chrome-reading-display
     name: Chrome Reading and Display
@@ -81,6 +99,9 @@ ecosystems:
     searches:
       - reader mode
       - dark mode
+      - text to speech
+      - article reader
+    limit: 100
 
   - id: chrome-page-capture
     name: Chrome Page Capture and Clipping
@@ -93,6 +114,8 @@ ecosystems:
       - screen recording
       - screen and camera recorder
       - screen annotation
+      - web highlighter
+      - single file web page
     limit: 100
 
   - id: chrome-media-playback
@@ -102,3 +125,7 @@ ecosystems:
     searches:
       - video speed controller
       - picture in picture
+      - youtube enhancement
+      - skip sponsored segments
+      - audio volume booster
+    limit: 100
