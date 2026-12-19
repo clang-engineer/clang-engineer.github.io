@@ -2799,6 +2799,16 @@
             ],
             "section": "테마",
             "role": "색상 테마"
+          },
+          {
+            "name": "VS Code",
+            "tool_id": "vscode",
+            "description": "GUI 코드 편집기와 디버깅·확장 환경.",
+            "url": "https://code.visualstudio.com/",
+            "kind": "gui",
+            "tags": [
+              "base"
+            ]
           }
         ],
         "relations": [
@@ -4154,6 +4164,13 @@
                 "url": "https://github.com/Julien-cpsn/ATAC"
               }
             ]
+          },
+          {
+            "name": "Bruno",
+            "tool_id": "bruno",
+            "description": "API 요청 컬렉션을 파일로 관리하고 테스트하는 GUI 클라이언트.",
+            "url": "https://www.usebruno.com/",
+            "kind": "gui"
           }
         ],
         "relations": [
@@ -4375,6 +4392,26 @@
           {
             "name": "pg_restore",
             "description": "pg_dump의 아카이브 형식에서 PostgreSQL 객체를 복원한다."
+          },
+          {
+            "name": "DBeaver",
+            "tool_id": "dbeaver",
+            "description": "여러 DB에 연결해 SQL과 스키마를 탐색하는 GUI 클라이언트.",
+            "url": "https://dbeaver.com/",
+            "kind": "gui",
+            "tags": [
+              "base"
+            ]
+          },
+          {
+            "name": "pgAdmin",
+            "tool_id": "pgadmin",
+            "description": "PostgreSQL 서버와 데이터베이스를 탐색·관리하는 GUI.",
+            "url": "https://www.pgadmin.org/",
+            "kind": "gui",
+            "tags": [
+              "base"
+            ]
           }
         ],
         "relations": [
@@ -4972,6 +5009,13 @@
             "kind": "gui",
             "description": "탭·북마크·방문 기록 관리와 개발자 도구를 제공하는 웹 브라우저.",
             "url": "https://www.google.com/chrome/"
+          },
+          {
+            "name": "Firefox",
+            "tool_id": "firefox",
+            "description": "웹 탐색과 내장 개발자 도구를 제공하는 브라우저.",
+            "url": "https://www.mozilla.org/firefox/",
+            "kind": "gui"
           }
         ],
         "relations": []
@@ -5118,6 +5162,13 @@
             "name": "clang",
             "description": "LLVM 기반 C/C++/Objective-C 컴파일러",
             "tldr": "clang"
+          },
+          {
+            "name": "CMake",
+            "tool_id": "cmake",
+            "description": "프로젝트 빌드 구성을 선언하고 빌드 시스템을 생성한다.",
+            "url": "https://cmake.org/",
+            "kind": "cli"
           }
         ],
         "relations": [
@@ -5196,6 +5247,13 @@
             "name": "prek",
             "description": "pre-commit 호환 훅 실행을 빠르게 하는 도구",
             "tldr": "prek"
+          },
+          {
+            "name": "ast-grep",
+            "tool_id": "ast-grep",
+            "description": "AST 구문 패턴 검색과 규칙 기반 코드 치환.",
+            "url": "https://ast-grep.github.io/",
+            "kind": "cli"
           }
         ],
         "relations": [
@@ -5419,6 +5477,20 @@
                 "url": "https://github.com/wagoodman/dive"
               }
             ]
+          },
+          {
+            "name": "Podman",
+            "tool_id": "podman",
+            "description": "OCI 컨테이너와 이미지를 관리하는 엔진 및 CLI.",
+            "url": "https://podman.io/",
+            "kind": "cli"
+          },
+          {
+            "name": "OrbStack",
+            "tool_id": "orbstack",
+            "description": "macOS에서 Docker 엔진과 Linux 머신을 실행하는 로컬 환경.",
+            "url": "https://docs.orbstack.dev/",
+            "kind": "gui"
           }
         ],
         "relations": [
@@ -5858,6 +5930,229 @@
           }
         ],
         "relations": []
+      },
+      {
+        "id": "browser-automation",
+        "name": "Browser Automation",
+        "domain": "domain:network",
+        "aliases": [],
+        "why": "브라우저 조작을 코드로 재현하고 반복 검증한다.",
+        "commands": [
+          {
+            "name": "Playwright",
+            "tool_id": "playwright",
+            "description": "브라우저 조작 자동화·테스트·실행 추적.",
+            "url": "https://playwright.dev/docs/intro",
+            "kind": "cli"
+          },
+          {
+            "name": "Puppeteer",
+            "tool_id": "puppeteer",
+            "description": "코드로 브라우저를 제어하고 검사·캡처 작업을 자동화한다.",
+            "url": "https://pptr.dev/"
+          }
+        ],
+        "relations": []
+      },
+      {
+        "id": "ci-cd",
+        "name": "CI/CD",
+        "domain": "domain:infrastructure",
+        "aliases": [],
+        "why": "변경 시 빌드·테스트·배포 워크플로를 실행하고 검증한다.",
+        "commands": [
+          {
+            "name": "GitHub Actions",
+            "tool_id": "github-actions",
+            "description": "저장소 이벤트에 따라 Workflow·Job·Step을 실행하는 CI/CD 서비스.",
+            "url": "https://docs.github.com/en/actions"
+          },
+          {
+            "name": "act",
+            "tool_id": "act",
+            "description": "GitHub Actions 워크플로를 로컬 컨테이너에서 재현·검증하는 CLI.",
+            "url": "https://nektosact.com/usage/",
+            "kind": "cli"
+          }
+        ],
+        "relations": []
+      },
+      {
+        "id": "infrastructure-as-code",
+        "name": "Infrastructure as Code",
+        "domain": "domain:infrastructure",
+        "aliases": [],
+        "why": "인프라 자원 정의와 서버 설정·작업 자동화를 재현한다.",
+        "commands": [
+          {
+            "name": "OpenTofu",
+            "tool_id": "opentofu",
+            "description": "인프라 자원의 선언·상태·변경 계획을 관리한다.",
+            "url": "https://opentofu.org/docs/",
+            "kind": "cli"
+          },
+          {
+            "name": "Ansible",
+            "tool_id": "ansible",
+            "description": "인벤토리와 플레이북에 따라 서버 설정과 작업을 자동화한다.",
+            "url": "https://docs.ansible.com/",
+            "kind": "cli"
+          }
+        ],
+        "relations": []
+      },
+      {
+        "id": "observability-platforms",
+        "name": "Observability & Telemetry",
+        "domain": "domain:observability",
+        "aliases": [],
+        "why": "서비스의 로그·메트릭·트레이스 수집과 관찰을 분리해 조합한다.",
+        "commands": [
+          {
+            "name": "OpenTelemetry",
+            "tool_id": "opentelemetry",
+            "description": "애플리케이션 계측과 텔레메트리 수집·전달을 표준화한다.",
+            "url": "https://opentelemetry.io/docs/"
+          },
+          {
+            "name": "Prometheus",
+            "tool_id": "prometheus",
+            "description": "시계열 메트릭을 수집·저장하고 질의 및 경보를 지원한다.",
+            "url": "https://prometheus.io/docs/introduction/overview/"
+          },
+          {
+            "name": "Grafana",
+            "tool_id": "grafana",
+            "description": "다양한 데이터 소스를 질의하여 가시화하고 경보를 관리한다.",
+            "url": "https://grafana.com/docs/grafana/latest/"
+          }
+        ],
+        "relations": []
+      },
+      {
+        "id": "agent-support-tools",
+        "name": "Agent Tools & Integrations",
+        "domain": "domain:ai-agent",
+        "aliases": [],
+        "why": "코딩 에이전트가 외부 문서·코드 관계·압축·실행 도구를 이용하도록 보완한다.",
+        "commands": [
+          {
+            "name": "graphify"
+          },
+          {
+            "name": "Context7",
+            "tool_id": "context7",
+            "description": "라이브러리 문서와 코드 예제를 에이전트 문맥으로 제공한다.",
+            "url": "https://github.com/upstash/context7"
+          },
+          {
+            "name": "RTK",
+            "tool_id": "rtk",
+            "description": "명령 출력 길이를 줄이는 CLI 래퍼.",
+            "url": "https://github.com/rtk-ai/rtk",
+            "kind": "cli"
+          },
+          {
+            "name": "Ponytail",
+            "tool_id": "ponytail",
+            "description": "에이전트의 변경 범위와 구현 방식을 안내하는 규칙 묶음.",
+            "url": "https://github.com/DietrichGebert/ponytail"
+          },
+          {
+            "name": "Chrome DevTools MCP",
+            "tool_id": "chrome-devtools-mcp",
+            "description": "브라우저 관찰·디버깅 기능을 에이전트 외부 도구로 연결한다.",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+          }
+        ],
+        "relations": []
+      },
+      {
+        "id": "browser-extensions",
+        "name": "Browser Extensions",
+        "domain": "domain:desktop",
+        "aliases": [],
+        "why": "브라우저 기본 조작·탐색·보존·개발 작업을 확장한다.",
+        "commands": [
+          {
+            "name": "Vimium",
+            "tool_id": "vimium",
+            "description": "키보드 중심 링크 탐색·페이지 이동.",
+            "url": "https://github.com/philc/vimium",
+            "kind": "plugin",
+            "hosts": [
+              "chrome"
+            ]
+          },
+          {
+            "name": "Refined GitHub",
+            "tool_id": "refined-github",
+            "description": "GitHub 탐색·PR 리뷰 화면을 보완한다.",
+            "url": "https://github.com/refined-github/refined-github",
+            "kind": "plugin",
+            "hosts": [
+              "chrome"
+            ]
+          },
+          {
+            "name": "Octotree",
+            "tool_id": "octotree",
+            "description": "GitHub 저장소 파일 트리 탐색을 보완한다.",
+            "url": "https://chromewebstore.google.com/detail/bkhaagjahfmjljalopjnoealnfndnagc",
+            "kind": "plugin",
+            "hosts": [
+              "chrome"
+            ]
+          },
+          {
+            "name": "Floccus",
+            "tool_id": "floccus",
+            "description": "브라우저 북마크를 외부 저장소와 동기화한다.",
+            "url": "https://github.com/floccusaddon/floccus",
+            "kind": "plugin",
+            "hosts": [
+              "chrome"
+            ]
+          },
+          {
+            "name": "SingleFile",
+            "tool_id": "singlefile",
+            "description": "웹페이지를 독립적인 HTML 사본으로 보관한다.",
+            "url": "https://github.com/gildas-lormeau/SingleFile",
+            "kind": "plugin",
+            "hosts": [
+              "chrome"
+            ]
+          },
+          {
+            "name": "Requestly",
+            "tool_id": "requestly",
+            "description": "개발 환경의 HTTP 요청 변경·응답 모킹을 보조한다.",
+            "url": "https://chromewebstore.google.com/detail/mdnleldcmiljblolnjhpnblkcekpdkpa",
+            "kind": "plugin",
+            "hosts": [
+              "chrome"
+            ]
+          }
+        ],
+        "relations": []
+      },
+      {
+        "id": "desktop-launchers",
+        "name": "Desktop Launchers",
+        "domain": "domain:desktop",
+        "aliases": [],
+        "why": "앱과 명령을 빠르게 찾아 실행한다.",
+        "commands": [
+          {
+            "name": "Raycast",
+            "tool_id": "raycast",
+            "description": "macOS 등의 앱·명령·확장 검색 및 실행 환경.",
+            "url": "https://www.raycast.com/",
+            "kind": "gui"
+          }
+        ],
+        "relations": []
       }
     ],
     "domains": [
@@ -6109,6 +6404,46 @@
               "url": "https://clang-engineer.github.io/reference/tools/neovim/"
             },
             "file": "_posts/cheatsheets/2026-12-18-neovim-reference.md"
+          },
+          {
+            "slug": "herdr",
+            "name": "Herdr",
+            "desc": "에이전트 상태·워크스페이스와 세션 지속",
+            "official": [
+              {
+                "label": "Herdr Quick Start",
+                "url": "https://herdr.dev/docs/quick-start/"
+              },
+              {
+                "label": "Herdr Docs",
+                "url": "https://herdr.dev/docs/"
+              }
+            ],
+            "custom": {
+              "label": "Herdr — 에이전트 상태·워크스페이스와 세션 지속",
+              "url": "https://clang-engineer.github.io/reference/tools/herdr/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-herdr-reference.md"
+          },
+          {
+            "slug": "zellij",
+            "name": "Zellij",
+            "desc": "세션·레이아웃·모드와 터미널 작업 관리",
+            "official": [
+              {
+                "label": "Zellij User Guide",
+                "url": "https://zellij.dev/documentation/"
+              },
+              {
+                "label": "Zellij CLI Commands",
+                "url": "https://zellij.dev/documentation/commands"
+              }
+            ],
+            "custom": {
+              "label": "Zellij — 세션·레이아웃·모드와 터미널 작업 관리",
+              "url": "https://clang-engineer.github.io/reference/tools/zellij/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-zellij-reference.md"
           }
         ]
       },
@@ -6400,6 +6735,82 @@
               "url": "https://clang-engineer.github.io/posts/linux/2025-02-19-logrotate/"
             },
             "file": "_posts/cheatsheets/2025-02-19-logrotate.md"
+          },
+          {
+            "slug": "wireguard",
+            "name": "WireGuard",
+            "desc": "피어·키·가상 인터페이스와 터널 연결",
+            "official": [
+              {
+                "label": "WireGuard Quick Start",
+                "url": "https://www.wireguard.com/quickstart/"
+              },
+              {
+                "label": "WireGuard 개요",
+                "url": "https://www.wireguard.com/"
+              }
+            ],
+            "custom": {
+              "label": "WireGuard — 피어·키·가상 인터페이스와 터널 연결",
+              "url": "https://clang-engineer.github.io/reference/tools/wireguard/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-wireguard-reference.md"
+          },
+          {
+            "slug": "tailscale",
+            "name": "Tailscale",
+            "desc": "기기 등록·직접 연결·라우팅과 진단",
+            "official": [
+              {
+                "label": "Tailscale CLI",
+                "url": "https://tailscale.com/docs/reference/tailscale-cli"
+              },
+              {
+                "label": "Tailscale Docs",
+                "url": "https://tailscale.com/docs/"
+              }
+            ],
+            "custom": {
+              "label": "Tailscale — 기기 등록·직접 연결·라우팅과 진단",
+              "url": "https://clang-engineer.github.io/reference/tools/tailscale/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-tailscale-reference.md"
+          },
+          {
+            "slug": "docker",
+            "name": "Docker",
+            "desc": "이미지·컨테이너·볼륨과 Compose 상태 관리",
+            "official": [
+              {
+                "label": "Docker CLI",
+                "url": "https://docs.docker.com/reference/cli/docker/"
+              },
+              {
+                "label": "Docker Compose",
+                "url": "https://docs.docker.com/compose/"
+              }
+            ],
+            "custom": {
+              "label": "Docker — 이미지·컨테이너·볼륨과 Compose 상태 관리",
+              "url": "https://clang-engineer.github.io/reference/tools/docker/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-docker-reference.md"
+          },
+          {
+            "slug": "mosh",
+            "name": "Mosh",
+            "desc": "SSH 부트스트랩과 UDP 기반 원격 터미널",
+            "official": [
+              {
+                "label": "Mosh 공식 사이트",
+                "url": "https://mosh.org/"
+              }
+            ],
+            "custom": {
+              "label": "Mosh — SSH 부트스트랩과 UDP 기반 원격 터미널",
+              "url": "https://clang-engineer.github.io/reference/tools/mosh/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-mosh-reference.md"
           }
         ]
       },
@@ -6437,6 +6848,26 @@
               "url": "https://clang-engineer.github.io/reference/tools/chrome-devtools/"
             },
             "file": "_posts/cheatsheets/2026-12-19-chrome-devtools-reference.md"
+          },
+          {
+            "slug": "playwright",
+            "name": "Playwright",
+            "desc": "브라우저 자동화·테스트·실행 추적",
+            "official": [
+              {
+                "label": "Playwright 설치·테스트",
+                "url": "https://playwright.dev/docs/intro"
+              },
+              {
+                "label": "Trace Viewer",
+                "url": "https://playwright.dev/docs/trace-viewer-intro"
+              }
+            ],
+            "custom": {
+              "label": "Playwright — 브라우저 자동화·테스트·실행 추적",
+              "url": "https://clang-engineer.github.io/reference/tools/playwright/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-playwright-reference.md"
           }
         ]
       },
@@ -6822,6 +7253,46 @@
             },
             "file": "_posts/cheatsheets/2026-07-03-homebrew-brewfile-bundle.md",
             "tool_id": "homebrew"
+          },
+          {
+            "slug": "codex-cli",
+            "name": "Codex CLI",
+            "desc": "세션·도구 호출·권한과 작업 재개",
+            "official": [
+              {
+                "label": "Codex CLI 명령 레퍼런스",
+                "url": "https://developers.openai.com/codex/cli/reference/"
+              },
+              {
+                "label": "Codex 공식 저장소",
+                "url": "https://github.com/openai/codex"
+              }
+            ],
+            "custom": {
+              "label": "Codex CLI — 세션·도구 호출·권한과 작업 재개",
+              "url": "https://clang-engineer.github.io/reference/tools/codex-cli/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-codex-cli-reference.md"
+          },
+          {
+            "slug": "act",
+            "name": "act",
+            "desc": "GitHub Actions 워크플로의 로컬 실행·검증",
+            "official": [
+              {
+                "label": "act 사용법",
+                "url": "https://nektosact.com/usage/"
+              },
+              {
+                "label": "GitHub Actions",
+                "url": "https://docs.github.com/en/actions"
+              }
+            ],
+            "custom": {
+              "label": "act — GitHub Actions 워크플로의 로컬 실행·검증",
+              "url": "https://clang-engineer.github.io/reference/tools/act/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-act-reference.md"
           }
         ]
       },
@@ -6895,6 +7366,62 @@
               "url": "https://clang-engineer.github.io/reference/tools/fd/"
             },
             "file": "_posts/cheatsheets/2026-12-18-fd-reference.md"
+          },
+          {
+            "slug": "curl",
+            "name": "curl",
+            "desc": "HTTP 요청 조립과 응답·연결 진단",
+            "official": [
+              {
+                "label": "curl manpage",
+                "url": "https://curl.se/docs/manpage.html"
+              },
+              {
+                "label": "Everything curl",
+                "url": "https://everything.curl.dev/"
+              }
+            ],
+            "custom": {
+              "label": "curl — HTTP 요청 조립과 응답·연결 진단",
+              "url": "https://clang-engineer.github.io/reference/tools/curl/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-curl-reference.md"
+          },
+          {
+            "slug": "jq",
+            "name": "jq",
+            "desc": "JSON 입력을 필터로 조합하는 구조화 데이터 처리",
+            "official": [
+              {
+                "label": "jq Manual",
+                "url": "https://jqlang.org/manual/"
+              }
+            ],
+            "custom": {
+              "label": "jq — JSON 입력을 필터로 조합하는 구조화 데이터 처리",
+              "url": "https://clang-engineer.github.io/reference/tools/jq/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-jq-reference.md"
+          },
+          {
+            "slug": "ast-grep",
+            "name": "ast-grep",
+            "desc": "구문 트리 기반 코드 검색·규칙 적용·치환",
+            "official": [
+              {
+                "label": "ast-grep Quick Start",
+                "url": "https://ast-grep.github.io/guide/quick-start"
+              },
+              {
+                "label": "ast-grep 공식 문서",
+                "url": "https://ast-grep.github.io/"
+              }
+            ],
+            "custom": {
+              "label": "ast-grep — 구문 트리 기반 코드 검색·규칙 적용·치환",
+              "url": "https://clang-engineer.github.io/reference/tools/ast-grep/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-ast-grep-reference.md"
           }
         ]
       }
@@ -6911,7 +7438,12 @@
         },
         "file": "_posts/cheatsheets/2026-12-18-coding-agent-tools-reference.md",
         "kind": "guide",
-        "related_tools": ["graphify"]
+        "related_tools": [
+          "graphify",
+          "context7",
+          "rtk",
+          "ponytail"
+        ]
       },
       {
         "slug": "shell",
