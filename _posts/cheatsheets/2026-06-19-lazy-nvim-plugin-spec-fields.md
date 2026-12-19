@@ -16,6 +16,26 @@ LazyVim 설정을 만지다 보면 `lua/plugins/` 아래 파일마다 `opts`, `i
 
 > 이 글은 **하나의 spec을 읽고 쓰는 법**(필드 레퍼런스)에 집중한다. core/extras/사용자 plugin이 **여러 spec으로 어떻게 합쳐지는지**(머지 알고리즘)는 시리즈의 [의존성 계층 글](../neovim/2026-06-07-lazyvim-spec-merge-and-dependency-layers.md)에서 다룬다.
 
+## 전체 작동 모델 — 선언에서 플러그인 로드까지
+
+```text
+Plugin Spec (플러그인 소스·설정·로딩 조건)
+                  │ 병합·활성화 여부 결정
+                  ▼
+           활성 Plugin 목록
+                  │ 시작 시 init 실행
+                  ├─ 즉시 로드 (lazy=false, priority 적용)
+                  └─ 지연 로드 (event / keys / cmd / ft 등)
+                                  │ 로드 요청
+                                  ▼
+                          dependencies 로드
+                                  │ 플러그인 로드
+                                  ▼
+                        opts / config 적용 → 기능 사용
+```
+
+`init`은 플러그인을 사용하기 전 시작 단계에도 실행되는 초기화 함수다. 반면 `config`는 플러그인이 실제로 로드될 때 실행된다. `opts`는 설정값을 기술하며 기본 설정 호출을 활용하게 한다. 세부 필드의 정의는 [공식 Plugin Spec](https://lazy.folke.io/spec)을 참고한다.
+
 ## spec은 테이블 하나다
 
 lazy.nvim에서 플러그인 하나는 Lua 테이블(spec) 하나로 정의된다. 첫 원소가 `"owner/repo"` 문자열이고, 나머지는 전부 옵션 키다.
