@@ -28,7 +28,7 @@ jobs:
         id: revision
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Collect Chrome Web Store snapshots
-        uses: clang-engineer/ecosystem-rankings@ac9f91ff6f5861d5edb9773ac883ba4cbb01a287
+        uses: clang-engineer/ecosystem-rankings@ff9d385b79e33cd3647327c1a96d4a4ba8a7d313
         with:
           token: ${{ github.token }}
           config: chrome-extensions.yml
