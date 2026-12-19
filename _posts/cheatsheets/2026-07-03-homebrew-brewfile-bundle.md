@@ -21,6 +21,20 @@ permalink   : "/posts/shell/2026-07-03-homebrew-brewfile-bundle/"
 
 ---
 
+## 전체 작동 모델 — 선언과 설치 상태 비교
+
+```text
+현재 설치 상태 ── bundle dump ──→ Brewfile (목표 상태)
+        ▲                               │
+        │                      bundle check (충족 여부 확인)
+        │                               │
+        └──── bundle install (설치·필요시 갱신)
+                                         
+Brewfile에 없는 항목 ── bundle cleanup → 제거 후보 확인
+```
+
+Brewfile의 선언은 원하는 설치 목록이며 일반적인 프로젝트 Lockfile처럼 정확한 버전을 모두 고정하는 것은 아니다. 설치와 제거는 별개 작업이다. 자동화에서는 먼저 `brew bundle check`를 활용하고, 삭제는 목록을 검토한 뒤 실행한다. [Homebrew Bundle 공식 문서](https://docs.brew.sh/Brew-Bundle-and-Brewfile)를 참고한다.
+
 ## 1. 현재 상태 덤프 — dump
 
 이미 `brew`로 여러 패키지를 깔아 뒀다면, 지금 상태를 그대로 Brewfile로 뽑아낼 수 있습니다.
