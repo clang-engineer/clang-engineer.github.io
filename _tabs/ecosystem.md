@@ -28,12 +28,29 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
 </dialog>
 
 <script type="module">
+  import { rankingCategoryIcon } from "{{ '/assets/js/radar-category-icons.mjs' | relative_url }}";
   const rankings = document.querySelector('ecosystem-rankings');
   const dialog = document.querySelector('#ranking-category-dialog');
   const groups = dialog.querySelector('.ranking-picker-groups');
 
   if (rankings && typeof dialog.showModal === 'function') {
     const categoryLabel = option => option?.textContent?.trim() || '분야 선택';
+
+    function setCategoryLabel(container, option) {
+      const name = categoryLabel(option);
+      const id = option?.value || '';
+      const group = option?.parentElement?.label || '';
+      const iconName = rankingCategoryIcon(id, group);
+      if (container.dataset.categoryIcon === iconName && container.textContent === name) return;
+      container.dataset.categoryIcon = iconName;
+      const icon = document.createElement('i');
+      icon.className = 'fa-solid fa-' + iconName + ' ranking-category-icon';
+      icon.setAttribute('aria-hidden', 'true');
+      const text = document.createElement('span');
+      text.className = 'ranking-picker-name';
+      text.textContent = name;
+      container.replaceChildren(icon, text);
+    }
 
     function addGroup(title, options, selected) {
       if (!options.length) return;
@@ -46,7 +63,10 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
         const button = document.createElement('button');
         button.type = 'button';
         button.dataset.rankingCategory = option.value;
-        button.textContent = categoryLabel(option);
+        const label = document.createElement('span');
+        label.className = 'ranking-picker-label';
+        setCategoryLabel(label, option);
+        button.append(label);
         if (option.value === selected) {
           button.setAttribute('aria-current', 'true');
           button.setAttribute('autofocus', '');
@@ -77,22 +97,21 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
       const existing = select.parentElement.nextElementSibling;
       if (existing?.matches('.ranking-picker-trigger')) {
         const current = existing.querySelector('.ranking-picker-current');
-        const name = categoryLabel(select.selectedOptions[0]);
-        if (current && current.textContent !== name) current.textContent = name;
+        if (current) setCategoryLabel(current, select.selectedOptions[0]);
         return;
       }
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'ranking-picker-trigger';
       const current = document.createElement('span');
-      current.className = 'ranking-picker-current';
-      current.textContent = categoryLabel(select.selectedOptions[0]);
+      current.className = 'ranking-picker-current ranking-picker-label';
+      setCategoryLabel(current, select.selectedOptions[0]);
       const caption = document.createElement('span');
       caption.className = 'ranking-picker-caption';
       caption.textContent = '분야';
       button.append(caption, current);
       select.addEventListener('change', () => {
-        current.textContent = categoryLabel(select.selectedOptions[0]);
+        setCategoryLabel(current, select.selectedOptions[0]);
       });
       button.setAttribute('aria-haspopup', 'dialog');
       button.setAttribute('aria-controls', dialog.id);
@@ -287,11 +306,28 @@ GitHub 인기 프로젝트와 분야별 개발 도구·플러그인의 순위 �
     font-size: .84rem;
     text-align: start;
   }
-  .ranking-picker-trigger span:last-child {
+  .ranking-picker-label {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    min-width: 0;
+  }
+  .ranking-category-icon {
+    flex: 0 0 1.1rem;
+    width: 1.1rem;
+    text-align: center;
+    font-size: .85rem;
+    color: var(--text-muted-color, GrayText);
+  }
+  .ranking-picker-trigger .ranking-picker-name {
+    min-width: 0;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
     font-weight: 650;
+  }
+  #ranking-category-dialog button[aria-current="true"] .ranking-category-icon {
+    color: var(--link-color, #448aff);
   }
   .ranking-picker-caption { color: var(--text-muted-color, GrayText); }
   .ranking-picker-trigger::after {

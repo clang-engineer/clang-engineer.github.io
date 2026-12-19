@@ -1,6 +1,7 @@
 """Merge independently collected Chrome snapshots into the published ranking index."""
 import json
 import re
+from decimal import Decimal
 from urllib.parse import urlparse, unquote
 
 # Explicit links verified in the respective projects' README files.
@@ -20,6 +21,55 @@ def store_id(url):
         return None
     match = re.fullmatch(r'/(?:webstore/)?detail/(?:[^/]+/)?([a-p]{32})/?', parsed.path)
     return match.group(1) if match else None
+
+
+def users_value(label):
+    """Compare displayed counts without inventing precision."""
+    if not isinstance(label, str):
+        return None
+    match = re.fullmatch(r'(\d+(?:\.\d+)?)([KMB]?)\+?', label.replace(',', '').strip(), re.I)
+    if not match:
+        return None
+    return Decimal(match[1]) * {'': 1, 'K': 1000, 'M': 1000000, 'B': 1000000000}[match[2].upper()]
+
+def all_extensions(categories, updated_at):
+    unique = {}
+    for category in categories:
+        for item in category['items']:
+            identifier = store_id(item.get('url'))
+            if not identifier:
+                continue
+            # Prefer a valid observation over an unavailable count; if two valid
+            # observations differ within one snapshot, retain the first one.
+            previous = unique.get(identifier)
+            if previous is None or (users_value(previous.get('displayUsers')) is None
+                                    and users_value(item.get('displayUsers')) is not None):
+                unique[identifier] = dict(item)
+    ranked = [item for item in unique.values() if users_value(item.get('displayUsers')) is not None]
+    ranked.sort(key=lambda item: (-users_value(item['displayUsers']), item['id']))
+    previous_value, rank = None, None
+    for index, item in enumerate(ranked, 1):
+        value = users_value(item['displayUsers'])
+        if value != previous_value:
+            rank = index
+        item['rank'] = rank
+        previous_value = value
+    unranked = [item for item in unique.values() if users_value(item.get('displayUsers')) is None]
+    for item in unranked:
+        item['rank'] = None
+        item['displayUsers'] = None
+    unranked.sort(key=lambda item: item['id'])
+    return {
+        'id': 'chrome-all', 'name': 'All Extensions', 'group': 'Browser Extensions',
+        'source': 'chrome-web-store', 'metric': 'displayUsers', 'snapshotOnly': True,
+        'updatedAt': updated_at, 'searches': ['분야별 수집 결과 통합 · 중복 제거'],
+        'coverage': {
+            'scope': 'deduplicated-collected-items',
+            'discovered': len(unique), 'attempted': len(unique), 'ranked': len(ranked),
+            'partial': len(ranked) < len(unique) or any(c.get('coverage', {}).get('partial') for c in categories),
+        },
+        'items': ranked + unranked,
+    }
 
 def merge(data, path):
     github = next((c for c in data['categories'] if c['id'] == 'browser-extensions'), None)
@@ -55,6 +105,7 @@ def merge(data, path):
             if len(exact) == 1:
                 repo, stars = next(iter(exact.items()))
                 item['github'] = {'id': repo, 'stars': stars}
+    chrome.insert(0, all_extensions(chrome, snapshot.get('updatedAt')))
     categories = []
     for category in data['categories']:
         if category['id'] == 'browser-extensions':
