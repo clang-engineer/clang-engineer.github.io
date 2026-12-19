@@ -85,7 +85,9 @@ const categoryIcons = {
   "chrome-translation": "language",
   "chrome-reading-display": "book-open",
   "chrome-page-capture": "camera",
-  "chrome-media-playback": "play"
+  "chrome-media-playback": "play",
+  "chrome-user-scripts-styles": "file-code",
+  "chrome-download-management": "download"
 };
 const groupIcons = {
   "GitHub Overall": "star",

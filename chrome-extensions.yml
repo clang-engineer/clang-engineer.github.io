@@ -129,3 +129,24 @@ ecosystems:
       - skip sponsored segments
       - audio volume booster
     limit: 100
+
+  - id: chrome-user-scripts-styles
+    name: Chrome User Scripts and Styles
+    group: Browser Extensions
+    source: chrome-web-store
+    searches:
+      - user scripts
+      - userscript manager
+      - custom javascript
+      - user style manager
+    limit: 100
+
+  - id: chrome-download-management
+    name: Chrome Download Management
+    group: Browser Extensions
+    source: chrome-web-store
+    searches:
+      - download manager
+      - download files
+      - image downloader
+    limit: 100
