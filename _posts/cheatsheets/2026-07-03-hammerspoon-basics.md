@@ -12,6 +12,24 @@ permalink   : "/posts/macos/2026-07-03-hammerspoon-basics/"
 
 [Hammerspoon](https://www.hammerspoon.org/)은 **Lua 스크립트로 macOS를 제어**하는 자동화 도구다. 창 배치, 단축키, 알림, 외부 명령 실행 등을 코드로 정의한다. 이 글은 설치부터 설정을 모듈로 나누기까지 **기본기**를 다룬다. 창 분할·AeroSpace 연동 같은 실전 활용은 [macOS 로드맵](../macos/2026-07-03-00-macos-roadmap.md)의 창 관리 갈래에서 이어진다.
 
+## 전체 작동 모델 — 이벤트에서 macOS 제어까지
+
+```text
+~/.hammerspoon/init.lua → Lua Runtime → hs API로 이벤트 등록
+                                         │
+              단축키 / 타이머 / 앱 이벤트 발생
+                                         ▼
+                                   Lua Callback
+                                         │
+                            hs.window / hs.alert / hs.task 등
+                                         ▼
+                                macOS 상태 조회·변경
+
+설정 수정 → reload → 이벤트와 콜백 다시 등록
+```
+
+Hammerspoon은 키 입력 자체를 새 가상 키로 바꾸는 키맵 엔진이라기보다, 이벤트에 반응해 macOS의 작업을 수행하는 자동화 환경이다. API마다 필요한 시스템 권한이 다르며 전체 목록은 [Hammerspoon API](https://www.hammerspoon.org/docs/)에서 확인한다.
+
 ## 설치와 권한
 
 ```sh
