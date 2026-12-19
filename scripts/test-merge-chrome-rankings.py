@@ -20,6 +20,27 @@ class MergeTest(unittest.TestCase):
             self.assertEqual(items[0]['github']['stars'],19070)
             self.assertEqual(items[1]['github']['id'],'owner/other')
             self.assertEqual(items[0]['displayUsers'],'2M')
+    def test_reverse_link_preserved_and_conflicts_hidden(self):
+        def item(letter, repo, ambiguous=False):
+            return {'id':letter,'url':'https://chromewebstore.google.com/detail/'+letter*32,
+                    'displayUsers':'100K','github':{'id':repo,'stars':42,'verifiedBy':'reciprocal-store-link'},
+                    'githubMatchAmbiguous':ambiguous}
+        data={'categories':[{'id':'browser-extensions','items':[
+            {'id':'other/conflict','stars':99,'homepage':'https://chromewebstore.google.com/detail/'+'b'*32},
+            {'id':'owner/same','stars':99,'homepage':'https://chromewebstore.google.com/detail/'+'c'*32}
+        ]}]}
+        snapshot={'updatedAt':'2026-12-19','categories':[{'id':'chrome-test','source':'chrome-web-store','snapshotOnly':True,'items':[
+            item('a','owner/tool'),item('b','owner/tool'),item('c','owner/same'),item('d','owner/tool',True)
+        ]}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/'snapshot.json'
+            path.write_text(json.dumps(snapshot))
+            result=mod.merge(data,path,history=[])
+            items=result['categories'][1]['items']
+            self.assertEqual(items[0]['github']['id'],'owner/tool')
+            self.assertNotIn('github',items[1])
+            self.assertEqual(items[2]['github']['stars'],42)
+            self.assertNotIn('github',items[3])
     def test_all_deduplicates_and_recalculates_ties(self):
         def item(identifier, label, rank):
             return {'id':'chrome-web-store:'+identifier,

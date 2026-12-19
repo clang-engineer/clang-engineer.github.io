@@ -174,6 +174,18 @@ def merge(data, path, history=None):
         for item in category['items']:
             identifier = store_id(item.get('url'))
             exact = candidates.get(identifier, {})
+            reverse = item.pop('github', None)
+            # Independently verified reverse links may be outside the GitHub ranking.
+            # Conflicting or ambiguous evidence must not produce a repository link.
+            if item.get('githubMatchAmbiguous'):
+                continue
+            if (isinstance(reverse, dict) and reverse.get('verifiedBy') == 'reciprocal-store-link'
+                    and isinstance(reverse.get('id'), str)
+                    and re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', reverse['id'])
+                    and type(reverse.get('stars')) is int and reverse['stars'] >= 0):
+                if not exact or all(repo.lower() == reverse['id'].lower() for repo in exact):
+                    item['github'] = reverse
+                continue
             if len(exact) == 1:
                 repo, stars = next(iter(exact.items()))
                 item['github'] = {'id': repo, 'stars': stars}
