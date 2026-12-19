@@ -164,6 +164,8 @@ collections:
   tabs:
     output: true
     sort_by: order
+  reading:
+    output: false
 
 defaults:
   - scope:

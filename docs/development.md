@@ -39,7 +39,7 @@ Devkit과 Radar는 공통 헤더의 하위 메뉴로 콘텐츠를 전환하며, 
 선택한 아이콘은 옅은 강조색 배경으로 구분합니다. 모바일과 마우스 호버가 없는 기기에서는 아이콘 옆에 이름을 항상 표시하며, 클릭 영역은 최소 44px 높이를 유지합니다.
 
 - Devkit: 도구 탐색(`/devkit/`) · 테마(`/resources/`) · 폰트(`/fonts/`)
-- Radar: 뉴스·커뮤니티(`/radar/`) · 오픈소스 랭킹(`/rankings/`)
+- Radar: 뉴스·커뮤니티(`/radar/`) · 오픈소스 랭킹(`/rankings/`) · 추천 글(`/reading/`)
 - Articles(`/articles/`): 카테고리 · 태그 · 아카이브로 글 찾기
 
 하위 메뉴는 기존 URL을 오가는 일반 링크이므로 직접 접근, 새로고침, 브라우저 뒤로 가기를 지원합니다.
@@ -94,6 +94,10 @@ tags: [태그1, 태그2]
 
 본문 내용
 ```
+
+### 추천 글 등록
+
+외부 글을 소개할 때는 일반 포스트 대신 `_reading/YYYY-MM-DD-제목.md`에 글별로 저장합니다. `title`, `source_url`, `source_author`, `published_date`, `added_date`, `category`, `tags`를 front matter에 기록하고, 본문에는 직접 작성한 소개를 짧게 남깁니다. 날짜는 `YYYY-MM-DD` 문자열을 사용합니다. 원문을 복제하지 않으며 확인되지 않은 출처 정보나 사용 경험을 단정하지 않습니다. 목록은 `/reading/`에서 등록일 역순으로 자동 표시됩니다.
 
 ## 카테고리
 

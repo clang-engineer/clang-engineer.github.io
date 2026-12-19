@@ -21,3 +21,6 @@ radar:
     - title: 오픈소스 랭킹
       url: /rankings/
       icon: fas fa-chart-line
+    - title: 추천 글
+      url: /reading/
+      icon: fas fa-bookmark
