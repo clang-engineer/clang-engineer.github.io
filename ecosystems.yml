@@ -2175,6 +2175,16 @@ ecosystems:
       - 'topic:opentelemetry-collector archived:false'
       - '"metrics collection" in:description archived:false'
       - '"distributed tracing" in:description archived:false'
+      - 'topic:monitoring topic:metrics archived:false'
+      - '"monitoring system" in:description archived:false'
+      - '"observability platform" in:description archived:false'
+      - 'topic:prometheus-exporter archived:false'
+    repositories:
+      - prometheus/prometheus
+      - grafana/grafana
+      - grafana/loki
+      - prometheus/alertmanager
+      - prometheus/node_exporter
     exclude_patterns:
       - '\b(?:self-hosting guide|curated list|learning resources)\b'
       - '^awesome[-_.]'
@@ -2184,6 +2194,11 @@ ecosystems:
     expected_repositories:
       - netdata/netdata
       - SigNoz/signoz
+      - prometheus/prometheus
+      - grafana/grafana
+      - grafana/loki
+      - prometheus/alertmanager
+      - prometheus/node_exporter
 
   - id: mobile-ssh-clients
     group: Mobile
