@@ -5152,6 +5152,16 @@
             "name": "lldb",
             "description": "LLVM 기반 디버거",
             "tldr": "lldb"
+          },
+          {
+            "name": "Chrome DevTools",
+            "tool_id": "chrome-devtools",
+            "kind": "gui",
+            "hosts": [
+              "chrome"
+            ],
+            "description": "브라우저의 DOM·CSS·JavaScript·네트워크·저장 상태와 성능을 관찰하고 제어하는 내장 개발자 도구.",
+            "url": "https://developer.chrome.com/docs/devtools/"
           }
         ],
         "relations": [
@@ -6411,6 +6421,22 @@
               "url": "https://clang-engineer.github.io/reference/tools/chrome/"
             },
             "file": "_posts/cheatsheets/2026-12-18-chrome-reference.md"
+          },
+          {
+            "slug": "chrome-devtools",
+            "name": "Chrome DevTools",
+            "desc": "브라우저 관찰·제어 모델과 DOM·네트워크·JavaScript 디버깅·성능·재현.",
+            "official": [
+              {
+                "label": "Chrome DevTools 공식 문서",
+                "url": "https://developer.chrome.com/docs/devtools/"
+              }
+            ],
+            "custom": {
+              "label": "Chrome DevTools — 관찰과 제어",
+              "url": "https://clang-engineer.github.io/reference/tools/chrome-devtools/"
+            },
+            "file": "_posts/cheatsheets/2026-12-19-chrome-devtools-reference.md"
           }
         ]
       },
