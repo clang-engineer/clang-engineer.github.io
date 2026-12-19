@@ -10,6 +10,22 @@ render_with_liquid: false
 
 > Harlequin은 Python으로 배포되는 터미널 SQL IDE다. DuckDB·SQLite가 기본 제공되며, 다른 데이터베이스는 별도 Python 패키지인 Adapter를 설치한다. 연결 정보·비밀번호는 공개 설정 예제에 넣지 않는다.
 
+## 전체 작동 모델 — SQL IDE와 데이터베이스의 경계
+
+```text
+프로필 / CLI 옵션 → Harlequin (SQL IDE)
+                      ├─ Catalog: 스키마·테이블 탐색
+                      ├─ Editor: SQL 작성·실행
+                      └─ Adapter → DB Driver → DB 연결·쿼리 실행
+                          ▲                         │
+                          └──── 결과 / 오류 ─────────┘
+                                   │
+                                   ▼
+                             Result Table → 내보내기
+```
+
+IDE는 SQL 작성과 결과 탐색을 담당한다. Adapter와 Driver는 실제 DB 연결을 담당하므로, 같은 IDE라도 데이터베이스마다 지원하는 연결 옵션과 기능이 다르다. 결과 탭을 새로 여는 것과 DB 연결 자체를 바꾸는 것은 다른 작업이다.
+
 ## 30초 요약
 
 ```sh
