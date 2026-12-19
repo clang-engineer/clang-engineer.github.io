@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:40:19.332Z",
+  "updatedAt": "2026-12-19T01:53:45.123Z",
   "periods": [
     0
   ],
@@ -21,9 +21,9 @@
       ],
       "coverage": {
         "scope": "initial-search-pages",
-        "discovered": 45,
-        "attempted": 45,
-        "ranked": 45,
+        "discovered": 44,
+        "attempted": 44,
+        "ranked": 44,
         "partial": false
       },
       "policyHash": "288d5433d23de84ad64f12c7d30c94c2acd77b62b1c527048221bea2e3357776",
@@ -139,16 +139,6 @@
           "updatedAt": "2026-12-16"
         },
         {
-          "id": "chrome-web-store:dkbihgadoohejmlhpffffbmbhmkhjbfi",
-          "name": "Selective Bookmarks Export Tool",
-          "url": "https://chromewebstore.google.com/detail/selective-bookmarks-expor/dkbihgadoohejmlhpffffbmbhmkhjbfi",
-          "displayUsers": "10K",
-          "rank": 12,
-          "rating": 4.8,
-          "displayRatings": "50",
-          "updatedAt": "2026-10-03"
-        },
-        {
           "id": "chrome-web-store:enhidlmpbhmnkmjjhjahjohpganiegmg",
           "name": "Bookmarks",
           "url": "https://chromewebstore.google.com/detail/bookmarks/enhidlmpbhmnkmjjhjahjohpganiegmg",
@@ -167,6 +157,16 @@
           "rating": 4,
           "displayRatings": "93",
           "updatedAt": "2026-05-17"
+        },
+        {
+          "id": "chrome-web-store:idfikogednmhonjfpfhnidolojlckgmd",
+          "name": "Bookmark managers",
+          "url": "https://chromewebstore.google.com/detail/bookmark-managers/idfikogednmhonjfpfhnidolojlckgmd",
+          "displayUsers": "10K",
+          "rank": 12,
+          "rating": 3.6,
+          "displayRatings": "39",
+          "updatedAt": "2022-03-20"
         },
         {
           "id": "chrome-web-store:mnhojcjhcilkgkmijhphlbmghmmdhlfg",
@@ -209,11 +209,21 @@
           "updatedAt": "2026-10-13"
         },
         {
+          "id": "chrome-web-store:poeodakgiedndmmkabehagjgpbjkcfgg",
+          "name": "Abookmark - advanced bookmark manager",
+          "url": "https://chromewebstore.google.com/detail/abookmark-advanced-bookma/poeodakgiedndmmkabehagjgpbjkcfgg",
+          "displayUsers": "7K",
+          "rank": 19,
+          "rating": 4.1,
+          "displayRatings": "45",
+          "updatedAt": "2026-10-12"
+        },
+        {
           "id": "chrome-web-store:ancooclifmcdfafbgjmgpmcembfaknka",
           "name": "Elink - Bookmark Manager",
           "url": "https://chromewebstore.google.com/detail/elink-bookmark-manager/ancooclifmcdfafbgjmgpmcembfaknka",
           "displayUsers": "5K",
-          "rank": 19,
+          "rank": 20,
           "rating": 4.1,
           "displayRatings": "50",
           "updatedAt": "2025-01-22"
@@ -223,7 +233,7 @@
           "name": "BrainTool - Go Beyond Bookmarks",
           "url": "https://chromewebstore.google.com/detail/braintool-go-beyond-bookm/fialfmcgpibjgdoeodaondepigiiddio",
           "displayUsers": "5K",
-          "rank": 19,
+          "rank": 20,
           "rating": 4.2,
           "displayRatings": "281",
           "updatedAt": "2025-09-27"
@@ -233,7 +243,7 @@
           "name": "Bookmark Llama - Shared Bookmarks",
           "url": "https://chromewebstore.google.com/detail/bookmark-llama-shared-boo/mimpfplfhbocogjgjoiklgefbfkcflph",
           "displayUsers": "4K",
-          "rank": 21,
+          "rank": 22,
           "rating": 4,
           "displayRatings": "12",
           "updatedAt": "2026-07-08"
@@ -243,17 +253,27 @@
           "name": "Locker: Bookmark Manager & Sidebar with Incognito Support",
           "url": "https://chromewebstore.google.com/detail/locker-bookmark-manager-s/fagjclghcmnfinjdkdnkejodfjgkpljd",
           "displayUsers": "2K",
-          "rank": 22,
+          "rank": 23,
           "rating": 4.2,
           "displayRatings": "41",
           "updatedAt": "2026-12-18"
+        },
+        {
+          "id": "chrome-web-store:jhdfocdnjmedjmjpfobaaecfkajecffb",
+          "name": "Bookmarkify - Bookmark Manager",
+          "url": "https://chromewebstore.google.com/detail/bookmarkify-bookmark-mana/jhdfocdnjmedjmjpfobaaecfkajecffb",
+          "displayUsers": "2K",
+          "rank": 23,
+          "rating": 4.7,
+          "displayRatings": "31",
+          "updatedAt": "2026-11-10"
         },
         {
           "id": "chrome-web-store:aknjjonnnlalpeldjndjlijlenncdhmg",
           "name": "Bookmarks Sync - Sync & Backup bookmarks",
           "url": "https://chromewebstore.google.com/detail/bookmarks-sync-sync-backu/aknjjonnnlalpeldjndjlijlenncdhmg",
           "displayUsers": "1K",
-          "rank": 23,
+          "rank": 25,
           "rating": 3.4,
           "displayRatings": "11",
           "updatedAt": "2026-04-04"
@@ -263,7 +283,7 @@
           "name": "XBrowser Bookmark Sync",
           "url": "https://chromewebstore.google.com/detail/xbrowser-bookmark-sync/dbccejmmnkoaaffbliocemfkhabmemhe",
           "displayUsers": "1K",
-          "rank": 23,
+          "rank": 25,
           "rating": 5,
           "displayRatings": "1",
           "updatedAt": "2026-05-05"
@@ -273,7 +293,7 @@
           "name": "Bookmark Manager per Domain and Page",
           "url": "https://chromewebstore.google.com/detail/bookmark-manager-per-doma/ehpdoeepbmijafimdjcippbkpffhfmif",
           "displayUsers": "1K",
-          "rank": 23,
+          "rank": 25,
           "rating": 4.1,
           "displayRatings": "13",
           "updatedAt": "2024-06-23"
@@ -283,47 +303,37 @@
           "name": "Raindrop Bookmark Sync",
           "url": "https://chromewebstore.google.com/detail/raindrop-bookmark-sync/hjknhomjjhmjokbdkhmbgppgjjljjddn",
           "displayUsers": "1K",
-          "rank": 23,
+          "rank": 25,
           "rating": 5,
           "displayRatings": "4",
           "updatedAt": "2026-11-26"
-        },
-        {
-          "id": "chrome-web-store:nikoolppeoimokobagijnkbgodofogdj",
-          "name": "Leganto Cite it! Bookmarking Tool",
-          "url": "https://chromewebstore.google.com/detail/leganto-cite-it-bookmarki/nikoolppeoimokobagijnkbgodofogdj",
-          "displayUsers": "1K",
-          "rank": 23,
-          "rating": null,
-          "displayRatings": null,
-          "updatedAt": "2026-05-26"
         },
         {
           "id": "chrome-web-store:nliaigkehjhaknndckoccknabgeedeco",
           "name": "UniSync — Sync Bookmarks: Safari, Chrome, Edge, Brave",
           "url": "https://chromewebstore.google.com/detail/unisync-%E2%80%94-sync-bookmarks/nliaigkehjhaknndckoccknabgeedeco",
           "displayUsers": "1K",
-          "rank": 23,
+          "rank": 25,
           "rating": 3.7,
           "displayRatings": "17",
           "updatedAt": "2026-11-30"
         },
         {
-          "id": "chrome-web-store:licmkngefgaochmpakpnekppagaimeea",
-          "name": "Mailist - Bookmark Manager and Read Later Tool",
-          "url": "https://chromewebstore.google.com/detail/mailist-bookmark-manager/licmkngefgaochmpakpnekppagaimeea",
-          "displayUsers": "688",
-          "rank": 29,
-          "rating": 4.9,
-          "displayRatings": "9",
-          "updatedAt": "2026-12-17"
+          "id": "chrome-web-store:cldmjlpneippgeeaibhgfgnkngolkblc",
+          "name": "Neat AI Bookmark Manager: Bulk Sort & Organize",
+          "url": "https://chromewebstore.google.com/detail/neat-ai-bookmark-manager/cldmjlpneippgeeaibhgfgnkngolkblc",
+          "displayUsers": "689",
+          "rank": 30,
+          "rating": 4.3,
+          "displayRatings": "37",
+          "updatedAt": "2026-12-12"
         },
         {
           "id": "chrome-web-store:ghjkeiinoiihhblgdgdmmijgjhhkaiof",
           "name": "Deckr",
           "url": "https://chromewebstore.google.com/detail/deckr/ghjkeiinoiihhblgdgdmmijgjhhkaiof",
           "displayUsers": "620",
-          "rank": 30,
+          "rank": 31,
           "rating": 5,
           "displayRatings": "3",
           "updatedAt": "2025-10-02"
@@ -333,7 +343,7 @@
           "name": "ContextBolt: Bookmark Manager and X Bookmarks Exporter (CSV, Excel)",
           "url": "https://chromewebstore.google.com/detail/contextbolt-bookmark-mana/gdedbpfeefkfigdojgimaijolhpkdggn",
           "displayUsers": "453",
-          "rank": 31,
+          "rank": 32,
           "rating": 5,
           "displayRatings": "8",
           "updatedAt": "2026-12-17"
@@ -343,7 +353,7 @@
           "name": "Bookmark Manager",
           "url": "https://chromewebstore.google.com/detail/bookmark-manager/hchdpgfmbeicaohbjehfjebkihcmpcap",
           "displayUsers": "354",
-          "rank": 32,
+          "rank": 33,
           "rating": 4.6,
           "displayRatings": "20",
           "updatedAt": "2026-04-22"
@@ -353,7 +363,7 @@
           "name": "Zero Bookmark Manager",
           "url": "https://chromewebstore.google.com/detail/zero-bookmark-manager/jhcoclfodfnchlddakkeegkogajdpgce",
           "displayUsers": "344",
-          "rank": 33,
+          "rank": 34,
           "rating": 4.4,
           "displayRatings": "8",
           "updatedAt": "2026-10-28"
@@ -363,7 +373,7 @@
           "name": "Akonter Share link & Page Buttons",
           "url": "https://chromewebstore.google.com/detail/akonter-share-link-page-b/fdljnekcaikfghegdfkbhnhjfbkmhcec",
           "displayUsers": "307",
-          "rank": 34,
+          "rank": 35,
           "rating": 5,
           "displayRatings": "2",
           "updatedAt": "2025-10-08"
@@ -373,7 +383,7 @@
           "name": "Omni - tabs, history and bookmarks by Tefter",
           "url": "https://chromewebstore.google.com/detail/omni-tabs-history-and-boo/eldofalegbgagpenjjcapjaogpioldoh",
           "displayUsers": "244",
-          "rank": 35,
+          "rank": 36,
           "rating": 4,
           "displayRatings": "8",
           "updatedAt": "2026-07-23"
@@ -383,20 +393,10 @@
           "name": "Bookmark Sync",
           "url": "https://chromewebstore.google.com/detail/bookmark-sync/eandejdimaomjfhmobeofcgljmmbgkde",
           "displayUsers": "195",
-          "rank": 36,
+          "rank": 37,
           "rating": 2,
           "displayRatings": "3",
           "updatedAt": "2024-01-17"
-        },
-        {
-          "id": "chrome-web-store:bmokepjfgkdggoeiibeonghhmjmefkoi",
-          "name": "BookmarkBuddy | AI-Powered Bookmark Organizer",
-          "url": "https://chromewebstore.google.com/detail/bookmarkbuddy-ai-powered/bmokepjfgkdggoeiibeonghhmjmefkoi",
-          "displayUsers": "115",
-          "rank": 37,
-          "rating": 4,
-          "displayRatings": "3",
-          "updatedAt": "2026-01-11"
         },
         {
           "id": "chrome-web-store:mbbanbadibnhgmigjbloikhofchjgohe",
@@ -439,21 +439,11 @@
           "updatedAt": "2026-12-05"
         },
         {
-          "id": "chrome-web-store:gkmccibnlibjpabfjnniibmgoegfchid",
-          "name": "Save for Later - The Bookmarking Tool",
-          "url": "https://chromewebstore.google.com/detail/save-for-later-the-bookma/gkmccibnlibjpabfjnniibmgoegfchid",
-          "displayUsers": "37",
-          "rank": 42,
-          "rating": null,
-          "displayRatings": null,
-          "updatedAt": "2023-11-13"
-        },
-        {
           "id": "chrome-web-store:pnmhgpabikegembebdejnbbhhjepcamo",
           "name": "Nemivo: Social Media Bookmark Manager",
           "url": "https://chromewebstore.google.com/detail/nemivo-social-media-bookm/pnmhgpabikegembebdejnbbhhjepcamo",
           "displayUsers": "16",
-          "rank": 43,
+          "rank": 42,
           "rating": 5,
           "displayRatings": "2",
           "updatedAt": "2026-08-30"
@@ -463,7 +453,7 @@
           "name": "Bookmark Sync",
           "url": "https://chromewebstore.google.com/detail/bookmark-sync/emmjhpmhfepapemiflddnbmikicklfml",
           "displayUsers": "11",
-          "rank": 44,
+          "rank": 43,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2026-11-06"
@@ -473,7 +463,7 @@
           "name": "ressource.social — social bookmarking",
           "url": "https://chromewebstore.google.com/detail/ressourcesocial-%E2%80%94-social/ddkhehddldppejdhobmicfpbkfmalhob",
           "displayUsers": "9",
-          "rank": 45,
+          "rank": 44,
           "rating": 5,
           "displayRatings": "2",
           "updatedAt": "2026-11-23"
@@ -500,9 +490,9 @@
       ],
       "coverage": {
         "scope": "initial-search-pages",
-        "discovered": 81,
-        "attempted": 81,
-        "ranked": 80,
+        "discovered": 80,
+        "attempted": 80,
+        "ranked": 79,
         "partial": true
       },
       "policyHash": "cfc3349107b29decc3269dbdd3168afd8ae923ae8f6ba27ff5f1a056490d30bc",
@@ -658,16 +648,6 @@
           "updatedAt": "2026-01-13"
         },
         {
-          "id": "chrome-web-store:andpjllgocabfacjlelkfpdemfklpfpo",
-          "name": "TABLERONE tab manager",
-          "url": "https://chromewebstore.google.com/detail/tablerone-tab-manager/andpjllgocabfacjlelkfpdemfklpfpo",
-          "displayUsers": "20K",
-          "rank": 15,
-          "rating": 4.2,
-          "displayRatings": "1.1K",
-          "updatedAt": "2026-04-16"
-        },
-        {
           "id": "chrome-web-store:danncghahncanipdoajmakdbeaophenb",
           "name": "Auto-Group Tabs",
           "url": "https://chromewebstore.google.com/detail/auto-group-tabs/danncghahncanipdoajmakdbeaophenb",
@@ -702,7 +682,7 @@
           "name": "VertiTab – Vertical Tab Manager | Sessions, AI Groups & Bookmark Sync",
           "url": "https://chromewebstore.google.com/detail/vertitab-%E2%80%93-vertical-tab-m/chejfhdknideagdnddjpgamkchefjhoi",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 4.7,
           "displayRatings": "167",
           "updatedAt": "2026-12-14"
@@ -712,7 +692,7 @@
           "name": "Tab Restore",
           "url": "https://chromewebstore.google.com/detail/tab-restore/dbndgjfafojhfndfgpcibceghelbbnep",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 4.2,
           "displayRatings": "57",
           "updatedAt": "2025-10-17"
@@ -722,7 +702,7 @@
           "name": "Tab Group – Save, Organize & Restore Your Tabs",
           "url": "https://chromewebstore.google.com/detail/tab-group-%E2%80%93-save-organize/gjgjkhbmehogehkdnoooeihkipifimme",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 3.9,
           "displayRatings": "94",
           "updatedAt": "2026-09-03"
@@ -732,7 +712,7 @@
           "name": "Save Chrome Tabs For Later",
           "url": "https://chromewebstore.google.com/detail/save-chrome-tabs-for-late/hppbldbofhjnhlpcnkdipgjkcefkgkpm",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 3.9,
           "displayRatings": "58",
           "updatedAt": "2022-11-27"
@@ -742,7 +722,7 @@
           "name": "Tab manager & session manager TabXpert",
           "url": "https://chromewebstore.google.com/detail/tab-manager-session-manag/maomempcdmkfcjgeabecfpkebghcigac",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 4.2,
           "displayRatings": "429",
           "updatedAt": "2026-11-17"
@@ -752,7 +732,7 @@
           "name": "Tab Manager for Chrome™",
           "url": "https://chromewebstore.google.com/detail/tab-manager-for-chrome/mcfncmgpoefggbpeloigfonenlmamgjf",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 4.1,
           "displayRatings": "82",
           "updatedAt": "2024-09-03"
@@ -762,7 +742,7 @@
           "name": "Export Tabs",
           "url": "https://chromewebstore.google.com/detail/export-tabs/odafagokkafdbbeojliiojjmimakacil",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 4.5,
           "displayRatings": "80",
           "updatedAt": "2025-06-12"
@@ -772,7 +752,7 @@
           "name": "Mark tab manager",
           "url": "https://chromewebstore.google.com/detail/mark-tab-manager/filgplhfalgafolkffphilkgckdgnona",
           "displayUsers": "8K",
-          "rank": 27,
+          "rank": 26,
           "rating": 4.4,
           "displayRatings": "34",
           "updatedAt": "2023-08-14"
@@ -782,7 +762,7 @@
           "name": "Tab Suspender – Free Up RAM & Boost Browser Speed",
           "url": "https://chromewebstore.google.com/detail/tab-suspender-%E2%80%93-free-up-r/goflchmdpidhhepjfpdmjoklebbjggje",
           "displayUsers": "8K",
-          "rank": 27,
+          "rank": 26,
           "rating": 4.5,
           "displayRatings": "105",
           "updatedAt": "2025-09-01"
@@ -792,7 +772,7 @@
           "name": "Tabmanager.io - Tab Session Manager",
           "url": "https://chromewebstore.google.com/detail/tabmanagerio-tab-session/hjicnemefbakbanoigbaonlpgflhggdf",
           "displayUsers": "8K",
-          "rank": 27,
+          "rank": 26,
           "rating": 3.9,
           "displayRatings": "129",
           "updatedAt": "2025-04-28"
@@ -802,7 +782,7 @@
           "name": "Save Tabs",
           "url": "https://chromewebstore.google.com/detail/save-tabs/efgdadcghookjdehffdbmoofpfcmgoaa",
           "displayUsers": "7K",
-          "rank": 30,
+          "rank": 29,
           "rating": 2.8,
           "displayRatings": "6",
           "updatedAt": "2026-09-30"
@@ -812,7 +792,7 @@
           "name": "Tab Shelf - Side panel vertical tabs",
           "url": "https://chromewebstore.google.com/detail/tab-shelf-side-panel-vert/gkiobnohamhihbaipacecjfljepjjlmg",
           "displayUsers": "7K",
-          "rank": 30,
+          "rank": 29,
           "rating": 4.4,
           "displayRatings": "68",
           "updatedAt": "2026-07-06"
@@ -822,7 +802,7 @@
           "name": "Tab Suspender, Memory Saver & Ad Blocker — Web Boost by SuperchargeBrowser",
           "url": "https://chromewebstore.google.com/detail/tab-suspender-memory-save/pafkkbjmpnfkdkkhldbbnggnmpbbhkmf",
           "displayUsers": "7K",
-          "rank": 30,
+          "rank": 29,
           "rating": 4.6,
           "displayRatings": "95",
           "updatedAt": "2026-11-16"
@@ -832,7 +812,7 @@
           "name": "Tab Deck - Tab/Tab Group Manager",
           "url": "https://chromewebstore.google.com/detail/tab-deck-tabtab-group-man/lajbajamkpmkmldodfbljkjihppdclbm",
           "displayUsers": "6K",
-          "rank": 33,
+          "rank": 32,
           "rating": 3.6,
           "displayRatings": "153",
           "updatedAt": "2026-06-11"
@@ -842,7 +822,7 @@
           "name": "List Opened Tabs",
           "url": "https://chromewebstore.google.com/detail/list-opened-tabs/nkaliaagdnbgadcpnkdbmnigkalbihlb",
           "displayUsers": "5K",
-          "rank": 34,
+          "rank": 33,
           "rating": 4.3,
           "displayRatings": "60",
           "updatedAt": "2025-07-18"
@@ -852,7 +832,7 @@
           "name": "tabVertikal - vertical tabs",
           "url": "https://chromewebstore.google.com/detail/tabvertikal-vertical-tabs/aahjeignibghcnabifeoclpebaleldkj",
           "displayUsers": "4K",
-          "rank": 35,
+          "rank": 34,
           "rating": 4.4,
           "displayRatings": "27",
           "updatedAt": "2024-08-12"
@@ -862,7 +842,7 @@
           "name": "Tab Suspender Pro - Auto-Suspend Inactive Tabs",
           "url": "https://chromewebstore.google.com/detail/tab-suspender-pro-auto-su/ofgncemnlblfnocjbojdhamacfffcpnm",
           "displayUsers": "4K",
-          "rank": 35,
+          "rank": 34,
           "rating": 2.8,
           "displayRatings": "18",
           "updatedAt": "2026-11-09"
@@ -872,7 +852,7 @@
           "name": "Save Tabs - Browser Session Manager",
           "url": "https://chromewebstore.google.com/detail/save-tabs-browser-session/bmpgbfhajjdffipnaonemjdeifamndod",
           "displayUsers": "3K",
-          "rank": 37,
+          "rank": 36,
           "rating": 3.6,
           "displayRatings": "20",
           "updatedAt": "2025-12-15"
@@ -882,7 +862,7 @@
           "name": "Delete Tab Groups: Close, Ungroup, Archive, Sort, Dedupe & Group by Domain",
           "url": "https://chromewebstore.google.com/detail/delete-tab-groups-close-u/hllnmhamainggkckcbcjdpgllbpigjlf",
           "displayUsers": "3K",
-          "rank": 37,
+          "rank": 36,
           "rating": 4.2,
           "displayRatings": "5",
           "updatedAt": "2026-09-26"
@@ -892,7 +872,7 @@
           "name": "Smart Tab Suspender – Save RAM & Speed Up Chrome",
           "url": "https://chromewebstore.google.com/detail/smart-tab-suspender-%E2%80%93-sav/mmhfonkfehekiofpkjiofjeoofloidog",
           "displayUsers": "3K",
-          "rank": 37,
+          "rank": 36,
           "rating": 4.5,
           "displayRatings": "67",
           "updatedAt": "2026-12-09"
@@ -902,7 +882,7 @@
           "name": "Tab Manager Auto",
           "url": "https://chromewebstore.google.com/detail/tab-manager-auto/mplpoddifhoaicmpbjgpfnbljcabibak",
           "displayUsers": "3K",
-          "rank": 37,
+          "rank": 36,
           "rating": 4.2,
           "displayRatings": "31",
           "updatedAt": "2023-02-14"
@@ -912,7 +892,7 @@
           "name": "Tab Manager v2",
           "url": "https://chromewebstore.google.com/detail/tab-manager-v2/nimllkpgmmbdglnjneeakdgcpkbgbfbp",
           "displayUsers": "3K",
-          "rank": 37,
+          "rank": 36,
           "rating": 4.1,
           "displayRatings": "56",
           "updatedAt": "2026-12-14"
@@ -922,7 +902,7 @@
           "name": "Tablist",
           "url": "https://chromewebstore.google.com/detail/tablist/eagbohciligljbgpbdbflaloangiodhe",
           "displayUsers": "2K",
-          "rank": 42,
+          "rank": 41,
           "rating": 5,
           "displayRatings": "7",
           "updatedAt": "2022-06-02"
@@ -932,7 +912,7 @@
           "name": "Tab Organizer: Productivity Tool",
           "url": "https://chromewebstore.google.com/detail/tab-organizer-productivit/hjdhimdmbhgadalmpkkfnpjeppnkfabd",
           "displayUsers": "2K",
-          "rank": 42,
+          "rank": 41,
           "rating": 3.5,
           "displayRatings": "22",
           "updatedAt": "2026-12-16"
@@ -942,7 +922,7 @@
           "name": "Tabber - Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/tabber-tab-organizer/hoipoijgggmhbbkcpcadokopelmemmnc",
           "displayUsers": "2K",
-          "rank": 42,
+          "rank": 41,
           "rating": 4.7,
           "displayRatings": "22",
           "updatedAt": "2025-11-12"
@@ -952,7 +932,7 @@
           "name": "List All Tabs",
           "url": "https://chromewebstore.google.com/detail/list-all-tabs/iklkoalaepbjckknpnklbipmplnipcid",
           "displayUsers": "2K",
-          "rank": 42,
+          "rank": 41,
           "rating": 4.3,
           "displayRatings": "20",
           "updatedAt": "2021-03-05"
@@ -962,7 +942,7 @@
           "name": "Vertical Tabs & Bookmarks",
           "url": "https://chromewebstore.google.com/detail/vertical-tabs-bookmarks/oedoaajapfkjmgicngblombignfbemko",
           "displayUsers": "2K",
-          "rank": 42,
+          "rank": 41,
           "rating": 4.6,
           "displayRatings": "33",
           "updatedAt": "2026-11-03"
@@ -972,7 +952,7 @@
           "name": "Super Session Manager - Tab Manager & Bookmark Manager",
           "url": "https://chromewebstore.google.com/detail/super-session-manager-tab/apkaoclnnejpmhhbgmehcaekkfnomedd",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 4.7,
           "displayRatings": "36",
           "updatedAt": "2026-12-12"
@@ -982,7 +962,7 @@
           "name": "Tab List",
           "url": "https://chromewebstore.google.com/detail/tab-list/ccbillglagbffammojaidpaailialkje",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 3.9,
           "displayRatings": "15",
           "updatedAt": "2024-01-12"
@@ -992,7 +972,7 @@
           "name": "Auto Tab Groups",
           "url": "https://chromewebstore.google.com/detail/auto-tab-groups/cmolegdbajakaekbamkdhonkaldgield",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 4.8,
           "displayRatings": "15",
           "updatedAt": "2026-12-07"
@@ -1002,7 +982,7 @@
           "name": "ATO - AI Tab Organizer | Smart Tab Manager",
           "url": "https://chromewebstore.google.com/detail/ato-ai-tab-organizer-smar/dhljacmljbbiihhjfjcjaebajabeedfg",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 4.6,
           "displayRatings": "39",
           "updatedAt": "2026-10-31"
@@ -1012,7 +992,7 @@
           "name": "Tab Manager",
           "url": "https://chromewebstore.google.com/detail/tab-manager/dklidlbmompnpdclmhaaemodlkpddaga",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 3.6,
           "displayRatings": "14",
           "updatedAt": "2026-08-05"
@@ -1022,7 +1002,7 @@
           "name": "Sessionat - Tab & Session Manager with Cloud Sync",
           "url": "https://chromewebstore.google.com/detail/sessionat-tab-session-man/dmoljfchnfkphkmoipdfkgfhlchcoebo",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 4.1,
           "displayRatings": "41",
           "updatedAt": "2026-10-07"
@@ -1032,7 +1012,7 @@
           "name": "Focus Tab Groups",
           "url": "https://chromewebstore.google.com/detail/focus-tab-groups/fohgbkobjdckaapjimleemkolchkmebf",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 4.3,
           "displayRatings": "25",
           "updatedAt": "2026-07-30"
@@ -1042,7 +1022,7 @@
           "name": "AI Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/ai-tab-organizer/jkainmmmikpplcgoldknljjekkickecl",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 4.3,
           "displayRatings": "24",
           "updatedAt": "2026-10-23"
@@ -1052,7 +1032,7 @@
           "name": "Vertical Tabs - Tab Manager, Workspaces & Tab Scroll by SuperchargeBrowser",
           "url": "https://chromewebstore.google.com/detail/vertical-tabs-tab-manager/mpkbppjbchjdohbjgeoamdehklmapgnl",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 4,
           "displayRatings": "16",
           "updatedAt": "2026-11-13"
@@ -1062,7 +1042,7 @@
           "name": "Vertical Tabs Side Panel",
           "url": "https://chromewebstore.google.com/detail/vertical-tabs-side-panel/nelmjkbalflkmcnnnhjgiodpndcebfgo",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 4.3,
           "displayRatings": "18",
           "updatedAt": "2026-12-01"
@@ -1072,7 +1052,7 @@
           "name": "Auto Tab Groups",
           "url": "https://chromewebstore.google.com/detail/auto-tab-groups/nicjeeimgboiijpfcgfkbemiclbhfnio",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 4.4,
           "displayRatings": "26",
           "updatedAt": "2024-01-01"
@@ -1082,7 +1062,7 @@
           "name": "Tab Groups List",
           "url": "https://chromewebstore.google.com/detail/tab-groups-list/poijigbgelgofcabnmlmaiclcmgfmabk",
           "displayUsers": "1K",
-          "rank": 47,
+          "rank": 46,
           "rating": 3.8,
           "displayRatings": "11",
           "updatedAt": "2026-07-07"
@@ -1092,7 +1072,7 @@
           "name": "Vertical Tabs",
           "url": "https://chromewebstore.google.com/detail/vertical-tabs/alimmpdmeenfpgkkifbjokhmolegionj",
           "displayUsers": "843",
-          "rank": 59,
+          "rank": 58,
           "rating": 3.8,
           "displayRatings": "4",
           "updatedAt": "2026-03-18"
@@ -1102,7 +1082,7 @@
           "name": "Session Manager Pro - Save & Restore Tabs, Windows and Browsing Sessions",
           "url": "https://chromewebstore.google.com/detail/session-manager-pro-save/mhbfbnmokccombamjdflafbakdlnehlh",
           "displayUsers": "621",
-          "rank": 60,
+          "rank": 59,
           "rating": 3.1,
           "displayRatings": "9",
           "updatedAt": "2026-11-09"
@@ -1112,7 +1092,7 @@
           "name": "Advance Tab Groups",
           "url": "https://chromewebstore.google.com/detail/advance-tab-groups/pfpdhdhhmaaadjdolgfphniimpjnifhh",
           "displayUsers": "426",
-          "rank": 61,
+          "rank": 60,
           "rating": 3.9,
           "displayRatings": "7",
           "updatedAt": "2021-04-10"
@@ -1122,7 +1102,7 @@
           "name": "Tab Organizer - Workspaces",
           "url": "https://chromewebstore.google.com/detail/tab-organizer-workspaces/kadhpbmnaecekipppdhoopnejekgkgci",
           "displayUsers": "378",
-          "rank": 62,
+          "rank": 61,
           "rating": 1,
           "displayRatings": "2",
           "updatedAt": "2023-08-29"
@@ -1132,7 +1112,7 @@
           "name": "Tab Organizer App",
           "url": "https://chromewebstore.google.com/detail/tab-organizer-app/mlgdgflookmmhlddkokaheadldccngja",
           "displayUsers": "344",
-          "rank": 63,
+          "rank": 62,
           "rating": 4.3,
           "displayRatings": "6",
           "updatedAt": "2026-12-18"
@@ -1142,7 +1122,7 @@
           "name": "Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/tab-organizer/akgcioajnakmemmkmgmgkkbcmdoiakbp",
           "displayUsers": "322",
-          "rank": 64,
+          "rank": 63,
           "rating": 2,
           "displayRatings": "1",
           "updatedAt": "2026-02-08"
@@ -1152,7 +1132,7 @@
           "name": "Save Tabs Extension",
           "url": "https://chromewebstore.google.com/detail/save-tabs-extension/cceejimigkbhdiceoihjpafooiajppbo",
           "displayUsers": "313",
-          "rank": 65,
+          "rank": 64,
           "rating": 5,
           "displayRatings": "5",
           "updatedAt": "2026-12-18"
@@ -1162,7 +1142,7 @@
           "name": "Tab Session Manager - Save & Restore Tabs",
           "url": "https://chromewebstore.google.com/detail/tab-session-manager-save/fkeneadipllmjopmmdlcpcmfphkabgmo",
           "displayUsers": "297",
-          "rank": 66,
+          "rank": 65,
           "rating": 3.5,
           "displayRatings": "2",
           "updatedAt": "2026-01-05"
@@ -1172,7 +1152,7 @@
           "name": "Save Tabs to HTML",
           "url": "https://chromewebstore.google.com/detail/save-tabs-to-html/nkhgajohinombcanphnhlfjlangpfahp",
           "displayUsers": "296",
-          "rank": 67,
+          "rank": 66,
           "rating": 4,
           "displayRatings": "3",
           "updatedAt": "2026-03-24"
@@ -1182,7 +1162,7 @@
           "name": "Save All Tabs",
           "url": "https://chromewebstore.google.com/detail/save-all-tabs/cbjkoajhakpklccpfdgpmcjjmaaacdpd",
           "displayUsers": "228",
-          "rank": 68,
+          "rank": 67,
           "rating": 5,
           "displayRatings": "1",
           "updatedAt": "2025-02-15"
@@ -1192,7 +1172,7 @@
           "name": "The Tab Suspender",
           "url": "https://chromewebstore.google.com/detail/the-tab-suspender/blppipbokojojjkpkccbgcilkolfpalm",
           "displayUsers": "217",
-          "rank": 69,
+          "rank": 68,
           "rating": 3.7,
           "displayRatings": "3",
           "updatedAt": "2026-11-11"
@@ -1202,7 +1182,7 @@
           "name": "Session Manager Pro - Tabs, Sessions, Tab Groups",
           "url": "https://chromewebstore.google.com/detail/session-manager-pro-tabs/lpngimibaepeigcmgelahglanhdihgji",
           "displayUsers": "187",
-          "rank": 70,
+          "rank": 69,
           "rating": 3.5,
           "displayRatings": "4",
           "updatedAt": "2026-07-27"
@@ -1212,7 +1192,7 @@
           "name": "Session Saver",
           "url": "https://chromewebstore.google.com/detail/session-saver/pkeoiigojhibcfkohodedkaanlcdhhoj",
           "displayUsers": "175",
-          "rank": 71,
+          "rank": 70,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2024-08-23"
@@ -1222,7 +1202,7 @@
           "name": "Tab Session Manager",
           "url": "https://chromewebstore.google.com/detail/tab-session-manager/omglbedkenmcapgconpdcifjckpclfjp",
           "displayUsers": "168",
-          "rank": 72,
+          "rank": 71,
           "rating": 4.2,
           "displayRatings": "5",
           "updatedAt": "2024-03-13"
@@ -1232,7 +1212,7 @@
           "name": "Smart Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/smart-tab-organizer/dbhghhngiiepodiakklabnjggcbkdeml",
           "displayUsers": "137",
-          "rank": 73,
+          "rank": 72,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2024-08-05"
@@ -1242,7 +1222,7 @@
           "name": "Session Saver",
           "url": "https://chromewebstore.google.com/detail/session-saver/mjmhmabkeafdiahhadmbpclncljpipii",
           "displayUsers": "83",
-          "rank": 74,
+          "rank": 73,
           "rating": 4,
           "displayRatings": "3",
           "updatedAt": "2026-07-21"
@@ -1252,7 +1232,7 @@
           "name": "Single Tab Organizer - Tab Manager",
           "url": "https://chromewebstore.google.com/detail/single-tab-organizer-tab/ogpjhmbjhohgccgngedgihnhifnedbog",
           "displayUsers": "78",
-          "rank": 75,
+          "rank": 74,
           "rating": 4.9,
           "displayRatings": "11",
           "updatedAt": "2026-11-17"
@@ -1262,7 +1242,7 @@
           "name": "Zenith Vertical Tabs",
           "url": "https://chromewebstore.google.com/detail/zenith-vertical-tabs/echpkocijdhfblnmeiajjdkfkfifenmi",
           "displayUsers": "71",
-          "rank": 76,
+          "rank": 75,
           "rating": 3.9,
           "displayRatings": "7",
           "updatedAt": "2026-01-06"
@@ -1272,7 +1252,7 @@
           "name": "Smart Tab Organizer",
           "url": "https://chromewebstore.google.com/detail/smart-tab-organizer/klgmlkfbiciglkdbnohjkgdiffmbncbf",
           "displayUsers": "65",
-          "rank": 77,
+          "rank": 76,
           "rating": 5,
           "displayRatings": "7",
           "updatedAt": "2026-08-05"
@@ -1282,7 +1262,7 @@
           "name": "Súper Tab Suspender Premium11: Free RAM, Auto Suspend Idle Tabs",
           "url": "https://chromewebstore.google.com/detail/s%C3%BAper-tab-suspender-premi/gkmgfloahebcnfiepanjedmpjnnceggn",
           "displayUsers": "47",
-          "rank": 78,
+          "rank": 77,
           "rating": 5,
           "displayRatings": "1",
           "updatedAt": "2026-07-30"
@@ -1292,7 +1272,7 @@
           "name": "Disable Tab Suspension for Chrome™",
           "url": "https://chromewebstore.google.com/detail/disable-tab-suspension-fo/okkkpaofnjoaabgjdllhcjaaknddaeok",
           "displayUsers": "37",
-          "rank": 79,
+          "rank": 78,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2026-09-01"
@@ -1302,7 +1282,7 @@
           "name": "BelayTab: Tab Session Manager – Save & Restore Tabs",
           "url": "https://chromewebstore.google.com/detail/belaytab-tab-session-mana/idiehlihknaiacpbhhdbibjgbjmlcdfj",
           "displayUsers": "9",
-          "rank": 80,
+          "rank": 79,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2026-10-12"
@@ -1950,16 +1930,6 @@
           "updatedAt": "2026-12-12"
         },
         {
-          "id": "chrome-web-store:aemffjkmgcepimloclpkecifcnipnodh",
-          "name": "AdLock: Free Ad Blocker & Privacy Protection",
-          "url": "https://chromewebstore.google.com/detail/adlock-free-ad-blocker-pr/aemffjkmgcepimloclpkecifcnipnodh",
-          "displayUsers": "100K",
-          "rank": 16,
-          "rating": 4.6,
-          "displayRatings": "586",
-          "updatedAt": "2026-11-11"
-        },
-        {
           "id": "chrome-web-store:dhoahbnajojjkjblhmfkdjiabiemldmh",
           "name": "AdBlocker Ultra - free ad block",
           "url": "https://chromewebstore.google.com/detail/adblocker-ultra-free-ad-b/dhoahbnajojjkjblhmfkdjiabiemldmh",
@@ -1994,7 +1964,7 @@
           "name": "AdBlock Lite - Ad Blocker for Chrome",
           "url": "https://chromewebstore.google.com/detail/adblock-lite-ad-blocker-f/hiomakjbdlimgpanofghgneajckhejpj",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 3.5,
           "displayRatings": "10",
           "updatedAt": "2026-07-16"
@@ -2004,7 +1974,7 @@
           "name": "Lightweight - Youtube™ AdBlock",
           "url": "https://chromewebstore.google.com/detail/lightweight-youtube-adblo/mapldogdbnladmnlodbeikfnchgbedon",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 4.8,
           "displayRatings": "714",
           "updatedAt": "2025-10-08"
@@ -2014,7 +1984,7 @@
           "name": "Ad Blocker for Chrome – Tracker Blocker & Privacy",
           "url": "https://chromewebstore.google.com/detail/ad-blocker-for-chrome-%E2%80%93-t/mmfgafbkmdfipjldopmmbjkggebhmhij",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 4.7,
           "displayRatings": "57",
           "updatedAt": "2026-12-03"
@@ -2024,7 +1994,7 @@
           "name": "Email Privacy Protector: Is My Email Tracked?",
           "url": "https://chromewebstore.google.com/detail/email-privacy-protector-i/ocodabmcnjfjeioonacpommjjlmhbccg",
           "displayUsers": "10K",
-          "rank": 20,
+          "rank": 19,
           "rating": 3.9,
           "displayRatings": "101",
           "updatedAt": "2026-11-12"
@@ -2034,7 +2004,7 @@
           "name": "Tracker Blocker: Stop trackers in emails",
           "url": "https://chromewebstore.google.com/detail/tracker-blocker-stop-trac/okacfeiojkgmcaonaikblpicellplcdn",
           "displayUsers": "7K",
-          "rank": 24,
+          "rank": 23,
           "rating": 3.1,
           "displayRatings": "12",
           "updatedAt": "2025-12-14"
@@ -2044,7 +2014,7 @@
           "name": "AdBlocker Lite",
           "url": "https://chromewebstore.google.com/detail/adblocker-lite/kihnnjkmbhhockopicpjhalcbchpmkkh",
           "displayUsers": "5K",
-          "rank": 25,
+          "rank": 24,
           "rating": 3.4,
           "displayRatings": "58",
           "updatedAt": "2026-01-29"
@@ -2054,7 +2024,7 @@
           "name": "AgreeSafe - Privacy Protector",
           "url": "https://chromewebstore.google.com/detail/agreesafe-privacy-protect/aheodpkhmemjhjboebkkaiihfchljepc",
           "displayUsers": "4K",
-          "rank": 26,
+          "rank": 25,
           "rating": 5,
           "displayRatings": "3",
           "updatedAt": "2026-12-14"
@@ -2064,7 +2034,7 @@
           "name": "Ad Blocker — Block Ads, Pop-ups & YouTube Ads",
           "url": "https://chromewebstore.google.com/detail/ad-blocker-%E2%80%94-block-ads-po/cfcfhjclnllekcnfeoaaiicbjlmjmojk",
           "displayUsers": "2K",
-          "rank": 27,
+          "rank": 26,
           "rating": 4.2,
           "displayRatings": "10",
           "updatedAt": "2026-07-19"
@@ -2074,7 +2044,7 @@
           "name": "StealthHound – Tracker Blocker, Browser Fingerprinting & Privacy Engine",
           "url": "https://chromewebstore.google.com/detail/stealthhound-%E2%80%93-tracker-bl/kfpjimcgffpfjkdpclfciknibimaodmj",
           "displayUsers": "989",
-          "rank": 28,
+          "rank": 27,
           "rating": 4.6,
           "displayRatings": "12",
           "updatedAt": "2026-09-14"
@@ -2084,10 +2054,20 @@
           "name": "Digital Shield: Tab Suspender, Memory Saver & Tracker Blocker",
           "url": "https://chromewebstore.google.com/detail/digital-shield-tab-suspen/pkonihncnkmbejhhjadaognganhinnhc",
           "displayUsers": "743",
-          "rank": 29,
+          "rank": 28,
           "rating": 4.9,
           "displayRatings": "103",
           "updatedAt": "2026-12-14"
+        },
+        {
+          "id": "chrome-web-store:kbpfjdlnpfddapobpanbjgdpamaiajcc",
+          "name": "Tracker Blocker",
+          "url": "https://chromewebstore.google.com/detail/tracker-blocker/kbpfjdlnpfddapobpanbjgdpamaiajcc",
+          "displayUsers": "222",
+          "rank": 29,
+          "rating": 4.6,
+          "displayRatings": "10",
+          "updatedAt": "2025-07-01"
         },
         {
           "id": "chrome-web-store:bccjlmgkpmfhgkkhaanhhnbmpjjfbajk",
@@ -3194,21 +3174,11 @@
           "updatedAt": "2025-12-06"
         },
         {
-          "id": "chrome-web-store:nkjcnpimjmmgidcaobeibgijjkencpep",
-          "name": "Hire React Developer",
-          "url": "https://chromewebstore.google.com/detail/hire-react-developer/nkjcnpimjmmgidcaobeibgijjkencpep",
-          "displayUsers": "75",
-          "rank": 76,
-          "rating": 5,
-          "displayRatings": "3",
-          "updatedAt": "2025-12-06"
-        },
-        {
           "id": "chrome-web-store:gdoalnommkdhmnlpbneooflhppodaahk",
           "name": "Website Tech Detector",
           "url": "https://chromewebstore.google.com/detail/website-tech-detector/gdoalnommkdhmnlpbneooflhppodaahk",
           "displayUsers": "74",
-          "rank": 77,
+          "rank": 76,
           "rating": 4,
           "displayRatings": "2",
           "updatedAt": "2026-03-27"
@@ -3218,7 +3188,7 @@
           "name": "StackScope",
           "url": "https://chromewebstore.google.com/detail/stackscope/glfmhombodmdahjgjobidkdibfoepdpj",
           "displayUsers": "73",
-          "rank": 78,
+          "rank": 77,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2025-11-03"
@@ -3228,7 +3198,7 @@
           "name": "DevScope – Developer Tools",
           "url": "https://chromewebstore.google.com/detail/devscope-%E2%80%93-developer-tool/fldbckpmbcknkdgocffkpnhigdhokbbl",
           "displayUsers": "71",
-          "rank": 79,
+          "rank": 78,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2026-07-01"
@@ -3238,7 +3208,7 @@
           "name": "CSS Inspector",
           "url": "https://chromewebstore.google.com/detail/css-inspector/ihadgmliliipmlmffednicabkkfdpfli",
           "displayUsers": "66",
-          "rank": 80,
+          "rank": 79,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2024-03-11"
@@ -3248,7 +3218,7 @@
           "name": "CSS Inspector",
           "url": "https://chromewebstore.google.com/detail/css-inspector/geppdhinkdhghpljgghlghlnemheooob",
           "displayUsers": "56",
-          "rank": 81,
+          "rank": 80,
           "rating": 5,
           "displayRatings": "1",
           "updatedAt": "2025-03-16"
@@ -3258,7 +3228,7 @@
           "name": "CSS Inspector for Chrome",
           "url": "https://chromewebstore.google.com/detail/css-inspector-for-chrome/hhecapolhhcjhlmidindibengbhbabfg",
           "displayUsers": "56",
-          "rank": 81,
+          "rank": 80,
           "rating": 5,
           "displayRatings": "6",
           "updatedAt": "2026-06-08"
@@ -3268,7 +3238,7 @@
           "name": "SVG Code Extractor",
           "url": "https://chromewebstore.google.com/detail/svg-code-extractor/iflekfjppageblomglanobkcffnoefhd",
           "displayUsers": "40",
-          "rank": 83,
+          "rank": 82,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2026-05-25"
@@ -3278,7 +3248,7 @@
           "name": "CSS Inspector",
           "url": "https://chromewebstore.google.com/detail/css-inspector/pjknmkdlmmknhihnkdjijnceokddanem",
           "displayUsers": "35",
-          "rank": 84,
+          "rank": 83,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2026-03-02"
@@ -3288,10 +3258,20 @@
           "name": "SVGCode: SVG Inspector & Extractor",
           "url": "https://chromewebstore.google.com/detail/svgcode-svg-inspector-ext/pjoipckoinfobpdnmahpoogbgdkknbie",
           "displayUsers": "33",
-          "rank": 85,
+          "rank": 84,
           "rating": 5,
           "displayRatings": "1",
           "updatedAt": "2026-09-28"
+        },
+        {
+          "id": "chrome-web-store:oeainfdgfdepkmpelemllinkpfiohglo",
+          "name": "React-Map",
+          "url": "https://chromewebstore.google.com/detail/react-map/oeainfdgfdepkmpelemllinkpfiohglo",
+          "displayUsers": "27",
+          "rank": 85,
+          "rating": 4,
+          "displayRatings": "4",
+          "updatedAt": "2026-11-26"
         },
         {
           "id": "chrome-web-store:caeanhbabbbkjiddnaimpaiakmhhdenj",
@@ -3401,9 +3381,9 @@
       ],
       "coverage": {
         "scope": "initial-search-pages",
-        "discovered": 35,
-        "attempted": 35,
-        "ranked": 35,
+        "discovered": 36,
+        "attempted": 36,
+        "ranked": 36,
         "partial": false
       },
       "policyHash": "7018f27125db34ec53457bb0da7faf678af671f4250fb14699d909fc8eb81baf",
@@ -3529,14 +3509,14 @@
           "updatedAt": "2026-07-23"
         },
         {
-          "id": "chrome-web-store:nglbhlefjhcjockellmeclkcijildjhi",
-          "name": "Lingualeo Language Translator",
-          "url": "https://chromewebstore.google.com/detail/lingualeo-language-transl/nglbhlefjhcjockellmeclkcijildjhi",
-          "displayUsers": "100K",
-          "rank": 10,
-          "rating": 2.1,
-          "displayRatings": "2.2K",
-          "updatedAt": "2025-05-10"
+          "id": "chrome-web-store:hhimhiimpaicidimabokfbdokhpcnmoh",
+          "name": "Translate Anywhere",
+          "url": "https://chromewebstore.google.com/detail/translate-anywhere/hhimhiimpaicidimabokfbdokhpcnmoh",
+          "displayUsers": "60K",
+          "rank": 13,
+          "rating": 3.8,
+          "displayRatings": "56",
+          "updatedAt": "2026-12-16"
         },
         {
           "id": "chrome-web-store:gkkkcomfmldkigajkmljnbpiajbpbgdg",
@@ -3689,11 +3669,21 @@
           "updatedAt": "2026-11-19"
         },
         {
+          "id": "chrome-web-store:cbmjiodjdnagcfcpgmcfkbbpajlkjcbo",
+          "name": "S English – All-in-One AI English: Dictionary & Translator",
+          "url": "https://chromewebstore.google.com/detail/s-english-%E2%80%93-all-in-one-ai/cbmjiodjdnagcfcpgmcfkbbpajlkjcbo",
+          "displayUsers": "2K",
+          "rank": 29,
+          "rating": 4.5,
+          "displayRatings": "8",
+          "updatedAt": "2026-09-23"
+        },
+        {
           "id": "chrome-web-store:dchjlinbddpaiddipiflefedphldelki",
           "name": "AI Website Translator",
           "url": "https://chromewebstore.google.com/detail/ai-website-translator/dchjlinbddpaiddipiflefedphldelki",
           "displayUsers": "1K",
-          "rank": 29,
+          "rank": 30,
           "rating": 4.4,
           "displayRatings": "11",
           "updatedAt": "2026-10-24"
@@ -3703,7 +3693,7 @@
           "name": "Language Weaver: Instant Translation",
           "url": "https://chromewebstore.google.com/detail/language-weaver-instant-t/kpkfbagfhdhgfcnfaodapngddllbldfl",
           "displayUsers": "1K",
-          "rank": 29,
+          "rank": 30,
           "rating": 3,
           "displayRatings": "3",
           "updatedAt": "2026-11-17"
@@ -3713,7 +3703,7 @@
           "name": "AI Language Translator",
           "url": "https://chromewebstore.google.com/detail/ai-language-translator/oeklfemflcicdehnipamlkoibjcigdep",
           "displayUsers": "1K",
-          "rank": 29,
+          "rank": 30,
           "rating": 4.3,
           "displayRatings": "13",
           "updatedAt": "2026-10-12"
@@ -3723,7 +3713,7 @@
           "name": "WordTap — English & German to Bangla Dictionary, Translator & Vocabulary",
           "url": "https://chromewebstore.google.com/detail/wordtap-%E2%80%94-english-german/ldepicakgepmolpdilpgjfaebppoiodi",
           "displayUsers": "978",
-          "rank": 32,
+          "rank": 33,
           "rating": 4.9,
           "displayRatings": "13",
           "updatedAt": "2026-11-22"
@@ -3733,7 +3723,7 @@
           "name": "Easy Translate — Select & Translate Text",
           "url": "https://chromewebstore.google.com/detail/easy-translate-%E2%80%94-select-t/liagmpaliioeljpchmbodgbnedcbkmlg",
           "displayUsers": "202",
-          "rank": 33,
+          "rank": 34,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2026-04-17"
@@ -3743,7 +3733,7 @@
           "name": "Vocab: Dictionary, Translator & Vocabulary Builder for Web & PDF",
           "url": "https://chromewebstore.google.com/detail/vocab-dictionary-translat/ckkplhbpghodjanicaeffbllainkoaph",
           "displayUsers": "50",
-          "rank": 34,
+          "rank": 35,
           "rating": 5,
           "displayRatings": "2",
           "updatedAt": "2026-11-18"
@@ -3753,7 +3743,7 @@
           "name": "Quick Dictionary & Translator",
           "url": "https://chromewebstore.google.com/detail/quick-dictionary-translat/fjdealkjiffeglicaifcnnpcmmmflhlk",
           "displayUsers": "11",
-          "rank": 35,
+          "rank": 36,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2025-05-04"
@@ -5442,9 +5432,9 @@
       ],
       "coverage": {
         "scope": "initial-search-pages",
-        "discovered": 32,
-        "attempted": 32,
-        "ranked": 31,
+        "discovered": 33,
+        "attempted": 33,
+        "ranked": 32,
         "partial": true
       },
       "policyHash": "f06aea7651ccb3aa13f13ecd84b67fde051785933f76adcde11bf65174003bbc",
@@ -5750,11 +5740,21 @@
           "updatedAt": "2026-11-26"
         },
         {
+          "id": "chrome-web-store:ofbkbkeoflelofiadmdgjljiakohfklj",
+          "name": "User Script Command Palette",
+          "url": "https://chromewebstore.google.com/detail/user-script-command-palet/ofbkbkeoflelofiadmdgjljiakohfklj",
+          "displayUsers": "10",
+          "rank": 31,
+          "rating": null,
+          "displayRatings": null,
+          "updatedAt": "2026-08-24"
+        },
+        {
           "id": "chrome-web-store:hbbdhbifbggjakgbdmjdahdgiglnpbfb",
           "name": "ScriptDock – Userscript Manager",
           "url": "https://chromewebstore.google.com/detail/scriptdock-%E2%80%93-userscript-m/hbbdhbifbggjakgbdmjdahdgiglnpbfb",
           "displayUsers": "3",
-          "rank": 31,
+          "rank": 32,
           "rating": null,
           "displayRatings": null,
           "updatedAt": "2026-12-14"
