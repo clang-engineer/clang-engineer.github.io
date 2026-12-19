@@ -23,6 +23,7 @@ const categoryIcons = {
   "fish-plugins": "fish",
   "shell-plugins": "plug",
   "git-tui": "code-branch",
+  "git-hosting": "server",
   "log-viewers": "file-lines",
   "terminal-system-monitors": "chart-line",
   "terminal-editors": "file-code",

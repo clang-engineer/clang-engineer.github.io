@@ -50,7 +50,7 @@ jobs:
             const herdr = data.categories.find(c => c.id === "herdr-plugins");
             if (!herdr || herdr.items.some(item => item.validation?.kind !== "herdr-plugin" || item.validation.valid !== true || !item.validation.paths?.length)) throw Error("Unvalidated Herdr plugin in generated rankings");
             const categoryIds = new Set(data.categories.map(({ id }) => id));
-            for (const id of ["zsh-plugins", "fish-plugins", "coding-fonts", "mesh-vpn", "mobile-ssh-clients"]) {
+            for (const id of ["zsh-plugins", "fish-plugins", "coding-fonts", "mesh-vpn", "mobile-ssh-clients", "git-hosting"]) {
               if (!categoryIds.has(id)) throw Error("Missing ranking category: " + id);
             }
             console.log("Validated", data.categories.length, "categories, default period", data.defaultPeriod);

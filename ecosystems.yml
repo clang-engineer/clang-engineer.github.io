@@ -817,6 +817,45 @@ ecosystems:
       - gitui-org/gitui
       - jj-vcs/jj
 
+  - id: git-hosting
+    group: Version Control & Collaboration
+    name: Git Hosting
+    source: github
+    discovery: topic
+    retain_previous: validated
+    searches:
+      - 'topic:git-server archived:false'
+      - '"self-hosted" "git hosting" in:description archived:false'
+      - '"self-hosted" "git service" in:description archived:false'
+      - '"git forge" in:description archived:false'
+      - '"git server" in:description archived:false'
+    repositories:
+      - go-gitea/gitea
+      - gogs/gogs
+      - theonedev/onedev
+      - gitbucket/gitbucket
+      # GitLab CE's GitHub mirror; Stars reflect the mirror, not GitLab.com.
+      - gitlabhq/gitlabhq
+      - sitaramc/gitolite
+      - PGYER/codefever
+      - gitblit-org/gitblit
+      - jakubgarfield/Bonobo-Git-Server
+    exclude:
+      - go-git/go-git
+      - magit/forge
+      - git-ecosystem/git-credential-manager
+      - openqodex/openqodex
+    exclude_patterns:
+      - '^awesome[-_.]'
+      - '\b(?:curated list|tutorial|client library|credential manager|API client|Git client)\b'
+    limit: 100
+    min_stars: 100
+    expected_repositories:
+      - go-gitea/gitea
+      - gogs/gogs
+      - theonedev/onedev
+      - gitbucket/gitbucket
+
   - id: log-viewers
     group: Observability
     name: Log Viewers & Analyzers
