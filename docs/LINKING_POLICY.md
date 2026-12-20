@@ -8,7 +8,7 @@ _posts/**
 ├─ Obsidian
 └─ GitHub
 
-_archive/정보관리기술사/**
+peim (별도 저장소)
 ├─ Obsidian
 └─ GitHub 직접 탐색
 ```
@@ -140,9 +140,9 @@ GitHub의 다른 Repository나 외부 Project도 절대 URL을 사용한다.
 [devkit](https://github.com/clang-engineer/devkit)
 ```
 
-## 6. 기술사 Knowledge (`_archive/정보관리기술사/**`)
+## 6. 기술사 Knowledge (`peim` 저장소)
 
-정보관리기술사 영역은 **Obsidian과 GitHub에서 같은 Markdown 원본을 직접 탐색**한다.
+[정보관리기술사 Knowledge(`peim`)](https://github.com/clang-engineer/peim)는 **Obsidian과 GitHub에서 같은 Markdown 원본을 직접 탐색**한다.
 
 따라서 내부 문서 링크도 Blog와 마찬가지로 **실제 `.md` 파일을 가리키는 Markdown 상대경로**를 기본으로 한다.
 
@@ -163,7 +163,7 @@ Obsidian → 실제 Markdown 파일로 이동
 GitHub   → 저장소의 실제 Markdown 파일로 이동
 ```
 
-`_archive/정보관리기술사/**`는 현재 Jekyll 공개 Collection이 아니므로 웹 permalink 변환은 요구하지 않는다.
+`peim`은 Blog의 Jekyll Collection이 아니므로 웹 permalink 변환을 요구하지 않는다.
 
 새 기술사 문서에서는 Obsidian 전용 Wiki Link를 기본 링크 형식으로 사용하지 않는다.
 
@@ -173,17 +173,9 @@ GitHub   → 저장소의 실제 Markdown 파일로 이동
 ```
 ## 7. Blog와 Knowledge 사이의 경계
 
-Blog에서 기술사 Knowledge로 일반 개념이 이동하더라도 Blog 글이 Knowledge 파일의 로컬 경로를 직접 공개 링크처럼 사용하지 않는다.
+Blog에서 기술사 Knowledge 문서를 참조할 때는 [`peim`의 GitHub 문서 URL](https://github.com/clang-engineer/peim/blob/main/_meta/00-전체-개념지도.md)을 쓴다. 별도 저장소의 로컬 파일 경로는 사용하지 않는다.
 
-현재 `_archive/정보관리기술사/**`는 Jekyll 공개 대상이 아니기 때문이다.
-
-Blog에서 이미 공개된 URL을 유지해야 하는 경우에는 다음 중 하나를 선택한다.
-
-1. 기존 Blog URL을 `hidden` Bridge Page로 유지한다.
-2. Blog 글 안에서 필요한 최소 설명을 자체적으로 완결한다.
-3. 기술사 Knowledge가 향후 별도 웹 Knowledge Base로 공개되면 그 공개 URL로 연결한다.
-
-**웹에서 열리지 않는 `_archive` 파일 경로를 공개 링크처럼 노출하지 않는다.**
+개념을 Knowledge로 옮기는 과정에서 기존 Blog 글을 정리한다면, 글에 필요한 최소 설명을 남기거나 `hidden` Bridge Page로 독자를 안내한다. 이미 공개된 Blog URL의 호환성은 아래 Redirect 기준을 따른다.
 
 ## 8. 파일 이동과 링크 안정성
 
@@ -239,4 +231,4 @@ redirect_from
 
 ## 한 줄 원칙
 
-> **Blog와 기술사 Knowledge 모두 실제 Markdown 파일 관계를 Source of Truth로 삼아 상대경로로 연결한다. Blog는 Jekyll이 이를 웹 permalink로 변환하고, 기술사 Knowledge는 Obsidian과 GitHub가 같은 `.md` 링크를 직접 사용한다.**
+> **같은 저장소의 Markdown 문서는 상대경로로, Blog에서 별도 `peim` 저장소로는 GitHub 문서 URL로 연결한다.**

@@ -9,14 +9,10 @@ AGENTS.md
   ↓ 저장소 공통 규칙 (docs/)
 WRITING_STYLE · DOCUMENT_TYPES · KNOWLEDGE_ORGANIZATION · LINKING_POLICY
   ↓ 대상 경로·문서 유형 확인
-기술사 Knowledge라면 _archive/정보관리기술사/_meta/
-  ├─ 00-문서작성-공통원칙.md
-  ├─ 개념지도 → 00-개념지도-공통원칙.md
-  ├─ 세부학습 → 00-세부학습-작성규칙.md
-  └─ 혼동 개념 → 00-혼동개념-작성규칙.md
-  ↓
 대상 원문·관련 문서 확인 → 수정 → Diff·링크·원문 보존 검증
 ```
+
+정보관리기술사 Knowledge의 원본과 학습 문서 작성 규칙은 [별도 `peim` 저장소의 `_meta/`](https://github.com/clang-engineer/peim/tree/main/_meta)에서 확인한다.
 
 문서 생성·수정을 시작하기 전에 이 경로에 따라 적용되는 규칙 문서를 실제로 읽는다. 참조된 상위 공통 규칙도 확인하며, 링크나 요약만으로 본문 확인을 대신하지 않는다.
 
