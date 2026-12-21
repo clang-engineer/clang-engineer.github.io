@@ -1,7 +1,8 @@
 ---
 title: "systemd & journalctl Cheatsheet"
-description: "서비스와 타이머 관리, journalctl 로그 확인."
+description: "시스템·사용자 서비스의 관리 구조와 XDG_RUNTIME_DIR·linger의 관계부터 서비스·타이머 제어, journalctl 로그 조회까지 정리합니다."
 date: "2026-12-18 00:00:00 +0900"
+updated: "2026-12-21"
 categories: ["reference", "cheatsheet"]
 tags: ["systemd"]
 permalink: "/reference/tools/systemd/"
@@ -115,17 +116,64 @@ WantedBy=multi-user.target
 
 ### 사용자 manager와 세션
 
-사용자 Unit은 일반적으로 `User=` 없이 manager 소유 사용자로 실행하며 `WantedBy=default.target`을 사용한다. `systemctl --user`는 사용자 D-Bus에 요청한다. 로그인 세션 없이 계정만 전환하면 `Failed to connect to bus`가 발생할 수 있다. 사용자 manager와 실제 bus 소켓이 있는지 확인하고 필요할 때 현재 사용자로 다음을 진단한다.
+#### 시스템 manager → 사용자 manager → 앱
+
+systemd 기반 Linux는 시스템 manager와 사용자별 manager를 함께 운영할 수 있다. 아래는 **관리 관계**이며, Unit을 별도의 프로세스로 그린 것이 아니다. UID `1000`은 예시다.
+
+```text
+시스템 systemd (PID 1)
+   ├─ 시스템 서비스들의 프로세스를 관리
+   └─ user@1000.service로 사용자 manager를 관리
+         └─ systemd --user 프로세스
+               └─ myapp.service 정의에 따라 앱 프로세스를 관리
+
+systemctl        → 시스템 manager에 제어 요청
+systemctl --user → 현재 사용자의 manager에 제어 요청
+```
+
+이것은 사용자 서비스를 운영하는 표준적인 구조지만 모든 서버 앱이 사용자 서비스인 것은 아니다.
+
+| 구분 | 시스템 서비스 | 사용자 서비스 |
+|---|---|---|
+| 관리 주체 | 시스템 manager (PID 1) | 해당 계정의 `systemd --user` |
+| 직접 작성하는 정의의 대표 경로 | `/etc/systemd/system/` | `~/.config/systemd/user/` |
+| 실행 계정 | `User=`로 지정 가능 | 일반적으로 manager 소유 사용자 |
+| 일반적인 enable 연결 대상 | `multi-user.target` | 사용자 manager의 `default.target` |
+| 선택 기준 | 관리자가 중앙에서 관리하는 서버 데몬 | 계정이 자기 서비스를 직접 배포·제어 |
+
+시스템 서비스도 `User=appuser`로 일반 계정 권한으로 실행할 수 있다. 두 방식의 차이는 단순히 root 권한 여부가 아니라 **어느 manager가 서비스를 관리하는가**다. 사용자 Unit에는 보통 `User=`를 쓰지 않는다.
+
+#### `.config`는 영구 설정, `/run/user`는 런타임 자원
+
+| 항목 | 역할 | 수명·범위 |
+|---|---|---|
+| `~/.config/systemd/user/myapp.service` | 무엇을 어떻게 실행할지 정의 | 사용자의 영구 설정 파일 |
+| `/run/user/<UID>/` | 사용자별 소켓·PID 파일 등 런타임 자원 | 재부팅을 넘어 보존하는 저장소가 아님 |
+| `$XDG_RUNTIME_DIR` | 현재 셸·도구에 위 런타임 경로를 알려줌 | 환경변수이며 서비스 정의가 아님 |
+
+`~/.config`는 XDG 규약의 사용자 설정 기본 경로다. `XDG_CONFIG_HOME`이 설정돼 있으면 사용자 유닛 경로도 그 아래 `systemd/user/`를 사용한다. 파일을 이곳에 둔다고 보안 샌드박스가 생기는 것은 아니며, 같은 계정의 서비스는 기본적으로 그 계정의 접근 권한을 공유한다.
+
+`systemctl --user`는 사용자 manager의 제어 소켓·사용자 D-Bus 등 로컬 통신 경로를 이용한다. 정상 로그인에서는 보통 PAM(로그인 세션 초기화 체계)의 `pam_systemd`가 런타임 디렉터리와 환경을 준비한다. 반면 `su`로 계정만 전환하면 대상 사용자의 `XDG_RUNTIME_DIR`가 설정되지 않을 수 있어 `Failed to connect to bus` 같은 오류가 발생한다.
+
+**대상 사용자로 전환한 상태에서** UID와 기존 소켓을 확인하고, 경로가 누락됐을 때 다음처럼 진단한다.
 
 ```sh
-export XDG_RUNTIME_DIR=/run/user/$(id -u)
-export DBUS_SESSION_BUS_ADDRESS=unix:path=$XDG_RUNTIME_DIR/bus
+id -u
+export XDG_RUNTIME_DIR="/run/user/$(id -u)"
+ls -ld "$XDG_RUNTIME_DIR"
 ls -l "$XDG_RUNTIME_DIR/bus"
+
+# 사용자 D-Bus 주소가 필요한 경우
+export DBUS_SESSION_BUS_ADDRESS="unix:path=$XDG_RUNTIME_DIR/bus"
 systemctl --user status myapp.service
 journalctl --user -u myapp.service -f
 ```
 
-관리자 조회는 권한이 허용될 때 `journalctl _SYSTEMD_USER_UNIT=myapp.service`도 가능하다. 직접 로그인에서도 문제가 반복되면 PAM·세션·linger 구성을 확인한다.
+**`export`는 경로를 알려줄 뿐 사용자 manager를 시작하거나 권한을 부여하지 않는다.** 디렉터리·manager·소켓 자체가 없다면 변수만 설정해도 해결되지 않는다. `/run/user/<UID>`를 임의로 만들거나 다른 사용자의 경로를 지정해 우회하지 말고 로그인 세션과 `user@<UID>.service` 상태를 확인한다. root의 `systemctl --user`도 자동으로 다른 계정의 manager를 제어하지 않는다.
+
+또한 셸에서 `export`한 값이 이미 실행 중인 manager나 그 서비스에 모두 자동 전달되지는 않는다. 앱에 필요한 값은 Unit의 `Environment=`·`EnvironmentFile=` 등으로 명시한다. 관리자 조회는 저널 읽기 권한이 있을 때 `journalctl _SYSTEMD_USER_UNIT=myapp.service`로 가능하며, 사용자 구분이 필요하면 `_UID=<UID>`를 함께 지정한다.
+
+로그인하지 않은 상태에서도 manager를 유지하는 설정은 아래의 **linger**이며, 런타임 경로 지정과 별개의 역할이다.
 
 ### 서비스 삭제
 
@@ -149,10 +197,29 @@ systemctl --user reset-failed
 
 ### 사용자 서비스 유지 (로그아웃 후에도)
 
+linger는 사용자의 **로그인 세션과 manager의 수명을 분리**한다. 활성화하면 해당 사용자 manager를 부팅 시 시작하고, 마지막 로그아웃 뒤에도 유지한다. 비활성 상태에서는 일반적으로 로그인에 따라 manager가 시작되고 마지막 세션 종료 후 정지 대상이 된다. 실제 종료 시점은 logind 정책·지연 설정 등에 따라 달라질 수 있다.
+
 ```bash
+# 관리자: 대상 사용자 manager를 로그인 없이도 유지
 sudo loginctl enable-linger {username}
 loginctl show-user {username} -p Linger
 ```
+
+| 조작 | 바뀌는 대상·결과 |
+|---|---|
+| `loginctl enable-linger {username}` | 사용자 manager의 수명: 부팅 시 시작·로그아웃 후 유지 |
+| `systemctl --user enable myapp.service` | 앱의 자동 시작 연결: 보통 사용자 `default.target`에 연결 |
+| `systemctl --user start myapp.service` | 앱의 현재 실행 상태: 지금 시작 |
+
+따라서 **linger만으로 모든 사용자 서비스가 자동 시작되는 것은 아니다.** 아래는 `WantedBy=default.target`인 서비스가 있고, 사용자 manager에 접근 가능한 상태에서 대상 사용자로 실행하는 예다.
+
+```sh
+systemctl --user enable --now myapp.service
+systemctl --user is-enabled myapp.service
+systemctl --user is-active myapp.service
+```
+
+linger와 enable이 함께 설정되면 로그인 없이 부팅 시 서비스를 시작하도록 구성할 수 있다. 다만 사용자 manager를 새로 시작할 때는 이미 enabled 상태인 다른 사용자 서비스도 실행될 수 있으므로 등록 상태를 먼저 확인한다. 설정 확인과 실제 재부팅·앱 준비 완료 검증은 별개다.
 
 ---
 
@@ -284,3 +351,8 @@ Unit 존재·정의 (systemctl cat)
 ```
 
 공식 매뉴얼: `man systemd.service` · `man systemd.unit` · `man systemd.timer` · `man systemd.special`
+
+사용자 서비스 구조·세션 관련 근거:
+- [systemd.unit — Unit 파일 검색 경로](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)
+- [pam_systemd — 사용자 세션과 XDG_RUNTIME_DIR](https://www.freedesktop.org/software/systemd/man/latest/pam_systemd.html)
+- [loginctl — enable-linger](https://www.freedesktop.org/software/systemd/man/latest/loginctl.html)
