@@ -511,7 +511,7 @@
         "Shatur/neovim-ayu"
       ],
       "representative": "ayu-theme/ayu-colors",
-      "stars": 865
+      "stars": 866
     },
     "blackmetal": {
       "repositories": [
@@ -535,7 +535,7 @@
         "catppuccin/vscode"
       ],
       "representative": "catppuccin/catppuccin",
-      "stars": 20034
+      "stars": 20042
     },
     "cobalt2": {
       "repositories": [
@@ -550,7 +550,7 @@
         "Mofiqul/dracula.nvim"
       ],
       "representative": "dracula/dracula-theme",
-      "stars": 23633
+      "stars": 23634
     },
     "edge": {
       "repositories": [
@@ -572,7 +572,7 @@
         "kepano/flexoki"
       ],
       "representative": "kepano/flexoki",
-      "stars": 3952
+      "stars": 3959
     },
     "github": {
       "repositories": [
@@ -594,7 +594,7 @@
         "ellisonleao/gruvbox.nvim"
       ],
       "representative": "morhetz/gruvbox",
-      "stars": 15875
+      "stars": 15881
     },
     "hybrid": {
       "repositories": [
@@ -608,14 +608,14 @@
         "nanotech/jellybeans.vim"
       ],
       "representative": "nanotech/jellybeans.vim",
-      "stars": 1871
+      "stars": 1870
     },
     "kanagawa": {
       "repositories": [
         "rebelot/kanagawa.nvim"
       ],
       "representative": "rebelot/kanagawa.nvim",
-      "stars": 6479
+      "stars": 6481
     },
     "material": {
       "repositories": [
@@ -644,7 +644,7 @@
         "EdenEast/nightfox.nvim"
       ],
       "representative": "EdenEast/nightfox.nvim",
-      "stars": 4108
+      "stars": 4109
     },
     "nord": {
       "repositories": [
@@ -656,7 +656,7 @@
         "gbprod/nord.nvim"
       ],
       "representative": "nordtheme/nord",
-      "stars": 6927
+      "stars": 6928
     },
     "oceanicmaterial": {
       "repositories": [
@@ -685,7 +685,7 @@
         "nyoom-engineering/oxocarbon.nvim"
       ],
       "representative": "nyoom-engineering/oxocarbon.nvim",
-      "stars": 1653
+      "stars": 1654
     },
     "papercolor": {
       "repositories": [
@@ -724,7 +724,7 @@
         "braver/Solarized"
       ],
       "representative": "altercation/solarized",
-      "stars": 16023
+      "stars": 16024
     },
     "spaceduck": {
       "repositories": [
@@ -752,14 +752,14 @@
         "tiagovla/tokyodark.nvim"
       ],
       "representative": "tiagovla/tokyodark.nvim",
-      "stars": 618
+      "stars": 619
     },
     "tokyonight": {
       "repositories": [
         "folke/tokyonight.nvim"
       ],
       "representative": "folke/tokyonight.nvim",
-      "stars": 8358
+      "stars": 8359
     },
     "tomorrow": {
       "repositories": [
@@ -787,7 +787,7 @@
         "zenbones-theme/zenbones.nvim"
       ],
       "representative": "zenbones-theme/zenbones.nvim",
-      "stars": 1171
+      "stars": 1173
     },
     "zenburn": {
       "repositories": [
