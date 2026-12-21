@@ -7211,6 +7211,22 @@
             "file": "_posts/cheatsheets/2026-12-18-opencode-reference.md"
           },
           {
+            "slug": "pi",
+            "name": "Pi",
+            "desc": "모델·도구·세션을 연결하고 패키지로 확장하는 터미널 코딩 에이전트.",
+            "official": [
+              {
+                "label": "Pi 공식 문서",
+                "url": "https://github.com/earendil-works/pi"
+              }
+            ],
+            "custom": {
+              "label": "Pi — 모델·도구·세션·확장",
+              "url": "https://clang-engineer.github.io/reference/tools/pi/"
+            },
+            "file": "_posts/cheatsheets/2026-12-21-pi-reference.md"
+          },
+          {
             "slug": "omp",
             "name": "OMP",
             "desc": "모델·계획·도구 승인·세션을 연결하는 터미널 AI 코딩 에이전트.",

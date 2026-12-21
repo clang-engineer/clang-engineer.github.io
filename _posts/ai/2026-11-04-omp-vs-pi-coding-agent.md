@@ -159,6 +159,6 @@ Pi의 얇음이 좋다면 직접 조립하는 방식을 유지하면 된다. 같
 ## 참고 자료
 
 - [OMP 공식 저장소](https://github.com/can1357/oh-my-pi)
-- [Pi 공식 저장소](https://github.com/earendil-works/pi)
+- [Pi 공식 저장소](https://github.com/earendil-works/pi) · [Pi 치트시트](../cheatsheets/2026-12-21-pi-reference.md)
 - [OMP의 Pi Package manifest 호환 논의](https://github.com/can1357/oh-my-pi/issues/433)
 - [Pi Extension을 OMP로 옮기는 과정과 import 차이](https://github.com/can1357/oh-my-pi/issues/441)
