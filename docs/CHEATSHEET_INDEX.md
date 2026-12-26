@@ -156,6 +156,7 @@
 | [taskwarrior.md](../_posts/cheatsheets/2026-12-18-taskwarrior-reference.md) | Taskwarrior 3.5 — 태스크 관리 |
 | [claude-code.md](../_posts/cheatsheets/2026-12-18-claude-code-reference.md) | Claude Code CLI |
 | [opencode.md](../_posts/cheatsheets/2026-12-18-opencode-reference.md) | opencode — 터미널 AI 코딩 에이전트 |
+| [pi.md](../_posts/cheatsheets/2026-12-21-pi-reference.md) | Pi — 모델·도구·세션·확장 |
 | [omp.md](../_posts/cheatsheets/2026-12-18-omp-reference.md) | OMP — 모델·계획·도구 승인·세션 운영 |
 | [graphify.md](../_posts/cheatsheets/2026-12-18-graphify-reference.md) | Graphify — 코드 관계 탐색과 그래프 갱신 |
 | [Homebrew Bundle](../_posts/cheatsheets/2026-07-03-homebrew-brewfile-bundle.md) | Brewfile 선언·덤프·설치·검증·정리. |
