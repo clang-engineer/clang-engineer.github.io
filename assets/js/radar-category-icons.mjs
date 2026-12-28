@@ -17,6 +17,7 @@ const categoryIcons = {
   "hammerspoon-spoons": "hammer",
   "herdr-plugins": "plug",
   "yazi-plugins": "folder-tree",
+  "obsidian-plugins": "puzzle-piece",
   "fzf-ecosystem": "magnifying-glass",
   "shell-environments": "terminal",
   "zsh-plugins": "plug",
