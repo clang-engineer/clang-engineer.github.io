@@ -10,30 +10,23 @@ render_with_liquid: false
 
 > SSH 키·`~/.ssh/config`·SCP/rsync·포트 포워딩·점프 호스트. macOS Keychain 통합 포함.
 
-## 작동 모델과 명령 계열
+## 작동 모델
 
 ```text
-SSH Client                          SSH Server
-  │ 설정 선택 [2]                      │
-  │ Host / User / Port / ProxyJump     │
-  ├──── Transport ────────────────────┤
-  │ 키 교환·서버 인증·암호화 [1]         │
-  ├──── User Authentication ──────────┤
-  │ 개인키·Agent·비밀번호 [1]           │
-  └──── Connection ───────────────────┘
-        하나의 보안 연결, 여러 논리 채널
-        ├─ Session [3] → Shell / Command / Subsystem(SFTP)
-        ├─ TCP Forwarding [4] → -L / -R / -D
-        └─ Agent Forwarding [4] → 원격에서 로컬 Agent 사용
+접속 준비 → Host / Config / Key / Agent
+     ↓
+연결 수립 → Transport(서버 인증·암호화)
+     ↓      User Authentication(사용자 인증)
+보안 연결 → Connection(채널 다중화)
+     ├─ 원격 실행 → Shell / Command / PTY
+     ├─ 연결 중계 → Local / Remote / Dynamic / Agent
+     └─ 파일 전송 → SFTP / SCP / rsync
 
-파일 전송 [5] : SFTP / scp / rsync over SSH
-연결 관리 [6] : Keepalive / ControlMaster / autossh
-진단 [7]      : 설정 → 연결 → 인증 → 채널·서비스
+연결 경로 → 직접 / ProxyJump
+연결 관리 → Keepalive / ControlMaster / autossh
 ```
 
-Transport는 통신 보호, User Authentication은 사용자 검증, Connection은 채널 다중화를 담당한다. 파일 전송은 Session 채널의 Subsystem 또는 원격 명령을 이용한다. ProxyJump는 최종 서버에 도달하기 위한 접속 경로다.
-
-`ssh-keygen`은 키 생성, `ssh-copy-id`는 공개키 등록, `ssh`는 접속, `scp`는 복사, `rsync -e ssh`는 SSH를 통한 파일 동기화다. 키 생성과 Agent 등록은 별개다. Agent는 개인키를 서버에 보내지 않고 인증용 서명을 수행한다.
+SSH는 하나의 보안 연결에서 여러 논리 채널을 제공한다. 파일 전송은 Subsystem 또는 원격 명령을 이용한다.
 
 ## 1. 인증 — Key · Agent · Server
 
@@ -112,13 +105,6 @@ cat ~/.ssh/id_ed25519.pub | ssh user@host \
 
 ## 2. 접속 대상 선택 — Host · Config · Jump
 
-```text
-접속 대상
-├─ 설정 선택 → Host / Match / User / Port / IdentityFile
-├─ 실제 목적지 → HostName
-└─ 연결 경로 → 직접 / ProxyJump
-```
-
 `~/.ssh/config`는 별칭과 접속 옵션을 묶는다. Git도 SSH 별칭을 사용한다.
 
 ### 자주 헷갈리는 옵션
@@ -126,8 +112,6 @@ cat ~/.ssh/id_ed25519.pub | ssh user@host \
 `ssh [옵션] [user@]host [명령]` — 대소문자를 구분하며, 값을 받는 옵션은 인자를 붙인다.
 
 ```sh
-ssh user@host                 # 원격 셸
-ssh user@host 'uname -a'      # 원격 명령
 ssh -J bastion user@target    # 점프 호스트 경유
 ```
 
@@ -139,8 +123,7 @@ ssh -J bastion user@target    # 점프 호스트 경유
 | `-f` | 인증 후 백그라운드로 전환 (`-n` 포함) |
 | `-T` / `-t` | 가상 터미널 할당 금지 / 요청 |
 
-`ssh -G -P work myhost`로 태그 적용 결과를 확인한다. 구버전의 `-P` 지원 여부는 로컬 `man ssh` 확인.
-`-G`는 출력 후 종료하므로 `-N`·`-f`와 조합해도 터널을 시작하지 않는다.
+`ssh -G -P work myhost`는 태그 적용 결과만 출력한다. `-P` 지원 여부는 로컬 `man ssh`에서 확인한다.
 
 ### ~/.ssh/config
 
@@ -229,18 +212,7 @@ ssh -T user@host 'uname -a'   # PTY 할당 금지
 
 ## 4. 연결 중계 — Tunnel · Forwarding
 
-```text
-연결 중계
-├─ TCP Forwarding
-│  ├─ 리스닝 위치 → Local(-L, -D) / Remote(-R)
-│  └─ 목적지 결정 → 고정(-L, 일반 -R) / 동적(-D, SOCKS)
-├─ ProxyJump(-J) → 최종 SSH 연결 중계
-└─ Agent Forwarding(-A) → 인증용 서명 요청 중계
-```
-
-포워딩의 핵심은 리스닝 위치와 목적지 결정 방식이다.
-
-### 포트 포워딩 (터널링)
+### TCP 포워딩 — 리스닝 위치와 목적지
 
 ```text
 -L : App → Client:listen ═ SSH ═ Server → 고정 Target
@@ -249,13 +221,13 @@ ssh -T user@host 'uname -a'   # PTY 할당 금지
 -J : SSH Client ═ Jump Host ═ 최종 SSH Server
 ```
 
--L과 일반적인 -R은 설정에서 목적지를 결정한다. -D는 애플리케이션이 SOCKS 요청으로 연결마다 목적지를 전달한다. 모두 SSH 연결 자체는 클라이언트에서 서버로 시작한다.
+SSH 연결은 Client에서 Server로 시작한다. 포워딩 방향은 리스닝 위치에 따라 달라진다.
 
 | 옵션 | 의미 | 예 |
 |---|---|---|
 | `-L local:host:port` | **로컬** 포트로 들어오는 트래픽을 **원격에서** `host:port`로 전달 | DB·내부 서비스 접속 |
 | `-R remote:host:port` | **원격** 포트로 들어오는 트래픽을 **로컬에서** `host:port`로 전달 | 로컬 개발 서버 노출 |
-| `-D local` | 로컬에 **SOCKS 프록시** 띄우기 | SOCKS를 사용하는 앱의 TCP 연결 중계 |
+| `-D local` | 로컬 SOCKS 프록시, 연결마다 목적지 지정 | 여러 TCP 서비스 접근 |
 
 ```sh
 # 로컬 5432 → 원격 서버의 DB
@@ -268,9 +240,6 @@ ssh -N -L 127.0.0.1:8080:web.internal:80 bastion
 # 원격 서버의 loopback 9000 → 로컬 3000 (외부 공개 아님)
 ssh -N -R 127.0.0.1:9000:localhost:3000 user@host
 
-# SOCKS 프록시 (브라우저에서 127.0.0.1:1080 SOCKS5 지정)
-ssh -fN -D 127.0.0.1:1080 user@host
-
 # 터널만 백그라운드로 (로컬 포트는 이 컴퓨터에서만 접근)
 ssh -fN -o ExitOnForwardFailure=yes -L 127.0.0.1:8080:localhost:80 user@host
 ```
@@ -278,9 +247,7 @@ ssh -fN -o ExitOnForwardFailure=yes -L 127.0.0.1:8080:localhost:80 user@host
 `-R` 예제는 서버의 기본 `GatewayPorts no` 기준이다. 외부 공개는 서버의 `GatewayPorts clientspecified`와
 명시적인 공개 bind 주소·방화벽 허용이 필요하다. `GatewayPorts yes`는 wildcard 바인딩을 강제하므로 주의한다.
 
-`-N`만 쓰면 포그라운드라 `Ctrl-C`로 종료한다. `&`는 셸이 즉시 백그라운드로 보내므로
-인증 입력이 필요할 때는 `-f`가 편하다. `-f`는 자동 재접속이나 원격 작업의 데몬화를 뜻하지 않는다.
-`ExitOnForwardFailure`는 포워딩 설정 실패를 잡지만, 최종 웹·DB 서비스의 응답까지 보장하지 않는다.
+`-N`은 포그라운드 유지(Ctrl-C 종료), `-f`는 인증 후 백그라운드 전환이다. `-f`는 자동 재접속을 제공하지 않는다. `ExitOnForwardFailure`는 포워딩 설정 실패만 감지한다.
 
 ### Dynamic Forwarding — SOCKS
 
@@ -315,13 +282,6 @@ ssh -A user@host
 
 ## 5. 파일 전송 — SFTP · SCP · rsync
 
-```text
-파일 전송
-├─ SFTP → 대화형 파일 관리
-├─ SCP → 파일 복사
-└─ rsync → 변경분 동기화
-```
-
 SFTP·SCP는 SSH 기반 파일 전송, rsync는 SSH를 전송 경로로 활용할 수 있는 동기화 도구다.
 
 ### SFTP — 파일 전송 Subsystem
@@ -353,9 +313,7 @@ scp -i ~/.ssh/key file user@host:/path/    # 키 지정
 | `-l {Kbit/s}` | 대역폭 제한 |
 | `-v` / `-q` | 디버그 / 진행률 숨김 |
 
-### OpenSSH 8.x+ 노트
-
-- OpenSSH 8.0의 권고는 **레거시 SCP 프로토콜**에 대한 것이다. `scp` 명령은 9.0부터 기본적으로 SFTP를 사용하며, `-O`는 레거시 프로토콜을 강제한다.
+OpenSSH 9.0부터 `scp`는 기본적으로 SFTP를 사용한다. `-O`는 레거시 SCP 프로토콜을 강제한다(OpenSSH 8.0의 보안 권고 대상).
 
 ### rsync — 큰 디렉토리·재전송
 
@@ -372,13 +330,6 @@ rsync -avz --exclude='node_modules' ./src/ user@host:/dst/
 `-P`는 `--partial --progress`이며 중단 파일을 다음 실행에 재활용한다. 자동 재시도 옵션은 아니다.
 
 ## 6. 연결 관리 — Keepalive · Multiplexing · autossh
-
-```text
-연결 관리
-├─ 상태 확인 → ServerAliveInterval / ServerAliveCountMax
-├─ 연결 재사용 → ControlMaster / ControlPath / ControlPersist
-└─ 자동 재접속 → autossh
-```
 
 ### 연결 재사용
 
@@ -431,6 +382,6 @@ ssh -vvv myhost   # 인증·연결 상세 로그
 - 개념 심화: [프록시와 터널링](https://github.com/clang-engineer/peim/blob/main/03-네트워크/_보충학습/프록시와-터널링.md)
 
 - 공식 명세: [ssh(1)](https://man.openbsd.org/ssh) · [ssh_config(5)](https://man.openbsd.org/ssh_config) · [scp(1)](https://man.openbsd.org/scp) · [rsync(1)](https://download.samba.org/pub/rsync/rsync.1)
-- 연결 재사용·고급 설정: `ControlMaster`, `ControlPersist`, `Include`, `Match`
+- 고급 설정: `Include`, `Match`
 - 자동 재접속: [autossh README](https://www.harding.motd.ca/autossh/README.txt)
 - 심화: [SSH 서버 접속과 하드닝](https://github.com/clang-engineer/clang-engineer.github.io/blob/main/_posts/linux/2026-07-11-ssh-server-access-hardening.md)
