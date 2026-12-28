@@ -10,27 +10,30 @@ render_with_liquid: false
 
 > SSH 키·`~/.ssh/config`·SCP/rsync·포트 포워딩·점프 호스트. macOS Keychain 통합 포함.
 
-## 접속 구조와 명령 계열
+## 작동 모델과 명령 계열
 
 ```text
-설정 선택 [2] : Host·User·Port·Identity
-     │
-     ▼
-서버 연결 (직접 / Jump) → 서버 키 확인 (known_hosts) [1]
-     │
-     ▼
-사용자 인증 [1] : 개인키 / agent로 서명 → 서버가 authorized_keys 등으로 확인
-     │
-     ▼
-암호화 채널 사용 ─┬─ 원격 Shell·명령 실행 [2]
-                 ├─ Port Forwarding [3] : -L / -R / -D
-                 └─ 파일 전송 [4] : scp / rsync over SSH
+SSH Client                          SSH Server
+  │ 설정 선택 [2]                      │
+  │ Host / User / Port / ProxyJump     │
+  ├──── Transport ────────────────────┤
+  │ 키 교환·서버 인증·암호화 [1]         │
+  ├──── User Authentication ──────────┤
+  │ 개인키·Agent·비밀번호 [1]           │
+  └──── Connection ───────────────────┘
+        하나의 보안 연결, 여러 논리 채널
+        ├─ Session [3] → Shell / Command / Subsystem(SFTP)
+        ├─ TCP Forwarding [4] → -L / -R / -D
+        └─ Agent Forwarding [4] → 원격에서 로컬 Agent 사용
 
-접속·인증·터널 문제 → 단계별 진단 [5]
+파일 전송 [5] : SFTP / scp / rsync over SSH
+연결 관리 [6] : Keepalive / ControlMaster / autossh
+진단 [7]      : 설정 → 연결 → 인증 → 채널·서비스
 ```
-**설정 선택 → 서버 연결 → 인증 → 원격 작업**의 흐름을 먼저 이해한다. `ssh-keygen`은 키 생성, `ssh-copy-id`는 공개키 등록, `ssh`는 접속, `scp`는 복사, `rsync -e ssh`는 SSH를 통한 파일 동기화다. **키를 생성하는 것과 agent에 올리는 것은 별개**다.
 
-agent는 개인키를 서버에 보내지 않고 인증용 서명을 수행한다. 서버 키 확인은 **접속 상대**, 사용자 키 인증은 **접속 사용자**를 검증한다.
+Transport는 통신 보호, User Authentication은 사용자 검증, Connection은 채널 다중화를 담당한다. 파일 전송은 Session 채널의 Subsystem 또는 원격 명령을 이용한다. ProxyJump는 최종 서버에 도달하기 위한 접속 경로다.
+
+`ssh-keygen`은 키 생성, `ssh-copy-id`는 공개키 등록, `ssh`는 접속, `scp`는 복사, `rsync -e ssh`는 SSH를 통한 파일 동기화다. 키 생성과 Agent 등록은 별개다. Agent는 개인키를 서버에 보내지 않고 인증용 서명을 수행한다.
 
 ## 1. 인증 — Key · Agent · Server
 
@@ -193,17 +196,39 @@ git config --global \
 
 `insteadOf`는 문자 그대로 "대신에"라는 뜻으로, 뒤 URL로 시작하는 Git 주소를 앞 URL로 바꾼다. 계정 혼선을 막으려면 `github.com` 전체가 아니라 조직 경로까지 좁힌다.
 
-## 3. 연결 경로 — Tunnel · Forwarding
+## 3. 세션 — Shell · Command · PTY
+
+인증 후 Session 채널을 열어 셸, 명령 또는 Subsystem을 실행한다. PTY는 대화형 터미널 환경을 제공한다.
+
+```sh
+ssh user@host                 # 대화형 셸
+ssh user@host 'uname -a'      # 원격 명령
+ssh -t user@host 'top'        # PTY 요청
+ssh -T user@host 'uname -a'   # PTY 할당 금지
+```
+
+`-N`은 원격 명령을 실행하지 않고 포워딩 등에 연결을 사용한다.
+
+## 4. 연결 중계 — Tunnel · Forwarding
 
 `-L`은 **로컬에서 듣고 원격을 통해 연결**, `-R`은 **원격에서 듣고 로컬 쪽으로 연결**, `-D`는 **동적 SOCKS 프록시**를 제공한다.
 
 ### 포트 포워딩 (터널링)
 
+```text
+-L : App → Client:listen ═ SSH ═ Server → 고정 Target
+-R : App → Server:listen ═ SSH ═ Client → 고정 Target
+-D : App → Client:SOCKS  ═ SSH ═ Server → 동적 Target
+-J : SSH Client ═ Jump Host ═ 최종 SSH Server
+```
+
+-L과 일반적인 -R은 설정에서 목적지를 결정한다. -D는 애플리케이션이 SOCKS 요청으로 연결마다 목적지를 전달한다. 모두 SSH 연결 자체는 클라이언트에서 서버로 시작한다.
+
 | 옵션 | 의미 | 예 |
 |---|---|---|
 | `-L local:host:port` | **로컬** 포트로 들어오는 트래픽을 **원격에서** `host:port`로 전달 | DB·내부 서비스 접속 |
 | `-R remote:host:port` | **원격** 포트로 들어오는 트래픽을 **로컬에서** `host:port`로 전달 | 로컬 개발 서버 노출 |
-| `-D local` | 로컬에 **SOCKS 프록시** 띄우기 | 브라우저 전체를 원격 경유 |
+| `-D local` | 로컬에 **SOCKS 프록시** 띄우기 | SOCKS를 사용하는 앱의 TCP 연결 중계 |
 
 ```sh
 # 로컬 5432 → 원격 서버의 DB
@@ -230,27 +255,50 @@ ssh -fN -o ExitOnForwardFailure=yes -L 127.0.0.1:8080:localhost:80 user@host
 인증 입력이 필요할 때는 `-f`가 편하다. `-f`는 자동 재접속이나 원격 작업의 데몬화를 뜻하지 않는다.
 `ExitOnForwardFailure`는 포워딩 설정 실패를 잡지만, 최종 웹·DB 서비스의 응답까지 보장하지 않는다.
 
-### 영속 터널 (autossh)
-
-SSH 비정상 종료 시 재시작한다. `autossh -f`는 `ssh -f`와 달리 **인증 전에** 백그라운드로 가므로, 호스트 키 확인과 키/agent 인증을 먼저 준비한다.
+### Dynamic Forwarding — SOCKS
 
 ```sh
-brew install autossh
-autossh -M 0 -f -N -L 127.0.0.1:5432:localhost:5432 user@dbhost
+ssh -N -D 127.0.0.1:1080 bastion
+curl --socks5-hostname 127.0.0.1:1080 http://web.internal
+curl --socks5-hostname 127.0.0.1:1080 http://another.internal
 ```
 
-- `-M 0` 모니터 포트 안 씀 (대신 `ServerAlive*` 사용 — `~/.ssh/config`):
+-L은 로컬 포트에 목적지 매핑이 있으므로 일반 TCP 클라이언트가 그대로 연결할 수 있다. -D는 매핑이 없으므로 SOCKS CONNECT 요청으로 목적지 주소·포트를 받아야 한다. 연결 후에는 응용 데이터를 중계한다. 1080은 로컬 리스닝 포트일 뿐이며 SSH 서버의 포트나 최종 서비스 포트와 독립적이다.
 
-```sshconfig
-Host dbhost
-  ServerAliveInterval 30
-  ServerAliveCountMax 3
-  ExitOnForwardFailure yes   # 포워딩 실패 시 즉시 종료 → autossh가 재시도
+브라우저 등에서 SOCKS5 프록시를 지정하거나 시스템 프록시 설정을 따르는 앱을 사용한다. `--socks5-hostname`은 원격 측 이름 해석을 요청한다. OpenSSH -D는 TCP 연결만 중계하며 VPN처럼 IP 라우팅 전체를 변경하지 않는다.
+
+### ProxyJump — SSH 접속 중계
+
+```sh
+ssh -J bastion user@internal
+# 유사한 결과를 LocalForward로 얻으려면 두 단계 필요
+ssh -N -L 127.0.0.1:2222:internal:22 bastion
+ssh -p 2222 user@localhost    # 별도 터미널
 ```
 
-## 4. 파일 전송 — SCP · rsync
+-J는 별도 로컬 리스닝 포트 없이 최종 SSH 연결을 중계한다. 최종 서버의 호스트 키와 사용자 인증은 별도로 확인한다.
+
+### Agent Forwarding
+
+```sh
+ssh -A user@host
+```
+
+원격 프로세스가 전달된 Agent 소켓을 통해 로컬 Agent에 서명을 요청할 수 있다. 개인키 파일을 복사하지 않지만 원격 호스트의 권한 있는 사용자가 Agent를 악용할 수 있으므로 신뢰하는 호스트에만 허용한다. 단순 경유 접속에는 ProxyJump를 우선 고려한다.
+
+## 5. 파일 전송 — SFTP · SCP · rsync
 
 `scp`는 파일 복사, `rsync`는 변경된 부분을 효율적으로 동기화하는 도구다. 둘은 SSH 접속을 활용하지만 같은 명령 체계는 아니다.
+
+### SFTP — 파일 전송 Subsystem
+
+```sh
+sftp user@host
+# SFTP 프롬프트
+# ls / lcd / get file / put file / exit
+```
+
+SFTP는 SSH 위에서 파일 조회·전송·관리를 제공하는 프로토콜이다.
 
 ### SCP — SSH 채널 위 파일 복사
 
@@ -289,7 +337,45 @@ rsync -avz --exclude='node_modules' ./src/ user@host:/dst/
 기본은 크기·수정 시간으로 변경 파일을 고르고, 원격 전송에서는 기존 파일과의 차이를 활용한다.
 `-P`는 `--partial --progress`이며 중단 파일을 다음 실행에 재활용한다. 자동 재시도 옵션은 아니다.
 
-## 5. 진단 — 호스트·키·경로 확인
+## 6. 연결 관리 — Keepalive · Multiplexing · autossh
+
+### 연결 재사용
+
+```sshconfig
+Host internal
+  ControlMaster auto
+  ControlPath ~/.ssh/cm-%C
+  ControlPersist 5m
+```
+
+동일한 제어 소켓을 사용하는 후속 SSH 접속은 기존 연결에 채널을 추가할 수 있다.
+
+```sh
+ssh -O check internal
+ssh -O exit internal
+```
+
+ServerAliveInterval·ServerAliveCountMax는 응답 없는 연결을 감지한다. 자동 재접속은 별도 기능이다.
+
+### 영속 터널 (autossh)
+
+SSH 비정상 종료 시 재시작한다. `autossh -f`는 `ssh -f`와 달리 **인증 전에** 백그라운드로 가므로, 호스트 키 확인과 키/agent 인증을 먼저 준비한다.
+
+```sh
+brew install autossh
+autossh -M 0 -f -N -L 127.0.0.1:5432:localhost:5432 user@dbhost
+```
+
+- `-M 0` 모니터 포트 안 씀 (대신 `ServerAlive*` 사용 — `~/.ssh/config`):
+
+```sshconfig
+Host dbhost
+  ServerAliveInterval 30
+  ServerAliveCountMax 3
+  ExitOnForwardFailure yes   # 포워딩 실패 시 즉시 종료 → autossh가 재시도
+```
+
+## 7. 진단 — 호스트·키·경로 확인
 
 ```sh
 ssh -G myhost | grep -Ei '^(hostname|user|identityfile|identitiesonly) ' # 적용 설정
@@ -300,6 +386,8 @@ ssh -vvv myhost   # 인증·연결 상세 로그
 **확인 순서:** `Host`·적용 설정 → 네트워크·서버 키 확인 → 사용자 키·agent·서버 인증 정책 → 터널 리스너·최종 서비스.
 
 ## 참고
+
+- 개념 심화: [프록시와 터널링](https://github.com/clang-engineer/peim/blob/main/03-네트워크/_보충학습/프록시와-터널링.md)
 
 - 공식 명세: [ssh(1)](https://man.openbsd.org/ssh) · [ssh_config(5)](https://man.openbsd.org/ssh_config) · [scp(1)](https://man.openbsd.org/scp) · [rsync(1)](https://download.samba.org/pub/rsync/rsync.1)
 - 연결 재사용·고급 설정: `ControlMaster`, `ControlPersist`, `Include`, `Match`
