@@ -69,22 +69,11 @@ ssh-add --apple-use-keychain ~/.ssh/id_ed25519
 
 ```sshconfig
 # ~/.ssh/config
-Host github.com-personal
-  HostName github.com
-  User git
-  IdentityFile ~/.ssh/id_rsa_github_personal
-  IdentitiesOnly yes
-
-Host github.com-work
-  HostName github.com
-  User git
-  IdentityFile ~/.ssh/id_rsa_github_work
-  IdentitiesOnly yes
-
 Host bastion
   HostName bastion.example.com
   User ec2-user
   IdentityFile ~/.ssh/id_ed25519
+  IdentitiesOnly yes
 
 Host internal
   HostName 10.0.1.50
@@ -100,21 +89,7 @@ Host *
 <span id="host-매칭은-정확-일치"></span>
 `Host`는 입력한 별칭의 패턴을 매칭하고 `HostName`은 실제 접속 주소를 지정한다. 대부분의 옵션은 첫 값을 사용하므로 구체적인 설정을 앞에 둔다. `IdentityFile`은 누적된다. `IdentitiesOnly yes`는 인증 키 후보를 제한한다.
 
-Git 다중 계정은 SSH 별칭으로 구분한다.
-
-```sh
-ssh -T git@github.com-personal
-git clone git@github.com-personal:user/repo.git
-git remote set-url origin git@github.com-personal:user/repo.git
-```
-
-간접 Git 의존성은 필요하면 조직별 URL을 재작성한다.
-
-```sh
-git config --global \
-  url."ssh://git@github.com-work/example-org/".insteadOf \
-  "ssh://git@github.com/example-org/"
-```
+Git 등 SSH 기반 도구도 Host 별칭을 사용할 수 있다.
 
 ## 2. 연결 수립 — Connect · Authentication
 
@@ -169,9 +144,6 @@ Session 채널은 Shell·Command·Subsystem(SFTP)을 실행한다.
 ssh -N -L 127.0.0.1:15432:localhost:5432 user@dbhost
 psql -h 127.0.0.1 -p 15432
 
-# Local: Bastion에서 접근 가능한 내부 웹
-ssh -N -L 127.0.0.1:8080:web.internal:80 bastion
-
 # Remote: 원격 서버에서 내 PC의 서비스 접근
 ssh -N -R 127.0.0.1:9000:localhost:3000 user@host
 
@@ -212,12 +184,10 @@ scp: `-P` 포트, `-r` 재귀, `-i` 키, `-C` 압축, `-l` 대역폭 제한(Kbit
 
 ```sh
 rsync -az -e ssh ./src/ user@host:/dst/
-rsync -avzP ./src/ user@host:/dst/
 rsync -avzn --delete ./src/ user@host:/dst/
-rsync -avz --exclude='node_modules' ./src/ user@host:/dst/
 ```
 
-rsync는 양쪽에 설치한다. `src/`는 내용, `src`는 디렉터리 자체를 복사한다. `-a` 아카이브, `-z` 압축, `-P` 중단 파일 보존·진행률, `-n` 미리보기. 삭제 동기화는 미리 확인한다.
+rsync는 양쪽에 설치한다. `src/`는 내용, `src`는 디렉터리 자체를 복사한다. `-a` 아카이브, `-z` 압축, `-P` 중단 파일 보존·진행률, `-n` 미리보기, `--exclude` 제외 패턴. 삭제 동기화는 미리 확인한다.
 
 ## 4. 연결 관리
 
