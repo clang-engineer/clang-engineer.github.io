@@ -37,10 +37,21 @@ Transport는 통신 보호, User Authentication은 사용자 검증, Connection�
 
 ## 1. 인증 — Key · Agent · Server
 
-키 생성·Agent 등록·서버의 공개키 등록은 **서로 다른 단계**다. agent 없이 개인키 파일로도 인증할 수 있다.
+```text
+인증
+├─ 서버 인증 → Host Key / known_hosts
+└─ 사용자 인증
+   ├─ Password
+   └─ Public Key
+      ├─ 키 생성 → ssh-keygen
+      ├─ 공개키 등록 → authorized_keys
+      └─ 개인키 사용 → IdentityFile / Agent
+```
+
+키 생성·공개키 등록·Agent 등록은 별개다. Agent 없이도 개인키로 인증할 수 있다.
 최초 접속 시 서버 키 지문을 신뢰할 수 있는 별도 경로로 확인한다. `known_hosts` 변경 경고는 무조건 삭제해서 넘기지 않는다.
 
-### ssh-agent + ssh-add
+### Agent — 개인키 사용
 
 ```sh
 ssh-add -l                     # 현재 셸에서 agent 접근·등록 키 확인
@@ -68,7 +79,7 @@ Host *
   ServerAliveInterval 60
 ```
 
-### SSH 키 생성 + 서버 등록
+### 키 생성과 공개키 등록
 
 ```sh
 ssh-keygen -t ed25519 -C "email" -f ~/.ssh/id_ed25519
@@ -101,7 +112,14 @@ cat ~/.ssh/id_ed25519.pub | ssh user@host \
 
 ## 2. 접속 대상 선택 — Host · Config · Jump
 
-`~/.ssh/config`는 별칭과 접속 옵션을 묶는다. Git의 SSH 주소도 이 별칭을 사용하지만 계정별 URL 재작성은 별도 운영 문제다.
+```text
+접속 대상
+├─ 설정 선택 → Host / Match / User / Port / IdentityFile
+├─ 실제 목적지 → HostName
+└─ 연결 경로 → 직접 / ProxyJump
+```
+
+`~/.ssh/config`는 별칭과 접속 옵션을 묶는다. Git도 SSH 별칭을 사용한다.
 
 ### 자주 헷갈리는 옵션
 
@@ -198,7 +216,7 @@ git config --global \
 
 ## 3. 세션 — Shell · Command · PTY
 
-인증 후 Session 채널을 열어 셸, 명령 또는 Subsystem을 실행한다. PTY는 대화형 터미널 환경을 제공한다.
+Session 채널은 Shell·Command·Subsystem을 실행한다. PTY는 대화형 터미널 환경을 제공한다.
 
 ```sh
 ssh user@host                 # 대화형 셸
@@ -211,7 +229,16 @@ ssh -T user@host 'uname -a'   # PTY 할당 금지
 
 ## 4. 연결 중계 — Tunnel · Forwarding
 
-`-L`은 **로컬에서 듣고 원격을 통해 연결**, `-R`은 **원격에서 듣고 로컬 쪽으로 연결**, `-D`는 **동적 SOCKS 프록시**를 제공한다.
+```text
+연결 중계
+├─ TCP Forwarding
+│  ├─ 리스닝 위치 → Local(-L, -D) / Remote(-R)
+│  └─ 목적지 결정 → 고정(-L, 일반 -R) / 동적(-D, SOCKS)
+├─ ProxyJump(-J) → 최종 SSH 연결 중계
+└─ Agent Forwarding(-A) → 인증용 서명 요청 중계
+```
+
+포워딩의 핵심은 리스닝 위치와 목적지 결정 방식이다.
 
 ### 포트 포워딩 (터널링)
 
@@ -263,7 +290,7 @@ curl --socks5-hostname 127.0.0.1:1080 http://web.internal
 curl --socks5-hostname 127.0.0.1:1080 http://another.internal
 ```
 
--L은 로컬 포트에 목적지 매핑이 있으므로 일반 TCP 클라이언트가 그대로 연결할 수 있다. -D는 매핑이 없으므로 SOCKS CONNECT 요청으로 목적지 주소·포트를 받아야 한다. 연결 후에는 응용 데이터를 중계한다. 1080은 로컬 리스닝 포트일 뿐이며 SSH 서버의 포트나 최종 서비스 포트와 독립적이다.
+-L은 목적지를 미리 지정하므로 일반 TCP 연결을 받는다. -D는 SOCKS CONNECT로 목적지 주소·포트를 전달받는다. 연결 후에는 응용 데이터를 중계한다. 1080은 로컬 리스닝 포트이며 SSH·최종 서비스 포트와 독립적이다.
 
 브라우저 등에서 SOCKS5 프록시를 지정하거나 시스템 프록시 설정을 따르는 앱을 사용한다. `--socks5-hostname`은 원격 측 이름 해석을 요청한다. OpenSSH -D는 TCP 연결만 중계하며 VPN처럼 IP 라우팅 전체를 변경하지 않는다.
 
@@ -288,7 +315,14 @@ ssh -A user@host
 
 ## 5. 파일 전송 — SFTP · SCP · rsync
 
-`scp`는 파일 복사, `rsync`는 변경된 부분을 효율적으로 동기화하는 도구다. 둘은 SSH 접속을 활용하지만 같은 명령 체계는 아니다.
+```text
+파일 전송
+├─ SFTP → 대화형 파일 관리
+├─ SCP → 파일 복사
+└─ rsync → 변경분 동기화
+```
+
+SFTP·SCP는 SSH 기반 파일 전송, rsync는 SSH를 전송 경로로 활용할 수 있는 동기화 도구다.
 
 ### SFTP — 파일 전송 Subsystem
 
@@ -338,6 +372,13 @@ rsync -avz --exclude='node_modules' ./src/ user@host:/dst/
 `-P`는 `--partial --progress`이며 중단 파일을 다음 실행에 재활용한다. 자동 재시도 옵션은 아니다.
 
 ## 6. 연결 관리 — Keepalive · Multiplexing · autossh
+
+```text
+연결 관리
+├─ 상태 확인 → ServerAliveInterval / ServerAliveCountMax
+├─ 연결 재사용 → ControlMaster / ControlPath / ControlPersist
+└─ 자동 재접속 → autossh
+```
 
 ### 연결 재사용
 
