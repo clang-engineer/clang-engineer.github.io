@@ -517,6 +517,49 @@ ecosystems:
       - yazi-rs/plugins
       - wylie102/duckdb.yazi
 
+  - id: obsidian-plugins
+    group: Extension Ecosystems
+    name: Obsidian Plugins
+    source: github
+    discovery: topic
+    retain_previous: validated
+    topic: obsidian-plugin
+    searches:
+      - '"obsidian plugin" in:description'
+      - '"plugin for obsidian" in:description'
+    # Supplement topic discovery with established community plugins.
+    # https://community.obsidian.md/plugins
+    repositories:
+      - Vinzent03/obsidian-git
+      - blacksmithgu/obsidian-dataview
+      - SilentVoid13/Templater
+      - zsviczian/obsidian-excalidraw-plugin
+      - remotely-save/remotely-save
+      - obsidian-tasks-group/obsidian-tasks
+      - YishenTu/claudian
+      - logancyang/obsidian-copilot
+      - brianpetro/obsidian-smart-connections
+      - st3v3nmw/obsidian-spaced-repetition
+    # Exclude API examples, themes, vault templates, and external CLI/agent skills.
+    exclude:
+      - obsidianmd/obsidian-sample-plugin
+      - obsidianmd/obsidian-api
+      - obsidianmd/obsidian-releases
+      - obsidianmd/obsidian-theme-template
+      - AgriciDaniel/claude-obsidian
+      - Yakitrak/notesmd-cli
+      - quanru/obsidian-example-lifeos
+    exclude_patterns:
+      - '^awesome[-_.]|\bdotfiles?\b'
+      - '\b(?:obsidian theme|vault template|plugin template|sample plugin)\b'
+    limit: 100
+    min_stars: 1000
+    expected_repositories:
+      - Vinzent03/obsidian-git
+      - blacksmithgu/obsidian-dataview
+      - zsviczian/obsidian-excalidraw-plugin
+      - remotely-save/remotely-save
+
   - id: fzf-ecosystem
     group: Extension Ecosystems
     name: fzf Ecosystem
