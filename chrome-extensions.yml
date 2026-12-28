@@ -1,7 +1,7 @@
 periods: [0]
 ecosystems:
-  - id: chrome-bookmarks
-    name: Chrome Bookmark Management and Sync
+  - id: chrome-bookmarks-tabs
+    name: Chrome Bookmarks & Tabs
     group: Browser Extensions
     source: chrome-web-store
     searches:
@@ -10,13 +10,6 @@ ecosystems:
       - bookmark sync
       - social bookmarking
       - bookmarking tool
-    limit: 100
-
-  - id: chrome-tab-sessions
-    name: Chrome Tab and Session Management
-    group: Browser Extensions
-    source: chrome-web-store
-    searches:
       - tab manager
       - tab session manager
       - session restore
@@ -29,7 +22,7 @@ ecosystems:
     limit: 100
 
   - id: chrome-keyboard-navigation
-    name: Chrome Keyboard Navigation
+    name: Chrome Navigation
     group: Browser Extensions
     source: chrome-web-store
     searches:
@@ -41,8 +34,8 @@ ecosystems:
       - vim keybindings
     limit: 100
 
-  - id: chrome-ad-blocking-privacy
-    name: Chrome Ad Blocking and Privacy
+  - id: chrome-security-privacy
+    name: Chrome Security & Privacy
     group: Browser Extensions
     source: chrome-web-store
     searches:
@@ -50,17 +43,49 @@ ecosystems:
       - tracker blocker
       - lightweight ad blocker
       - tracking protection
-    limit: 100
-
-  - id: chrome-password-management
-    name: Chrome Password Management
-    group: Browser Extensions
-    source: chrome-web-store
-    searches:
       - password manager
       - password autofill
       - secure password manager
       - password manager for browser
+    limit: 100
+
+  - id: chrome-reading-translation
+    name: Chrome Reading & Translation
+    group: Browser Extensions
+    source: chrome-web-store
+    searches:
+      - reader mode
+      - dark mode
+      - text to speech
+      - article reader
+      - web page translator
+      - dictionary translator
+      - website translator
+      - translate selected text
+      - language translation
+    limit: 100
+
+  - id: chrome-capture-media
+    name: Chrome Capture & Media
+    group: Browser Extensions
+    source: chrome-web-store
+    searches:
+      - page screenshot
+      - web clipper
+      - screen recorder
+      - screen recording
+      - screen and camera recorder
+      - screen annotation
+      - web highlighter
+      - single file web page
+      - video speed controller
+      - picture in picture
+      - youtube enhancement
+      - skip sponsored segments
+      - audio volume booster
+      - download manager
+      - download files
+      - image downloader
     limit: 100
 
   - id: chrome-web-development
@@ -78,75 +103,8 @@ ecosystems:
       - vue developer tools
       - angular developer tools
       - website technology detector
-    limit: 100
-
-  - id: chrome-translation
-    name: Chrome Translation and Dictionaries
-    group: Browser Extensions
-    source: chrome-web-store
-    searches:
-      - web page translator
-      - dictionary translator
-      - website translator
-      - translate selected text
-      - language translation
-    limit: 100
-
-  - id: chrome-reading-display
-    name: Chrome Reading and Display
-    group: Browser Extensions
-    source: chrome-web-store
-    searches:
-      - reader mode
-      - dark mode
-      - text to speech
-      - article reader
-    limit: 100
-
-  - id: chrome-page-capture
-    name: Chrome Page Capture and Clipping
-    group: Browser Extensions
-    source: chrome-web-store
-    searches:
-      - page screenshot
-      - web clipper
-      - screen recorder
-      - screen recording
-      - screen and camera recorder
-      - screen annotation
-      - web highlighter
-      - single file web page
-    limit: 100
-
-  - id: chrome-media-playback
-    name: Chrome Media Playback
-    group: Browser Extensions
-    source: chrome-web-store
-    searches:
-      - video speed controller
-      - picture in picture
-      - youtube enhancement
-      - skip sponsored segments
-      - audio volume booster
-    limit: 100
-
-  - id: chrome-user-scripts-styles
-    name: Chrome User Scripts and Styles
-    group: Browser Extensions
-    source: chrome-web-store
-    searches:
       - user scripts
       - userscript manager
       - custom javascript
       - user style manager
-    limit: 100
-
-  - id: chrome-download-management
-    name: Chrome Download Management
-    group: Browser Extensions
-    source: chrome-web-store
-    searches:
-      - download manager
-      - download files
-      - image downloader
     limit: 100
